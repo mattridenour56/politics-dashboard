@@ -2,8 +2,8 @@
 export interface IndexPerson {
   id: string;
   name: string;
-  role: string;
-  party: string;
+  role: string;           // Senator | Representative | Delegate | Resident Commissioner | cabinet title
+  party: string | null;   // null for cabinet officials
   state: string | null;
   district: number | null;
   chamber: 'house' | 'senate' | 'executive';
