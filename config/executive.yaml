@@ -1,0 +1,287 @@
+# =============================================================================
+# PRESIDENT, VICE PRESIDENT AND CABINET (hand/Claude-maintained; NOT fetched)
+# =============================================================================
+# Checked on 2026-12-10 against https://www.whitehouse.gov/administration/the-cabinet/
+# (names and titles below are exactly as that page listed them that day, in the
+# order: President, Vice President, then the 15 executive departments in order of
+# succession, then other Cabinet-level officials).
+# Federal Register slugs were checked against https://www.federalregister.gov/api/v1/agencies
+# the same day.
+#
+# NOT confirmed this session (department websites could not be reached from the
+# build machine), so those people carry `verify: true` with a note:
+#   - start_date: from public reporting of the swearing-in date; null when unknown.
+#   - official_page: the department's home page.
+#   - press_rss: left null until someone confirms the department's press-release feed.
+#
+# Fields:
+#   id              slug used as the person id (data/people/{id}.json); never change
+#   name, title     as shown on whitehouse.gov
+#   party           D | R | I for the President and Vice President only (null for cabinet)
+#   department      plain-English department or office name
+#   start_date      date sworn in to THIS post (YYYY-MM-DD) or null
+#   official_page   official bio or department page
+#   federal_register_agency  slug on federalregister.gov (null if none)
+#   federal_register_president  (President only) slug for presidential documents
+#   press_rss       press-release RSS feed URL, or null if none/unknown
+#   verify          true = something above still needs a human/Claude check
+#   verify_note     what exactly needs checking
+# =============================================================================
+
+checked: "2026-12-10"
+source_url: "https://www.whitehouse.gov/administration/the-cabinet/"
+
+people:
+  - id: president
+    name: "Donald J. Trump"
+    title: "President of the United States"
+    party: R
+    department: "Executive Office of the President"
+    start_date: "2025-01-20"
+    official_page: "https://www.whitehouse.gov/administration/donald-j-trump/"
+    federal_register_agency: "executive-office-of-the-president"
+    federal_register_president: "donald-trump"
+    press_rss: null
+    verify: false   # inauguration date; page linked from whitehouse.gov
+
+  - id: vice-president
+    name: "JD Vance"
+    title: "Vice President of the United States"
+    party: R
+    department: "Office of the Vice President"
+    start_date: "2025-01-20"
+    official_page: "https://www.whitehouse.gov/administration/jd-vance/"
+    federal_register_agency: null
+    press_rss: null
+    verify: false   # inauguration date; page linked from whitehouse.gov
+
+  - id: secretary-of-state
+    name: "Marco Rubio"
+    title: "Secretary of State"
+    department: "Department of State"
+    start_date: "2025-01-21"
+    official_page: "https://www.state.gov/"
+    federal_register_agency: "state-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-the-treasury
+    name: "Scott Bessent"
+    title: "Secretary of the Treasury"
+    department: "Department of the Treasury"
+    start_date: "2025-01-28"
+    official_page: "https://home.treasury.gov/"
+    federal_register_agency: "treasury-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-war
+    name: "Pete Hegseth"
+    title: "Secretary of War"
+    department: "Department of War (Defense)"
+    start_date: "2025-01-25"
+    official_page: "https://www.war.gov/"
+    federal_register_agency: "defense-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: attorney-general
+    name: "Todd Blanche"
+    title: "Attorney General"
+    department: "Department of Justice"
+    start_date: null
+    official_page: "https://www.justice.gov/"
+    federal_register_agency: "justice-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date unknown; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-the-interior
+    name: "Doug Burgum"
+    title: "Secretary of the Interior"
+    department: "Department of the Interior"
+    start_date: "2025-02-01"
+    official_page: "https://www.doi.gov/"
+    federal_register_agency: "interior-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-agriculture
+    name: "Brooke Rollins"
+    title: "Secretary of Agriculture"
+    department: "Department of Agriculture"
+    start_date: "2025-02-13"
+    official_page: "https://www.usda.gov/"
+    federal_register_agency: "agriculture-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-commerce
+    name: "Howard Lutnick"
+    title: "Secretary of Commerce"
+    department: "Department of Commerce"
+    start_date: "2025-02-21"
+    official_page: "https://www.commerce.gov/"
+    federal_register_agency: "commerce-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-labor
+    name: "Keith Sonderling"
+    title: "Secretary of Labor"
+    department: "Department of Labor"
+    start_date: null
+    official_page: "https://www.dol.gov/"
+    federal_register_agency: "labor-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date unknown; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-health-and-human-services
+    name: "Robert F. Kennedy, Jr."
+    title: "Secretary of Health and Human Services"
+    department: "Department of Health and Human Services"
+    start_date: "2025-02-13"
+    official_page: "https://www.hhs.gov/"
+    federal_register_agency: "health-and-human-services-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-housing-and-urban-development
+    name: "Scott Turner"
+    title: "Secretary of Housing and Urban Development"
+    department: "Department of Housing and Urban Development"
+    start_date: "2025-02-05"
+    official_page: "https://www.hud.gov/"
+    federal_register_agency: "housing-and-urban-development-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-transportation
+    name: "Sean Duffy"
+    title: "Secretary of Transportation"
+    department: "Department of Transportation"
+    start_date: "2025-01-28"
+    official_page: "https://www.transportation.gov/"
+    federal_register_agency: "transportation-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-energy
+    name: "Chris Wright"
+    title: "Secretary of Energy"
+    department: "Department of Energy"
+    start_date: "2025-02-04"
+    official_page: "https://www.energy.gov/"
+    federal_register_agency: "energy-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-education
+    name: "Linda McMahon"
+    title: "Secretary of Education"
+    department: "Department of Education"
+    start_date: "2025-03-03"
+    official_page: "https://www.ed.gov/"
+    federal_register_agency: "education-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-veterans-affairs
+    name: "Doug Collins"
+    title: "Secretary of Veterans Affairs"
+    department: "Department of Veterans Affairs"
+    start_date: "2025-02-05"
+    official_page: "https://www.va.gov/"
+    federal_register_agency: "veterans-affairs-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: secretary-of-homeland-security
+    name: "Markwayne Mullin"
+    title: "Secretary of Homeland Security"
+    department: "Department of Homeland Security"
+    start_date: null
+    official_page: "https://www.dhs.gov/"
+    federal_register_agency: "homeland-security-department"
+    press_rss: null
+    verify: true
+    verify_note: "start date unknown; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: administrator-of-the-environmental-protection-agency
+    name: "Lee Zeldin"
+    title: "Administrator of the Environmental Protection Agency"
+    department: "Environmental Protection Agency"
+    start_date: "2025-01-29"
+    official_page: "https://www.epa.gov/"
+    federal_register_agency: "environmental-protection-agency"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: director-of-the-office-of-management-and-budget
+    name: "Russ Vought"
+    title: "Director of the Office of Management and Budget"
+    department: "Office of Management and Budget"
+    start_date: "2025-02-07"
+    official_page: "https://www.whitehouse.gov/omb/"
+    federal_register_agency: "management-and-budget-office"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: director-of-national-intelligence
+    name: "Jay Clayton"
+    title: "Director of National Intelligence"
+    department: "Office of the Director of National Intelligence"
+    start_date: null
+    official_page: "https://www.dni.gov/"
+    federal_register_agency: "national-intelligence-office-of-the-national-director"
+    press_rss: null
+    verify: true
+    verify_note: "start date unknown; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: director-of-the-central-intelligence-agency
+    name: "John Ratcliffe"
+    title: "Director of the Central Intelligence Agency"
+    department: "Central Intelligence Agency"
+    start_date: "2025-01-23"
+    official_page: "https://www.cia.gov/"
+    federal_register_agency: "central-intelligence-agency"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: united-states-trade-representative
+    name: "Jamieson Greer"
+    title: "United States Trade Representative"
+    department: "Office of the United States Trade Representative"
+    start_date: "2025-02-27"
+    official_page: "https://ustr.gov/"
+    federal_register_agency: "trade-representative-office-of-united-states"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"
+
+  - id: administrator-of-the-small-business-administration
+    name: "Kelly Loeffler"
+    title: "Administrator of the Small Business Administration"
+    department: "Small Business Administration"
+    start_date: "2025-02-20"
+    official_page: "https://www.sba.gov/"
+    federal_register_agency: "small-business-administration"
+    press_rss: null
+    verify: true
+    verify_note: "start date from public reporting, not an official page; official_page is the department home page (not checked); press_rss not confirmed"

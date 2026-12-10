@@ -2,6 +2,13 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import type { IndexFile } from './types';
 import { useRoute } from './router';
 
+const ROSTER = 'https://github.com/unitedstates/congress-legislators/blob/main/legislators-current.yaml';
+const CHAMBERS = [
+  { id: 'executive', label: 'President & cabinet', source: 'https://www.whitehouse.gov/administration/the-cabinet/' },
+  { id: 'senate', label: 'Senate', source: ROSTER },
+  { id: 'house', label: 'House', source: ROSTER },
+] as const;
+
 type Load =
   | { state: 'loading' }
   | { state: 'error'; message: string }
@@ -70,27 +77,43 @@ export function App() {
               {people.length} {people.length === 1 ? 'person' : 'people'} loaded
               {load.data.sample ? ' (sample)' : ''}
             </h1>
-            {load.data.sample && (
-              <p class="note">
-                These are made-up sample people so the page has something to show. Real
-                members of Congress arrive in Phase 2.
-              </p>
-            )}
-            <ul class="people">
-              {shown.map((p) => (
-                <li key={p.id}>
-                  <span class={`party party-${p.party.toLowerCase()}`} title={p.party}>
-                    {p.party}
-                  </span>
-                  <span class="name">{p.name}</span>
-                  <span class="muted">
-                    {p.role}
-                    {p.state ? ` · ${p.state}` : ''}
-                    {p.district != null ? (p.district === 0 ? ' at-large' : `-${p.district}`) : ''}
-                  </span>
-                </li>
+            <p class="muted counts">
+              {CHAMBERS.map((c, i) => (
+                <>
+                  {i > 0 && ' · '}
+                  <a href={c.source} target="_blank" rel="noopener" title="Source">
+                    {people.filter((p) => p.chamber === c.id).length} {c.label}
+                  </a>
+                </>
               ))}
-            </ul>
+              {' · '}updated {load.data.generated.slice(0, 10)}
+            </p>
+            {CHAMBERS.map((c) => {
+              const rows = shown.filter((p) => p.chamber === c.id);
+              if (!rows.length) return null;
+              return (
+                <section key={c.id}>
+                  <h2 class="chamber">
+                    {c.label} <span class="muted">({rows.length})</span>
+                  </h2>
+                  <ul class="people">
+                    {rows.map((p) => (
+                      <li key={p.id}>
+                        <span class={`party party-${(p.party ?? 'x').toLowerCase()}`} title={p.party ?? 'No party'}>
+                          {p.party ?? '–'}
+                        </span>
+                        <span class="name">{p.name}</span>
+                        <span class="muted">
+                          {p.role}
+                          {p.state ? ` · ${p.state}` : ''}
+                          {p.district != null ? (p.district === 0 ? ' at-large' : `-${p.district}`) : ''}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              );
+            })}
           </>
         )}
       </main>

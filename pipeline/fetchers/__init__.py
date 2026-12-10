@@ -6,14 +6,14 @@ Each fetcher is a module in this folder with:
                                  # returns {"items": int, "warnings": [str, ...]}
 A fetcher that raises is recorded as failed in meta.json; the others still run.
 
-Phase 1 has no real fetchers yet. Later phases add, in order:
+Fetchers, in order (later phases add more):
     members (Phase 2) -> votes_house, votes_senate, today, bills, major_bills, scoring (Phase 3)
     -> money (Phase 4, weekly) -> news, executive (Phase 6) -> allies (Phase 7)
 """
 from importlib import import_module
 
 FETCHER_MODULES: list[str] = [
-    # "members",
+    "members",
 ]
 
 

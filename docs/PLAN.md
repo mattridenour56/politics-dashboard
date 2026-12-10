@@ -95,7 +95,7 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 ## Status
 
 - [x] Phase 1 — Foundation
-- [ ] Phase 2 — People
+- [x] Phase 2 — People
 - [ ] Phase 3 — Votes and bills
 - [ ] Phase 4 — Money
 - [ ] Phase 5 — Dashboard UI
