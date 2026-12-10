@@ -1,0 +1,147 @@
+# =============================================================================
+# SCORING RULES FOR EVERY METER
+# =============================================================================
+# Every meter on the dashboard is a JUDGMENT, not a fact. This file is the one
+# place where those judgments are written down. Change a number here, rerun the
+# nightly workflow (Actions -> nightly -> Run workflow), and the meters change.
+#
+# Common rules for all meters:
+#   - Every meter produces a score from 0 to 100 (higher = "better" by the
+#     definition written next to it), a one-line plain-English explanation,
+#     and the raw inputs used, so the site can show "why".
+#   - If a member has fewer data points than `min_*` below, the meter shows
+#     "not enough data" instead of a number. We never invent a score.
+#   - Weights inside a meter should add up to 1.0. If they don't, the code
+#     rescales them so they do.
+# First draft written in Phase 1; expect to tune after a few weeks of real data.
+# =============================================================================
+
+version: 1
+
+# Color bands used by every meter gauge (score >= value gets that band).
+bands:
+  good: 70      # green from 70 up
+  fair: 40      # amber from 40 to 69; red below 40
+
+# -----------------------------------------------------------------------------
+# ATTENDANCE: how often the member votes when votes are held.
+#   score = votes cast / roll-call votes held while they were in office * 100
+# -----------------------------------------------------------------------------
+attendance:
+  window_days: 365          # look-back window; use the most recent N days of votes
+  min_votes_held: 20        # fewer roll calls than this -> "not enough data"
+  count_present_as_voting: true   # "Present" counts as showing up
+  # Absences with an official leave reason (illness, family, maternity) still
+  # count as missed by default. Set true to excuse them once that data exists.
+  excuse_official_leave: false
+
+# -----------------------------------------------------------------------------
+# PARTY-LINE VOTING: how often the member votes with their party's majority.
+#   Shown as a neutral fact, not "good" or "bad". 100 = always with party.
+# -----------------------------------------------------------------------------
+party_line:
+  window_days: 365
+  min_votes: 20
+  # Only count votes where the party was actually split from the other party:
+  # a majority of Democrats voted opposite to a majority of Republicans.
+  only_partisan_votes: true
+  # Independents are compared with the party they caucus with.
+  independents_use_caucus_party: true
+  # Skip unanimous / near-unanimous votes (share of yes votes above this).
+  skip_if_yes_share_above: 0.90
+
+# -----------------------------------------------------------------------------
+# LEGISLATIVE EFFECTIVENESS: how often the member's own bills move forward.
+#   score = weighted sum of stage reached for each bill they sponsored,
+#   divided by the max possible, * 100.
+# -----------------------------------------------------------------------------
+effectiveness:
+  min_bills_sponsored: 3
+  # Credit given for the furthest stage each sponsored bill reached.
+  stage_points:
+    introduced: 0
+    committee_action: 1     # hearing or markup
+    reported: 2             # out of committee
+    passed_one_chamber: 4
+    passed_both: 6
+    became_law: 8
+  # Commemorative bills (naming post offices, etc.) count for less.
+  commemorative_weight: 0.25
+  # Score is relative: this many points per bill on average = 100.
+  # (Lower it to make the meter easier to max out.)
+  full_score_points_per_bill: 2.0
+
+# -----------------------------------------------------------------------------
+# BIPARTISANSHIP: how much the member works with the other party.
+#   Two parts, blended by weight:
+#   a) share of cosponsors on their own bills who are from the other party
+#   b) share of bills they cosponsor that were introduced by the other party
+# -----------------------------------------------------------------------------
+bipartisanship:
+  min_bills: 5
+  weights:
+    others_cosponsor_my_bills: 0.5
+    i_cosponsor_their_bills: 0.5
+  # A 50/50 split is considered fully bipartisan; share is divided by this
+  # target and capped at 1.0 before scaling to 100.
+  target_share: 0.5
+
+# -----------------------------------------------------------------------------
+# DONOR SOURCES: where the campaign money comes from.
+#   Rewards small-dollar (<$200) and home-state money; penalizes PAC and
+#   out-of-state money. Each share is a fraction 0-1 of total receipts.
+#   raw = sum(weight * share) for rewards - sum(weight * share) for penalties
+#   then rescaled so `floor` -> 0 and `ceiling` -> 100.
+# -----------------------------------------------------------------------------
+donor_sources:
+  cycles: 1                 # how many recent two-year cycles to combine
+  min_receipts: 10000       # dollars; below this -> "not enough data"
+  rewards:
+    small_dollar_share: 0.40     # unitemized individual gifts under $200
+    home_state_share: 0.20       # itemized individual money from their state
+  penalties:
+    pac_share: 0.30              # PAC / other committee contributions
+    out_of_state_share: 0.10     # itemized individual money from elsewhere
+  # Self-funding is neither rewarded nor penalized; party money likewise.
+  floor: -0.30              # raw score that maps to 0
+  ceiling: 0.40             # raw score that maps to 100
+
+# -----------------------------------------------------------------------------
+# PROMISE ADHERENCE: how the member is doing on their campaign promises.
+#   Each promise's latest monthly status (written by the Claude task) earns
+#   points; score = average points * 100.
+# -----------------------------------------------------------------------------
+promise_adherence:
+  min_promises: 3
+  status_points:
+    kept: 1.0                # Kept: promise fulfilled (law passed, action done)
+    making_progress: 0.7     # Making progress: concrete steps this term
+    no_visible_action: 0.3   # No visible action: nothing found in the period
+    moved_against: 0.0       # Moved against: voted/acted against the promise
+    broken: 0.0              # Broken: explicitly abandoned or reversed
+  # Promises older than this with "no visible action" count as broken-ish.
+  stale_after_months: 24
+  stale_points: 0.15
+
+# -----------------------------------------------------------------------------
+# HOME-STATE RESPONSIVENESS: do their votes match home-state opinion?
+#   Only computed where state-level poll data exists for an issue (rare).
+#   score = share of issue votes that match majority home-state opinion * 100.
+# -----------------------------------------------------------------------------
+responsiveness:
+  min_issues: 3
+  # Ignore polls where the majority is inside this margin (too close to call).
+  min_opinion_margin: 0.05
+  max_poll_age_months: 24
+
+# -----------------------------------------------------------------------------
+# ISSUE ALLIES: who votes / cosponsors / caucuses together on an issue.
+#   Used by pipeline/allies.py (Phase 7). Weights for shared activity.
+# -----------------------------------------------------------------------------
+allies:
+  weights:
+    shared_votes: 0.5
+    shared_cosponsorships: 0.35
+    shared_caucuses: 0.15
+  top_n: 10                 # how many allies to list per issue
+  min_shared_items: 3

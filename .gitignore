@@ -1,0 +1,18 @@
+# Raw download cache used by the pipeline
+.cache/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Node / site build
+node_modules/
+site/dist/
+# Secrets: never commit
+.env
+.env.*
+*.key
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

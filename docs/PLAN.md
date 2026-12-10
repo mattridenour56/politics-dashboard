@@ -1,0 +1,114 @@
+# Politics Dashboard — Project Plan
+
+A free, self-updating politics dashboard. Live site:
+https://mattridenour56.github.io/politics-dashboard/
+
+## Brief
+
+**Who it tracks.** Every current U.S. House member (plus non-voting delegates),
+every Senator, the President, the Vice President and the cabinet.
+
+**Hosting is free.** This public GitHub repo + a GitHub Pages static site.
+No servers, no databases, no paid services.
+
+**Where data comes from.**
+- *Plain data* (rosters, votes, bills, money, news links, Federal Register
+  documents) is fetched nightly by GitHub Actions into JSON files under
+  `site/public/data/`.
+- *Writing that needs judgment* (campaign promises, monthly promise progress,
+  news synopses, issue groupings, poll summaries) is done by a Claude Code
+  cloud scheduled task on the owner's Claude subscription. It commits JSON under
+  `site/public/data/ai/`. **Never call the paid Anthropic API.**
+
+**Per member, the dashboard shows:**
+- Photo, party, state/district, committees, caucuses.
+- Contact info: DC office phone, website, contact form, social accounts.
+- "In DC today": is the chamber in session, and did they vote today.
+- Voting record; bills sponsored and cosponsored.
+- Campaign promises with a **monthly** progress update (meetings, bills proposed
+  or cosponsored, other effective work toward each promise).
+- Donations and donors.
+- Issue allies (e.g. gun rights, Medicare for All) derived from shared votes,
+  cosponsorships and caucus membership.
+- Recent news synopsis with links to stories and footage.
+
+**Major legislation** = bills that got a floor vote, OR have many cosponsors,
+OR heavy news coverage. Thresholds live in `config/major_bills.yaml`.
+
+**Public opinion.** Free poll sources (Pew Research, Gallup, YouGov, AP-NORC)
+compared with what Congress is actually doing on the same issue.
+
+**President and cabinet.** No votes; show policy decisions (executive orders,
+rules), reports and news.
+
+**Meters** (visual gauges, 0–100):
+attendance, party-line voting, donor sources, promise adherence, legislative
+effectiveness (bills advanced past committee), bipartisanship (share of
+cosponsors from the other party), and responsiveness to home-state opinion
+where data allows. Meters are judgments; **all scoring rules and weights live
+in one editable file, `config/scoring.yaml`**, with comments explaining each
+knob. The donor meter favors small-dollar and home-state money and penalizes
+PAC and out-of-state money.
+
+**Group views:** party, caucus, state delegation, committee and custom subgroups.
+
+**UI:** desktop-first, clean and minimal; dropdowns and expandable panels to dig
+deeper and reach source links. Global search + filters/toggles to find anyone.
+Customizable views and saved selections stored in the browser (localStorage).
+No logins. **Every number on screen links to its source.**
+
+**Audience:** personal use first, public later.
+
+## Tech choices
+
+- **Front end:** Vite + Preact + TypeScript in `site/`, plain CSS (no UI
+  framework), hand-made SVG meters. Hash-based routing (`#/member/A000001`) so
+  GitHub Pages deep links work.
+- **Data pipeline:** Python 3.12 scripts in `pipeline/` (with
+  `requirements.txt`), run by GitHub Actions. Each fetcher writes its own JSON
+  file(s), so a failure in one does not break the others. Polite rate limiting
+  and retries; raw downloads cached in `.cache/` (gitignored).
+- **Secrets:** API keys come from environment variables `CONGRESS_API_KEY` and
+  `FEC_API_KEY` (GitHub secrets). Never hard-code or print them.
+- **Data layout** (full shapes in `docs/DATA.md`):
+  - `site/public/data/index.json` — one small row per person, for search. Keep under ~300 KB.
+  - `site/public/data/people/{id}.json` — detail per person (id = bioguide ID; cabinet uses a slug).
+  - Topic files: `votes/`, `bills/`, `groups.json`, `money/`, `news/`, `executive/`, `today.json`, `major_bills.json`.
+  - `site/public/data/meta.json` — last-updated time and warnings per source.
+  - `site/public/data/ai/` — written only by Claude scheduled tasks.
+
+## Phases
+
+One Claude Code session per phase, in order. Each phase ends with a pull request.
+
+| # | Phase | What it delivers |
+|---|-------|------------------|
+| 1 | Foundation | This plan, CLAUDE.md, scoring config, empty site live on GitHub Pages, pipeline skeleton, deploy + nightly workflows |
+| 2 | People | Real roster (~540): contacts, committees, caucuses, President and cabinet |
+| 3 | Votes and bills | House/Senate roll calls, attendance, party-line, "in DC today", bills, major bills, first meters + tests |
+| 4 | Money | FEC totals, size buckets, home-state share, top donors, donor meter, weekly money workflow |
+| 5 | Dashboard UI | Search, directory, member pages, meters with "why", group views, compare, saved views |
+| 6 | News, polls, cabinet | News links, bill news counts, footage links, Federal Register actions, poll/issue structure |
+| 7 | Claude scheduled tasks | Playbooks for promises, news synopses, monthly issues/polls; allies math; validators; UI |
+| 8 | Polish and public | Status page, data-quality guards, methodology page, fairness report, Lighthouse, go-public checklist |
+
+## Status
+
+- [x] Phase 1 — Foundation
+- [ ] Phase 2 — People
+- [ ] Phase 3 — Votes and bills
+- [ ] Phase 4 — Money
+- [ ] Phase 5 — Dashboard UI
+- [ ] Phase 6 — News, polls, cabinet
+- [ ] Phase 7 — Claude scheduled tasks
+- [ ] Phase 8 — Polish and public
+
+## Known limits and assumptions
+
+- GitHub pauses scheduled workflows after 60 days with no repo activity; the
+  nightly data commits keep the repo active.
+- Senate "in session" has no clean feed; we use "any roll call today" plus the
+  Senate floor activity page.
+- No free poll API remains (FiveThirtyEight closed in 2025), so poll results are
+  recorded monthly by the Claude task from Pew, Gallup, YouGov and AP-NORC.
+- FEC API default limit is roughly 1,000 requests/hour; the money workflow resumes.

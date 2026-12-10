@@ -1,0 +1,17 @@
+# What counts as "major legislation" on the dashboard.
+# A bill is major if ANY one rule below is true.
+rules:
+  any_floor_vote: true        # got a recorded roll-call vote in either chamber
+  min_cosponsors: 50          # or has at least this many cosponsors
+  min_news_mentions: 20       # or this many news mentions...
+  news_window_days: 30        # ...within this many days (filled in Phase 6)
+  became_law: true            # anything signed into law is always major
+
+# Bills matching these title words are never "major" just from cosponsor count
+# (commemorative bills often gather many cosponsors).
+exclude_title_keywords:
+  - "post office"
+  - "commemorative coin"
+  - "Congressional Gold Medal"
+  - "awareness month"
+  - "awareness week"
