@@ -237,6 +237,7 @@ def run() -> dict:
             if r:
                 _apply_list_item(r, it)
         state["listUpdatedThrough"] = run_started.isoformat().replace("+00:00", "Z")
+        save()
     else:
         since = datetime.fromisoformat(state["listUpdatedThrough"].replace("Z", "+00:00"))
         since -= timedelta(hours=float(cfg.get("change_feed_overlap_hours", 6)))
@@ -261,17 +262,21 @@ def run() -> dict:
         if r:
             _apply_list_item(r, it)
 
-    # 3. Member lists (first run, then every N days).
+    # 3. Member lists (first run, then every N days). Resumable: progress is saved every
+    #    25 members, so a run that is stopped part-way continues where it left off.
     last = state.get("memberListsFetched")
-    due = not last or (now.date() - datetime.fromisoformat(last).date()).days >= int(cfg.get("refresh_member_lists_days", 30))
+    in_progress = state.get("memberListsDone")
+    due = in_progress is not None or not last or \
+        (now.date() - datetime.fromisoformat(last).date()).days >= int(cfg.get("refresh_member_lists_days", 30))
     if due:
         index = read_json("index.json", default={}) or {}
         members = [p for p in index.get("people", []) if p["chamber"] in ("house", "senate")]
-        party_of = {p["id"]: p["party"] for p in members}
-        list_cos: dict[str, set] = {}
+        done_ids = set(in_progress or [])
+        state["memberListsDone"] = sorted(done_ids)
         older = lambda it: (it.get("congress") or congress) < congress  # noqa: E731
-        print(f"    reading sponsored/cosponsored lists for {len(members)} members", flush=True)
-        for i, m in enumerate(members, 1):
+        todo = [m for m in members if m["id"] not in done_ids]
+        print(f"    reading sponsored/cosponsored lists for {len(todo)} of {len(members)} members", flush=True)
+        for i, m in enumerate(todo, 1):
             try:
                 for it in _page(f"member/{m['id']}/sponsored-legislation", "sponsoredLegislation", {}, stop=older):
                     if it.get("congress") != congress:
@@ -285,23 +290,19 @@ def run() -> dict:
                     if it.get("congress") != congress:
                         continue
                     r = rec_for(it.get("type"), it.get("number"))
-                    if r:
+                    # Bills already fetched in detail have complete Congress.gov cosponsor lists.
+                    if r and r["detailFetched"] is None:
                         _apply_list_item(r, it)
-                        list_cos.setdefault(r["id"], set()).add(m["id"])
+                        if m["id"] not in r["cosponsors"]:
+                            r["cosponsors"] = sorted(r["cosponsors"] + [m["id"]])
+                        r["cosponsorsFrom"] = "member-lists"
+                state["memberListsDone"].append(m["id"])
             except Exception as e:
                 warnings.append(f"Member lists for {m['id']} failed: {e}")
-            if i % 50 == 0:
+            if i % 25 == 0:
                 print(f"    ... {i} members, {used()} requests", flush=True)
-        for bid, ids in list_cos.items():
-            r = bills[bid]
-            if r["detailFetched"] is None:
-                r["cosponsors"] = sorted(ids)
-                parties: dict[str, int] = {}
-                for pid in ids:
-                    parties[party_of.get(pid) or "?"] = parties.get(party_of.get(pid) or "?", 0) + 1
-                r["cosponsorParties"] = parties
-                r["cosponsorCount"] = len(ids)
-                r["cosponsorsFrom"] = "member-lists"
+                save()
+        state.pop("memberListsDone", None)
         state["memberListsFetched"] = now.date().isoformat()
         save()
 
@@ -333,7 +334,9 @@ def run() -> dict:
 
 
 def _finish(bills: dict[str, dict], congress: int) -> None:
-    """Attach our own floor votes and recompute stages."""
+    """Attach our own floor votes, recompute stages and member-list cosponsor counts."""
+    roster = (read_json("index.json", default={}) or {}).get("people", [])
+    party_of = {p["id"]: p["party"] for p in roster}
     passed: dict[str, set] = {}
     floor: dict[str, list] = {}
     for chamber in ("house", "senate"):
@@ -346,4 +349,10 @@ def _finish(bills: dict[str, dict], congress: int) -> None:
                 floor.setdefault(v["bill"]["id"], []).append(v["id"])
     for bid, r in bills.items():
         r["floorVotes"] = floor.get(bid, [])
+        if r.get("cosponsorsFrom") == "member-lists":
+            parties: dict[str, int] = {}
+            for pid in r["cosponsors"]:
+                parties[party_of.get(pid) or "?"] = parties.get(party_of.get(pid) or "?", 0) + 1
+            r["cosponsorParties"] = parties
+            r["cosponsorCount"] = len(r["cosponsors"])
         r["stage"] = final_stage(r, passed.get(bid))
