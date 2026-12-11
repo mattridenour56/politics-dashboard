@@ -381,7 +381,15 @@
     ],
     "source": "data/votes/house-119.json"
   },
-  "legislation": null,
+  "legislation": {
+    "congress": 119,
+    "sponsoredCount": 0,
+    "cosponsoredCount": 0,
+    "sponsored": [],
+    "cosponsored": [],
+    "note": null,
+    "source": "data/bills/119.json"
+  },
   "meters": {
     "attendance": {
       "score": 96.3,
@@ -414,7 +422,46 @@
       },
       "enoughData": false
     },
-    "computed": "2026-12-11T02:11:49Z",
+    "effectiveness": {
+      "score": null,
+      "band": null,
+      "explanation": "Sponsored 0 bills this Congress; not enough to score.",
+      "inputs": {
+        "billsIntroduced": 0,
+        "advancedPastCommittee": 0,
+        "byStage": {},
+        "commemorative": 0,
+        "weightedPoints": 0.0,
+        "fullScorePointsPerBill": 2.0,
+        "billTypes": [
+          "HJRES",
+          "HR",
+          "S",
+          "SJRES"
+        ]
+      },
+      "enoughData": false
+    },
+    "bipartisanship": {
+      "score": null,
+      "band": null,
+      "explanation": "Fewer than 5 bills to judge; not enough data.",
+      "inputs": {
+        "myBillsWithCosponsors": 0,
+        "cosponsorsOnMyBills": {
+          "same": 0,
+          "other": 0
+        },
+        "billsICosponsored": {
+          "same": 0,
+          "other": 0
+        },
+        "targetShare": 0.5,
+        "shares": {}
+      },
+      "enoughData": false
+    },
+    "computed": "2026-12-11T04:49:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   }

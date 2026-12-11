@@ -381,7 +381,96 @@
     ],
     "source": "data/votes/house-119.json"
   },
-  "legislation": null,
+  "legislation": {
+    "congress": 119,
+    "sponsoredCount": 0,
+    "cosponsoredCount": 8,
+    "sponsored": [],
+    "cosponsored": [
+      {
+        "id": "hres1672-119",
+        "label": "H.Res. 1672",
+        "title": "Recognizing violence against women in politics as a global phenomenon and supporting women's full and equal participation in political life.",
+        "introduced": "2026-12-01",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1672"
+      },
+      {
+        "id": "hres1674-119",
+        "label": "H.Res. 1674",
+        "title": "Supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year.",
+        "introduced": "2026-11-20",
+        "sponsor": "J000298",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1674"
+      },
+      {
+        "id": "hres1641-119",
+        "label": "H.Res. 1641",
+        "title": "Honoring the contributions of Indian Americans and supporting the designation of July as \"Indian American Heritage Month\".",
+        "introduced": "2026-11-12",
+        "sponsor": "K000391",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1641"
+      },
+      {
+        "id": "hr9899-119",
+        "label": "H.R. 9899",
+        "title": "Afghanistan TPS Act of 2026",
+        "introduced": "2026-11-10",
+        "sponsor": "C001121",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9899"
+      },
+      {
+        "id": "hr6164-119",
+        "label": "H.R. 6164",
+        "title": "To designate the facility of the United States Postal Service located at 28201 Franklin Parkway in Santa Clarita, California, as the \"Deputy Ryan Clinkunbroomer Post Office Building\".",
+        "introduced": "2026-08-06",
+        "sponsor": "W000830",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6164"
+      },
+      {
+        "id": "hr3565-119",
+        "label": "H.R. 3565",
+        "title": "To provide for a limitation on the transfer of defense articles and defense services to Israel.",
+        "introduced": "2025-05-21",
+        "sponsor": "R000617",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3565"
+      },
+      {
+        "id": "hr15-119",
+        "label": "H.R. 15",
+        "title": "Equality Act",
+        "introduced": "2025-04-29",
+        "sponsor": "T000472",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/15"
+      },
+      {
+        "id": "hr3069-119",
+        "label": "H.R. 3069",
+        "title": "Medicare for All Act",
+        "introduced": "2025-04-29",
+        "sponsor": "J000298",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069"
+      }
+    ],
+    "note": "Some cosponsor lists still come from current members' own lists; former members are missing until the nightly run fetches those bills in detail.",
+    "source": "data/bills/119.json"
+  },
   "meters": {
     "attendance": {
       "score": 98.4,
@@ -414,7 +503,51 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T02:11:48Z",
+    "effectiveness": {
+      "score": null,
+      "band": null,
+      "explanation": "Sponsored 0 bills this Congress; not enough to score.",
+      "inputs": {
+        "billsIntroduced": 0,
+        "advancedPastCommittee": 0,
+        "byStage": {},
+        "commemorative": 0,
+        "weightedPoints": 0.0,
+        "fullScorePointsPerBill": 2.0,
+        "billTypes": [
+          "HJRES",
+          "HR",
+          "S",
+          "SJRES"
+        ]
+      },
+      "enoughData": false
+    },
+    "bipartisanship": {
+      "score": 0.0,
+      "band": "poor",
+      "explanation": "0% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "inputs": {
+        "myBillsWithCosponsors": 0,
+        "cosponsorsOnMyBills": {
+          "same": 0,
+          "other": 0
+        },
+        "billsICosponsored": {
+          "same": 5,
+          "other": 0
+        },
+        "targetShare": 0.5,
+        "shares": {
+          "i_cosponsor_their_bills": 0.0
+        },
+        "weightsUsed": {
+          "i_cosponsor_their_bills": 1.0
+        }
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-11T04:49:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   }

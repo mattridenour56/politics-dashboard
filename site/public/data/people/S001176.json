@@ -456,7 +456,124 @@
     ],
     "source": "data/votes/house-119.json"
   },
-  "legislation": null,
+  "legislation": {
+    "congress": 119,
+    "sponsoredCount": 3,
+    "cosponsoredCount": 6,
+    "sponsored": [
+      {
+        "id": "hr4-119",
+        "label": "H.R. 4",
+        "title": "Rescissions Act of 2025",
+        "introduced": "2025-06-09",
+        "policyArea": "Economics and Public Finance",
+        "stage": "became_law",
+        "cosponsors": 4,
+        "cosponsorParties": {
+          "R": 4
+        },
+        "latestAction": {
+          "date": "2025-07-24",
+          "text": "Became Public Law No: 119-28."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4"
+      },
+      {
+        "id": "hres2-119",
+        "label": "H.Res. 2",
+        "title": "To inform the Senate that a quorum of the House has assembled and of the election of the Speaker and the Clerk.",
+        "introduced": "2025-01-03",
+        "policyArea": "Congress",
+        "stage": "passed_one_chamber",
+        "cosponsors": null,
+        "cosponsorParties": {},
+        "latestAction": {
+          "date": "2025-01-03",
+          "text": "Motion to reconsider laid on the table Agreed to without objection."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/2"
+      },
+      {
+        "id": "hres3-119",
+        "label": "H.Res. 3",
+        "title": "Authorizing the Speaker to appoint a committee to notify the President of the assembly of the Congress.",
+        "introduced": "2025-01-03",
+        "policyArea": "Congress",
+        "stage": "passed_one_chamber",
+        "cosponsors": null,
+        "cosponsorParties": {},
+        "latestAction": {
+          "date": "2025-01-03",
+          "text": "Motion to reconsider laid on the table Agreed to without objection."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/3"
+      }
+    ],
+    "cosponsored": [
+      {
+        "id": "hr10253-119",
+        "label": "H.R. 10253",
+        "title": "To designate the facility of the United States Postal Service located at 1706 South Burnside Avenue in Gonzales, Louisiana, as the \"Cpl. Lawrence Brown Post Office Building\".",
+        "introduced": "2026-09-03",
+        "sponsor": "C001125",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10253"
+      },
+      {
+        "id": "hr7296-119",
+        "label": "H.R. 7296",
+        "title": "SAVE America Act",
+        "introduced": "2026-02-03",
+        "sponsor": "R000614",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7296"
+      },
+      {
+        "id": "hr6963-119",
+        "label": "H.R. 6963",
+        "title": "To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
+        "introduced": "2026-01-07",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6963"
+      },
+      {
+        "id": "hconres58-119",
+        "label": "H.Con.Res. 58",
+        "title": "Denouncing the horrors of socialism.",
+        "introduced": "2025-10-24",
+        "sponsor": "S000168",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/58"
+      },
+      {
+        "id": "hres719-119",
+        "label": "H.Res. 719",
+        "title": "Honoring the life and legacy of Charles Charlie James Kirk.",
+        "introduced": "2025-09-18",
+        "sponsor": "J000299",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
+      },
+      {
+        "id": "hr21-119",
+        "label": "H.R. 21",
+        "title": "Born-Alive Abortion Survivors Protection Act",
+        "introduced": "2025-01-09",
+        "sponsor": "W000812",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/21"
+      }
+    ],
+    "note": "Some cosponsor lists still come from current members' own lists; former members are missing until the nightly run fetches those bills in detail.",
+    "source": "data/bills/119.json"
+  },
   "meters": {
     "attendance": {
       "score": 98.2,
@@ -489,7 +606,48 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T02:11:48Z",
+    "effectiveness": {
+      "score": null,
+      "band": null,
+      "explanation": "Sponsored 1 bills this Congress; not enough to score.",
+      "inputs": {
+        "billsIntroduced": 1,
+        "advancedPastCommittee": 1,
+        "byStage": {
+          "became_law": 1
+        },
+        "commemorative": 0,
+        "weightedPoints": 8.0,
+        "fullScorePointsPerBill": 2.0,
+        "billTypes": [
+          "HJRES",
+          "HR",
+          "S",
+          "SJRES"
+        ]
+      },
+      "enoughData": false
+    },
+    "bipartisanship": {
+      "score": null,
+      "band": null,
+      "explanation": "Fewer than 5 bills to judge; not enough data.",
+      "inputs": {
+        "myBillsWithCosponsors": 1,
+        "cosponsorsOnMyBills": {
+          "same": 4,
+          "other": 0
+        },
+        "billsICosponsored": {
+          "same": 3,
+          "other": 1
+        },
+        "targetShare": 0.5,
+        "shares": {}
+      },
+      "enoughData": false
+    },
+    "computed": "2026-12-11T04:49:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   }
