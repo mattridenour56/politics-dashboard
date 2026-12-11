@@ -44,3 +44,9 @@ body { margin: 0; }
 .counts a { color: inherit; }
 .chamber { font-size: 17px; font-weight: 600; margin: 32px 0 0; }
 .party-x { background: #c9ccd3; color: var(--text); }
+.stats { margin-left: auto; display: flex; gap: 16px; align-items: baseline; font-variant-numeric: tabular-nums; }
+.stats a { color: var(--text); text-decoration: none; white-space: nowrap; }
+.stats a:hover { text-decoration: underline; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+.dot-on { background: #1f9d55; }
+.dot-off { background: #d5d8de; }
