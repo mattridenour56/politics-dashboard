@@ -96,7 +96,7 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 
 - [x] Phase 1 — Foundation
 - [x] Phase 2 — People
-- [ ] Phase 3 — Votes and bills
+- [x] Phase 3 — Votes and bills
 - [ ] Phase 4 — Money
 - [ ] Phase 5 — Dashboard UI
 - [ ] Phase 6 — News, polls, cabinet
@@ -112,3 +112,16 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - No free poll API remains (FiveThirtyEight closed in 2025), so poll results are
   recorded monthly by the Claude task from Pew, Gallup, YouGov and AP-NORC.
 - FEC API default limit is roughly 1,000 requests/hour; the money workflow resumes.
+- The House Clerk no longer publishes a per-year roll-call index page
+  (`evs/{year}/index.asp` is gone), so the House fetcher walks roll numbers forward
+  until the Clerk answers "not found".
+- Congress.gov allows 5,000 requests/hour. The 119th Congress has 20,000+ bills, so the
+  first bills run seeds everything from members' own lists (~1,900 requests) and the
+  nightly run then fetches about 1,500 bills in full detail each night (budget in
+  `config/pipeline.yaml`). Until a bill is fetched in detail, its cosponsor list counts
+  only current members.
+- A bill's `stage` is judged from its latest action text, public law number, committee
+  reports and our roll calls, not its full action history (that would cost one more
+  request per bill). Good enough for the effectiveness meter; may be refined later.
+- The Senate has no clean "in session" feed: `today.json` uses "any roll call today" or
+  "today's date is on the Senate floor activity page" (which also lists scheduled sessions).

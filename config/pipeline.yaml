@@ -1,0 +1,40 @@
+# =============================================================================
+# OPERATIONAL LIMITS FOR THE DATA PIPELINE
+# =============================================================================
+# These are not scoring judgments (those live in scoring.yaml); they control how
+# hard the pipeline leans on free public sources and how much it keeps.
+# =============================================================================
+
+congress_api:
+  # Seconds to wait between Congress.gov API requests. The API allows 5,000
+  # requests per hour per key; 0.8 s = at most 4,500 per hour, leaving headroom.
+  min_interval_seconds: 0.8
+
+bills:
+  # Most Congress.gov requests the bills step may make in one run. Each bill
+  # needing detail costs 1-2 requests. The first ~2,000 go to bills that changed
+  # since the last run, the rest work through bills never fetched in detail.
+  # 3,000 at 0.8 s each is about 40 minutes.
+  max_requests_per_run: 3000
+  # Also stop fetching bill detail after this many minutes, whichever comes
+  # first, so the nightly workflow stays well inside its time limit.
+  max_minutes_per_run: 50
+  # Re-read every current member's sponsored / cosponsored lists this often
+  # (days). Costs ~1,800 requests; catches anything the change feed missed.
+  refresh_member_lists_days: 30
+  # Overlap (hours) when asking "what changed since the last run", so a bill
+  # updated while the last run was in progress is not missed.
+  change_feed_overlap_hours: 6
+
+votes:
+  # Senate vote XML files are kept in .cache/ this long (hours). (House files
+  # are not cached: a roll number not posted yet must be asked again.)
+  # Roll-call results almost never change after they are posted.
+  xml_cache_hours: 8760
+  # Stop looking for newer House roll calls after this many missing numbers
+  # in a row (the Clerk numbers them 1, 2, 3, ... each year).
+  house_stop_after_missing: 2
+
+person_files:
+  # How many recent votes to copy into each people/{id}.json file.
+  recent_votes: 20

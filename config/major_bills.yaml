@@ -15,3 +15,10 @@ exclude_title_keywords:
   - "Congressional Gold Medal"
   - "awareness month"
   - "awareness week"
+
+# Bills matching these title words don't count as major just because they got a
+# floor vote: the House votes on a "rule" resolution before almost every bill,
+# and those rules are procedural. (The bill the rule sets up still counts.)
+floor_vote_exclude_title_keywords:
+  - "Providing for consideration of"
+  - "Providing for the concurrence by the House"
