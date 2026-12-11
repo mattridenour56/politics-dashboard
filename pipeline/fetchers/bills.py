@@ -149,16 +149,15 @@ def _apply_list_item(rec: dict, item: dict) -> None:
         rec["laws"] = [l.get("number") for l in item["laws"] if l.get("number")]
 
 
-def _page(path: str, key: str, params: dict, stop=None):
-    """Yield items of a paged Congress.gov list. `stop(item)` true -> stop early."""
+def _page(path: str, key: str, params: dict, stop_page=None):
+    """Yield items of a paged Congress.gov list. `stop_page(items)` true -> no more pages."""
     offset = 0
     while True:
         data = congress_api_get(path, {**params, "limit": 250, "offset": offset})
         items = data.get(key) or []
-        for it in items:
-            if stop and stop(it):
-                return
-            yield it
+        yield from items
+        if stop_page and stop_page(items):
+            return
         offset += len(items)
         if not items or not (data.get("pagination") or {}).get("next"):
             return
@@ -273,12 +272,14 @@ def run() -> dict:
         members = [p for p in index.get("people", []) if p["chamber"] in ("house", "senate")]
         done_ids = set(in_progress or [])
         state["memberListsDone"] = sorted(done_ids)
-        older = lambda it: (it.get("congress") or congress) < congress  # noqa: E731
+        # Member lists are roughly newest first, but older Congresses' items (especially
+        # amendments) are mixed in, so only stop after a whole page with nothing current.
+        older = lambda items: not any(it.get("congress") == congress for it in items)  # noqa: E731
         todo = [m for m in members if m["id"] not in done_ids]
         print(f"    reading sponsored/cosponsored lists for {len(todo)} of {len(members)} members", flush=True)
         for i, m in enumerate(todo, 1):
             try:
-                for it in _page(f"member/{m['id']}/sponsored-legislation", "sponsoredLegislation", {}, stop=older):
+                for it in _page(f"member/{m['id']}/sponsored-legislation", "sponsoredLegislation", {}, stop_page=older):
                     if it.get("congress") != congress:
                         continue
                     r = rec_for(it.get("type"), it.get("number"))
@@ -286,7 +287,7 @@ def run() -> dict:
                         _apply_list_item(r, it)
                         if r["detailFetched"] is None:
                             r["sponsor"], r["sponsorParty"] = m["id"], m["party"]
-                for it in _page(f"member/{m['id']}/cosponsored-legislation", "cosponsoredLegislation", {}, stop=older):
+                for it in _page(f"member/{m['id']}/cosponsored-legislation", "cosponsoredLegislation", {}, stop_page=older):
                     if it.get("congress") != congress:
                         continue
                     r = rec_for(it.get("type"), it.get("number"))

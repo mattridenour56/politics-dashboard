@@ -288,7 +288,7 @@ To find how member X voted on vote V: `i = members.findIndex(m => m.id === X)`, 
 
 ## `bills/{congress}.json` — every bill and resolution (e.g. `bills/119.json`)
 
-Written by: `bills` (Congress.gov API). One bill per line. About 9 MB; the site should not load
+Written by: `bills` (Congress.gov API). One bill per line. About 16 MB; the site should not load
 it on the list page (person files carry each member's own list).
 
 ```json
