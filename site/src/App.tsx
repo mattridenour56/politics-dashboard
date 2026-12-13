@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import type { IndexFile } from './types';
+import type { IndexFile, MetersFile, TodayFile } from './types';
 import { useRoute } from './router';
 
 const ROSTER = 'https://github.com/unitedstates/congress-legislators/blob/main/legislators-current.yaml';
@@ -19,6 +19,9 @@ export function App() {
   const [load, setLoad] = useState<Load>({ state: 'loading' });
   const [query, setQuery] = useState('');
   const searchRef = useRef<HTMLInputElement>(null);
+  // Optional extras: the list still works if these are missing.
+  const [meters, setMeters] = useState<MetersFile | null>(null);
+  const [today, setToday] = useState<TodayFile | null>(null);
 
   useEffect(() => {
     fetch('data/index.json')
@@ -28,6 +31,13 @@ export function App() {
       })
       .then((data) => setLoad({ state: 'ready', data }))
       .catch((e) => setLoad({ state: 'error', message: String(e) }));
+    const optional = <T,>(url: string, set: (v: T) => void) =>
+      fetch(url)
+        .then((r) => (r.ok ? (r.json() as Promise<T>) : null))
+        .then((v) => v && set(v))
+        .catch(() => undefined);
+    optional<MetersFile>('data/meters.json', setMeters);
+    optional<TodayFile>('data/today.json', setToday);
   }, []);
 
   // Press "/" anywhere to jump to search.
@@ -88,6 +98,25 @@ export function App() {
               ))}
               {' · '}updated {load.data.generated.slice(0, 10)}
             </p>
+            {today && (
+              <p class="muted counts">
+                Today ({today.date}):{' '}
+                {(['house', 'senate'] as const).map((ch, i) => {
+                  const c = today.chambers[ch];
+                  return (
+                    <>
+                      {i > 0 && ' · '}
+                      <a href={c.source ?? 'data/today.json'} target="_blank" rel="noopener" title={c.note ?? ''}>
+                        {ch === 'house' ? 'House' : 'Senate'}{' '}
+                        {c.inSession == null ? 'status unknown' : c.inSession ? 'in session' : 'not in session'}
+                        {c.votesToday ? `, ${c.votesToday} roll call${c.votesToday === 1 ? '' : 's'}` : ''}
+                      </a>
+                    </>
+                  );
+                })}
+                {' · '}<span class="dot dot-on" aria-hidden="true" /> = voted today
+              </p>
+            )}
             {CHAMBERS.map((c) => {
               const rows = shown.filter((p) => p.chamber === c.id);
               if (!rows.length) return null;
@@ -108,6 +137,9 @@ export function App() {
                           {p.state ? ` · ${p.state}` : ''}
                           {p.district != null ? (p.district === 0 ? ' at-large' : `-${p.district}`) : ''}
                         </span>
+                        {p.chamber !== 'executive' && (
+                          <MemberStats id={p.id} meters={meters} today={today} />
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -118,5 +150,37 @@ export function App() {
         )}
       </main>
     </>
+  );
+}
+
+const pct = (v: number | null | undefined) => (v == null ? '–' : `${Math.round(v)}%`);
+
+/** Attendance %, party-line % and a "voted today" dot. Each number links to the
+ *  member's data file, which holds the explanation, the inputs and source links. */
+function MemberStats({ id, meters, today }: { id: string; meters: MetersFile | null; today: TodayFile | null }) {
+  const m = meters?.members[id];
+  const voted = today?.members[id];
+  const detail = `data/people/${id}.json`;
+  return (
+    <span class="stats">
+      {voted != null && (
+        <span
+          class={`dot ${voted ? 'dot-on' : 'dot-off'}`}
+          title={voted ? `Voted today (${today!.date})` : `Missed today's roll calls (${today!.date})`}
+          role="img"
+          aria-label={voted ? 'Voted today' : 'Did not vote today'}
+        />
+      )}
+      {m && (
+        <>
+          <a href={detail} target="_blank" rel="noopener" title="Attendance: share of roll-call votes cast. Opens the inputs and sources.">
+            <span class="muted">attendance</span> {pct(m.attendance)}
+          </a>
+          <a href={detail} target="_blank" rel="noopener" title="Party line: share of party-split votes cast with their party. Opens the inputs and sources.">
+            <span class="muted">party line</span> {pct(m.partyLine)}
+          </a>
+        </>
+      )}
+    </span>
   );
 }

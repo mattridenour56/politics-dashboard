@@ -7,14 +7,22 @@ Each fetcher is a module in this folder with:
 A fetcher that raises is recorded as failed in meta.json; the others still run.
 
 Fetchers, in order (later phases add more):
-    members (Phase 2) -> votes_house, votes_senate, today, bills, major_bills, scoring (Phase 3)
+    members (Phase 2) -> votes_house, votes_senate, bills, major_bills, today, meters (Phase 3)
     -> money (Phase 4, weekly) -> news, executive (Phase 6) -> allies (Phase 7)
 """
 from importlib import import_module
 
 FETCHER_MODULES: list[str] = [
     "members",
+    "votes_house",
+    "votes_senate",
+    "bills",
+    "major_bills",
+    "today",
+    "meters",
 ]
+
+# Helper modules in this folder that are not fetchers: votestore (shared vote storage).
 
 
 def load_all():

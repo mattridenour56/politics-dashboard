@@ -143,6 +143,57 @@ Sources: [unitedstates/congress-legislators](https://github.com/unitedstates/con
 }
 ```
 
+### Sections added by the `meters` step (members of Congress only)
+
+Written by `pipeline/fetchers/meters.py` from the vote and bill files below. The `members`
+step keeps these sections when it rewrites a person file. Each is `null` when its source
+file is missing.
+
+```json
+{
+  "votes": {
+    "congress": 119, "chamber": "house",
+    "held": 880, "cast": 861, "missed": 19, "present": 3,   // whole Congress so far
+    "partyLinePct": 94.1,              // whole Congress; null if no party-split votes
+    "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
+    "recent": [                        // newest first; how many: config/pipeline.yaml person_files.recent_votes
+      { "id": "h119-2-520", "date": "2026-12-10", "question": "On Passage", "description": "...",
+        "bill": { "id": "hr1234-119", "label": "H.R. 1234", "url": "https://www.congress.gov/bill/119th-congress/house-bill/1234" },
+        "result": "Passed", "position": "Y", "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll520.xml" }
+    ],
+    "source": "data/votes/house-119.json"
+  },
+  "legislation": {
+    "congress": 119, "sponsoredCount": 31, "cosponsoredCount": 412,
+    "sponsored": [ { "id": "hr1234-119", "label": "H.R. 1234", "title": "...", "introduced": "2025-03-01",
+                     "policyArea": "Health", "stage": "reported", "cosponsors": 12,
+                     "cosponsorParties": { "D": 7, "R": 5 }, "latestAction": { "date": "...", "text": "..." },
+                     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1234" } ],
+    "cosponsored": [ { "id": "s99-119", "label": "S. 99", "title": "...", "introduced": "...",
+                       "sponsor": "S000033", "sponsorParty": "I", "stage": "introduced", "url": "..." } ],
+    "note": null,                      // text when some cosponsor lists are still partial
+    "source": "data/bills/119.json"
+  },
+  "meters": {
+    "attendance":     { "score": 97.8, "band": "good", "explanation": "Voted in 489 of 500 roll calls (97.8%) held in the last 365 days.",
+                        "inputs": { "votesHeld": 500, "votesCast": 489, "votesMissed": 11, "...": "..." }, "enoughData": true },
+    "partyLine":      { "score": 94.1, "band": "good", "explanation": "...", "inputs": { "...": "..." }, "enoughData": true },
+    "effectiveness":  { "score": 25.0, "band": "poor", "explanation": "...", "inputs": { "...": "..." }, "enoughData": true },
+    "bipartisanship": { "score": null, "band": null, "explanation": "Fewer than 5 bills to judge; not enough data.",
+                        "inputs": { "...": "..." }, "enoughData": false },
+    "computed": "2026-12-11T07:40:00Z",
+    "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
+    "configVersion": 1
+  }
+}
+```
+
+Meter rules: every meter is `score` 0-100 (or `null` = not enough data / not applicable),
+`band` (`good` / `fair` / `poor` from `bands` in `config/scoring.yaml`), a one-line
+`explanation` and the `inputs` used. Party line is a neutral fact, not "good" or "bad", even
+though it carries a band. The Speaker's attendance is `null` by default (`exclude_speaker`).
+
 ### President, Vice President and cabinet (`id` = slug, e.g. `attorney-general`)
 
 Source: `config/executive.yaml` (hand/Claude-maintained, checked against whitehouse.gov).
@@ -204,6 +255,132 @@ Written by: `members` fetcher. Compact JSON (~110 KB). Member lists are person i
 }
 ```
 
+## `votes/{chamber}-{congress}.json` — every roll call (e.g. `votes/house-119.json`)
+
+Written by: `votes_house` (House Clerk XML, Congress.gov `/house-vote` as fallback) and
+`votes_senate` (senate.gov XML; `lis_member_id` mapped to bioguide with congress-legislators).
+Incremental: each run adds only roll calls not stored yet. One vote per line so git diffs stay
+small. About 0.9 MB for the House and 0.4 MB for the Senate per Congress.
+
+```json
+{
+  "generated": "2026-12-11T07:30:00Z", "chamber": "house", "congress": 119,
+  "sources": { "rollCalls": "https://clerk.house.gov/Votes", "xml": "https://clerk.house.gov/evs/{year}/roll{NNN}.xml", "...": "..." },
+  "codes": { "Y": "Yea / Aye / Guilty", "N": "Nay / No / Not Guilty", "P": "Present", "V": "Not Voting",
+             "O": "Other answer (e.g. a name in a Speaker election)", ".": "Not a member when this vote was held" },
+  "members": [ { "id": "A000370", "name": "Adams", "party": "D", "state": "NC" } ],   // Senate adds "lis"
+  "votes": [
+    { "id": "h119-2-74", "session": 2, "roll": 74, "date": "2026-02-24", "time": "14:18",   // Eastern time
+      "question": "On Agreeing to the Resolution", "type": "RECORDED VOTE",   // Senate: majority needed, e.g. "3/5"
+      "result": "Passed", "description": "Providing for consideration of ...",
+      "document": "H RES 1075",        // raw document id; Senate nominations look like "PN12-1"
+      "bill": { "id": "hres1075-119", "label": "H.Res. 1075", "url": "https://www.congress.gov/..." },   // null if not a bill
+      "totals": { "yea": 208, "nay": 187, "present": 0, "notVoting": 37, "other": 0 },
+      "byParty": { "R": { "yea": 208, "nay": 0, "present": 0, "notVoting": 10, "other": 0 }, "D": { "...": 0 } },
+      "source": "https://clerk.house.gov/evs/2026/roll074.xml",
+      "positions": "YYN.V..." }        // one code per entry in "members", same order; missing tail = "."
+  ]
+}
+```
+
+To find how member X voted on vote V: `i = members.findIndex(m => m.id === X)`, then
+`V.positions[i]` (or `"."` if the string is shorter).
+
+## `bills/{congress}.json` — every bill and resolution (e.g. `bills/119.json`)
+
+Written by: `bills` (Congress.gov API). One bill per line. About 16 MB; the site should not load
+it on the list page (person files carry each member's own list).
+
+```json
+{
+  "generated": "...", "congress": 119, "sources": { "api": "https://api.congress.gov/", "...": "..." },
+  "state": {                            // bookkeeping for incremental runs
+    "listUpdatedThrough": "2026-12-11T07:20:00Z",   // next run asks for bills changed since this
+    "memberListsFetched": "2026-12-11",
+    "detailBacklog": 18000,              // bills not yet fetched in detail
+    "lastRunRequests": 3000
+  },
+  "stages": ["introduced", "committee_action", "reported", "passed_one_chamber", "passed_both", "became_law"],
+  "bills": [
+    { "id": "hr1234-119", "congress": 119, "type": "HR", "number": 1234, "label": "H.R. 1234",
+      "title": "...", "introduced": "2025-03-01", "originChamber": "House", "policyArea": "Health",
+      "latestAction": { "date": "2025-04-02", "text": "Referred to the Subcommittee on Health." },
+      "updated": "2026-01-15",          // Congress.gov updateDate
+      "sponsor": "A000370", "sponsorParty": "D",
+      "cosponsors": ["B001318", "..."], // bioguide IDs, withdrawn cosponsors left out
+      "cosponsorParties": { "D": 7, "R": 5 },
+      "cosponsorCount": 12,
+      "cosponsorsFrom": "congress.gov", // or "member-lists": only current members, until fetched in detail; null = none known
+      "laws": ["119-21"],               // public law numbers if enacted
+      "committeeReports": 1,            // null until fetched in detail
+      "floorVotes": ["h119-2-74"],      // ids in votes/*.json about this bill
+      "stage": "reported",              // furthest stage (approximate; see pipeline/fetchers/bills.py)
+      "detailFetched": "2026-12-11",    // null = never fetched in detail
+      "stale": false,                   // true = changed upstream, waiting for a detail refresh
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1234" }
+  ]
+}
+```
+
+## `major_bills.json` — major legislation
+
+Written by: `major_bills`, using `config/major_bills.yaml` (any rule makes a bill major).
+
+```json
+{
+  "generated": "...", "congress": 119,
+  "rules": { "any_floor_vote": true, "min_cosponsors": 50, "min_news_mentions": 20, "news_window_days": 30, "became_law": true },
+  "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/major_bills.yaml",
+  "counts": { "floor_vote": 400, "cosponsors": 900, "news": 0, "became_law": 157 },
+  "notes": ["newsMentions is null until news counts arrive (Phase 6), so no bill is major from news yet."],
+  "bills": [                             // newest latest action first
+    { "id": "hr2347-119", "label": "H.R. 2347", "title": "...", "url": "...",
+      "reasons": ["floor_vote", "became_law"],   // which rules it meets
+      "stage": "became_law", "policyArea": "...", "introduced": "...", "latestAction": { "date": "...", "text": "..." },
+      "sponsor": "A000375", "sponsorParty": "R", "cosponsorCount": 3, "cosponsorParties": { "D": 1, "R": 2 },
+      "floorVotes": [ { "id": "h119-2-301", "chamber": "house", "date": "...", "question": "On Passage",
+                        "result": "Passed", "source": "https://clerk.house.gov/evs/2026/roll301.xml" } ],
+      "newsMentions": null }             // filled in Phase 6
+  ]
+}
+```
+
+## `today.json` — "in DC today"
+
+Written by: `today`, nightly and by `.github/workflows/today.yml` (about noon, 4 PM and 8 PM
+Eastern on weekdays), right after the two vote steps. "Today" = calendar date in Washington.
+
+```json
+{
+  "generated": "2026-12-11T17:05:00Z", "date": "2026-12-11", "timezone": "America/New_York",
+  "chambers": {
+    "house":  { "inSession": true, "floorActions": 41, "note": "41 floor actions logged.",
+                "source": "https://clerk.house.gov/floor/20261211.xml", "votesToday": 3,
+                "rollCalls": [ { "id": "h119-2-521", "time": "12:01", "question": "...", "bill": "H.R. 1",
+                                 "result": "Passed", "source": "..." } ] },
+    "senate": { "inSession": true, "note": "Convene at 10:00 a.m.", "proForma": false,
+                "source": "https://www.senate.gov/legislative/floor_activity_pail.htm", "votesToday": 0, "rollCalls": [] }
+  },
+  "members": { "A000370": true, "S000033": null }   // true voted, false missed all, null = no votes held today
+}
+```
+
+`inSession` is `null` when the source could not be read.
+
+## `meters.json` — scores for list pages
+
+Written by: `meters`. Compact (~40 KB). Scores only; explanations and inputs are in each
+person file's `meters` section.
+
+```json
+{
+  "generated": "...", "congress": 119, "configVersion": 1,
+  "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
+  "detail": "data/people/{id}.json -> meters (explanation and inputs)",
+  "members": { "A000370": { "attendance": 97.8, "partyLine": 94.1, "effectiveness": 25.0, "bipartisanship": null } }
+}
+```
+
 ## `config/` files the pipeline reads (not published)
 
 - `config/caucuses.yaml` — caucus rosters by bioguide ID, one `source_url` per caucus.
@@ -211,12 +388,14 @@ Written by: `members` fetcher. Compact JSON (~110 KB). Member lists are person i
   Coalition spreadsheet; maintained by hand/Claude afterwards (not fetched nightly).
 - `config/executive.yaml` — President, Vice President and cabinet; `verify: true`
   marks entries with fields not yet confirmed from an official page.
+- `config/scoring.yaml` — every meter rule and weight (read by `pipeline/scoring.py`).
+- `config/major_bills.yaml` — what counts as major legislation.
+- `config/pipeline.yaml` — request budgets and rates (e.g. Congress.gov requests per run).
 
 ## Planned (documented as each phase adds them)
 
 | File | Phase |
 |------|-------|
-| `votes/{chamber}-{congress}.json`, `today.json`, `bills/{congress}.json`, `major_bills.json` | 3 |
 | `money/{id}.json` | 4 |
 | `news/{id}.json`, `executive/{slug}.json` | 6 |
 | `ai/*` (promises, news synopses, today, issue_map, polls, runlog) | 7 |

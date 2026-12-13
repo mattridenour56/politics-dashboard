@@ -34,6 +34,9 @@ attendance:
   # Absences with an official leave reason (illness, family, maternity) still
   # count as missed by default. Set true to excuse them once that data exists.
   excuse_official_leave: false
+  # The Speaker of the House votes only at their own discretion (by custom).
+  # true = show "not applicable" for the Speaker instead of a low score.
+  exclude_speaker: true
 
 # -----------------------------------------------------------------------------
 # PARTY-LINE VOTING: how often the member votes with their party's majority.
@@ -65,8 +68,21 @@ effectiveness:
     passed_one_chamber: 4
     passed_both: 6
     became_law: 8
+  # Which kinds of measures count. HR/S = bills, HJRES/SJRES = joint resolutions
+  # (these can become law). Simple and concurrent resolutions (HRES, SRES,
+  # HCONRES, SCONRES) are left out by default: most are procedural or symbolic.
+  bill_types: [HR, S, HJRES, SJRES]
   # Commemorative bills (naming post offices, etc.) count for less.
   commemorative_weight: 0.25
+  # A bill whose title contains any of these words is "commemorative".
+  commemorative_title_keywords:
+    - "post office"
+    - "commemorative coin"
+    - "Congressional Gold Medal"
+    - "designate the facility"
+    - "to rename"
+    - "awareness month"
+    - "awareness week"
   # Score is relative: this many points per bill on average = 100.
   # (Lower it to make the meter easier to max out.)
   full_score_points_per_bill: 2.0
@@ -78,7 +94,12 @@ effectiveness:
 #   b) share of bills they cosponsor that were introduced by the other party
 # -----------------------------------------------------------------------------
 bipartisanship:
+  # Each part needs at least this many bills (part a: own bills that have any
+  # cosponsor; part b: bills cosponsored). A part short of data is left out and
+  # the other part's weight becomes 1.0; with neither -> "not enough data".
   min_bills: 5
+  # Which kinds of measures count (see effectiveness.bill_types). Empty = all.
+  bill_types: [HR, S, HJRES, SJRES]
   weights:
     others_cosponsor_my_bills: 0.5
     i_cosponsor_their_bills: 0.5

@@ -58,10 +58,14 @@ def http_get(
     retries: int = 4,
     timeout: float = 60,
     cache_hours: float | None = None,
+    headers: dict[str, str] | None = None,
+    allow_status: tuple[int, ...] = (),
 ) -> requests.Response | bytes:
     """GET with per-host rate limiting, retries with backoff and an optional disk cache.
 
     With cache_hours set, returns the cached body (bytes) when fresh enough; otherwise a Response.
+    Status codes in allow_status (e.g. 404 when probing for a file) are returned as-is,
+    without retrying and without caching.
     """
     cache_path = None
     if cache_hours is not None:
@@ -79,7 +83,9 @@ def http_get(
             time.sleep(wait)
         _last_request[host] = time.time()
         try:
-            resp = requests.get(url, params=params, timeout=timeout, headers={"User-Agent": USER_AGENT})
+            resp = requests.get(url, params=params, timeout=timeout, headers={"User-Agent": USER_AGENT, **(headers or {})})
+            if resp.status_code in allow_status:
+                return resp
             if resp.status_code in (429, 500, 502, 503, 504):
                 raise requests.HTTPError(f"HTTP {resp.status_code} for {redact(resp.url)}")
             resp.raise_for_status()
@@ -113,3 +119,86 @@ def read_json(rel_path: str, default: Any = None) -> Any:
         return default
     with open(path, encoding="utf-8") as f:
         return json.load(f)
+
+
+def write_json_records(rel_path: str, head: dict[str, Any], key: str, records: list[Any]) -> Path:
+    """Write a big JSON object whose `key` holds a list, one record per line.
+
+    Still valid JSON, but git diffs stay small when only a few records change.
+    """
+    path = DATA_DIR / rel_path
+    path.parent.mkdir(parents=True, exist_ok=True)
+    dump = lambda v: json.dumps(v, ensure_ascii=False, separators=(",", ":"))  # noqa: E731
+    parts = [f"{dump(k)}:{dump(v)}" for k, v in head.items() if k != key]
+    body = ",\n".join(dump(r) for r in records)
+    text = "{" + ",".join(parts) + ("," if parts else "") + f"{dump(key)}:[\n{body}\n]}}\n"
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.write_text(text, encoding="utf-8")
+    return path
+
+
+def load_pipeline_config() -> dict[str, Any]:
+    """Operational limits (request budgets, rates) from config/pipeline.yaml."""
+    return load_config("pipeline.yaml")
+
+
+def eastern_now() -> datetime:
+    """Current time in Washington, DC (Congress keeps Eastern time)."""
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("America/New_York"))
+
+
+def congress_for(year: int, month: int = 6, day: int = 15) -> int:
+    """Which Congress sits on a date. A new Congress starts on January 3 of odd years."""
+    if year % 2 == 1 and month == 1 and day < 3:
+        year -= 1
+    return (year - 1789) // 2 + 1
+
+
+def congress_years(congress: int) -> list[int]:
+    """The two calendar years (= sessions 1 and 2) of a Congress."""
+    first = 1789 + (congress - 1) * 2
+    return [first, first + 1]
+
+
+def congress_api_get(path: str, params: dict[str, Any] | None = None, *, cache_hours: float | None = None,
+                     allow_status: tuple[int, ...] = ()) -> Any:
+    """GET from the Congress.gov API and return parsed JSON (or the Response for allowed statuses).
+
+    The key travels in the X-Api-Key header, never in the URL, so it cannot leak into logs or
+    stored URLs. Rate limited by config/pipeline.yaml (the API allows 5,000 requests/hour).
+    """
+    key = env_key("CONGRESS_API_KEY")
+    if not key:
+        raise RuntimeError("CONGRESS_API_KEY is not set")
+    cfg = load_pipeline_config().get("congress_api", {})
+    url = path if path.startswith("http") else "https://api.congress.gov/v3/" + path.lstrip("/")
+    p = {"format": "json", **(params or {})}
+    resp = http_get(url, params=p, headers={"X-Api-Key": key}, min_interval=float(cfg.get("min_interval_seconds", 0.8)),
+                    cache_hours=cache_hours, allow_status=allow_status)
+    _count_api_request()
+    if isinstance(resp, bytes):
+        return json.loads(resp)
+    if resp.status_code in allow_status:
+        return resp
+    return resp.json()
+
+
+_api_requests = 0
+
+
+def _count_api_request() -> None:
+    global _api_requests
+    _api_requests += 1
+
+
+def api_requests_made() -> int:
+    """Congress.gov requests made by this process so far (cache hits included; close enough)."""
+    return _api_requests
+
+
+def strip_api_url(url: str | None) -> str | None:
+    """Turn an api.congress.gov URL into a clean one with no key or format params."""
+    if not url:
+        return url
+    return redact(url).split("?")[0]
