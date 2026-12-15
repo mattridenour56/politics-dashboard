@@ -4,7 +4,8 @@ name: money
 # (10:23 UTC), after the nightly run. Refreshes every member's money/{id}.json,
 # recomputes the meters (for the donor meter), commits the data and redeploys.
 # A run that hits its time budget or the FEC rate limit stops cleanly; the next
-# run (or a manual one) resumes with the members not yet refreshed.
+# run (or a manual one) resumes with the members not yet refreshed. Saved FEC
+# answers (.cache) carry over between runs, so closed-cycle data is asked rarely.
 # Run it by hand: Actions tab -> money -> Run workflow.
 on:
   schedule:

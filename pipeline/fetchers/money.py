@@ -18,12 +18,13 @@ The key travels only in the X-Api-Key header, never in a URL.
 from __future__ import annotations
 
 import json
+import os
 import time
 from urllib.parse import quote_plus
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
-from common import env_key, http_get, load_pipeline_config, now_iso, read_json, write_json
+from common import CACHE_DIR, env_key, http_get, load_pipeline_config, now_iso, read_json, write_json
 
 NAME = "money"
 RUN_BY_DEFAULT = False   # weekly workflow only; run_all.py skips it unless named with --only
@@ -62,14 +63,28 @@ class Fec:
         self.requests = 0
         self.started = time.time()
         self.max_requests = int(mcfg.get("max_requests_per_run", 12000))
-        self.max_seconds = float(mcfg.get("max_minutes_per_run", 280)) * 60
+        minutes = os.environ.get("MONEY_MAX_MINUTES") or mcfg.get("max_minutes_per_run", 280)
+        self.max_seconds = float(minutes) * 60
+        self.long = float(cfg.get("cache_hours_previous_cycle", 2160))
+        self.stable = float(cfg.get("cache_hours_stable", 720))
+        # Committee id -> plain label ("PAC", "party committee", ...), kept between runs.
+        self.kinds_path = CACHE_DIR / "fec_committee_kinds.json"
+        try:
+            self.kinds: dict[str, str] = json.loads(self.kinds_path.read_text())
+        except (OSError, ValueError):
+            self.kinds = {}
+
+    def save_kinds(self) -> None:
+        self.kinds_path.parent.mkdir(parents=True, exist_ok=True)
+        self.kinds_path.write_text(json.dumps(self.kinds, sort_keys=True))
 
     def check_budget(self) -> None:
         if self.requests >= self.max_requests or time.time() - self.started > self.max_seconds:
             raise Budget()
 
-    def get(self, path: str, params: list[tuple[str, Any]] | dict[str, Any]) -> dict:
-        """GET one API page. params may repeat keys (e.g. two cycles) as a list of pairs."""
+    def get(self, path: str, params: list[tuple[str, Any]] | dict[str, Any], cache_hours: float | None = None) -> dict:
+        """GET one API page. params may repeat keys (e.g. two cycles) as a list of pairs.
+        cache_hours overrides the default cache age (longer for answers that rarely change)."""
         self.check_budget()
         c = self.cfg
         pairs = list(params.items()) if isinstance(params, dict) else list(params)
@@ -81,7 +96,8 @@ class Fec:
         for attempt in range(int(c.get("max_rate_limit_retries", 4)) + 1):
             resp = http_get(API + path.lstrip("/"), params=flat, headers={"X-Api-Key": self.key},
                             min_interval=float(c.get("min_interval_seconds", 1.1)),
-                            cache_hours=float(c.get("cache_hours", 144)), allow_status=(429,))
+                            cache_hours=cache_hours if cache_hours is not None else float(c.get("cache_hours", 144)),
+                            allow_status=(429,))
             if isinstance(resp, bytes):          # served from cache: costs no request
                 return json.loads(resp)
             self.requests += 1
@@ -122,14 +138,15 @@ def _pick_candidate(fec: Fec, ids: list[str], chamber: str) -> tuple[str | None,
         return None, f"No {'Senate' if prefix == 'S' else 'House'} FEC candidate ID in the roster (ids: {', '.join(ids) or 'none'})."
     if len(mine) == 1:
         return mine[0], None
-    rows = fec.get("candidates/", [*(("candidate_id", i) for i in mine), ("per_page", 20)]).get("results") or []
+    rows = fec.get("candidates/", [*(("candidate_id", i) for i in mine), ("per_page", 20)], cache_hours=fec.stable).get("results") or []
     rows.sort(key=lambda r: (max(r.get("cycles") or [0]), r.get("last_file_date") or ""), reverse=True)
     return (rows[0]["candidate_id"] if rows else mine[0]), None
 
 
 def _principal_committee(fec: Fec, cand: str, cycles: list[int]) -> dict | None:
     for cyc in cycles:
-        rows = fec.get(f"candidate/{cand}/committees/", {"designation": "P", "cycle": cyc, "per_page": 20}).get("results") or []
+        rows = fec.get(f"candidate/{cand}/committees/", {"designation": "P", "cycle": cyc, "per_page": 20},
+                       cache_hours=fec.stable).get("results") or []
         if rows:
             rows.sort(key=lambda r: r.get("last_file_date") or "", reverse=True)
             return rows[0]
@@ -238,29 +255,33 @@ def fetch_member(fec: Fec, person: dict, cycles: list[int], mcfg: dict) -> dict:
                 "note": "Itemized individual gifts only (over $200 in the cycle); small unitemized gifts have no address.",
             }
         # 4a. top employers of individual donors (one call per cycle)
-        emp = fec.get("schedules/schedule_a/by_employer/", {"committee_id": cid, "cycle": cyc, "sort": "-total", "per_page": 40}).get("results") or []
+        old = None if cyc == cycles[0] else fec.long     # the previous cycle is closed; ask rarely
+        emp = fec.get("schedules/schedule_a/by_employer/", {"committee_id": cid, "cycle": cyc, "sort": "-total", "per_page": 40},
+                      cache_hours=old).get("results") or []
         emp = [r for r in emp if (r.get("employer") or "").strip().upper().rstrip(".") not in placeholders and (r.get("employer") or "").strip()]
         sec["topEmployers"] = [{"name": r["employer"], "total": _num(r.get("total")), "count": r.get("count"),
                                 "url": f"{FEC}receipts/individual-contributions/?committee_id={cid}&two_year_transaction_period={cyc}"
                                        f"&contributor_employer={quote_plus(r['employer'])}"}
                                for r in emp[:top_n]]
         # 4b. top committees giving to the campaign (their reported disbursements to it)
-        rec = fec.get("schedules/schedule_b/by_recipient_id/", {"recipient_id": cid, "cycle": cyc, "sort": "-total", "per_page": top_n + 5}).get("results") or []
+        rec = fec.get("schedules/schedule_b/by_recipient_id/", {"recipient_id": cid, "cycle": cyc, "sort": "-total", "per_page": top_n + 5},
+                      cache_hours=old).get("results") or []
         sec["topCommittees"] = [{"id": r["committee_id"], "name": r.get("committee_name"), "total": _num(r.get("total")),
                                  "count": r.get("count"), "kind": None, "url": f"{FEC}committee/{r['committee_id']}/"}
                                 for r in rec if (r.get("total") or 0) > 0][:top_n]
 
     # 4c. what kind of committee each top giver is (one call for all of them)
     ids = sorted({c["id"] for s in out["byCycle"].values() for c in (s.get("topCommittees") or [])})
-    if ids:
-        kinds = {r["committee_id"]: _committee_label(r)
-                 for r in fec.get("committees/", [*(("committee_id", i) for i in ids[:50]), ("per_page", 60)]).get("results") or []}
-        for s in out["byCycle"].values():
-            for c in s.get("topCommittees") or []:
-                c["kind"] = kinds.get(c["id"])
+    unknown = [i for i in ids if i not in fec.kinds]
+    if unknown:
+        for r in fec.get("committees/", [*(("committee_id", i) for i in unknown[:50]), ("per_page", 60)]).get("results") or []:
+            fec.kinds[r["committee_id"]] = _committee_label(r)
+    for s in out["byCycle"].values():
+        for c in s.get("topCommittees") or []:
+            c["kind"] = fec.kinds.get(c["id"])
 
     # 5. leadership PACs and outside spending
-    lead = fec.get("committees/", {"sponsor_candidate_id": cand, "per_page": 20}).get("results") or []
+    lead = fec.get("committees/", {"sponsor_candidate_id": cand, "per_page": 20}, cache_hours=fec.stable).get("results") or []
     ie_rows = fec.all_pages("schedules/schedule_e/by_candidate/", [("candidate_id", cand), *cyc_params, ("per_page", 100)], max_pages=3)
     ie: dict[str, Any] = {}
     for cyc in cycles:
@@ -351,6 +372,7 @@ def run() -> dict:
             continue
         m["generated"] = now_iso()
         write_json(f"money/{p['id']}.json", m)
+        fec.save_kinds()
         existing[p["id"]] = m
         done += 1
         if done % 25 == 0:
