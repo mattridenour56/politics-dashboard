@@ -166,3 +166,30 @@ allies:
     shared_caucuses: 0.15
   top_n: 10                 # how many allies to list per issue
   min_shared_items: 3
+
+# -----------------------------------------------------------------------------
+# DASHBOARD DISPLAY KNOBS (read by the website at build time, site/vite.config.ts)
+#   These change what the site shows, not how meters are scored.
+# -----------------------------------------------------------------------------
+dashboard:
+  # GROUP COHESION: "how often the group votes together".
+  #   For each roll call, the share of the group's voting members (Yea or Nay)
+  #   who sided with the group's own majority; cohesion = average over votes.
+  #   50% = evenly split every time, 100% = always unanimous.
+  cohesion:
+    min_members_voting: 2     # skip a roll call if fewer group members voted Yea/Nay
+    min_votes: 10             # fewer usable roll calls than this -> "not enough data"
+    window_days: 365          # only roll calls from the last N days
+  # Home page: "most missed votes this month" list length.
+  home_missed_votes_top_n: 10
+  # Home page: how many latest major bills to list.
+  home_major_bills_n: 8
+  # Compare page: how many recent major-bill floor votes to show as "key votes".
+  compare_key_votes_n: 12
+  # Search box: most results shown in the drop-down.
+  search_max_results: 8
+  # Fuzzy search: a word of at least this many letters may have one typo.
+  search_typo_min_length: 4
+  # Meters a group shows an average for only when at least this many of its
+  # members have a score for that meter.
+  group_average_min_members: 2

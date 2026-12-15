@@ -381,6 +381,35 @@ person file's `meters` section.
 }
 ```
 
+## Browser settings (not a data file)
+
+The site keeps the user's own choices in `localStorage` under the key
+`politics-dashboard:settings` (code: `site/src/store.ts`). **My settings → Export** downloads the
+same shape as a file, and **Import** reads it back (older or partial files are filled in with
+defaults).
+
+```json
+{
+  "app": "politics-dashboard", "exported": "2026-12-15T01:00:00Z",   // export file only
+  "settings": {
+    "version": 1,
+    "directory": {                       // last-used directory state, restored on return
+      "q": "", "chamber": ["house"], "party": ["R"], "state": "", "caucus": "", "committee": "",
+      "inDC": false, "upNext": false, "watchlist": false,
+      "sort": { "key": "attendance", "dir": -1 },          // dir 1 = A→Z / low→high
+      "columns": ["role", "state", "attendance", "partyLine", "effectiveness", "bipartisanship"]
+    },
+    "savedViews": [ { "id": "k3j9a2", "name": "House GOP by attendance", "view": { "...": "same as directory" } } ],
+    "watchlist": ["S000033"],            // pinned person ids
+    "customGroups": [ { "id": "x81b", "name": "My delegation", "members": ["S000033", "W000800"] } ],
+    "landing": "#/directory/view/k3j9a2" // page opened on a fresh visit
+  }
+}
+```
+
+The site also reads the `bands` and `dashboard` sections of `config/scoring.yaml` at build time
+(group cohesion rules, list lengths, search settings).
+
 ## `config/` files the pipeline reads (not published)
 
 - `config/caucuses.yaml` — caucus rosters by bioguide ID, one `source_url` per caucus.

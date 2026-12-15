@@ -98,7 +98,7 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - [x] Phase 2 — People
 - [x] Phase 3 — Votes and bills
 - [ ] Phase 4 — Money
-- [ ] Phase 5 — Dashboard UI
+- [x] Phase 5 — Dashboard UI (money panel and donor meter wait for Phase 4)
 - [ ] Phase 6 — News, polls, cabinet
 - [ ] Phase 7 — Claude scheduled tasks
 - [ ] Phase 8 — Polish and public
