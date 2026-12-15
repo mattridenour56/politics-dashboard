@@ -20,7 +20,7 @@ from typing import Any
 
 import yaml
 
-from common import DATA_DIR, env_key, http_get, load_config, now_iso, write_json
+from common import DATA_DIR, env_key, http_get, load_config, now_iso, read_json, write_json
 
 NAME = "members"
 
@@ -39,6 +39,9 @@ CONGRESS_API = "https://api.congress.gov/v3/member"
 # Sanity floor: if the roster file parses to fewer people than this, something is
 # broken upstream; fail instead of overwriting good data with a partial roster.
 MIN_EXPECTED_MEMBERS = 500
+
+# Sections of people/{id}.json written by later steps (the meters step).
+LATER_SECTIONS = ("votes", "legislation", "meters")
 
 # Facts, not tuning knobs: seats per state after the 2020 census (435 total).
 HOUSE_SEATS = {
@@ -418,6 +421,12 @@ def run() -> dict:
     people_dir = DATA_DIR / "people"
     people_dir.mkdir(parents=True, exist_ok=True)
     for pid, d in people.items():
+        # Keep sections that later steps add (votes, bills, meters) so running
+        # `--only members` doesn't blank them until those steps run again.
+        prev = read_json(f"people/{pid}.json", default=None) or {}
+        for key in LATER_SECTIONS:
+            if key in prev:
+                d[key] = prev[key]
         write_json(f"people/{pid}.json", d)
     for f in people_dir.glob("*.json"):
         if f.stem not in people:

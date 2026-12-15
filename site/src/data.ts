@@ -1,0 +1,85 @@
+import { useEffect, useState } from 'preact/hooks';
+import type {
+  GroupsFile, IndexFile, IndexPerson, MajorBillsFile, MetaFile, MetersFile, Person, TodayFile, VotesFile,
+} from './types';
+
+/** Every data file is fetched once and kept in memory. */
+const cache = new Map<string, Promise<unknown>>();
+
+export function loadJson<T>(path: string): Promise<T> {
+  let p = cache.get(path) as Promise<T> | undefined;
+  if (!p) {
+    p = fetch(`data/${path}`).then((r) => {
+      if (!r.ok) throw new Error(r.status === 404 ? 'not published yet' : `HTTP ${r.status}`);
+      return r.json() as Promise<T>;
+    });
+    p.catch(() => cache.delete(path));
+    cache.set(path, p);
+  }
+  return p;
+}
+
+export type Loaded<T> =
+  | { state: 'loading' }
+  | { state: 'error'; message: string }
+  | { state: 'ready'; data: T };
+
+/** React to one data file. Pass null to load nothing (e.g. a panel that is closed). */
+export function useData<T>(path: string | null): Loaded<T> {
+  const [s, setS] = useState<Loaded<T>>({ state: 'loading' });
+  useEffect(() => {
+    if (!path) return;
+    let live = true;
+    setS({ state: 'loading' });
+    loadJson<T>(path).then(
+      (data) => live && setS({ state: 'ready', data }),
+      (e) => live && setS({ state: 'error', message: e instanceof Error ? e.message : String(e) }),
+    );
+    return () => { live = false; };
+  }, [path]);
+  return s;
+}
+
+export const ready = <T,>(l: Loaded<T>): T | null => (l.state === 'ready' ? l.data : null);
+
+/** The small files every page shares. index.json is required; the rest are optional. */
+export interface Core {
+  index: IndexFile;
+  byId: Map<string, IndexPerson>;
+  meters: MetersFile | null;
+  today: TodayFile | null;
+  groups: GroupsFile | null;
+  meta: MetaFile | null;
+}
+
+export const useIndex = () => useData<IndexFile>('index.json');
+export const useMeters = () => useData<MetersFile>('meters.json');
+export const useToday = () => useData<TodayFile>('today.json');
+export const useGroups = () => useData<GroupsFile>('groups.json');
+export const useMeta = () => useData<MetaFile>('meta.json');
+export const useMajorBills = (on = true) => useData<MajorBillsFile>(on ? 'major_bills.json' : null);
+export const usePerson = (id: string | null) => useData<Person>(id ? `people/${id}.json` : null);
+
+export const CONGRESS = 119;
+export const votesPath = (chamber: 'house' | 'senate', congress = CONGRESS) => `votes/${chamber}-${congress}.json`;
+
+/** Load both chambers' vote files (or only the ones asked for). */
+export function useVotes(chambers: ('house' | 'senate')[] | null): Loaded<Partial<Record<'house' | 'senate', VotesFile>>> {
+  const key = chambers ? [...chambers].sort().join(',') : null;
+  const [s, setS] = useState<Loaded<Partial<Record<'house' | 'senate', VotesFile>>>>({ state: 'loading' });
+  useEffect(() => {
+    if (key == null) return;
+    let live = true;
+    const list = key ? (key.split(',') as ('house' | 'senate')[]) : [];
+    setS({ state: 'loading' });
+    Promise.all(list.map((c) => loadJson<VotesFile>(votesPath(c)).then((f) => [c, f] as const))).then(
+      (pairs) => live && setS({ state: 'ready', data: Object.fromEntries(pairs) }),
+      (e) => live && setS({ state: 'error', message: String(e) }),
+    );
+    return () => { live = false; };
+  }, [key]);
+  return s;
+}
+
+/** Source URL of a data file as published (for "source" links). */
+export const dataUrl = (path: string) => `data/${path}`;
