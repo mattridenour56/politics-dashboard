@@ -4294,31 +4294,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.2,
+      "score": 97.1,
       "band": "good",
-      "explanation": "Voted in 384 of 395 roll calls (97.2%) held in the last 365 days.",
+      "explanation": "Voted in 369 of 380 roll calls (97.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 384,
+        "votesHeld": 380,
+        "votesCast": 369,
         "votesMissed": 11,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.3,
+      "score": 96.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 263 of 273 party-split votes (96.3%).",
+      "explanation": "Voted with Democrats on 252 of 261 party-split votes (96.6%).",
       "inputs": {
-        "votesCounted": 273,
-        "votesWithParty": 263,
-        "votesAgainstParty": 10,
-        "skippedLopsided": 77,
-        "skippedNotPartisan": 33,
+        "votesCounted": 261,
+        "votesWithParty": 252,
+        "votesAgainstParty": 9,
+        "skippedLopsided": 75,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4373,8 +4373,16 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:49Z",
+    "donorSources": {
+      "score": null,
+      "band": null,
+      "explanation": "Campaign-money data has not been fetched for this member yet.",
+      "inputs": {},
+      "enoughData": false
+    },
+    "computed": "2026-12-15T05:20:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
-  }
+  },
+  "money": null
 }

@@ -3937,17 +3937,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.0,
+      "score": 97.9,
       "band": "good",
-      "explanation": "Voted in 387 of 395 roll calls (98.0%) held in the last 365 days.",
+      "explanation": "Voted in 372 of 380 roll calls (97.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 387,
+        "votesHeld": 380,
+        "votesCast": 372,
         "votesMissed": 8,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -3955,13 +3955,13 @@
     "partyLine": {
       "score": 98.9,
       "band": "good",
-      "explanation": "Voted with Republicans on 273 of 276 party-split votes (98.9%).",
+      "explanation": "Voted with Republicans on 261 of 264 party-split votes (98.9%).",
       "inputs": {
-        "votesCounted": 276,
-        "votesWithParty": 273,
+        "votesCounted": 264,
+        "votesWithParty": 261,
         "votesAgainstParty": 3,
-        "skippedLopsided": 77,
-        "skippedNotPartisan": 33,
+        "skippedLopsided": 75,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -4017,8 +4017,16 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:49Z",
+    "donorSources": {
+      "score": null,
+      "band": null,
+      "explanation": "Campaign-money data has not been fetched for this member yet.",
+      "inputs": {},
+      "enoughData": false
+    },
+    "computed": "2026-12-15T05:20:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
-  }
+  },
+  "money": null
 }

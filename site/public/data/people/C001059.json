@@ -6339,31 +6339,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.0,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted in 387 of 395 roll calls (98.0%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 380 roll calls (98.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 387,
-        "votesMissed": 8,
+        "votesHeld": 380,
+        "votesCast": 374,
+        "votesMissed": 6,
         "presentAnswers": 4,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 85.6,
+      "score": 87.3,
       "band": "good",
-      "explanation": "Voted with Democrats on 232 of 271 party-split votes (85.6%).",
+      "explanation": "Voted with Democrats on 226 of 259 party-split votes (87.3%).",
       "inputs": {
-        "votesCounted": 271,
-        "votesWithParty": 232,
-        "votesAgainstParty": 39,
+        "votesCounted": 259,
+        "votesWithParty": 226,
+        "votesAgainstParty": 33,
         "skippedLopsided": 79,
-        "skippedNotPartisan": 33,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -6418,8 +6418,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 26.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 31% larger gifts from home-state donors, 10% from out-of-state donors, 58% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1766502,
+        "shares": {
+          "small_dollar_share": 0.011,
+          "pac_share": 0.58,
+          "home_state_share": 0.311,
+          "out_of_state_share": 0.098
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1174,
+        "committee": "C00391029",
+        "fetched": "2026-12-15T03:55:43Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1787004.28,
+    "contributions": 1766501.96,
+    "smallDollarPct": 1.1,
+    "pacPct": 58.0,
+    "homeStatePct": 76.0,
+    "cashOnHand": 173540.73,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C001059.json",
+    "committee": {
+      "id": "C00391029",
+      "name": "JIM COSTA FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00391029/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:55:43Z"
   }
 }

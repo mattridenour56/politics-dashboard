@@ -5724,31 +5724,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 87.8,
+      "score": 87.6,
       "band": "good",
-      "explanation": "Voted in 280 of 319 roll calls (87.8%) held in the last 365 days.",
+      "explanation": "Voted in 275 of 314 roll calls (87.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 280,
+        "votesHeld": 314,
+        "votesCast": 275,
         "votesMissed": 39,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 93.2,
+      "score": 93.1,
       "band": "good",
-      "explanation": "Voted with Republicans on 234 of 251 party-split votes (93.2%).",
+      "explanation": "Voted with Republicans on 231 of 248 party-split votes (93.1%).",
       "inputs": {
-        "votesCounted": 251,
-        "votesWithParty": 234,
+        "votesCounted": 248,
+        "votesWithParty": 231,
         "votesAgainstParty": 17,
         "skippedLopsided": 11,
-        "skippedNotPartisan": 18,
+        "skippedNotPartisan": 16,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -5806,8 +5806,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:47Z",
+    "donorSources": {
+      "score": 29.0,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 20% larger gifts from home-state donors, 41% from out-of-state donors, 36% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 4120269,
+        "shares": {
+          "small_dollar_share": 0.029,
+          "pac_share": 0.36,
+          "home_state_share": 0.202,
+          "out_of_state_share": 0.409
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0968,
+        "committee": "C00545772",
+        "fetched": "2026-12-15T02:58:29Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 4707959.82,
+    "contributions": 4120269.36,
+    "smallDollarPct": 2.9,
+    "pacPct": 36.0,
+    "homeStatePct": 33.1,
+    "cashOnHand": 3579202.56,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/T000476.json",
+    "committee": {
+      "id": "C00545772",
+      "name": "THOM TILLIS COMMITTEE",
+      "url": "https://www.fec.gov/data/committee/C00545772/",
+      "lastFiled": "2026-10-14"
+    },
+    "fetched": "2026-12-15T02:58:29Z"
   }
 }

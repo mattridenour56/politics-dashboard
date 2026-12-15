@@ -3809,17 +3809,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.5,
+      "score": 97.6,
       "band": "good",
-      "explanation": "Voted in 385 of 395 roll calls (97.5%) held in the last 365 days.",
+      "explanation": "Voted in 371 of 380 roll calls (97.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 385,
-        "votesMissed": 10,
+        "votesHeld": 380,
+        "votesCast": 371,
+        "votesMissed": 9,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -3827,13 +3827,13 @@
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 271 of 272 party-split votes (99.6%).",
+      "explanation": "Voted with Democrats on 260 of 261 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 272,
-        "votesWithParty": 271,
+        "votesCounted": 261,
+        "votesWithParty": 260,
         "votesAgainstParty": 1,
-        "skippedLopsided": 81,
-        "skippedNotPartisan": 31,
+        "skippedLopsided": 79,
+        "skippedNotPartisan": 30,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -3889,8 +3889,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 20.3,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 15% larger gifts from home-state donors, 22% from out-of-state donors, 59% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1689074,
+        "shares": {
+          "small_dollar_share": 0.029,
+          "pac_share": 0.593,
+          "home_state_share": 0.154,
+          "out_of_state_share": 0.225
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.158,
+        "committee": "C00311639",
+        "fetched": "2026-12-15T04:17:58Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1696726.39,
+    "contributions": 1689073.83,
+    "smallDollarPct": 2.9,
+    "pacPct": 59.3,
+    "homeStatePct": 40.6,
+    "cashOnHand": 8859.88,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/D000197.json",
+    "committee": {
+      "id": "C00311639",
+      "name": "DIANA DEGETTE FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00311639/",
+      "lastFiled": "2026-11-03"
+    },
+    "fetched": "2026-12-15T04:17:58Z"
   }
 }

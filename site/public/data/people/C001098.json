@@ -5718,15 +5718,15 @@
     "attendance": {
       "score": 97.8,
       "band": "good",
-      "explanation": "Voted in 312 of 319 roll calls (97.8%) held in the last 365 days.",
+      "explanation": "Voted in 307 of 314 roll calls (97.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 312,
+        "votesHeld": 314,
+        "votesCast": 307,
         "votesMissed": 7,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -5734,13 +5734,13 @@
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 279 of 280 party-split votes (99.6%).",
+      "explanation": "Voted with Republicans on 276 of 277 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 280,
-        "votesWithParty": 279,
+        "votesCounted": 277,
+        "votesWithParty": 276,
         "votesAgainstParty": 1,
         "skippedLopsided": 11,
-        "skippedNotPartisan": 21,
+        "skippedNotPartisan": 19,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -5798,8 +5798,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 67.1,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 45% small gifts under $200, 19% larger gifts from home-state donors, 31% from out-of-state donors, 5% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 10823640,
+        "shares": {
+          "small_dollar_share": 0.445,
+          "pac_share": 0.05,
+          "home_state_share": 0.19,
+          "out_of_state_share": 0.314
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.1699,
+        "committee": "C00492785",
+        "fetched": "2026-12-15T03:05:37Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 12422145.1,
+    "contributions": 10823640.21,
+    "smallDollarPct": 44.5,
+    "pacPct": 5.0,
+    "homeStatePct": 37.7,
+    "cashOnHand": 3239647.0,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C001098.json",
+    "committee": {
+      "id": "C00492785",
+      "name": "TED CRUZ FOR SENATE",
+      "url": "https://www.fec.gov/data/committee/C00492785/",
+      "lastFiled": "2026-12-01"
+    },
+    "fetched": "2026-12-15T03:05:37Z"
   }
 }

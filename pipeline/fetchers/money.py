@@ -189,6 +189,16 @@ def fetch_member(fec: Fec, person: dict, cycles: list[int], mcfg: dict) -> dict:
     out["candidate"] = {"id": cand, "url": f"{FEC}candidate/{cand}/"}
     com = _principal_committee(fec, cand, cycles)
     if not com:
+        # e.g. a House member now running for the Senate: their active campaign is under the other ID.
+        for other in [i for i in (person.get("ids") or {}).get("fec") or [] if i != cand]:
+            com = _principal_committee(fec, other, cycles)
+            if com:
+                notes.append(f"No campaign committee under {cand} (their current seat); using the committee of their "
+                             f"other FEC candidacy {other}.")
+                cand = other
+                out["candidate"] = {"id": cand, "url": f"{FEC}candidate/{cand}/"}
+                break
+    if not com:
         notes.append(f"The FEC lists no principal campaign committee for {cand} in {cycles[0]} or {cycles[1]}.")
         return out
     cid = com["committee_id"]
@@ -336,6 +346,8 @@ def summarize(m: dict, cycles: list[int]) -> dict | None:
 def _stale(m: dict | None, days: float, cycles: list[int]) -> bool:
     if not m or not m.get("fetched") or m.get("cycles") != cycles:
         return True
+    if not m.get("summary") and m.get("candidate"):
+        return True     # no totals yet (e.g. a brand-new campaign): cheap to ask again every run
     when = datetime.fromisoformat(m["fetched"].replace("Z", "+00:00"))
     return datetime.now(timezone.utc) - when > timedelta(days=days)
 

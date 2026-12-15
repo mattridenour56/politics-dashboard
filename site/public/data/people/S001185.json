@@ -6714,31 +6714,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.2,
+      "score": 99.5,
       "band": "good",
-      "explanation": "Voted in 392 of 395 roll calls (99.2%) held in the last 365 days.",
+      "explanation": "Voted in 378 of 380 roll calls (99.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 392,
-        "votesMissed": 3,
-        "presentAnswers": 3,
+        "votesHeld": 380,
+        "votesCast": 378,
+        "votesMissed": 2,
+        "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.3,
+      "score": 96.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 262 of 272 party-split votes (96.3%).",
+      "explanation": "Voted with Democrats on 253 of 262 party-split votes (96.6%).",
       "inputs": {
-        "votesCounted": 272,
-        "votesWithParty": 262,
-        "votesAgainstParty": 10,
-        "skippedLopsided": 83,
-        "skippedNotPartisan": 34,
+        "votesCounted": 262,
+        "votesWithParty": 253,
+        "votesAgainstParty": 9,
+        "skippedLopsided": 81,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -6792,8 +6792,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 10.3,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 4% small gifts under $200, 5% larger gifts from home-state donors, 11% from out-of-state donors, 80% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2494101,
+        "shares": {
+          "small_dollar_share": 0.036,
+          "pac_share": 0.802,
+          "home_state_share": 0.048,
+          "out_of_state_share": 0.114
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.2276,
+        "committee": "C00458976",
+        "fetched": "2026-12-15T03:32:01Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2496300.98,
+    "contributions": 2494100.96,
+    "smallDollarPct": 3.6,
+    "pacPct": 80.2,
+    "homeStatePct": 29.8,
+    "cashOnHand": 3150112.43,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S001185.json",
+    "committee": {
+      "id": "C00458976",
+      "name": "TERRI SEWELL FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00458976/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:32:01Z"
   }
 }

@@ -7459,17 +7459,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 88.1,
+      "score": 87.6,
       "band": "good",
-      "explanation": "Voted in 348 of 395 roll calls (88.1%) held in the last 365 days.",
+      "explanation": "Voted in 333 of 380 roll calls (87.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 348,
+        "votesHeld": 380,
+        "votesCast": 333,
         "votesMissed": 47,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -7477,13 +7477,13 @@
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 266 of 267 party-split votes (99.6%).",
+      "explanation": "Voted with Democrats on 254 of 255 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 267,
-        "votesWithParty": 266,
+        "votesCounted": 255,
+        "votesWithParty": 254,
         "votesAgainstParty": 1,
-        "skippedLopsided": 53,
-        "skippedNotPartisan": 27,
+        "skippedLopsided": 51,
+        "skippedNotPartisan": 26,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -7538,8 +7538,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 59.8,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 19% small gifts under $200, 56% larger gifts from home-state donors, 4% from out-of-state donors, 21% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 412326,
+        "shares": {
+          "small_dollar_share": 0.186,
+          "pac_share": 0.213,
+          "home_state_share": 0.56,
+          "out_of_state_share": 0.042
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.1184,
+        "committee": "C00327023",
+        "fetched": "2026-12-15T05:07:49Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 416106.02,
+    "contributions": 412325.66,
+    "smallDollarPct": 18.6,
+    "pacPct": 21.3,
+    "homeStatePct": 93.1,
+    "cashOnHand": 108071.31,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S001145.json",
+    "committee": {
+      "id": "C00327023",
+      "name": "SCHAKOWSKY FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00327023/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:07:49Z"
   }
 }

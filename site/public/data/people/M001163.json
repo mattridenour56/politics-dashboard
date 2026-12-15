@@ -4685,15 +4685,15 @@
     "attendance": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted in 395 of 395 roll calls (100.0%) held in the last 365 days.",
+      "explanation": "Voted in 380 of 380 roll calls (100.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 395,
+        "votesHeld": 380,
+        "votesCast": 380,
         "votesMissed": 0,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -4701,13 +4701,13 @@
     "partyLine": {
       "score": 98.9,
       "band": "good",
-      "explanation": "Voted with Democrats on 274 of 277 party-split votes (98.9%).",
+      "explanation": "Voted with Democrats on 262 of 265 party-split votes (98.9%).",
       "inputs": {
-        "votesCounted": 277,
-        "votesWithParty": 274,
+        "votesCounted": 265,
+        "votesWithParty": 262,
         "votesAgainstParty": 3,
-        "skippedLopsided": 83,
-        "skippedNotPartisan": 34,
+        "skippedLopsided": 81,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4764,8 +4764,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 25.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 2% small gifts under $200, 23% larger gifts from home-state donors, 23% from out-of-state donors, 51% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2471176,
+        "shares": {
+          "small_dollar_share": 0.017,
+          "pac_share": 0.512,
+          "home_state_share": 0.231,
+          "out_of_state_share": 0.234
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1241,
+        "committee": "C00409219",
+        "fetched": "2026-12-15T03:46:13Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 9457867.22,
+    "contributions": 2471176.35,
+    "smallDollarPct": 1.7,
+    "pacPct": 51.2,
+    "homeStatePct": 49.8,
+    "cashOnHand": 482894.07,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001163.json",
+    "committee": {
+      "id": "C00409219",
+      "name": "MATSUI FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00409219/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:46:13Z"
   }
 }

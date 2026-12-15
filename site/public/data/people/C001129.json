@@ -3113,31 +3113,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.0,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted in 387 of 395 roll calls (98.0%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 380 roll calls (98.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 387,
-        "votesMissed": 8,
+        "votesHeld": 380,
+        "votesCast": 374,
+        "votesMissed": 6,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 99.3,
+      "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 274 of 276 party-split votes (99.3%).",
+      "explanation": "Voted with Republicans on 262 of 264 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 276,
-        "votesWithParty": 274,
+        "votesCounted": 264,
+        "votesWithParty": 262,
         "votesAgainstParty": 2,
         "skippedLopsided": 78,
-        "skippedNotPartisan": 32,
+        "skippedNotPartisan": 31,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -3193,8 +3193,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 65.3,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 33% small gifts under $200, 36% larger gifts from home-state donors, 20% from out-of-state donors, 10% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 7476445,
+        "shares": {
+          "small_dollar_share": 0.335,
+          "pac_share": 0.099,
+          "home_state_share": 0.362,
+          "out_of_state_share": 0.195
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.1572,
+        "committee": "C00544684",
+        "fetched": "2026-12-15T04:53:25Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 10696738.95,
+    "contributions": 7476444.71,
+    "smallDollarPct": 33.5,
+    "pacPct": 9.9,
+    "homeStatePct": 64.9,
+    "cashOnHand": 298256.66,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C001129.json",
+    "committee": {
+      "id": "C00544684",
+      "name": "MIKE COLLINS FOR SENATE",
+      "url": "https://www.fec.gov/data/committee/C00544684/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:53:25Z"
   }
 }

@@ -2235,31 +2235,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.5,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted in 389 of 395 roll calls (98.5%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 380 roll calls (98.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 389,
+        "votesHeld": 380,
+        "votesCast": 374,
         "votesMissed": 6,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.2,
+      "score": 98.1,
       "band": "good",
-      "explanation": "Voted with Republicans on 271 of 276 party-split votes (98.2%).",
+      "explanation": "Voted with Republicans on 259 of 264 party-split votes (98.1%).",
       "inputs": {
-        "votesCounted": 276,
-        "votesWithParty": 271,
+        "votesCounted": 264,
+        "votesWithParty": 259,
         "votesAgainstParty": 5,
-        "skippedLopsided": 79,
-        "skippedNotPartisan": 33,
+        "skippedLopsided": 77,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -2317,8 +2317,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 29.0,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 35% larger gifts from home-state donors, 10% from out-of-state donors, 54% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2278375,
+        "shares": {
+          "small_dollar_share": 0.01,
+          "pac_share": 0.539,
+          "home_state_share": 0.353,
+          "out_of_state_share": 0.098
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0971,
+        "committee": "C00859892",
+        "fetched": "2026-12-15T03:55:02Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2470479.35,
+    "contributions": 2278374.63,
+    "smallDollarPct": 1.0,
+    "pacPct": 53.9,
+    "homeStatePct": 78.3,
+    "cashOnHand": 651479.98,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/F000480.json",
+    "committee": {
+      "id": "C00859892",
+      "name": "VINCE FONG FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00859892/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:55:02Z"
   }
 }

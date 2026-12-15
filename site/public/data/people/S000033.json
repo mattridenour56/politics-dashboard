@@ -6340,17 +6340,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.3,
+      "score": 95.2,
       "band": "good",
-      "explanation": "Voted in 304 of 319 roll calls (95.3%) held in the last 365 days.",
+      "explanation": "Voted in 299 of 314 roll calls (95.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 304,
+        "votesHeld": 314,
+        "votesCast": 299,
         "votesMissed": 15,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -6358,13 +6358,13 @@
     "partyLine": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted with Democrats (the party they caucus with) on 271 of 271 party-split votes (100.0%).",
+      "explanation": "Voted with Democrats (the party they caucus with) on 268 of 268 party-split votes (100.0%).",
       "inputs": {
-        "votesCounted": 271,
-        "votesWithParty": 271,
+        "votesCounted": 268,
+        "votesWithParty": 268,
         "votesAgainstParty": 0,
         "skippedLopsided": 11,
-        "skippedNotPartisan": 22,
+        "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Democrats (the party they caucus with)"
       },
@@ -6419,8 +6419,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 79.2,
+      "band": "good",
+      "explanation": "Of money given directly to the campaign in 2026: 70% small gifts under $200, 1% larger gifts from home-state donors, 29% from out-of-state donors, 0% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 25600195,
+        "shares": {
+          "small_dollar_share": 0.704,
+          "pac_share": 0.0,
+          "home_state_share": 0.009,
+          "out_of_state_share": 0.287
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.2547,
+        "committee": "C00411330",
+        "fetched": "2026-12-15T03:09:56Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 27106906.85,
+    "contributions": 25600194.57,
+    "smallDollarPct": 70.4,
+    "pacPct": 0.0,
+    "homeStatePct": 3.1,
+    "cashOnHand": 19865831.49,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S000033.json",
+    "committee": {
+      "id": "C00411330",
+      "name": "FRIENDS OF BERNIE SANDERS",
+      "url": "https://www.fec.gov/data/committee/C00411330/",
+      "lastFiled": "2026-12-02"
+    },
+    "fetched": "2026-12-15T03:09:56Z"
   }
 }

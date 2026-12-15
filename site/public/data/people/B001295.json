@@ -4172,29 +4172,29 @@
     "attendance": {
       "score": 98.7,
       "band": "good",
-      "explanation": "Voted in 390 of 395 roll calls (98.7%) held in the last 365 days.",
+      "explanation": "Voted in 375 of 380 roll calls (98.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 390,
+        "votesHeld": 380,
+        "votesCast": 375,
         "votesMissed": 5,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.1,
+      "score": 97.7,
       "band": "good",
-      "explanation": "Voted with Republicans on 269 of 277 party-split votes (97.1%).",
+      "explanation": "Voted with Republicans on 259 of 265 party-split votes (97.7%).",
       "inputs": {
-        "votesCounted": 277,
-        "votesWithParty": 269,
-        "votesAgainstParty": 8,
-        "skippedLopsided": 79,
-        "skippedNotPartisan": 33,
+        "votesCounted": 265,
+        "votesWithParty": 259,
+        "votesAgainstParty": 6,
+        "skippedLopsided": 77,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -4251,8 +4251,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 21.0,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 21% larger gifts from home-state donors, 11% from out-of-state donors, 65% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1710748,
+        "shares": {
+          "small_dollar_share": 0.028,
+          "pac_share": 0.649,
+          "home_state_share": 0.209,
+          "out_of_state_share": 0.113
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1531,
+        "committee": "C00546499",
+        "fetched": "2026-12-15T05:09:58Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1722365.66,
+    "contributions": 1710748.07,
+    "smallDollarPct": 2.8,
+    "pacPct": 64.9,
+    "homeStatePct": 64.9,
+    "cashOnHand": 881399.01,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/B001295.json",
+    "committee": {
+      "id": "C00546499",
+      "name": "MIKE BOST FOR CONGRESS COMMITTEE",
+      "url": "https://www.fec.gov/data/committee/C00546499/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:09:58Z"
   }
 }

@@ -3321,31 +3321,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 391 of 395 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 391,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
-        "presentAnswers": 4,
+        "presentAnswers": 3,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 91.9,
+      "score": 92.4,
       "band": "good",
-      "explanation": "Voted with Democrats on 251 of 273 party-split votes (91.9%).",
+      "explanation": "Voted with Democrats on 242 of 262 party-split votes (92.4%).",
       "inputs": {
-        "votesCounted": 273,
-        "votesWithParty": 251,
-        "votesAgainstParty": 22,
-        "skippedLopsided": 81,
-        "skippedNotPartisan": 33,
+        "votesCounted": 262,
+        "votesWithParty": 242,
+        "votesAgainstParty": 20,
+        "skippedLopsided": 79,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -3397,8 +3397,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 29.8,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 8% small gifts under $200, 19% larger gifts from home-state donors, 29% from out-of-state donors, 44% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 3073903,
+        "shares": {
+          "small_dollar_share": 0.078,
+          "pac_share": 0.441,
+          "home_state_share": 0.193,
+          "out_of_state_share": 0.286
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0913,
+        "committee": "C00727529",
+        "fetched": "2026-12-15T05:14:02Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 3203525.32,
+    "contributions": 3073902.94,
+    "smallDollarPct": 7.8,
+    "pacPct": 44.1,
+    "homeStatePct": 40.2,
+    "cashOnHand": 352976.65,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001214.json",
+    "committee": {
+      "id": "C00727529",
+      "name": "MRVAN FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00727529/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:14:02Z"
   }
 }

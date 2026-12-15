@@ -5524,29 +5524,29 @@
     "attendance": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted in 392 of 395 roll calls (99.2%) held in the last 365 days.",
+      "explanation": "Voted in 377 of 380 roll calls (99.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 392,
+        "votesHeld": 380,
+        "votesCast": 377,
         "votesMissed": 3,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 93.8,
+      "score": 93.9,
       "band": "good",
-      "explanation": "Voted with Democrats on 258 of 275 party-split votes (93.8%).",
+      "explanation": "Voted with Democrats on 247 of 263 party-split votes (93.9%).",
       "inputs": {
-        "votesCounted": 275,
-        "votesWithParty": 258,
-        "votesAgainstParty": 17,
-        "skippedLopsided": 82,
-        "skippedNotPartisan": 34,
+        "votesCounted": 263,
+        "votesWithParty": 247,
+        "votesAgainstParty": 16,
+        "skippedLopsided": 80,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -5603,8 +5603,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 56.9,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 11% small gifts under $200, 58% larger gifts from home-state donors, 16% from out-of-state donors, 15% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 3938783,
+        "shares": {
+          "small_dollar_share": 0.111,
+          "pac_share": 0.154,
+          "home_state_share": 0.579,
+          "out_of_state_share": 0.155
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0983,
+        "committee": "C00639146",
+        "fetched": "2026-12-15T03:47:35Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 4578219.03,
+    "contributions": 3938783.27,
+    "smallDollarPct": 11.1,
+    "pacPct": 15.4,
+    "homeStatePct": 78.9,
+    "cashOnHand": 4825498.29,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/H001090.json",
+    "committee": {
+      "id": "C00639146",
+      "name": "JOSH HARDER FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00639146/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:47:35Z"
   }
 }

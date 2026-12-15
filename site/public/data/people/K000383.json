@@ -6002,29 +6002,29 @@
     "attendance": {
       "score": 96.2,
       "band": "good",
-      "explanation": "Voted in 307 of 319 roll calls (96.2%) held in the last 365 days.",
+      "explanation": "Voted in 302 of 314 roll calls (96.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 307,
+        "votesHeld": 314,
+        "votesCast": 302,
         "votesMissed": 12,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 89.4,
+      "score": 89.3,
       "band": "good",
-      "explanation": "Voted with Democrats (the party they caucus with) on 245 of 274 party-split votes (89.4%).",
+      "explanation": "Voted with Democrats (the party they caucus with) on 242 of 271 party-split votes (89.3%).",
       "inputs": {
-        "votesCounted": 274,
-        "votesWithParty": 245,
+        "votesCounted": 271,
+        "votesWithParty": 242,
         "votesAgainstParty": 29,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 21,
+        "skippedNotPartisan": 19,
         "windowDays": 365,
         "comparedWith": "Democrats (the party they caucus with)"
       },
@@ -6080,8 +6080,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:47Z",
+    "donorSources": {
+      "score": 24.0,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 12% small gifts under $200, 4% larger gifts from home-state donors, 32% from out-of-state donors, 52% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 66607,
+        "shares": {
+          "small_dollar_share": 0.12,
+          "pac_share": 0.518,
+          "home_state_share": 0.038,
+          "out_of_state_share": 0.324
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1322,
+        "committee": "C00516047",
+        "fetched": "2026-12-15T02:55:31Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 72269.42,
+    "contributions": 66606.64,
+    "smallDollarPct": 12.0,
+    "pacPct": 51.8,
+    "homeStatePct": 10.5,
+    "cashOnHand": 59272.45,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/K000383.json",
+    "committee": {
+      "id": "C00516047",
+      "name": "ANGUS KING FOR U.S. SENATE CAMPAIGN",
+      "url": "https://www.fec.gov/data/committee/C00516047/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T02:55:31Z"
   }
 }

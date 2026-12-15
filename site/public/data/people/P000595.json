@@ -5133,17 +5133,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 94.7,
+      "score": 94.6,
       "band": "good",
-      "explanation": "Voted in 302 of 319 roll calls (94.7%) held in the last 365 days.",
+      "explanation": "Voted in 297 of 314 roll calls (94.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 302,
+        "votesHeld": 314,
+        "votesCast": 297,
         "votesMissed": 17,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -5151,13 +5151,13 @@
     "partyLine": {
       "score": 95.9,
       "band": "good",
-      "explanation": "Voted with Democrats on 259 of 270 party-split votes (95.9%).",
+      "explanation": "Voted with Democrats on 256 of 267 party-split votes (95.9%).",
       "inputs": {
-        "votesCounted": 270,
-        "votesWithParty": 259,
+        "votesCounted": 267,
+        "votesWithParty": 256,
         "votesAgainstParty": 11,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 20,
+        "skippedNotPartisan": 18,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -5216,8 +5216,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:47Z",
+    "donorSources": {
+      "score": 40.1,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 19% small gifts under $200, 18% larger gifts from home-state donors, 29% from out-of-state donors, 34% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 28122,
+        "shares": {
+          "small_dollar_share": 0.191,
+          "pac_share": 0.338,
+          "home_state_share": 0.178,
+          "out_of_state_share": 0.294
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.019,
+        "committee": "C00437889",
+        "fetched": "2026-12-15T02:56:09Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 303094.43,
+    "contributions": 28122.32,
+    "smallDollarPct": 19.1,
+    "pacPct": 33.8,
+    "homeStatePct": 37.7,
+    "cashOnHand": 6559468.71,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/P000595.json",
+    "committee": {
+      "id": "C00437889",
+      "name": "PETERS FOR MICHIGAN",
+      "url": "https://www.fec.gov/data/committee/C00437889/",
+      "lastFiled": "2026-10-09"
+    },
+    "fetched": "2026-12-15T02:56:09Z"
   }
 }

@@ -4558,31 +4558,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 391 of 395 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 391,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 99.3,
+      "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Democrats on 272 of 274 party-split votes (99.3%).",
+      "explanation": "Voted with Democrats on 260 of 262 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 274,
-        "votesWithParty": 272,
+        "votesCounted": 262,
+        "votesWithParty": 260,
         "votesAgainstParty": 2,
-        "skippedLopsided": 82,
-        "skippedNotPartisan": 34,
+        "skippedLopsided": 80,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4636,8 +4636,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 31.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 5% small gifts under $200, 28% larger gifts from home-state donors, 22% from out-of-state donors, 45% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2955750,
+        "shares": {
+          "small_dollar_share": 0.049,
+          "pac_share": 0.452,
+          "home_state_share": 0.28,
+          "out_of_state_share": 0.219
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0822,
+        "committee": "C00330142",
+        "fetched": "2026-12-15T04:23:23Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2978583.76,
+    "contributions": 2955750.27,
+    "smallDollarPct": 4.9,
+    "pacPct": 45.2,
+    "homeStatePct": 56.1,
+    "cashOnHand": 189077.04,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/L000557.json",
+    "committee": {
+      "id": "C00330142",
+      "name": "LARSON FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00330142/",
+      "lastFiled": "2026-12-08"
+    },
+    "fetched": "2026-12-15T04:23:23Z"
   }
 }

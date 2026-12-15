@@ -4139,17 +4139,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.1,
+      "score": 99.0,
       "band": "good",
-      "explanation": "Voted in 316 of 319 roll calls (99.1%) held in the last 365 days.",
+      "explanation": "Voted in 311 of 314 roll calls (99.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 316,
+        "votesHeld": 314,
+        "votesCast": 311,
         "votesMissed": 3,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -4157,13 +4157,13 @@
     "partyLine": {
       "score": 94.7,
       "band": "good",
-      "explanation": "Voted with Democrats on 269 of 284 party-split votes (94.7%).",
+      "explanation": "Voted with Democrats on 266 of 281 party-split votes (94.7%).",
       "inputs": {
-        "votesCounted": 284,
-        "votesWithParty": 269,
+        "votesCounted": 281,
+        "votesWithParty": 266,
         "votesAgainstParty": 15,
         "skippedLopsided": 10,
-        "skippedNotPartisan": 22,
+        "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4217,8 +4217,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:47Z",
+    "donorSources": {
+      "score": 77.4,
+      "band": "good",
+      "explanation": "Of money given directly to the campaign in 2026: 58% small gifts under $200, 17% larger gifts from home-state donors, 24% from out-of-state donors, 1% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 5683389,
+        "shares": {
+          "small_dollar_share": 0.581,
+          "pac_share": 0.007,
+          "home_state_share": 0.175,
+          "out_of_state_share": 0.238
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.2416,
+        "committee": "C00834218",
+        "fetched": "2026-12-15T02:55:56Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 6023063.09,
+    "contributions": 5683388.92,
+    "smallDollarPct": 58.1,
+    "pacPct": 0.7,
+    "homeStatePct": 42.4,
+    "cashOnHand": 2938227.0,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S001208.json",
+    "committee": {
+      "id": "C00834218",
+      "name": "ELISSA SLOTKIN FOR MICHIGAN",
+      "url": "https://www.fec.gov/data/committee/C00834218/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T02:55:56Z"
   }
 }

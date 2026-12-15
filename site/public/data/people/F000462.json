@@ -3941,31 +3941,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.5,
+      "score": 96.3,
       "band": "good",
-      "explanation": "Voted in 381 of 395 roll calls (96.5%) held in the last 365 days.",
+      "explanation": "Voted in 366 of 380 roll calls (96.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 381,
+        "votesHeld": 380,
+        "votesCast": 366,
         "votesMissed": 14,
-        "presentAnswers": 1,
+        "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.4,
+      "score": 97.3,
       "band": "good",
-      "explanation": "Voted with Democrats on 259 of 266 party-split votes (97.4%).",
+      "explanation": "Voted with Democrats on 248 of 255 party-split votes (97.3%).",
       "inputs": {
-        "votesCounted": 266,
-        "votesWithParty": 259,
+        "votesCounted": 255,
+        "votesWithParty": 248,
         "votesAgainstParty": 7,
-        "skippedLopsided": 81,
-        "skippedNotPartisan": 33,
+        "skippedLopsided": 79,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4019,8 +4019,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 50.4,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 23% small gifts under $200, 31% larger gifts from home-state donors, 20% from out-of-state donors, 27% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2636214,
+        "shares": {
+          "small_dollar_share": 0.228,
+          "pac_share": 0.267,
+          "home_state_share": 0.307,
+          "out_of_state_share": 0.198
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0527,
+        "committee": "C00494856",
+        "fetched": "2026-12-15T04:42:06Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2730404.8,
+    "contributions": 2636213.53,
+    "smallDollarPct": 22.8,
+    "pacPct": 26.7,
+    "homeStatePct": 60.8,
+    "cashOnHand": 505180.75,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/F000462.json",
+    "committee": {
+      "id": "C00494856",
+      "name": "LOIS FRANKEL FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00494856/",
+      "lastFiled": "2026-12-02"
+    },
+    "fetched": "2026-12-15T04:42:06Z"
   }
 }

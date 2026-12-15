@@ -4393,17 +4393,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 84.0,
+      "score": 83.8,
       "band": "good",
-      "explanation": "Voted in 268 of 319 roll calls (84.0%) held in the last 365 days.",
+      "explanation": "Voted in 263 of 314 roll calls (83.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 268,
+        "votesHeld": 314,
+        "votesCast": 263,
         "votesMissed": 51,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -4411,13 +4411,13 @@
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 234 of 235 party-split votes (99.6%).",
+      "explanation": "Voted with Democrats on 231 of 232 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 235,
-        "votesWithParty": 234,
+        "votesCounted": 232,
+        "votesWithParty": 231,
         "votesAgainstParty": 1,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 21,
+        "skippedNotPartisan": 19,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4471,8 +4471,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:47Z",
+    "donorSources": {
+      "score": 80.2,
+      "band": "good",
+      "explanation": "Of money given directly to the campaign in 2026: 65% small gifts under $200, 11% larger gifts from home-state donors, 23% from out-of-state donors, 0% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 12616135,
+        "shares": {
+          "small_dollar_share": 0.655,
+          "pac_share": 0.0,
+          "home_state_share": 0.112,
+          "out_of_state_share": 0.233
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.2611,
+        "committee": "C00492645",
+        "fetched": "2026-12-15T02:49:00Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 14020487.66,
+    "contributions": 12616135.2,
+    "smallDollarPct": 65.5,
+    "pacPct": 0.0,
+    "homeStatePct": 32.5,
+    "cashOnHand": 11517904.26,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001169.json",
+    "committee": {
+      "id": "C00492645",
+      "name": "FRIENDS OF CHRIS MURPHY",
+      "url": "https://www.fec.gov/data/committee/C00492645/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T02:49:00Z"
   }
 }

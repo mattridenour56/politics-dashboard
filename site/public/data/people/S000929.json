@@ -1210,31 +1210,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.0,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted in 383 of 395 roll calls (97.0%) held in the last 365 days.",
+      "explanation": "Voted in 368 of 380 roll calls (96.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 383,
+        "votesHeld": 380,
+        "votesCast": 368,
         "votesMissed": 12,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.0,
+      "score": 95.8,
       "band": "good",
-      "explanation": "Voted with Republicans on 262 of 273 party-split votes (96.0%).",
+      "explanation": "Voted with Republicans on 250 of 261 party-split votes (95.8%).",
       "inputs": {
-        "votesCounted": 273,
-        "votesWithParty": 262,
+        "votesCounted": 261,
+        "votesWithParty": 250,
         "votesAgainstParty": 11,
-        "skippedLopsided": 77,
-        "skippedNotPartisan": 32,
+        "skippedLopsided": 75,
+        "skippedNotPartisan": 31,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -1286,8 +1286,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 51.6,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 27% small gifts under $200, 23% larger gifts from home-state donors, 30% from out-of-state donors, 20% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1915316,
+        "shares": {
+          "small_dollar_share": 0.266,
+          "pac_share": 0.204,
+          "home_state_share": 0.229,
+          "out_of_state_share": 0.3
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0611,
+        "committee": "C00737767",
+        "fetched": "2026-12-15T05:16:49Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2615563.65,
+    "contributions": 1915316.38,
+    "smallDollarPct": 26.6,
+    "pacPct": 20.4,
+    "homeStatePct": 43.3,
+    "cashOnHand": 70197.09,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S000929.json",
+    "committee": {
+      "id": "C00737767",
+      "name": "VICTORIA SPARTZ FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00737767/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:16:49Z"
   }
 }

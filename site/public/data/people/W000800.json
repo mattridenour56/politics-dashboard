@@ -8632,17 +8632,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted in 309 of 319 roll calls (96.9%) held in the last 365 days.",
+      "explanation": "Voted in 304 of 314 roll calls (96.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 309,
+        "votesHeld": 314,
+        "votesCast": 304,
         "votesMissed": 10,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -8650,13 +8650,13 @@
     "partyLine": {
       "score": 97.1,
       "band": "good",
-      "explanation": "Voted with Democrats on 268 of 276 party-split votes (97.1%).",
+      "explanation": "Voted with Democrats on 265 of 273 party-split votes (97.1%).",
       "inputs": {
-        "votesCounted": 276,
-        "votesWithParty": 268,
+        "votesCounted": 273,
+        "votesWithParty": 265,
         "votesAgainstParty": 8,
         "skippedLopsided": 11,
-        "skippedNotPartisan": 22,
+        "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -8713,8 +8713,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 27.8,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 4% small gifts under $200, 16% larger gifts from home-state donors, 44% from out-of-state donors, 36% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 123874,
+        "shares": {
+          "small_dollar_share": 0.039,
+          "pac_share": 0.363,
+          "home_state_share": 0.16,
+          "out_of_state_share": 0.438
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1053,
+        "committee": "C00795252",
+        "fetched": "2026-12-15T03:10:10Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 248839.28,
+    "contributions": 123873.53,
+    "smallDollarPct": 3.9,
+    "pacPct": 36.3,
+    "homeStatePct": 26.7,
+    "cashOnHand": 1605729.82,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/W000800.json",
+    "committee": {
+      "id": "C00795252",
+      "name": "WELCH FOR VERMONT",
+      "url": "https://www.fec.gov/data/committee/C00795252/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T03:10:10Z"
   }
 }

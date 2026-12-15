@@ -5059,29 +5059,29 @@
     "attendance": {
       "score": 98.1,
       "band": "good",
-      "explanation": "Voted in 313 of 319 roll calls (98.1%) held in the last 365 days.",
+      "explanation": "Voted in 308 of 314 roll calls (98.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 313,
+        "votesHeld": 314,
+        "votesCast": 308,
         "votesMissed": 6,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 93.2,
+      "score": 93.1,
       "band": "good",
-      "explanation": "Voted with Democrats on 260 of 279 party-split votes (93.2%).",
+      "explanation": "Voted with Democrats on 257 of 276 party-split votes (93.1%).",
       "inputs": {
-        "votesCounted": 279,
-        "votesWithParty": 260,
+        "votesCounted": 276,
+        "votesWithParty": 257,
         "votesAgainstParty": 19,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 22,
+        "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -5137,8 +5137,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 49.6,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 33% small gifts under $200, 8% larger gifts from home-state donors, 38% from out-of-state donors, 21% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 3123854,
+        "shares": {
+          "small_dollar_share": 0.332,
+          "pac_share": 0.21,
+          "home_state_share": 0.076,
+          "out_of_state_share": 0.382
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0469,
+        "committee": "C00588772",
+        "fetched": "2026-12-15T02:59:54Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 3178839.91,
+    "contributions": 3123853.94,
+    "smallDollarPct": 33.2,
+    "pacPct": 21.0,
+    "homeStatePct": 16.6,
+    "cashOnHand": 2003014.48,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/H001076.json",
+    "committee": {
+      "id": "C00588772",
+      "name": "MAGGIE FOR NH",
+      "url": "https://www.fec.gov/data/committee/C00588772/",
+      "lastFiled": "2026-10-22"
+    },
+    "fetched": "2026-12-15T02:59:54Z"
   }
 }

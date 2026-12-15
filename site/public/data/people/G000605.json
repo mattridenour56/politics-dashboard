@@ -2165,31 +2165,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 94.2,
+      "score": 93.9,
       "band": "good",
-      "explanation": "Voted in 372 of 395 roll calls (94.2%) held in the last 365 days.",
+      "explanation": "Voted in 357 of 380 roll calls (93.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 372,
+        "votesHeld": 380,
+        "votesCast": 357,
         "votesMissed": 23,
         "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 76.8,
+      "score": 78.0,
       "band": "good",
-      "explanation": "Voted with Democrats on 208 of 271 party-split votes (76.8%).",
+      "explanation": "Voted with Democrats on 202 of 259 party-split votes (78.0%).",
       "inputs": {
-        "votesCounted": 271,
-        "votesWithParty": 208,
-        "votesAgainstParty": 63,
-        "skippedLopsided": 70,
-        "skippedNotPartisan": 29,
+        "votesCounted": 259,
+        "votesWithParty": 202,
+        "votesAgainstParty": 57,
+        "skippedLopsided": 68,
+        "skippedNotPartisan": 28,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -2244,8 +2244,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 38.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 12% small gifts under $200, 26% larger gifts from home-state donors, 27% from out-of-state donors, 35% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 4837713,
+        "shares": {
+          "small_dollar_share": 0.119,
+          "pac_share": 0.349,
+          "home_state_share": 0.257,
+          "out_of_state_share": 0.274
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0331,
+        "committee": "C00801431",
+        "fetched": "2026-12-15T03:50:21Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 5517127.77,
+    "contributions": 4837713.22,
+    "smallDollarPct": 11.9,
+    "pacPct": 34.9,
+    "homeStatePct": 48.4,
+    "cashOnHand": 251839.03,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/G000605.json",
+    "committee": {
+      "id": "C00801431",
+      "name": "ADAM GRAY FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00801431/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:50:21Z"
   }
 }

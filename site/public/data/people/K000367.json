@@ -9301,17 +9301,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 92.2,
+      "score": 92.0,
       "band": "good",
-      "explanation": "Voted in 294 of 319 roll calls (92.2%) held in the last 365 days.",
+      "explanation": "Voted in 289 of 314 roll calls (92.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 294,
+        "votesHeld": 314,
+        "votesCast": 289,
         "votesMissed": 25,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -9319,13 +9319,13 @@
     "partyLine": {
       "score": 93.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 244 of 260 party-split votes (93.8%).",
+      "explanation": "Voted with Democrats on 241 of 257 party-split votes (93.8%).",
       "inputs": {
-        "votesCounted": 260,
-        "votesWithParty": 244,
+        "votesCounted": 257,
+        "votesWithParty": 241,
         "votesAgainstParty": 16,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 22,
+        "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -9382,8 +9382,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:47Z",
+    "donorSources": {
+      "score": 62.7,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 40% small gifts under $200, 18% larger gifts from home-state donors, 32% from out-of-state donors, 9% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1737206,
+        "shares": {
+          "small_dollar_share": 0.404,
+          "pac_share": 0.092,
+          "home_state_share": 0.183,
+          "out_of_state_share": 0.321
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.1387,
+        "committee": "C00431353",
+        "fetched": "2026-12-15T02:56:36Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:41Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2519524.84,
+    "contributions": 1737205.83,
+    "smallDollarPct": 40.4,
+    "pacPct": 9.2,
+    "homeStatePct": 36.3,
+    "cashOnHand": 1153299.47,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/K000367.json",
+    "committee": {
+      "id": "C00431353",
+      "name": "KLOBUCHAR FOR MINNESOTA",
+      "url": "https://www.fec.gov/data/committee/C00431353/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T02:56:36Z"
   }
 }

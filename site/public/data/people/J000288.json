@@ -10172,31 +10172,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.7,
+      "score": 99.2,
       "band": "good",
-      "explanation": "Voted in 390 of 395 roll calls (98.7%) held in the last 365 days.",
+      "explanation": "Voted in 377 of 380 roll calls (99.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 390,
-        "votesMissed": 5,
+        "votesHeld": 380,
+        "votesCast": 377,
+        "votesMissed": 3,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 99.3,
+      "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Democrats on 273 of 275 party-split votes (99.3%).",
+      "explanation": "Voted with Democrats on 263 of 265 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 275,
-        "votesWithParty": 273,
+        "votesCounted": 265,
+        "votesWithParty": 263,
         "votesAgainstParty": 2,
-        "skippedLopsided": 81,
-        "skippedNotPartisan": 33,
+        "skippedLopsided": 79,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -10250,8 +10250,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 13.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 4% small gifts under $200, 11% larger gifts from home-state donors, 4% from out-of-state donors, 81% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 562377,
+        "shares": {
+          "small_dollar_share": 0.043,
+          "pac_share": 0.808,
+          "home_state_share": 0.106,
+          "out_of_state_share": 0.042
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.2081,
+        "committee": "C00418293",
+        "fetched": "2026-12-15T04:49:17Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 570918.72,
+    "contributions": 562377.37,
+    "smallDollarPct": 4.3,
+    "pacPct": 80.8,
+    "homeStatePct": 71.6,
+    "cashOnHand": 165722.41,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/J000288.json",
+    "committee": {
+      "id": "C00418293",
+      "name": "COMMITTEE TO RE-ELECT HENRY HANK JOHNSON",
+      "url": "https://www.fec.gov/data/committee/C00418293/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:49:17Z"
   }
 }

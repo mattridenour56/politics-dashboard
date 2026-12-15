@@ -3996,17 +3996,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.4,
+      "score": 95.8,
       "band": "good",
-      "explanation": "Voted in 377 of 395 roll calls (95.4%) held in the last 365 days.",
+      "explanation": "Voted in 364 of 380 roll calls (95.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 377,
-        "votesMissed": 18,
+        "votesHeld": 380,
+        "votesCast": 364,
+        "votesMissed": 16,
         "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -4014,13 +4014,13 @@
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Democrats on 262 of 264 party-split votes (99.2%).",
+      "explanation": "Voted with Democrats on 252 of 254 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 264,
-        "votesWithParty": 262,
+        "votesCounted": 254,
+        "votesWithParty": 252,
         "votesAgainstParty": 2,
-        "skippedLopsided": 77,
-        "skippedNotPartisan": 34,
+        "skippedLopsided": 75,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4076,8 +4076,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 25.3,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 22% larger gifts from home-state donors, 21% from out-of-state donors, 54% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1124073,
+        "shares": {
+          "small_dollar_share": 0.034,
+          "pac_share": 0.536,
+          "home_state_share": 0.224,
+          "out_of_state_share": 0.205
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1231,
+        "committee": "C00167585",
+        "fetched": "2026-12-15T04:11:01Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1249059.22,
+    "contributions": 1124072.97,
+    "smallDollarPct": 3.4,
+    "pacPct": 53.6,
+    "homeStatePct": 52.2,
+    "cashOnHand": 81590.06,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/W000187.json",
+    "committee": {
+      "id": "C00167585",
+      "name": "CITIZENS FOR WATERS",
+      "url": "https://www.fec.gov/data/committee/C00167585/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:11:01Z"
   }
 }

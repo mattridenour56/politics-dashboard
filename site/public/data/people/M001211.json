@@ -4433,31 +4433,31 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.9,
+      "score": 95.8,
       "band": "good",
-      "explanation": "Voted in 379 of 395 roll calls (95.9%) held in the last 365 days.",
+      "explanation": "Voted in 364 of 380 roll calls (95.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 379,
+        "votesHeld": 380,
+        "votesCast": 364,
         "votesMissed": 16,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.9,
+      "score": 98.8,
       "band": "good",
-      "explanation": "Voted with Republicans on 263 of 266 party-split votes (98.9%).",
+      "explanation": "Voted with Republicans on 251 of 254 party-split votes (98.8%).",
       "inputs": {
-        "votesCounted": 266,
-        "votesWithParty": 263,
+        "votesCounted": 254,
+        "votesWithParty": 251,
         "votesAgainstParty": 3,
-        "skippedLopsided": 79,
-        "skippedNotPartisan": 33,
+        "skippedLopsided": 77,
+        "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -4514,8 +4514,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 75.7,
+      "band": "good",
+      "explanation": "Of money given directly to the campaign in 2026: 58% small gifts under $200, 19% larger gifts from home-state donors, 13% from out-of-state donors, 10% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2106321,
+        "shares": {
+          "small_dollar_share": 0.583,
+          "pac_share": 0.096,
+          "home_state_share": 0.193,
+          "out_of_state_share": 0.128
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.2301,
+        "committee": "C00723916",
+        "fetched": "2026-12-15T05:12:01Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2166007.06,
+    "contributions": 2106321.45,
+    "smallDollarPct": 58.3,
+    "pacPct": 9.6,
+    "homeStatePct": 60.0,
+    "cashOnHand": 961311.92,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001211.json",
+    "committee": {
+      "id": "C00723916",
+      "name": "MARY MILLER FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00723916/",
+      "lastFiled": "2026-12-04"
+    },
+    "fetched": "2026-12-15T05:12:01Z"
   }
 }

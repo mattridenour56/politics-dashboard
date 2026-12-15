@@ -4894,15 +4894,15 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 394 of 395 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 379 of 380 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 394,
+        "votesHeld": 380,
+        "votesCast": 379,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
@@ -4910,13 +4910,13 @@
     "partyLine": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted with Democrats on 277 of 277 party-split votes (100.0%).",
+      "explanation": "Voted with Democrats on 265 of 265 party-split votes (100.0%).",
       "inputs": {
-        "votesCounted": 277,
-        "votesWithParty": 277,
+        "votesCounted": 265,
+        "votesWithParty": 265,
         "votesAgainstParty": 0,
-        "skippedLopsided": 82,
-        "skippedNotPartisan": 34,
+        "skippedLopsided": 80,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4972,8 +4972,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 37.2,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 11% small gifts under $200, 32% larger gifts from home-state donors, 13% from out-of-state donors, 44% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1231781,
+        "shares": {
+          "small_dollar_share": 0.107,
+          "pac_share": 0.442,
+          "home_state_share": 0.318,
+          "out_of_state_share": 0.133
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0395,
+        "committee": "C00498667",
+        "fetched": "2026-12-15T04:08:10Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1255769.91,
+    "contributions": 1231780.55,
+    "smallDollarPct": 10.7,
+    "pacPct": 44.2,
+    "homeStatePct": 70.5,
+    "cashOnHand": 133802.89,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/T000472.json",
+    "committee": {
+      "id": "C00498667",
+      "name": "MARK TAKANO FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00498667/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:08:10Z"
   }
 }

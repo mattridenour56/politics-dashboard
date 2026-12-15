@@ -3977,29 +3977,29 @@
     "attendance": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted in 392 of 395 roll calls (99.2%) held in the last 365 days.",
+      "explanation": "Voted in 377 of 380 roll calls (99.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 395,
-        "votesCast": 392,
+        "votesHeld": 380,
+        "votesCast": 377,
         "votesMissed": 3,
-        "presentAnswers": 4,
+        "presentAnswers": 3,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-11",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-10"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 95.2,
+      "score": 95.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 260 of 273 party-split votes (95.2%).",
+      "explanation": "Voted with Democrats on 251 of 262 party-split votes (95.8%).",
       "inputs": {
-        "votesCounted": 273,
-        "votesWithParty": 260,
-        "votesAgainstParty": 13,
-        "skippedLopsided": 81,
-        "skippedNotPartisan": 34,
+        "votesCounted": 262,
+        "votesWithParty": 251,
+        "votesAgainstParty": 11,
+        "skippedLopsided": 79,
+        "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -4054,8 +4054,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-11T04:49:48Z",
+    "donorSources": {
+      "score": 31.6,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 6% small gifts under $200, 23% larger gifts from home-state donors, 30% from out-of-state donors, 40% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2658081,
+        "shares": {
+          "small_dollar_share": 0.061,
+          "pac_share": 0.4,
+          "home_state_share": 0.235,
+          "out_of_state_share": 0.304
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0789,
+        "committee": "C00435099",
+        "fetched": "2026-12-15T05:09:14Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T05:20:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2798033.51,
+    "contributions": 2658080.66,
+    "smallDollarPct": 6.1,
+    "pacPct": 40.0,
+    "homeStatePct": 43.6,
+    "cashOnHand": 2736256.9,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/F000454.json",
+    "committee": {
+      "id": "C00435099",
+      "name": "BILL FOSTER FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00435099/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:09:14Z"
   }
 }
