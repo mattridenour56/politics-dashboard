@@ -1,6 +1,6 @@
 {
   "id": "T000493",
-  "generated": "2026-12-13T22:56:37Z",
+  "generated": "2026-12-15T03:46:41Z",
   "name": "Mark Tedford",
   "first": "Mark",
   "last": "Tedford",
@@ -75,13 +75,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 27,
-    "cast": 26,
+    "held": 30,
+    "cast": 29,
     "missed": 1,
     "present": 0,
     "partyLinePct": 100.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-357",
+        "date": "2026-12-14",
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "SECURE 2.0 Technical Corrections Act",
+        "bill": {
+          "id": "hr11373-119",
+          "label": "H.R. 11373",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11373"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll357.xml"
+      },
+      {
+        "id": "h119-2-356",
+        "date": "2026-12-14",
+        "question": "On Motion to Suspend the Rules and Agree",
+        "description": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments",
+        "bill": {
+          "id": "hres1697-119",
+          "label": "H.Res. 1697",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1697"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll356.xml"
+      },
+      {
+        "id": "h119-2-355",
+        "date": "2026-12-11",
+        "question": "On Passage",
+        "description": "Farm, Food, and National Security Act",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Passed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll355.xml"
+      },
       {
         "id": "h119-2-354",
         "date": "2026-12-10",
@@ -332,51 +377,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll338.xml"
-      },
-      {
-        "id": "h119-2-337",
-        "date": "2026-12-02",
-        "question": "On Passage",
-        "description": "American Franchise Act",
-        "bill": {
-          "id": "hr5267-119",
-          "label": "H.R. 5267",
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll337.xml"
-      },
-      {
-        "id": "h119-2-336",
-        "date": "2026-12-02",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
-        "bill": {
-          "id": "hres1679-119",
-          "label": "H.Res. 1679",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll336.xml"
-      },
-      {
-        "id": "h119-2-335",
-        "date": "2026-12-02",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
-        "bill": {
-          "id": "hres1679-119",
-          "label": "H.Res. 1679",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll335.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -392,18 +392,18 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.3,
+      "score": 96.7,
       "band": "good",
-      "explanation": "Voted in 26 of 27 roll calls (96.3%) held in the last 365 days.",
+      "explanation": "Voted in 29 of 30 roll calls (96.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 27,
-        "votesCast": 26,
+        "votesHeld": 30,
+        "votesCast": 29,
         "votesMissed": 1,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-11-30",
-        "lastVote": "2026-12-10"
+        "lastVote": "2026-12-14"
       },
       "enoughData": true
     },
@@ -415,8 +415,8 @@
         "votesCounted": 15,
         "votesWithParty": 15,
         "votesAgainstParty": 0,
-        "skippedLopsided": 9,
-        "skippedNotPartisan": 2,
+        "skippedLopsided": 11,
+        "skippedNotPartisan": 3,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -461,7 +461,7 @@
       },
       "enoughData": false
     },
-    "computed": "2026-12-11T04:49:49Z",
+    "computed": "2026-12-15T04:37:04Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   }
