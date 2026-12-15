@@ -2692,15 +2692,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 43.4,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 52% larger gifts from home-state donors, 18% from out-of-state donors, 28% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1135220,
+        "shares": {
+          "small_dollar_share": 0.006,
+          "pac_share": 0.284,
+          "home_state_share": 0.525,
+          "out_of_state_share": 0.185
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0039,
+        "committee": "C00628917",
+        "fetched": "2026-12-15T07:31:28Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T07:11:45Z",
+    "computed": "2026-12-15T08:32:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 1713650.22,
+    "contributions": 1135220.28,
+    "smallDollarPct": 0.6,
+    "pacPct": 28.4,
+    "homeStatePct": 74.0,
+    "cashOnHand": 1404919.72,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/J000301.json",
+    "committee": {
+      "id": "C00628917",
+      "name": "FRIENDS OF DUSTY JOHNSON",
+      "url": "https://www.fec.gov/data/committee/C00628917/",
+      "lastFiled": "2026-12-02"
+    },
+    "fetched": "2026-12-15T07:31:28Z"
+  }
 }

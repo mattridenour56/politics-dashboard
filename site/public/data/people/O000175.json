@@ -4153,15 +4153,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 43.0,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 16% small gifts under $200, 26% larger gifts from home-state donors, 31% from out-of-state donors, 27% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 771824,
+        "shares": {
+          "small_dollar_share": 0.157,
+          "pac_share": 0.273,
+          "home_state_share": 0.258,
+          "out_of_state_share": 0.312
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0013,
+        "committee": "C00811844",
+        "fetched": "2026-12-15T07:34:51Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T07:11:45Z",
+    "computed": "2026-12-15T08:32:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 790546.48,
+    "contributions": 771824.05,
+    "smallDollarPct": 15.7,
+    "pacPct": 27.3,
+    "homeStatePct": 45.2,
+    "cashOnHand": 15718.99,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/O000175.json",
+    "committee": {
+      "id": "C00811844",
+      "name": "ANDY OGLES FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00811844/",
+      "lastFiled": "2026-10-13"
+    },
+    "fetched": "2026-12-15T07:34:51Z"
+  }
 }

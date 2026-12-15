@@ -4420,15 +4420,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 20.5,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 23% larger gifts from home-state donors, 3% from out-of-state donors, 71% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1178162,
+        "shares": {
+          "small_dollar_share": 0.033,
+          "pac_share": 0.71,
+          "home_state_share": 0.231,
+          "out_of_state_share": 0.026
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1563,
+        "committee": "C00640045",
+        "fetched": "2026-12-15T07:43:10Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T07:11:45Z",
+    "computed": "2026-12-15T08:32:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 1954924.19,
+    "contributions": 1178162.41,
+    "smallDollarPct": 3.3,
+    "pacPct": 71.0,
+    "homeStatePct": 90.0,
+    "cashOnHand": 1359574.1,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/F000468.json",
+    "committee": {
+      "id": "C00640045",
+      "name": "ELIZABETH PANNILL FLETCHER FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00640045/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T07:43:10Z"
+  }
 }

@@ -4145,15 +4145,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 14.7,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 2% small gifts under $200, 16% larger gifts from home-state donors, 7% from out-of-state donors, 76% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 517715,
+        "shares": {
+          "small_dollar_share": 0.018,
+          "pac_share": 0.761,
+          "home_state_share": 0.155,
+          "out_of_state_share": 0.066
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1969,
+        "committee": "C00866426",
+        "fetched": "2026-12-15T07:28:04Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T07:11:45Z",
+    "computed": "2026-12-15T08:32:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 769450.65,
+    "contributions": 517715.43,
+    "smallDollarPct": 1.8,
+    "pacPct": 76.1,
+    "homeStatePct": 70.3,
+    "cashOnHand": 214981.58,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/B001325.json",
+    "committee": {
+      "id": "C00866426",
+      "name": "SHERI BIGGS FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00866426/",
+      "lastFiled": "2026-12-07"
+    },
+    "fetched": "2026-12-15T07:28:04Z"
+  }
 }

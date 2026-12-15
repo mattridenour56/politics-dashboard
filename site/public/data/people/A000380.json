@@ -5121,15 +5121,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 28.9,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 2% small gifts under $200, 25% larger gifts from home-state donors, 31% from out-of-state donors, 42% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2131667,
+        "shares": {
+          "small_dollar_share": 0.021,
+          "pac_share": 0.42,
+          "home_state_share": 0.252,
+          "out_of_state_share": 0.308
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0979,
+        "committee": "C00838060",
+        "fetched": "2026-12-15T07:25:18Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T07:11:45Z",
+    "computed": "2026-12-15T08:32:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 2155120.83,
+    "contributions": 2131666.91,
+    "smallDollarPct": 2.1,
+    "pacPct": 42.0,
+    "homeStatePct": 45.0,
+    "cashOnHand": 2151897.46,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/A000380.json",
+    "committee": {
+      "id": "C00838060",
+      "name": "GABE AMO FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00838060/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T07:25:18Z"
+  }
 }

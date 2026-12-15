@@ -1772,15 +1772,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 50.9,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 16% small gifts under $200, 43% larger gifts from home-state donors, 13% from out-of-state donors, 27% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2624602,
+        "shares": {
+          "small_dollar_share": 0.163,
+          "pac_share": 0.272,
+          "home_state_share": 0.428,
+          "out_of_state_share": 0.132
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.056,
+        "committee": "C00908202",
+        "fetched": "2026-12-15T07:36:13Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T07:11:45Z",
+    "computed": "2026-12-15T08:32:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 2725834.8,
+    "contributions": 2624602.18,
+    "smallDollarPct": 16.3,
+    "pacPct": 27.2,
+    "homeStatePct": 76.4,
+    "cashOnHand": 100229.65,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/V000139.json",
+    "committee": {
+      "id": "C00908202",
+      "name": "MATT VAN EPPS FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00908202/",
+      "lastFiled": "2026-12-02"
+    },
+    "fetched": "2026-12-15T07:36:13Z"
+  }
 }
