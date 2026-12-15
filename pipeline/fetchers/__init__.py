@@ -5,6 +5,7 @@ Each fetcher is a module in this folder with:
     def run() -> dict:           # does the work, writes its own JSON files,
                                  # returns {"items": int, "warnings": [str, ...]}
 A fetcher that raises is recorded as failed in meta.json; the others still run.
+A fetcher with RUN_BY_DEFAULT = False (money) runs only when named with --only.
 
 Fetchers, in order (later phases add more):
     members (Phase 2) -> votes_house, votes_senate, bills, major_bills, today, meters (Phase 3)
@@ -19,6 +20,7 @@ FETCHER_MODULES: list[str] = [
     "bills",
     "major_bills",
     "today",
+    "money",      # weekly only (RUN_BY_DEFAULT = False); runs before meters so the donor meter is fresh
     "meters",
 ]
 

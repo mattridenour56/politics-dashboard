@@ -109,20 +109,46 @@ bipartisanship:
 
 # -----------------------------------------------------------------------------
 # DONOR SOURCES: where the campaign money comes from.
-#   Rewards small-dollar (<$200) and home-state money; penalizes PAC and
-#   out-of-state money. Each share is a fraction 0-1 of total receipts.
-#   raw = sum(weight * share) for rewards - sum(weight * share) for penalties
-#   then rescaled so `floor` -> 0 and `ceiling` -> 100.
+#   Rewards small-dollar and home-state money; penalizes PAC and out-of-state
+#   money. Data: the member's principal campaign committee on the FEC.
+#   Each "share" is a fraction 0-1 of the base chosen by `share_base`:
+#     small_dollar_share  = unitemized individual gifts (under $200) / base
+#     pac_share           = PAC and other non-party committee gifts / base
+#     home_state_share    = itemized individual money from their own state / base
+#     out_of_state_share  = itemized individual money from other states / base
+#       (the home/away split of itemized money comes from the FEC's by-state
+#        totals, applied to the itemized individual total)
+#   raw = sum(weight * share) for rewards - sum(weight * share) for penalties,
+#   then rescaled so `floor` -> 0 and `ceiling` -> 100 (clamped to 0-100).
 # -----------------------------------------------------------------------------
 donor_sources:
-  cycles: 1                 # how many recent two-year cycles to combine
-  min_receipts: 10000       # dollars; below this -> "not enough data"
+  # Which two-year cycle is scored: 1 = the current cycle only, 2 = current and
+  # previous combined.
+  cycles: 1
+  # If the current cycle has less than min_receipts (e.g. in January, right
+  # after a new cycle starts), score the previous cycle instead.
+  fallback_to_previous_cycle: true
+  # What the shares are measured against:
+  #   contributions = money given straight to the campaign (individuals, PACs,
+  #                   party, the candidate). Recommended: transfers from joint
+  #                   fundraising committees are left out because the FEC
+  #                   totals don't say who originally gave that money.
+  #   receipts      = every dollar received, including transfers and loans.
+  share_base: contributions
+  min_receipts: 10000       # dollars of base; below this -> "not enough data"
   rewards:
     small_dollar_share: 0.40     # unitemized individual gifts under $200
     home_state_share: 0.20       # itemized individual money from their state
   penalties:
     pac_share: 0.30              # PAC / other committee contributions
     out_of_state_share: 0.10     # itemized individual money from elsewhere
+  # Caps: a share above its cap counts as the cap (0-1). 1.0 = no cap.
+  # e.g. small_dollar_share: 0.6 means 60% small-dollar already earns full credit.
+  caps:
+    small_dollar_share: 1.0
+    home_state_share: 1.0
+    pac_share: 1.0
+    out_of_state_share: 1.0
   # Self-funding is neither rewarded nor penalized; party money likewise.
   floor: -0.30              # raw score that maps to 0
   ceiling: 0.40             # raw score that maps to 100

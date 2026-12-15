@@ -97,8 +97,8 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - [x] Phase 1 — Foundation
 - [x] Phase 2 — People
 - [x] Phase 3 — Votes and bills
-- [ ] Phase 4 — Money
-- [x] Phase 5 — Dashboard UI (money panel and donor meter wait for Phase 4)
+- [x] Phase 4 — Money
+- [x] Phase 5 — Dashboard UI
 - [ ] Phase 6 — News, polls, cabinet
 - [ ] Phase 7 — Claude scheduled tasks
 - [ ] Phase 8 — Polish and public
@@ -111,7 +111,9 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
   Senate floor activity page.
 - No free poll API remains (FiveThirtyEight closed in 2025), so poll results are
   recorded monthly by the Claude task from Pew, Gallup, YouGov and AP-NORC.
-- FEC API default limit is roughly 1,000 requests/hour; the money workflow resumes.
+- FEC API limits vary by key (ours reports 60 per minute; basic keys allow about 1,000 per hour).
+  The weekly money workflow paces itself from the API's own rate headers and resumes where it
+  stopped. Pacing is set in `config/pipeline.yaml` (`fec_api`).
 - The House Clerk no longer publishes a per-year roll-call index page
   (`evs/{year}/index.asp` is gone), so the House fetcher walks roll numbers forward
   until the Clerk answers "not found".

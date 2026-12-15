@@ -13,8 +13,8 @@ Conventions:
 
 ## `index.json` — one row per person (for search and the directory)
 
-Written by: `members` fetcher (`pipeline/fetchers/members.py`). Compact JSON, about
-125 KB for ~560 people (keep under ~300 KB). Order: President, Vice President and
+Written by: `members` fetcher (`pipeline/fetchers/members.py`); `money` adds one field. Compact JSON, about
+155 KB for ~560 people (keep under ~300 KB). Order: President, Vice President and
 cabinet (in `config/executive.yaml` order), then senators, then House, each by state
 and district.
 
@@ -33,7 +33,12 @@ and district.
       "chamber": "senate",        // "house" | "senate" | "executive"
       "photo": "https://...jpg",  // unitedstates.github.io photo; null for executive.
                                   // If it fails to load, show /placeholder-person.svg
-      "caucuses": ["cpc"]         // caucus ids from config/caucuses.yaml
+      "caucuses": ["cpc"],        // caucus ids from config/caucuses.yaml
+      "money": { "cycle": 2026, "raised": 27106907, "small": 70.4, "home": 3.1, "pac": 0.0 }
+                                  // added weekly by the money step (Congress only; kept by the members
+                                  // step). small/pac = % of money given directly to the campaign;
+                                  // home = % of itemized individual money. null = no FEC totals;
+                                  // field missing = not fetched yet
     }
   ]
 }
@@ -193,6 +198,26 @@ Meter rules: every meter is `score` 0-100 (or `null` = not enough data / not app
 `band` (`good` / `fair` / `poor` from `bands` in `config/scoring.yaml`), a one-line
 `explanation` and the `inputs` used. Party line is a neutral fact, not "good" or "bad", even
 though it carries a band. The Speaker's attendance is `null` by default (`exclude_speaker`).
+
+### Section added by the weekly `money` step (members of Congress only)
+
+The `members` step keeps it when it rewrites a person file. `null` until money is first fetched.
+
+```json
+{
+  "money": {
+    "cycle": 2026, "raised": 27106906.85, "contributions": 25600194.57,
+    "smallDollarPct": 70.4, "pacPct": 0.0, "homeStatePct": 3.1, "cashOnHand": 19865831.49, "coverageEnd": "2026-11-23",
+    "note": "...", "source": "data/money/S000033.json",
+    "committee": { "id": "C00411330", "name": "...", "url": "..." }, "fetched": "2026-12-15T03:00:00Z"
+  }
+  // when fetched but the FEC has no totals: { "cycle": null, "notes": ["why"], "source": null }
+}
+```
+
+The `meters` section gains `donorSources` (same shape as the other meters; inputs list the cycle,
+share base, each share, the weights, floor/ceiling and the raw score). It is computed by the
+nightly/weekly `meters` step from `money/{id}.json` using `donor_sources` in `config/scoring.yaml`.
 
 ### President, Vice President and cabinet (`id` = slug, e.g. `attorney-general`)
 
@@ -377,9 +402,87 @@ person file's `meters` section.
   "generated": "...", "congress": 119, "configVersion": 1,
   "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
   "detail": "data/people/{id}.json -> meters (explanation and inputs)",
-  "members": { "A000370": { "attendance": 97.8, "partyLine": 94.1, "effectiveness": 25.0, "bipartisanship": null } }
+  "members": { "A000370": { "attendance": 97.8, "partyLine": 94.1, "effectiveness": 25.0, "bipartisanship": null, "donorSources": 61.2 } }
 }
 ```
+
+## `money/{id}.json` — campaign money per member (weekly)
+
+Written by: `money` (`pipeline/fetchers/money.py`), from the [OpenFEC API](https://api.open.fec.gov/developers/),
+by the weekly `money` workflow (Sundays) — not the nightly run. One file per member of Congress
+(no files for the executive). Loaded by the site only when a member's Money panel is opened.
+
+How it is built (about 12 API requests per member):
+- **Candidate ID**: from `ids.fec` in the person file, the one for the member's current chamber
+  (`H…` House, `S…` Senate); if several, the one active most recently.
+- **Committee**: the candidate's principal campaign committee (designation `P`) for the current cycle
+  (or the previous one if none), via `/candidate/{id}/committees/`. All figures are this committee's.
+  (Committee totals are used rather than `/candidate/{id}/totals/`, which lags behind by months.)
+- **Cycles**: the current two-year cycle (ends in an even year) and the previous one.
+- **Totals**: `/committee/{id}/totals/`. **By size**: `/schedules/schedule_a/by_size/`.
+  **By state**: `/schedules/schedule_a/by_state/` (itemized individual gifts only).
+- **Top employers**: `/schedules/schedule_a/by_employer/` — individual donors grouped by the employer
+  they reported (placeholders like "RETIRED" or "SELF-EMPLOYED" removed; list in `config/pipeline.yaml`).
+  This is money from employees, not from the company.
+- **Top committees giving**: `/schedules/schedule_b/by_recipient_id/` — what other committees (PACs,
+  party, joint fundraising, conduits) report paying this campaign. Chosen over Schedule A because it
+  is pre-aggregated and complete for monthly/quarterly filers. Each is labelled from `/committees/`.
+- **Outside spending**: `/schedules/schedule_e/by_candidate/` (independent expenditures for/against).
+  **Leadership PACs**: `/committees/?sponsor_candidate_id=`.
+
+```json
+{
+  "id": "S000033", "fetched": "2026-12-15T03:00:00Z", "generated": "2026-12-15T03:00:00Z",
+  "cycles": [2026, 2024],                 // newest first
+  "homeState": "VT",
+  "candidate": { "id": "S4VT00033", "url": "https://www.fec.gov/data/candidate/S4VT00033/" },     // null if no FEC ID
+  "committee": { "id": "C00411330", "name": "FRIENDS OF BERNIE SANDERS",
+                 "url": "https://www.fec.gov/data/committee/C00411330/", "lastFiled": "2026-12-02" },  // null if none
+  "byCycle": {
+    "2026": {
+      "cycle": 2026,
+      "totals": {                         // null if the FEC has no totals for this cycle yet; dollars
+        "receipts": 27106906.85,          // everything received
+        "contributions": 25600194.57,     // given directly: individuals + PACs + party + candidate
+        "individualItemized": 7581545.86, "individualUnitemized": 18018621.71,   // unitemized = small gifts under $200
+        "pac": 27.0,                      // PACs and other non-party committees
+        "party": 0.0, "candidateSelfFunding": 0.0, "candidateContributions": 0.0, "candidateLoans": 0.0,
+        "transfersFromAuthorized": 0.0,   // e.g. from joint fundraising committees
+        "otherReceipts": 1353766.53, "disbursements": 17981836.02,
+        "cashOnHand": 19865831.49, "debts": 0.0,
+        "coverageStart": "2025-01-01", "coverageEnd": "2026-11-23", "lastReport": "POST-GENERAL"
+      },
+      "bySize": [ { "size": 0, "label": "Under $200", "total": 22531286.32, "count": null },   // size = bucket floor
+                  { "size": 200, "label": "$200–$499", "total": 907260.68, "count": 3439 } ],    // 0, 200, 500, 1000, 2000
+      "byState": { "itemizedTotal": 7500000.0, "homeState": "VT", "home": 232000.0, "outOfState": 7268000.0, "homePct": 3.1,
+                   "top": [ { "state": "CA", "total": 1200000.0, "count": 9000, "url": "https://www.fec.gov/data/receipts/individual-contributions/?..." } ],
+                   "note": "Itemized individual gifts only ..." },          // null if no data
+      "topEmployers":  [ { "name": "GOOGLE", "total": 19973.25, "count": 300, "url": "https://www.fec.gov/data/receipts/individual-contributions/?...&contributor_employer=GOOGLE" } ],
+      "topCommittees": [ { "id": "C00401224", "name": "ACTBLUE", "total": 38340.01, "count": 12,
+                           "kind": "conduit (passes along individual gifts)",   // PAC | party committee | joint fundraising committee | leadership PAC | super PAC | ...
+                           "url": "https://www.fec.gov/data/committee/C00401224/" } ],
+      "links": { "committee": "https://www.fec.gov/data/committee/C00411330/?cycle=2026", "raising": "...?tab=raising&cycle=2026" }
+    },
+    "2024": { "...": "same shape" }
+  },
+  "outside": {                            // null when the candidate/committee lookup failed
+    "leadershipPacs": [ { "id": "C00...", "name": "PROGRESSIVE VOTERS OF AMERICA", "designation": "Leadership PAC", "url": "..." } ],
+    "independentExpenditures": {
+      "2026": { "support": 0.0, "oppose": 0.0, "topSupport": [ { "id": "C00...", "name": "...", "total": 0.0, "url": "..." } ],
+                "topOppose": [], "url": "https://www.fec.gov/data/independent-expenditures/?candidate_id=S4VT00033&cycle=2026&is_notice=false" }
+    },
+    "note": "Independent expenditures are ..."
+  },
+  "summary": { "cycle": 2026, "raised": 27106906.85, "contributions": 25600194.57, "smallDollarPct": 70.4,
+               "pacPct": 0.0, "homeStatePct": 3.1, "cashOnHand": 19865831.49, "coverageEnd": "2026-11-23", "note": "..." },
+               // newest cycle that has totals; null if none
+  "notes": ["The FEC lists no principal campaign committee for H0XX00000 in 2026 or 2024."],   // why data is missing
+  "sources": { "api": "https://api.open.fec.gov/developers/", "fec": "https://www.fec.gov/data/" }
+}
+```
+
+Percentages in `summary`: small-dollar % and PAC % are of `contributions` (money given directly to
+the campaign); home-state % is of itemized individual money with an address.
 
 ## Browser settings (not a data file)
 
@@ -425,6 +528,5 @@ The site also reads the `bands` and `dashboard` sections of `config/scoring.yaml
 
 | File | Phase |
 |------|-------|
-| `money/{id}.json` | 4 |
 | `news/{id}.json`, `executive/{slug}.json` | 6 |
 | `ai/*` (promises, news synopses, today, issue_map, polls, runlog) | 7 |

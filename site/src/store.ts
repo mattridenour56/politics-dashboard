@@ -28,7 +28,7 @@ export interface Settings {
   landing: string;                    // hash route to open on a fresh visit, e.g. "#/directory"
 }
 
-export const DEFAULT_COLUMNS = ['role', 'state', 'attendance', 'partyLine', 'effectiveness', 'bipartisanship'];
+export const DEFAULT_COLUMNS = ['state', 'attendance', 'partyLine', 'effectiveness', 'bipartisanship', 'raised', 'small', 'donorSources'];
 
 export const defaultView = (): DirectoryView => ({
   q: '', chamber: [], party: [], state: '', caucus: '', committee: '',

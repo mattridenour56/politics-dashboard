@@ -1,0 +1,73 @@
+name: money
+
+# Campaign money from the FEC, once a week: Sundays at about 5:23 AM Eastern
+# (10:23 UTC), after the nightly run. Refreshes every member's money/{id}.json,
+# recomputes the meters (for the donor meter), commits the data and redeploys.
+# A run that hits its time budget or the FEC rate limit stops cleanly; the next
+# run (or a manual one) resumes with the members not yet refreshed.
+# Run it by hand: Actions tab -> money -> Run workflow.
+on:
+  schedule:
+    - cron: "23 10 * * 0"
+  workflow_dispatch:
+
+# Same group as the nightly run, so the two never commit data at the same time.
+concurrency:
+  group: data-pipeline
+  cancel-in-progress: false
+
+jobs:
+  money:
+    runs-on: ubuntu-latest
+    # The fetcher stops itself after money.max_minutes_per_run (config/pipeline.yaml).
+    timeout-minutes: 330
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - name: Restore FEC answer cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: money-cache-${{ github.run_id }}
+          restore-keys: money-cache-
+      - run: pip install -r pipeline/requirements.txt
+      - name: Fetch money, then recompute meters
+        env:
+          FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
+        run: python pipeline/run_all.py --only money --only meters
+      - name: Commit changed data
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/public/data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "data: weekly money update $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            sleep 10
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: money
+    if: needs.money.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

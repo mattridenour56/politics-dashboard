@@ -12,6 +12,8 @@ export interface IndexPerson {
   chamber: Chamber;
   photo: string | null;
   caucuses: string[];
+  /** Weekly money summary (Phase 4); null = no FEC totals; missing = not fetched yet. */
+  money?: { cycle: number; raised: number | null; small: number | null; home: number | null; pac: number | null } | null;
 }
 
 export interface IndexFile {
@@ -252,5 +254,52 @@ export interface Person {
     congress: number; sponsoredCount: number; cosponsoredCount: number;
     sponsored: SponsoredBill[]; cosponsored: SponsoredBill[]; note: string | null; source: string;
   } | null;
+  money?: {
+    cycle: number | null; raised?: number | null; contributions?: number | null; smallDollarPct?: number | null;
+    pacPct?: number | null; homeStatePct?: number | null; cashOnHand?: number | null; coverageEnd?: string | null;
+    note?: string; notes?: string[]; source: string | null; committee?: { id: string; name: string; url: string } | null; fetched?: string;
+  } | null;
   meters?: (Partial<Record<MeterKey, MeterDetail>> & { computed?: string; config?: string; configVersion?: number }) | null;
+}
+
+export interface MoneyEntity { id?: string; name: string; total: number | null; count?: number | null; kind?: string | null; url: string }
+
+export interface MoneyCycle {
+  cycle: number;
+  totals: {
+    receipts: number | null; contributions: number | null; individualItemized: number | null;
+    individualUnitemized: number | null; pac: number | null; party: number | null;
+    candidateSelfFunding: number | null; candidateContributions: number | null; candidateLoans: number | null;
+    transfersFromAuthorized: number | null; otherReceipts: number | null; disbursements: number | null;
+    cashOnHand: number | null; debts: number | null; coverageStart: string | null; coverageEnd: string | null;
+    lastReport: string | null;
+  } | null;
+  bySize: { size: number; label: string; total: number | null; count: number | null }[] | null;
+  byState: {
+    itemizedTotal: number | null; homeState: string; home: number | null; outOfState: number | null; homePct: number | null;
+    top: { state: string; total: number | null; count: number | null; url: string }[]; note: string;
+  } | null;
+  topEmployers: MoneyEntity[] | null;
+  topCommittees: MoneyEntity[] | null;
+  links: { committee: string; raising: string };
+}
+
+/** data/money/{id}.json, written weekly by the money step. See docs/DATA.md. */
+export interface MoneyFile {
+  id: string;
+  fetched: string;
+  generated: string;
+  cycles: number[];
+  homeState: string | null;
+  candidate: { id: string; url: string } | null;
+  committee: { id: string; name: string; url: string; lastFiled: string | null } | null;
+  byCycle: Record<string, MoneyCycle>;
+  outside: {
+    leadershipPacs: { id: string; name: string; designation: string | null; url: string }[];
+    independentExpenditures: Record<string, { support: number | null; oppose: number | null; topSupport: MoneyEntity[]; topOppose: MoneyEntity[]; url: string }>;
+    note: string;
+  } | null;
+  summary: { cycle: number; raised: number | null; contributions: number | null; smallDollarPct: number | null; pacPct: number | null; homeStatePct: number | null; cashOnHand: number | null; coverageEnd: string | null; note: string } | null;
+  notes: string[];
+  sources: Record<string, string>;
 }

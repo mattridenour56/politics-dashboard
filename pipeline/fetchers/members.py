@@ -40,8 +40,10 @@ CONGRESS_API = "https://api.congress.gov/v3/member"
 # broken upstream; fail instead of overwriting good data with a partial roster.
 MIN_EXPECTED_MEMBERS = 500
 
-# Sections of people/{id}.json written by later steps (the meters step).
-LATER_SECTIONS = ("votes", "legislation", "meters")
+# Sections of people/{id}.json written by later steps (meters, money).
+LATER_SECTIONS = ("votes", "legislation", "meters", "money")
+# Fields of index.json rows written by later steps (money, weekly).
+LATER_INDEX_FIELDS = ("money",)
 
 # Facts, not tuning knobs: seats per state after the 2020 census (435 total).
 HOUSE_SEATS = {
@@ -415,6 +417,12 @@ def run() -> dict:
     exec_order = {e["id"]: i for i, e in enumerate(exec_cfg.get("people") or [])}
     index_rows.sort(key=lambda r: (order[r["chamber"]], exec_order.get(r["id"], 0)))
 
+    # Keep index fields that later steps add (money is weekly, so it must survive nightly runs).
+    prev_rows = {r["id"]: r for r in (read_json("index.json", default={}) or {}).get("people", [])}
+    for r in index_rows:
+        for key in LATER_INDEX_FIELDS:
+            if key in prev_rows.get(r["id"], {}):
+                r[key] = prev_rows[r["id"]][key]
     write_json("index.json", {"generated": generated, "people": index_rows}, compact=True)
 
     # people/{id}.json, removing files for people no longer listed.
