@@ -12055,15 +12055,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 34.2,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 2% small gifts under $200, 16% larger gifts from home-state donors, 73% from out-of-state donors, 9% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 998600,
+        "shares": {
+          "small_dollar_share": 0.021,
+          "pac_share": 0.091,
+          "home_state_share": 0.157,
+          "out_of_state_share": 0.731
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0606,
+        "committee": "C00798132",
+        "fetched": "2026-12-15T05:54:02Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 3194222.05,
+    "contributions": 998599.73,
+    "smallDollarPct": 2.1,
+    "pacPct": 9.1,
+    "homeStatePct": 17.7,
+    "cashOnHand": 5935390.4,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/T000488.json",
+    "committee": {
+      "id": "C00798132",
+      "name": "SHRI FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00798132/",
+      "lastFiled": "2026-10-21"
+    },
+    "fetched": "2026-12-15T05:54:02Z"
+  }
 }

@@ -3540,15 +3540,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 69.1,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 53% small gifts under $200, 13% larger gifts from home-state donors, 23% from out-of-state donors, 11% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2743511,
+        "shares": {
+          "small_dollar_share": 0.53,
+          "pac_share": 0.106,
+          "home_state_share": 0.13,
+          "out_of_state_share": 0.227
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.1836,
+        "committee": "C00547893",
+        "fetched": "2026-12-15T06:50:32Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:45Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 5005266.4,
+    "contributions": 2743511.43,
+    "smallDollarPct": 53.0,
+    "pacPct": 10.6,
+    "homeStatePct": 36.4,
+    "cashOnHand": 10816915.76,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S001196.json",
+    "committee": {
+      "id": "C00547893",
+      "name": "ELISE FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00547893/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T06:50:32Z"
+  }
 }

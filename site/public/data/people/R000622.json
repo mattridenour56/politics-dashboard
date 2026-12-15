@@ -5651,15 +5651,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 46.4,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 11% small gifts under $200, 35% larger gifts from home-state donors, 36% from out-of-state donors, 18% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 5482261,
+        "shares": {
+          "small_dollar_share": 0.109,
+          "pac_share": 0.178,
+          "home_state_share": 0.353,
+          "out_of_state_share": 0.358
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0249,
+        "committee": "C00793760",
+        "fetched": "2026-12-15T06:49:07Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:45Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 6173697.28,
+    "contributions": 5482260.69,
+    "smallDollarPct": 10.9,
+    "pacPct": 17.8,
+    "homeStatePct": 49.6,
+    "cashOnHand": 1387557.56,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/R000622.json",
+    "committee": {
+      "id": "C00793760",
+      "name": "JOSH RILEY FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00793760/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T06:49:07Z"
+  }
 }

@@ -2350,15 +2350,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 30.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 5% small gifts under $200, 30% larger gifts from home-state donors, 14% from out-of-state donors, 51% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1289335,
+        "shares": {
+          "small_dollar_share": 0.046,
+          "pac_share": 0.512,
+          "home_state_share": 0.301,
+          "out_of_state_share": 0.14
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0891,
+        "committee": "C00373001",
+        "fetched": "2026-12-15T07:00:59Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:45Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 1412727.95,
+    "contributions": 1289335.36,
+    "smallDollarPct": 4.6,
+    "pacPct": 51.2,
+    "homeStatePct": 68.2,
+    "cashOnHand": 183219.15,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/T000463.json",
+    "committee": {
+      "id": "C00373001",
+      "name": "CITIZENS FOR TURNER",
+      "url": "https://www.fec.gov/data/committee/C00373001/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T07:00:59Z"
+  }
 }

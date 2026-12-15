@@ -670,15 +670,56 @@
       "enoughData": false
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 46.5,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 27% small gifts under $200, 5% larger gifts from home-state donors, 55% from out-of-state donors, 13% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 16904678,
+        "shares": {
+          "small_dollar_share": 0.273,
+          "pac_share": 0.128,
+          "home_state_share": 0.05,
+          "out_of_state_share": 0.549
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0256,
+        "committee": "C00608695",
+        "fetched": "2026-12-15T05:30:18Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 25396966.07,
+    "contributions": 16904677.6,
+    "smallDollarPct": 27.3,
+    "pacPct": 12.8,
+    "homeStatePct": 8.4,
+    "cashOnHand": 5498741.02,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/J000299.json",
+    "committee": {
+      "id": "C00608695",
+      "name": "MIKE JOHNSON FOR LOUISIANA",
+      "url": "https://www.fec.gov/data/committee/C00608695/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:30:18Z"
+  }
 }

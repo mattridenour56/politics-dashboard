@@ -3389,15 +3389,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 29.5,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 9% small gifts under $200, 16% larger gifts from home-state donors, 34% from out-of-state donors, 42% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 3106860,
+        "shares": {
+          "small_dollar_share": 0.086,
+          "pac_share": 0.417,
+          "home_state_share": 0.156,
+          "out_of_state_share": 0.339
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0935,
+        "committee": "C00887547",
+        "fetched": "2026-12-15T06:29:27Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 3285975.3,
+    "contributions": 3106859.56,
+    "smallDollarPct": 8.6,
+    "pacPct": 41.7,
+    "homeStatePct": 31.5,
+    "cashOnHand": 734470.76,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/P000621.json",
+    "committee": {
+      "id": "C00887547",
+      "name": "NELLIE POU FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00887547/",
+      "lastFiled": "2026-12-07"
+    },
+    "fetched": "2026-12-15T06:29:27Z"
+  }
 }

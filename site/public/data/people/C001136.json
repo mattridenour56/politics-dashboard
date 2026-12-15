@@ -3352,15 +3352,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 27.8,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 6% small gifts under $200, 25% larger gifts from home-state donors, 12% from out-of-state donors, 56% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1224623,
+        "shares": {
+          "small_dollar_share": 0.061,
+          "pac_share": 0.561,
+          "home_state_share": 0.254,
+          "out_of_state_share": 0.124
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1055,
+        "committee": "C00859496",
+        "fetched": "2026-12-15T06:25:23Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 1228215.63,
+    "contributions": 1224623.28,
+    "smallDollarPct": 6.1,
+    "pacPct": 56.1,
+    "homeStatePct": 67.1,
+    "cashOnHand": 384184.31,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C001136.json",
+    "committee": {
+      "id": "C00859496",
+      "name": "HERB CONAWAY FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00859496/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T06:25:23Z"
+  }
 }

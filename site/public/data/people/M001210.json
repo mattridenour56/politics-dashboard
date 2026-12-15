@@ -3616,15 +3616,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 24.5,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 24% larger gifts from home-state donors, 22% from out-of-state donors, 53% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2679490,
+        "shares": {
+          "small_dollar_share": 0.013,
+          "pac_share": 0.529,
+          "home_state_share": 0.237,
+          "out_of_state_share": 0.222
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1286,
+        "committee": "C00697649",
+        "fetched": "2026-12-15T06:11:29Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 3539033.09,
+    "contributions": 2679489.69,
+    "smallDollarPct": 1.3,
+    "pacPct": 52.9,
+    "homeStatePct": 51.6,
+    "cashOnHand": 1695050.91,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001210.json",
+    "committee": {
+      "id": "C00697649",
+      "name": "FRIENDS TO ELECT DR. GREG MURPHY TO CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00697649/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T06:11:29Z"
+  }
 }

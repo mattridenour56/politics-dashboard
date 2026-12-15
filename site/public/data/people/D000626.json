@@ -3239,15 +3239,56 @@
       "enoughData": true
     },
     "donorSources": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign-money data has not been fetched for this member yet.",
-      "inputs": {},
-      "enoughData": false
+      "score": 18.5,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 19% larger gifts from home-state donors, 11% from out-of-state donors, 68% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 623194,
+        "shares": {
+          "small_dollar_share": 0.015,
+          "pac_share": 0.681,
+          "home_state_share": 0.194,
+          "out_of_state_share": 0.11
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1706,
+        "committee": "C00600718",
+        "fetched": "2026-12-15T06:59:38Z"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-15T05:20:43Z",
+    "computed": "2026-12-15T07:11:45Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
-  "money": null
+  "money": {
+    "cycle": 2026,
+    "raised": 899732.57,
+    "contributions": 623193.51,
+    "smallDollarPct": 1.5,
+    "pacPct": 68.1,
+    "homeStatePct": 63.7,
+    "cashOnHand": 244983.45,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/D000626.json",
+    "committee": {
+      "id": "C00600718",
+      "name": "DAVIDSON FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00600718/",
+      "lastFiled": "2026-12-07"
+    },
+    "fetched": "2026-12-15T06:59:38Z"
+  }
 }
