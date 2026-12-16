@@ -1,9 +1,9 @@
 {
   "sources": {
     "members": {
-      "lastAttempt": "2026-12-15T03:46:41Z",
+      "lastAttempt": "2026-12-16T02:59:07Z",
       "status": "ok",
-      "lastSuccess": "2026-12-15T03:46:41Z",
+      "lastSuccess": "2026-12-16T02:59:07Z",
       "items": 562,
       "warnings": [
         "Caucus cpc: C001127 is not a current member; ignored.",
@@ -12,69 +12,72 @@
         "Caucus rsc: G000594 is not a current member; ignored.",
         "Caucus rsc: G000596 is not a current member; ignored.",
         "Caucus rsc: L000578 is not a current member; ignored.",
+        "Roster YAML lists B000944 as current, but Congress.gov does not (left office / vacancy?).",
         "Roster YAML lists G000585 as current, but Congress.gov does not (left office / vacancy?).",
         "Mark Tedford (T000493) has no website in the roster.",
+        "Sherrod Brown (B000944) has no DC phone in the roster.",
+        "Sherrod Brown (B000944) has no website in the roster.",
         "Vacant House seat: FL-20.",
         "Vacant House seat: TX-23."
       ],
       "error": null,
-      "seconds": 10.2
+      "seconds": 93.2
     },
     "votes_house": {
-      "lastAttempt": "2026-12-15T03:46:51Z",
+      "lastAttempt": "2026-12-16T03:00:40Z",
       "status": "ok",
-      "lastSuccess": "2026-12-15T03:46:51Z",
-      "items": 719,
+      "lastSuccess": "2026-12-16T03:00:40Z",
+      "items": 726,
       "warnings": [],
       "error": null,
-      "seconds": 1.9
+      "seconds": 3.2
     },
     "votes_senate": {
-      "lastAttempt": "2026-12-15T03:46:53Z",
+      "lastAttempt": "2026-12-16T03:00:43Z",
       "status": "ok",
-      "lastSuccess": "2026-12-15T03:46:53Z",
-      "items": 966,
+      "lastSuccess": "2026-12-16T03:00:43Z",
+      "items": 967,
       "warnings": [],
       "error": null,
-      "seconds": 2.5
+      "seconds": 1.3
     },
     "bills": {
-      "lastAttempt": "2026-12-15T03:46:56Z",
-      "status": "ok",
+      "lastAttempt": "2026-12-16T03:00:45Z",
+      "status": "error",
       "lastSuccess": "2026-12-15T03:46:56Z",
       "items": 20654,
       "warnings": [
         "19730 bills still waiting for full detail (cosponsor lists from current members only); later runs continue (limits in config/pipeline.yaml)."
       ],
-      "error": null,
-      "seconds": 3003.2
+      "error": "RuntimeError: GET failed after 4 tries: 522 Server Error: status code 522 for url: https://api.congress.gov/v3/bill/119?format=json&fromDateTime=2026-12-14T21%3A46%3A56Z&toDateTime=2026-12-16T03%3A00%3A45Z&sort=updateDate+asc&limit=250&offset=0",
+      "seconds": 109.7
     },
     "major_bills": {
-      "lastAttempt": "2026-12-15T04:36:59Z",
+      "lastAttempt": "2026-12-16T03:02:34Z",
       "status": "ok",
-      "lastSuccess": "2026-12-15T04:36:59Z",
+      "lastSuccess": "2026-12-16T03:02:34Z",
       "items": 1209,
       "warnings": [],
       "error": null,
       "seconds": 0.3
     },
     "today": {
-      "lastAttempt": "2026-12-15T04:36:59Z",
+      "lastAttempt": "2026-12-16T03:02:35Z",
       "status": "ok",
-      "lastSuccess": "2026-12-15T04:36:59Z",
+      "lastSuccess": "2026-12-16T03:02:35Z",
       "items": 539,
       "warnings": [],
       "error": null,
       "seconds": 0.5
     },
     "meters": {
-      "lastAttempt": "2026-12-15T08:33:41Z",
+      "lastAttempt": "2026-12-16T03:02:35Z",
       "status": "ok",
-      "lastSuccess": "2026-12-15T08:33:41Z",
+      "lastSuccess": "2026-12-16T03:02:35Z",
       "items": 539,
       "warnings": [],
       "error": null,
-      "seconds": 3.8
+      "seconds": 5.3
     },
     "money": {
       "lastAttempt": "2026-12-15T08:33:40Z",
@@ -88,5 +91,5 @@
       "seconds": 1.2
     }
   },
-  "lastRun": "2026-12-15T08:33:45Z"
+  "lastRun": "2026-12-16T03:02:40Z"
 }

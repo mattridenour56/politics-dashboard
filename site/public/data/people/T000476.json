@@ -1,6 +1,6 @@
 {
   "id": "T000476",
-  "generated": "2026-12-15T03:46:41Z",
+  "generated": "2026-12-16T02:59:07Z",
   "name": "Thom Tillis",
   "first": "Thom",
   "last": "Tillis",
@@ -274,13 +274,24 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 966,
-    "cast": 850,
+    "held": 967,
+    "cast": 851,
     "missed": 116,
     "present": 0,
     "partyLinePct": 96.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-308",
+        "date": "2026-12-15",
+        "question": "On the Nomination",
+        "description": "Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit",
+        "bill": null,
+        "result": "Nomination Confirmed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.xml"
+      },
       {
         "id": "s119-2-307",
         "date": "2026-12-14",
@@ -545,21 +556,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.xml"
-      },
-      {
-        "id": "s119-2-288",
-        "date": "2026-12-03",
-        "question": "On the Joint Resolution",
-        "description": "H.J. Res. 210",
-        "bill": {
-          "id": "hjres210-119",
-          "label": "H.J.Res. 210",
-          "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210"
-        },
-        "result": "Joint Resolution Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -5750,26 +5746,26 @@
     "attendance": {
       "score": 87.8,
       "band": "good",
-      "explanation": "Voted in 280 of 319 roll calls (87.8%) held in the last 365 days.",
+      "explanation": "Voted in 281 of 320 roll calls (87.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 280,
+        "votesHeld": 320,
+        "votesCast": 281,
         "votesMissed": 39,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2025-12-17",
-        "lastVote": "2026-12-14"
+        "lastVote": "2026-12-15"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 93.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 232 of 249 party-split votes (93.2%).",
+      "explanation": "Voted with Republicans on 233 of 250 party-split votes (93.2%).",
       "inputs": {
-        "votesCounted": 249,
-        "votesWithParty": 232,
+        "votesCounted": 250,
+        "votesWithParty": 233,
         "votesAgainstParty": 17,
         "skippedLopsided": 12,
         "skippedNotPartisan": 19,
@@ -5805,13 +5801,13 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 79.0,
+      "score": 79.7,
       "band": "good",
-      "explanation": "46% of cosponsors on their bills are from the other party; 32% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "47% of cosponsors on their bills are from the other party; 32% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 45,
         "cosponsorsOnMyBills": {
-          "same": 167,
+          "same": 162,
           "other": 145
         },
         "billsICosponsored": {
@@ -5820,7 +5816,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.465,
+          "others_cosponsor_my_bills": 0.472,
           "i_cosponsor_their_bills": 0.325
         },
         "weightsUsed": {
@@ -5860,7 +5856,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T08:33:42Z",
+    "computed": "2026-12-16T03:02:37Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

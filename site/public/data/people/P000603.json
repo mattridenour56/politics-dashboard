@@ -1,6 +1,6 @@
 {
   "id": "P000603",
-  "generated": "2026-12-15T03:46:41Z",
+  "generated": "2026-12-16T02:59:07Z",
   "name": "Rand Paul",
   "first": "Rand",
   "last": "Paul",
@@ -214,13 +214,24 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 966,
-    "cast": 924,
+    "held": 967,
+    "cast": 925,
     "missed": 42,
     "present": 3,
     "partyLinePct": 88.3,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-308",
+        "date": "2026-12-15",
+        "question": "On the Nomination",
+        "description": "Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit",
+        "bill": null,
+        "result": "Nomination Confirmed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.xml"
+      },
       {
         "id": "s119-2-307",
         "date": "2026-12-14",
@@ -485,21 +496,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.xml"
-      },
-      {
-        "id": "s119-2-288",
-        "date": "2026-12-03",
-        "question": "On the Joint Resolution",
-        "description": "H.J. Res. 210",
-        "bill": {
-          "id": "hjres210-119",
-          "label": "H.J.Res. 210",
-          "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210"
-        },
-        "result": "Joint Resolution Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -2261,26 +2257,26 @@
     "attendance": {
       "score": 93.4,
       "band": "good",
-      "explanation": "Voted in 298 of 319 roll calls (93.4%) held in the last 365 days.",
+      "explanation": "Voted in 299 of 320 roll calls (93.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 298,
+        "votesHeld": 320,
+        "votesCast": 299,
         "votesMissed": 21,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2025-12-17",
-        "lastVote": "2026-12-14"
+        "lastVote": "2026-12-15"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 88.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 233 of 263 party-split votes (88.6%).",
+      "explanation": "Voted with Republicans on 234 of 264 party-split votes (88.6%).",
       "inputs": {
-        "votesCounted": 263,
-        "votesWithParty": 233,
+        "votesCounted": 264,
+        "votesWithParty": 234,
         "votesAgainstParty": 30,
         "skippedLopsided": 12,
         "skippedNotPartisan": 22,
@@ -2314,13 +2310,13 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 57.9,
+      "score": 58.0,
       "band": "fair",
       "explanation": "12% of cosponsors on their bills are from the other party; 46% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 27,
         "cosponsorsOnMyBills": {
-          "same": 94,
+          "same": 93,
           "other": 13
         },
         "billsICosponsored": {
@@ -2329,7 +2325,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.121,
+          "others_cosponsor_my_bills": 0.123,
           "i_cosponsor_their_bills": 0.458
         },
         "weightsUsed": {
@@ -2369,7 +2365,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T08:33:42Z",
+    "computed": "2026-12-16T03:02:36Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

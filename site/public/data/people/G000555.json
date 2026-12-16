@@ -1,6 +1,6 @@
 {
   "id": "G000555",
-  "generated": "2026-12-15T03:46:41Z",
+  "generated": "2026-12-16T02:59:07Z",
   "name": "Kirsten E. Gillibrand",
   "first": "Kirsten",
   "last": "Gillibrand",
@@ -288,13 +288,24 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 966,
-    "cast": 942,
+    "held": 967,
+    "cast": 943,
     "missed": 24,
     "present": 0,
     "partyLinePct": 95.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-308",
+        "date": "2026-12-15",
+        "question": "On the Nomination",
+        "description": "Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit",
+        "bill": null,
+        "result": "Nomination Confirmed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.xml"
+      },
       {
         "id": "s119-2-307",
         "date": "2026-12-14",
@@ -559,21 +570,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.xml"
-      },
-      {
-        "id": "s119-2-288",
-        "date": "2026-12-03",
-        "question": "On the Joint Resolution",
-        "description": "H.J. Res. 210",
-        "bill": {
-          "id": "hjres210-119",
-          "label": "H.J.Res. 210",
-          "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210"
-        },
-        "result": "Joint Resolution Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -7008,26 +7004,26 @@
     "attendance": {
       "score": 95.6,
       "band": "good",
-      "explanation": "Voted in 305 of 319 roll calls (95.6%) held in the last 365 days.",
+      "explanation": "Voted in 306 of 320 roll calls (95.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 305,
+        "votesHeld": 320,
+        "votesCast": 306,
         "votesMissed": 14,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2025-12-17",
-        "lastVote": "2026-12-14"
+        "lastVote": "2026-12-15"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 94.4,
       "band": "good",
-      "explanation": "Voted with Democrats on 254 of 269 party-split votes (94.4%).",
+      "explanation": "Voted with Democrats on 255 of 270 party-split votes (94.4%).",
       "inputs": {
-        "votesCounted": 269,
-        "votesWithParty": 254,
+        "votesCounted": 270,
+        "votesWithParty": 255,
         "votesAgainstParty": 15,
         "skippedLopsided": 13,
         "skippedNotPartisan": 23,
@@ -7118,7 +7114,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T08:33:42Z",
+    "computed": "2026-12-16T03:02:37Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

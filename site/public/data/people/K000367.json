@@ -1,6 +1,6 @@
 {
   "id": "K000367",
-  "generated": "2026-12-15T03:46:41Z",
+  "generated": "2026-12-16T02:59:07Z",
   "name": "Amy Klobuchar",
   "first": "Amy",
   "last": "Klobuchar",
@@ -288,13 +288,24 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 966,
-    "cast": 932,
+    "held": 967,
+    "cast": 933,
     "missed": 34,
     "present": 0,
     "partyLinePct": 93.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-308",
+        "date": "2026-12-15",
+        "question": "On the Nomination",
+        "description": "Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit",
+        "bill": null,
+        "result": "Nomination Confirmed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.xml"
+      },
       {
         "id": "s119-2-307",
         "date": "2026-12-14",
@@ -559,21 +570,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.xml"
-      },
-      {
-        "id": "s119-2-288",
-        "date": "2026-12-03",
-        "question": "On the Joint Resolution",
-        "description": "H.J. Res. 210",
-        "bill": {
-          "id": "hjres210-119",
-          "label": "H.J.Res. 210",
-          "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210"
-        },
-        "result": "Joint Resolution Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -9305,28 +9301,28 @@
   },
   "meters": {
     "attendance": {
-      "score": 91.5,
+      "score": 91.6,
       "band": "good",
-      "explanation": "Voted in 292 of 319 roll calls (91.5%) held in the last 365 days.",
+      "explanation": "Voted in 293 of 320 roll calls (91.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 319,
-        "votesCast": 292,
+        "votesHeld": 320,
+        "votesCast": 293,
         "votesMissed": 27,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2025-12-17",
-        "lastVote": "2026-12-14"
+        "lastVote": "2026-12-15"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 93.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 241 of 257 party-split votes (93.8%).",
+      "explanation": "Voted with Democrats on 242 of 258 party-split votes (93.8%).",
       "inputs": {
-        "votesCounted": 257,
-        "votesWithParty": 241,
+        "votesCounted": 258,
+        "votesWithParty": 242,
         "votesAgainstParty": 16,
         "skippedLopsided": 12,
         "skippedNotPartisan": 23,
@@ -9361,14 +9357,14 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 65.2,
+      "score": 64.9,
       "band": "fair",
       "explanation": "33% of cosponsors on their bills are from the other party; 32% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 78,
         "cosponsorsOnMyBills": {
           "same": 267,
-          "other": 132
+          "other": 130
         },
         "billsICosponsored": {
           "same": 357,
@@ -9376,7 +9372,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.331,
+          "others_cosponsor_my_bills": 0.327,
           "i_cosponsor_their_bills": 0.321
         },
         "weightsUsed": {
@@ -9416,7 +9412,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T08:33:42Z",
+    "computed": "2026-12-16T03:02:37Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
