@@ -3889,15 +3889,15 @@
     "attendance": {
       "score": 95.9,
       "band": "good",
-      "explanation": "Voted in 307 of 320 roll calls (95.9%) held in the last 365 days.",
+      "explanation": "Voted in 306 of 319 roll calls (95.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 307,
+        "votesHeld": 319,
+        "votesCast": 306,
         "votesMissed": 13,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -3911,7 +3911,7 @@
         "votesWithParty": 272,
         "votesAgainstParty": 1,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 22,
+        "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -3968,8 +3968,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 18.6,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 4% small gifts under $200, 1% larger gifts from home-state donors, 50% from out-of-state donors, 45% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 85172,
+        "shares": {
+          "small_dollar_share": 0.037,
+          "pac_share": 0.455,
+          "home_state_share": 0.009,
+          "out_of_state_share": 0.499
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1698,
+        "committee": "C00839100",
+        "fetched": "2026-12-15T03:14:28Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 87370.2,
+    "contributions": 85171.75,
+    "smallDollarPct": 3.7,
+    "pacPct": 45.5,
+    "homeStatePct": 1.7,
+    "cashOnHand": 133969.4,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/J000312.json",
+    "committee": {
+      "id": "C00839100",
+      "name": "JIM JUSTICE FOR U.S. SENATE",
+      "url": "https://www.fec.gov/data/committee/C00839100/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T03:14:28Z"
   }
 }

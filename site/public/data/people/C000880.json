@@ -4437,15 +4437,15 @@
     "attendance": {
       "score": 98.1,
       "band": "good",
-      "explanation": "Voted in 314 of 320 roll calls (98.1%) held in the last 365 days.",
+      "explanation": "Voted in 313 of 319 roll calls (98.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 314,
+        "votesHeld": 319,
+        "votesCast": 313,
         "votesMissed": 6,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4459,7 +4459,7 @@
         "votesWithParty": 277,
         "votesAgainstParty": 0,
         "skippedLopsided": 13,
-        "skippedNotPartisan": 24,
+        "skippedNotPartisan": 23,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -4517,8 +4517,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:01Z",
+    "donorSources": {
+      "score": 12.8,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 0% small gifts under $200, 2% larger gifts from home-state donors, 38% from out-of-state donors, 59% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 704267,
+        "shares": {
+          "small_dollar_share": 0.005,
+          "pac_share": 0.592,
+          "home_state_share": 0.02,
+          "out_of_state_share": 0.383
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.2101,
+        "committee": "C00330886",
+        "fetched": "2026-12-15T02:51:54Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1306491.6,
+    "contributions": 704267.02,
+    "smallDollarPct": 0.5,
+    "pacPct": 59.2,
+    "homeStatePct": 4.9,
+    "cashOnHand": 3063123.96,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C000880.json",
+    "committee": {
+      "id": "C00330886",
+      "name": "MIKE CRAPO FOR US SENATE",
+      "url": "https://www.fec.gov/data/committee/C00330886/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T02:51:54Z"
   }
 }

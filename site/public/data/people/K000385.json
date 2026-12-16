@@ -5710,15 +5710,15 @@
     "attendance": {
       "score": 97.1,
       "band": "good",
-      "explanation": "Voted in 374 of 385 roll calls (97.1%) held in the last 365 days.",
+      "explanation": "Voted in 372 of 383 roll calls (97.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 374,
+        "votesHeld": 383,
+        "votesCast": 372,
         "votesMissed": 11,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -5731,7 +5731,7 @@
         "votesCounted": 258,
         "votesWithParty": 257,
         "votesAgainstParty": 1,
-        "skippedLopsided": 85,
+        "skippedLopsided": 83,
         "skippedNotPartisan": 30,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5788,8 +5788,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:03Z",
+    "donorSources": {
+      "score": 20.7,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 4% small gifts under $200, 21% larger gifts from home-state donors, 6% from out-of-state donors, 69% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 452212,
+        "shares": {
+          "small_dollar_share": 0.042,
+          "pac_share": 0.69,
+          "home_state_share": 0.207,
+          "out_of_state_share": 0.061
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1552,
+        "committee": "C00539866",
+        "fetched": "2026-12-15T05:03:07Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 456271.69,
+    "contributions": 452212.39,
+    "smallDollarPct": 4.2,
+    "pacPct": 69.0,
+    "homeStatePct": 77.3,
+    "cashOnHand": 0.0,
+    "coverageEnd": "2026-08-07",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/K000385.json",
+    "committee": {
+      "id": "C00539866",
+      "name": "ROBIN KELLY FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00539866/",
+      "lastFiled": "2026-09-17"
+    },
+    "fetched": "2026-12-15T05:03:07Z"
   }
 }

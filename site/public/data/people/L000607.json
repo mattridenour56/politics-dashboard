@@ -2858,15 +2858,15 @@
     "attendance": {
       "score": 98.2,
       "band": "good",
-      "explanation": "Voted in 378 of 385 roll calls (98.2%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 383 roll calls (98.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 378,
+        "votesHeld": 383,
+        "votesCast": 376,
         "votesMissed": 7,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -2879,7 +2879,7 @@
         "votesCounted": 263,
         "votesWithParty": 255,
         "votesAgainstParty": 8,
-        "skippedLopsided": 81,
+        "skippedLopsided": 79,
         "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -2934,8 +2934,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 42.1,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 54% larger gifts from home-state donors, 10% from out-of-state donors, 35% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2636616,
+        "shares": {
+          "small_dollar_share": 0.007,
+          "pac_share": 0.354,
+          "home_state_share": 0.541,
+          "out_of_state_share": 0.098
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0052,
+        "committee": "C00858688",
+        "fetched": "2026-12-15T03:52:16Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 3984987.53,
+    "contributions": 2636616.36,
+    "smallDollarPct": 0.7,
+    "pacPct": 35.4,
+    "homeStatePct": 84.7,
+    "cashOnHand": 2231206.99,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/L000607.json",
+    "committee": {
+      "id": "C00858688",
+      "name": "LICCARDO FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00858688/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T03:52:16Z"
   }
 }

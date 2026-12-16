@@ -3709,15 +3709,15 @@
     "attendance": {
       "score": 97.7,
       "band": "good",
-      "explanation": "Voted in 376 of 385 roll calls (97.7%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 383 roll calls (97.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 376,
+        "votesHeld": 383,
+        "votesCast": 374,
         "votesMissed": 9,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -3730,7 +3730,7 @@
         "votesCounted": 262,
         "votesWithParty": 254,
         "votesAgainstParty": 8,
-        "skippedLopsided": 80,
+        "skippedLopsided": 78,
         "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3788,8 +3788,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:03Z",
+    "donorSources": {
+      "score": 42.7,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 22% small gifts under $200, 28% larger gifts from home-state donors, 4% from out-of-state donors, 47% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 472756,
+        "shares": {
+          "small_dollar_share": 0.216,
+          "pac_share": 0.465,
+          "home_state_share": 0.279,
+          "out_of_state_share": 0.039
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0012,
+        "committee": "C00617662",
+        "fetched": "2026-12-15T05:29:37Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 972207.49,
+    "contributions": 472755.75,
+    "smallDollarPct": 21.6,
+    "pacPct": 46.5,
+    "homeStatePct": 87.7,
+    "cashOnHand": 490691.42,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/H001077.json",
+    "committee": {
+      "id": "C00617662",
+      "name": "CAPTAIN HIGGINS FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00617662/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:29:37Z"
   }
 }

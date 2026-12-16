@@ -38,3 +38,61 @@ votes:
 person_files:
   # How many recent votes to copy into each people/{id}.json file.
   recent_votes: 20
+
+fec_api:
+  # Seconds between OpenFEC requests. A standard key allows about 1,000 requests
+  # per hour (bursts of up to 60 are allowed, but the hourly total is what
+  # counts). 3.7 s = about 970 per hour, so the run never has to stop and wait.
+  # With an upgraded key (e.g. 7,200 per hour) this can go down to 0.6.
+  min_interval_seconds: 3.7
+  # When the API says fewer than this many requests are left in the current
+  # window, pause before continuing.
+  pause_when_remaining_below: 5
+  # How long to pause (seconds) when low, or after a "too many requests" reply.
+  pause_seconds: 65
+  # Give up for this run after this many "too many requests" replies in a row;
+  # the next run resumes with the members not yet refreshed.
+  max_rate_limit_retries: 4
+  # Raw FEC answers are cached in .cache/ this long (hours), so a run that was
+  # cut short can resume next time without asking again.
+  cache_hours: 144
+  # Answers that rarely change are kept longer, saving requests every week:
+  # the previous (closed) cycle's top donors, and which committee is a member's
+  # campaign / leadership PAC.
+  cache_hours_previous_cycle: 2160    # 90 days
+  cache_hours_stable: 720             # 30 days
+
+money:
+  # Refresh a member's money file when it is older than this many days.
+  # The weekly workflow refreshes everyone; a resumed run skips fresh files.
+  refresh_days: 6
+  # Stop after this many minutes or this many FEC requests in one run,
+  # whichever comes first (the weekly workflow allows 5.5 hours). A weekly
+  # refresh needs about 7 requests per member (~3,800, about 4 hours); the
+  # first run needs about 12 per member and resumes over two runs.
+  # (For a manual run the minutes can be overridden with MONEY_MAX_MINUTES.)
+  max_minutes_per_run: 280
+  max_requests_per_run: 12000
+  # How many top donors (employers, committees) and outside spenders to keep.
+  top_n: 10
+  # Employer names that are not organizations; left out of "top employers".
+  employer_placeholders:
+    - "NOT EMPLOYED"
+    - "NULL"
+    - "NONE"
+    - "RETIRED"
+    - "SELF-EMPLOYED"
+    - "SELF EMPLOYED"
+    - "SELF"
+    - "N/A"
+    - "NA"
+    - "INFORMATION REQUESTED"
+    - "INFORMATION REQUESTED PER BEST EFFORTS"
+    - "REQUESTED"
+    - "HOMEMAKER"
+    - "STUDENT"
+    - "UNEMPLOYED"
+    - "DISABLED"
+    - "NOT APPLICABLE"
+    - "NO EMPLOYER"
+    - "ENTREPRENEUR"

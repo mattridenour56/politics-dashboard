@@ -4387,15 +4387,15 @@
     "attendance": {
       "score": 98.2,
       "band": "good",
-      "explanation": "Voted in 378 of 385 roll calls (98.2%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 383 roll calls (98.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 378,
+        "votesHeld": 383,
+        "votesCast": 376,
         "votesMissed": 7,
         "presentAnswers": 3,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4408,7 +4408,7 @@
         "votesCounted": 256,
         "votesWithParty": 229,
         "votesAgainstParty": 27,
-        "skippedLopsided": 85,
+        "skippedLopsided": 83,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4465,8 +4465,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:04Z",
+    "donorSources": {
+      "score": 30.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 6% small gifts under $200, 15% larger gifts from home-state donors, 48% from out-of-state donors, 31% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 5490058,
+        "shares": {
+          "small_dollar_share": 0.057,
+          "pac_share": 0.313,
+          "home_state_share": 0.149,
+          "out_of_state_share": 0.48
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0894,
+        "committee": "C00655613",
+        "fetched": "2026-12-15T06:35:17Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 6160774.72,
+    "contributions": 5490057.68,
+    "smallDollarPct": 5.7,
+    "pacPct": 31.3,
+    "homeStatePct": 23.7,
+    "cashOnHand": 576164.15,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/L000590.json",
+    "committee": {
+      "id": "C00655613",
+      "name": "SUSIE LEE FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00655613/",
+      "lastFiled": "2026-12-10"
+    },
+    "fetched": "2026-12-15T06:35:17Z"
   }
 }

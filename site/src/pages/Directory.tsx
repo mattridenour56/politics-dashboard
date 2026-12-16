@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { STATE_NAMES } from '../config';
 import { useCore } from '../context';
 import { dataUrl } from '../data';
-import { PARTY_NAME, seat } from '../format';
+import { money, PARTY_NAME, seat } from '../format';
 import { METER_BY_KEY, METERS } from '../meters';
 import { go, groupHref, memberHref } from '../router';
 import { search } from '../search';
@@ -20,6 +20,10 @@ const COLUMNS: Col[] = [
   { key: 'party', label: 'Party' },
   { key: 'today', label: 'Voted today' },
   ...METERS.map((m) => ({ key: m.key, label: m.label, meter: m.key, num: true })),
+  { key: 'raised', label: 'Raised (this cycle)', num: true },
+  { key: 'small', label: 'Small-dollar %', num: true },
+  { key: 'home', label: 'Home-state %', num: true },
+  { key: 'pac', label: 'PAC %', num: true },
   { key: 'committees', label: 'Committees', num: true },
   { key: 'caucuses', label: 'Caucuses' },
 ];
@@ -61,6 +65,7 @@ export function Directory({ viewId }: { viewId?: string }) {
       case 'party': return p.party;
       case 'today': return today?.members[p.id] == null ? null : today.members[p.id] ? 1 : 0;
       case 'committees': return p.chamber === 'executive' ? null : (committeeOf.get(p.id)?.length ?? 0);
+      case 'raised': case 'small': case 'home': case 'pac': return p.money?.[key] ?? null;
       case 'caucuses': return p.caucuses.length ? p.caucuses.map((c) => caucusName.get(c) ?? c).join(', ') : null;
     }
     return null;
@@ -183,7 +188,7 @@ export function Directory({ viewId }: { viewId?: string }) {
         </table>
         {rows.length === 0 && <p class="muted pad">No one matches these filters.</p>}
       </div>
-      <p class="muted small">Scores: <a href={dataUrl('meters.json')} target="_blank" rel="noopener">meters.json</a> · People: <a href={dataUrl('index.json')} target="_blank" rel="noopener">index.json</a>. Open a person to see why each score is what it is.</p>
+      <p class="muted small">Scores: <a href={dataUrl('meters.json')} target="_blank" rel="noopener">meters.json</a> · People and money summaries: <a href={dataUrl('index.json')} target="_blank" rel="noopener">index.json</a> (money from the <a href="https://www.fec.gov/data/" target="_blank" rel="noopener">FEC</a>, current two-year cycle; percentages are of money given directly to the campaign). Open a person to see why each score is what it is.</p>
     </>
   );
 }
@@ -216,6 +221,16 @@ function Cell({ p, k, raw }: { p: IndexPerson; k: string; raw: string | number |
     case 'today': return <td>{raw == null ? <span class="muted small">no votes</span> : raw ? <a href={dataUrl('today.json')} target="_blank" rel="noopener"><span class="dot dot-on" aria-hidden="true" /> voted</a> : <a href={dataUrl('today.json')} target="_blank" rel="noopener"><span class="dot dot-off" aria-hidden="true" /> missed</a>}</td>;
     case 'caucuses': return <td class="small">{raw ?? <span class="muted">—</span>}</td>;
     case 'committees': return <td class="num">{raw ?? '—'}</td>;
+    case 'raised': case 'small': case 'home': case 'pac':
+      if (p.chamber === 'executive') return <td class="num muted">—</td>;
+      if (raw == null) return <td class="num"><span class="muted small" title={p.money === undefined ? 'Money data not fetched yet' : 'No FEC totals found; see the member page'}>—</span></td>;
+      return (
+        <td class="num">
+          <a href={memberHref(p.id)} title={`FEC, ${p.money?.cycle} cycle. Open the member page for details and FEC links.`}>
+            {k === 'raised' ? money(raw as number) : `${Math.round(raw as number)}%`}
+          </a>
+        </td>
+      );
     default: return <td class="small">{raw ?? '—'}</td>;
   }
 }

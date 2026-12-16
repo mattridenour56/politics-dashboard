@@ -7489,15 +7489,15 @@
     "attendance": {
       "score": 97.9,
       "band": "good",
-      "explanation": "Voted in 377 of 385 roll calls (97.9%) held in the last 365 days.",
+      "explanation": "Voted in 375 of 383 roll calls (97.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 377,
+        "votesHeld": 383,
+        "votesCast": 375,
         "votesMissed": 8,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -7510,7 +7510,7 @@
         "votesCounted": 264,
         "votesWithParty": 261,
         "votesAgainstParty": 3,
-        "skippedLopsided": 80,
+        "skippedLopsided": 78,
         "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -7565,8 +7565,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 10.4,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 0% small gifts under $200, 10% larger gifts from home-state donors, 10% from out-of-state donors, 79% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1060884,
+        "shares": {
+          "small_dollar_share": 0.004,
+          "pac_share": 0.794,
+          "home_state_share": 0.098,
+          "out_of_state_share": 0.103
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.2273,
+        "committee": "C00577353",
+        "fetched": "2026-12-15T04:11:41Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1070974.2,
+    "contributions": 1060884.42,
+    "smallDollarPct": 0.4,
+    "pacPct": 79.4,
+    "homeStatePct": 48.7,
+    "cashOnHand": 1038915.6,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/B001300.json",
+    "committee": {
+      "id": "C00577353",
+      "name": "BARRAGAN FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00577353/",
+      "lastFiled": "2026-11-27"
+    },
+    "fetched": "2026-12-15T04:11:41Z"
   }
 }

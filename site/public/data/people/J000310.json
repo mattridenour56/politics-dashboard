@@ -5664,17 +5664,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 92.5,
+      "score": 92.4,
       "band": "good",
-      "explanation": "Voted in 356 of 385 roll calls (92.5%) held in the last 365 days.",
+      "explanation": "Voted in 354 of 383 roll calls (92.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 356,
+        "votesHeld": 383,
+        "votesCast": 354,
         "votesMissed": 29,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -5687,7 +5687,7 @@
         "votesCounted": 252,
         "votesWithParty": 245,
         "votesAgainstParty": 7,
-        "skippedLopsided": 69,
+        "skippedLopsided": 67,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5743,8 +5743,28 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:04Z",
+    "donorSources": {
+      "score": null,
+      "band": null,
+      "explanation": "No campaign-finance data found for this member.",
+      "inputs": {
+        "notes": [
+          "The FEC lists no principal campaign committee for H4TX32089 in 2026 or 2024."
+        ],
+        "committee": null,
+        "fetched": "2026-12-15T08:33:40Z"
+      },
+      "enoughData": false
+    },
+    "computed": "2026-12-15T08:33:45Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": null,
+    "notes": [
+      "The FEC lists no principal campaign committee for H4TX32089 in 2026 or 2024."
+    ],
+    "source": null
   }
 }

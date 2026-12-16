@@ -5436,17 +5436,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.4,
+      "score": 96.3,
       "band": "good",
-      "explanation": "Voted in 371 of 385 roll calls (96.4%) held in the last 365 days.",
+      "explanation": "Voted in 369 of 383 roll calls (96.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 371,
+        "votesHeld": 383,
+        "votesCast": 369,
         "votesMissed": 14,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -5459,7 +5459,7 @@
         "votesCounted": 259,
         "votesWithParty": 257,
         "votesAgainstParty": 2,
-        "skippedLopsided": 81,
+        "skippedLopsided": 79,
         "skippedNotPartisan": 30,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5515,8 +5515,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:04Z",
+    "donorSources": {
+      "score": 23.2,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 6% small gifts under $200, 22% larger gifts from home-state donors, 6% from out-of-state donors, 66% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 226702,
+        "shares": {
+          "small_dollar_share": 0.058,
+          "pac_share": 0.663,
+          "home_state_share": 0.22,
+          "out_of_state_share": 0.059
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1375,
+        "committee": "C00286500",
+        "fetched": "2026-12-15T08:02:26Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:45Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 471289.18,
+    "contributions": 226702.09,
+    "smallDollarPct": 5.8,
+    "pacPct": 66.3,
+    "homeStatePct": 78.9,
+    "cashOnHand": 6305298.44,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/D000399.json",
+    "committee": {
+      "id": "C00286500",
+      "name": "DOGGETT FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00286500/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T08:02:26Z"
   }
 }

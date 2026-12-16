@@ -3331,17 +3331,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 92.5,
+      "score": 92.4,
       "band": "good",
-      "explanation": "Voted in 356 of 385 roll calls (92.5%) held in the last 365 days.",
+      "explanation": "Voted in 354 of 383 roll calls (92.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 356,
+        "votesHeld": 383,
+        "votesCast": 354,
         "votesMissed": 29,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -3354,7 +3354,7 @@
         "votesCounted": 255,
         "votesWithParty": 247,
         "votesAgainstParty": 8,
-        "skippedLopsided": 72,
+        "skippedLopsided": 70,
         "skippedNotPartisan": 28,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3411,8 +3411,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:04Z",
+    "donorSources": {
+      "score": 46.2,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 19% small gifts under $200, 27% larger gifts from home-state donors, 26% from out-of-state donors, 27% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 65890,
+        "shares": {
+          "small_dollar_share": 0.195,
+          "pac_share": 0.273,
+          "home_state_share": 0.269,
+          "out_of_state_share": 0.263
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0234,
+        "committee": "C00652743",
+        "fetched": "2026-12-15T07:35:32Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 77889.95,
+    "contributions": 65889.95,
+    "smallDollarPct": 19.5,
+    "pacPct": 27.3,
+    "homeStatePct": 50.6,
+    "cashOnHand": 43007.57,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/R000612.json",
+    "committee": {
+      "id": "C00652743",
+      "name": "JOHN ROSE FOR TENNESSEE",
+      "url": "https://www.fec.gov/data/committee/C00652743/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T07:35:32Z"
   }
 }

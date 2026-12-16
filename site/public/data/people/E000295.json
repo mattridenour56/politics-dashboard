@@ -4389,17 +4389,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.0,
+      "score": 95.3,
       "band": "good",
-      "explanation": "Voted in 304 of 320 roll calls (95.0%) held in the last 365 days.",
+      "explanation": "Voted in 304 of 319 roll calls (95.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
+        "votesHeld": 319,
         "votesCast": 304,
-        "votesMissed": 16,
+        "votesMissed": 15,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4471,8 +4471,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:01Z",
+    "donorSources": {
+      "score": 29.6,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 14% small gifts under $200, 5% larger gifts from home-state donors, 42% from out-of-state donors, 39% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1634622,
+        "shares": {
+          "small_dollar_share": 0.143,
+          "pac_share": 0.39,
+          "home_state_share": 0.045,
+          "out_of_state_share": 0.422
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0928,
+        "committee": "C00546788",
+        "fetched": "2026-12-15T02:51:29Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2006940.15,
+    "contributions": 1634621.94,
+    "smallDollarPct": 14.3,
+    "pacPct": 39.0,
+    "homeStatePct": 9.7,
+    "cashOnHand": 1801802.09,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/E000295.json",
+    "committee": {
+      "id": "C00546788",
+      "name": "JONI FOR IOWA",
+      "url": "https://www.fec.gov/data/committee/C00546788/",
+      "lastFiled": "2026-10-15"
+    },
+    "fetched": "2026-12-15T02:51:29Z"
   }
 }

@@ -1,7 +1,8 @@
 """Per-member summaries and meters (attendance, party line, effectiveness, bipartisanship).
 
 Reads (no downloads): index.json, people/*.json, votes/{chamber}-{congress}.json,
-bills/{congress}.json and config/scoring.yaml (all math in pipeline/scoring.py).
+bills/{congress}.json, money/{id}.json (weekly) and config/scoring.yaml (all math in
+pipeline/scoring.py).
 
 Writes (shapes in docs/DATA.md)
   - meters.json           compact scores for list pages
@@ -35,6 +36,24 @@ def _vote_party(person: dict, cfg: dict) -> tuple[str | None, str]:
 def _is_speaker(person: dict) -> bool:
     return any("speaker of the house" in (l.get("title") or "").lower() and not l.get("end")
                for l in person.get("leadership") or [])
+
+
+def money_cycles(money: dict) -> list[dict]:
+    """Per-cycle inputs for scoring.donor_sources from a money/{id}.json file, newest first."""
+    out = []
+    for cyc in money.get("cycles") or []:
+        sec = (money.get("byCycle") or {}).get(str(cyc)) or {}
+        t = sec.get("totals")
+        if not t:
+            continue
+        bs = sec.get("byState") or {}
+        out.append({
+            "cycle": cyc, "receipts": t.get("receipts"), "contributions": t.get("contributions"),
+            "individualUnitemized": t.get("individualUnitemized"), "individualItemized": t.get("individualItemized"),
+            "pac": t.get("pac"),
+            "homeStateItemizedShare": (bs["home"] / bs["itemizedTotal"]) if bs.get("itemizedTotal") else None,
+        })
+    return out
 
 
 def run() -> dict:
@@ -85,7 +104,7 @@ def run() -> dict:
 
     recent_n = int(pcfg.get("person_files", {}).get("recent_votes", 20))
     out_rows: dict[str, dict] = {}
-    counts = {"attendance": 0, "partyLine": 0, "effectiveness": 0, "bipartisanship": 0}
+    counts = {"attendance": 0, "partyLine": 0, "effectiveness": 0, "bipartisanship": 0, "donorSources": 0}
     for m in members:
         pid = m["id"]
         person = people[pid]
@@ -177,6 +196,17 @@ def run() -> dict:
                     "the nightly run fetches those bills in detail.",
             "source": f"data/bills/{congress}.json",
         } if bills else None
+
+        # ---- money (weekly money step writes money/{id}.json)
+        money = read_json(f"money/{pid}.json", default=None)
+        if money is None:
+            meters["donorSources"] = scoring._meter(None, cfg, "Campaign-money data has not been fetched for this member yet.", {}, enough=False)
+        else:
+            meters["donorSources"] = scoring.donor_sources(money_cycles(money), cfg)
+            if meters["donorSources"]["score"] is None and money.get("notes"):
+                meters["donorSources"]["inputs"]["notes"] = money["notes"]
+            meters["donorSources"]["inputs"]["committee"] = (money.get("committee") or {}).get("id")
+            meters["donorSources"]["inputs"]["fetched"] = money.get("fetched")
 
         for k, mtr in meters.items():
             counts[k] += mtr["score"] is not None

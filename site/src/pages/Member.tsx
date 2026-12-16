@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'preact/hooks';
 import { useCore } from '../context';
-import { dataUrl, ready, useData, useMajorBills, usePerson, useVotes, votesPath } from '../data';
-import { fmtDate, PARTY_NAME, STAGE_TEXT } from '../format';
+import { dataUrl, ready, useMajorBills, usePerson, useVotes, votesPath } from '../data';
+import { fmtDate, money, PARTY_NAME, STAGE_TEXT } from '../format';
+import { MoneyPanel } from '../components/MoneyPanel';
 import { METERS } from '../meters';
 import { groupHref, memberHref } from '../router';
 import { POSITION_TEXT, position, voteKind } from '../votes';
@@ -58,7 +59,7 @@ export function Member({ id }: { id?: string }) {
         <section class="meters" aria-label="Meters">
           {METERS.map((m) => (
             <Meter key={m.key} def={m} detail={p.meters?.[m.key] ?? null}
-              sources={[{ label: 'inputs in this person’s data file', href: file }]} />
+              sources={m.key === 'donorSources' ? [{ label: 'money details (FEC)', href: dataUrl(`money/${row.id}.json`) }, { label: 'inputs in this person’s data file', href: file }] : [{ label: 'inputs in this person’s data file', href: file }]} />
           ))}
           {p.meters?.computed && <p class="muted small meters-note">Computed {fmtDate(p.meters.computed)} with scoring rules version {p.meters.configVersion}. Click a meter to see why.</p>}
         </section>
@@ -97,8 +98,9 @@ function CongressPanels({ p, file }: { p: Person; file: string }) {
         summary={l ? <>{l.sponsoredCount} sponsored · {l.cosponsoredCount} cosponsored</> : 'no bill data'}>
         {() => <Bills p={p} />}
       </Panel>
-      <Panel title="Money" summary="campaign finance">
-        {() => <Money p={p} />}
+      <Panel title="Money" id="money"
+        summary={p.money?.cycle ? <>{money(p.money.raised)} raised in {p.money.cycle - 1}–{p.money.cycle} · {p.money.smallDollarPct ?? '—'}% small-dollar · {p.money.pacPct ?? '—'}% PAC</> : 'campaign finance (FEC)'}>
+        {() => <MoneyPanel p={p} />}
       </Panel>
       <Panel title="Committees and caucuses" summary={`${p.committees?.length ?? 0} committees · ${p.caucuses?.length ?? 0} caucuses`}>
         {() => <Committees p={p} />}
@@ -253,25 +255,6 @@ function Bills({ p }: { p: Person }) {
       </table>
       {list.length > limit && <button type="button" class="btn" onClick={() => setLimit(limit + PAGE)}>Show {Math.min(PAGE, list.length - limit)} more</button>}
       <p class="muted small">Source: Congress.gov, via <a href={dataUrl(`people/${p.id}.json`)} target="_blank" rel="noopener">this person’s data file</a>.</p>
-    </>
-  );
-}
-
-function Money({ p }: { p: Person }) {
-  const money = useData<unknown>(`money/${p.id}.json`);
-  const fec = p.links?.fec;
-  const fecLinks = Array.isArray(fec) ? fec : fec ? [fec] : [];
-  return (
-    <>
-      {money.state === 'loading' && <p class="muted">Checking for money data…</p>}
-      {money.state === 'error' && (
-        <p class="note">Campaign-money data (size buckets, home vs out-of-state, top donors) arrives with Phase 4, which hasn't run yet. Nothing is estimated in the meantime.</p>
-      )}
-      {money.state === 'ready' && <p class="note">Money data exists for this member but its layout isn't documented yet; open <a href={dataUrl(`money/${p.id}.json`)} target="_blank" rel="noopener">the raw file</a>.</p>}
-      {fecLinks.length > 0 && (
-        <p>Official filings on the FEC: {fecLinks.map((u, i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{u.split('/').filter(Boolean).pop()}</a></>)}
-          {typeof p.links?.opensecrets === 'string' && <> · <a href={p.links.opensecrets} target="_blank" rel="noopener">OpenSecrets profile</a></>}</p>
-      )}
     </>
   );
 }

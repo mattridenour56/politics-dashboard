@@ -37,3 +37,14 @@ export const STAGE_TEXT: Record<string, string> = {
 };
 
 export const round = (v: number | null | undefined) => (v == null ? null : Math.round(v));
+
+/** $12.3M / $450K / $900 for tables. */
+export const money = (v: number | null | undefined) => {
+  if (v == null) return '—';
+  const a = Math.abs(v), sign = v < 0 ? '−' : '';
+  if (a >= 1e6) return `${sign}$${(a / 1e6).toFixed(a >= 1e7 ? 1 : 2)}M`;
+  if (a >= 1e3) return `${sign}$${Math.round(a / 1e3)}K`;
+  return `${sign}$${Math.round(a)}`;
+};
+export const moneyFull = (v: number | null | undefined) =>
+  v == null ? '—' : v.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });

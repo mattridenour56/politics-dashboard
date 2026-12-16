@@ -2408,17 +2408,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.4,
+      "score": 96.3,
       "band": "good",
-      "explanation": "Voted in 371 of 385 roll calls (96.4%) held in the last 365 days.",
+      "explanation": "Voted in 369 of 383 roll calls (96.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 371,
+        "votesHeld": 383,
+        "votesCast": 369,
         "votesMissed": 14,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -2431,7 +2431,7 @@
         "votesCounted": 263,
         "votesWithParty": 259,
         "votesAgainstParty": 4,
-        "skippedLopsided": 77,
+        "skippedLopsided": 75,
         "skippedNotPartisan": 30,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2488,8 +2488,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:03Z",
+    "donorSources": {
+      "score": 30.7,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 11% small gifts under $200, 23% larger gifts from home-state donors, 13% from out-of-state donors, 53% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 911398,
+        "shares": {
+          "small_dollar_share": 0.108,
+          "pac_share": 0.534,
+          "home_state_share": 0.225,
+          "out_of_state_share": 0.132
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0853,
+        "committee": "C00838110",
+        "fetched": "2026-12-15T05:15:28Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1036680.05,
+    "contributions": 911397.56,
+    "smallDollarPct": 10.8,
+    "pacPct": 53.4,
+    "homeStatePct": 63.0,
+    "cashOnHand": 73782.59,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/S001188.json",
+    "committee": {
+      "id": "C00838110",
+      "name": "STUTZMAN FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00838110/",
+      "lastFiled": "2026-12-01"
+    },
+    "fetched": "2026-12-15T05:15:28Z"
   }
 }

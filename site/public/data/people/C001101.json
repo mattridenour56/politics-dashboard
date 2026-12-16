@@ -860,15 +860,15 @@
     "attendance": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted in 385 of 385 roll calls (100.0%) held in the last 365 days.",
+      "explanation": "Voted in 383 of 383 roll calls (100.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 385,
+        "votesHeld": 383,
+        "votesCast": 383,
         "votesMissed": 0,
         "presentAnswers": 3,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -881,7 +881,7 @@
         "votesCounted": 263,
         "votesWithParty": 261,
         "votesAgainstParty": 2,
-        "skippedLopsided": 85,
+        "skippedLopsided": 83,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -934,8 +934,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:03Z",
+    "donorSources": {
+      "score": 17.2,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 4% small gifts under $200, 9% larger gifts from home-state donors, 25% from out-of-state donors, 63% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 3531881,
+        "shares": {
+          "small_dollar_share": 0.04,
+          "pac_share": 0.628,
+          "home_state_share": 0.086,
+          "out_of_state_share": 0.246
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1798,
+        "committee": "C00541888",
+        "fetched": "2026-12-15T05:35:07Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 5372285.11,
+    "contributions": 3531880.91,
+    "smallDollarPct": 4.0,
+    "pacPct": 62.8,
+    "homeStatePct": 25.9,
+    "cashOnHand": 1346819.89,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C001101.json",
+    "committee": {
+      "id": "C00541888",
+      "name": "KATHERINE CLARK FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00541888/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T05:35:07Z"
   }
 }

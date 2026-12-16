@@ -2489,15 +2489,15 @@
     "attendance": {
       "score": 97.7,
       "band": "good",
-      "explanation": "Voted in 376 of 385 roll calls (97.7%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 383 roll calls (97.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 376,
+        "votesHeld": 383,
+        "votesCast": 374,
         "votesMissed": 9,
         "presentAnswers": 3,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -2510,7 +2510,7 @@
         "votesCounted": 259,
         "votesWithParty": 246,
         "votesAgainstParty": 13,
-        "skippedLopsided": 81,
+        "skippedLopsided": 79,
         "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -2566,8 +2566,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 18.9,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 16% larger gifts from home-state donors, 16% from out-of-state donors, 65% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1669796,
+        "shares": {
+          "small_dollar_share": 0.033,
+          "pac_share": 0.654,
+          "home_state_share": 0.157,
+          "out_of_state_share": 0.156
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1674,
+        "committee": "C00434191",
+        "fetched": "2026-12-15T04:25:26Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1820503.79,
+    "contributions": 1669796.06,
+    "smallDollarPct": 3.3,
+    "pacPct": 65.4,
+    "homeStatePct": 50.3,
+    "cashOnHand": 2372207.0,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/H001047.json",
+    "committee": {
+      "id": "C00434191",
+      "name": "HIMES FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00434191/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:25:26Z"
   }
 }

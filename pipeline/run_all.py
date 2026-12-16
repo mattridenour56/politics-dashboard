@@ -1,7 +1,7 @@
 """Run every data fetcher in order and record status in site/public/data/meta.json.
 
 Usage (from the repo root):
-    python pipeline/run_all.py              # run everything
+    python pipeline/run_all.py              # run everything except weekly-only fetchers (money)
     python pipeline/run_all.py --only NAME  # run one fetcher (repeatable)
     python pipeline/run_all.py --list       # list fetchers
 
@@ -40,6 +40,9 @@ def main() -> int:
             print(f"Unknown fetcher(s): {', '.join(sorted(unknown))}", file=sys.stderr)
             return 2
         fetchers = [f for f in fetchers if f.NAME in args.only]
+    else:
+        # Fetchers on their own schedule (e.g. money, weekly) run only when named.
+        fetchers = [f for f in fetchers if getattr(f, "RUN_BY_DEFAULT", True)]
 
     meta = read_json("meta.json", default={}) or {}
     meta.setdefault("sources", {})

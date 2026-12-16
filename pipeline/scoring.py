@@ -219,3 +219,97 @@ def bipartisanship(my_bills_cosponsors: dict[str, int], my_cosponsored: dict[str
         bits.append(f"{parts['i_cosponsor_their_bills'] * 100:.0f}% of bills they cosponsor were written by the other party")
     inputs["weightsUsed"] = {k: round(v, 3) for k, v in used_w.items()}
     return _meter(score, cfg, "; ".join(bits) + f" ({target * 100:.0f}% counts as fully bipartisan).", inputs)
+
+
+# --------------------------------------------------------------------------- money
+
+def _money_base(cyc: dict, share_base: str) -> float | None:
+    """The amount shares are measured against for one cycle (None if unknown)."""
+    v = cyc.get("receipts") if share_base == "receipts" else cyc.get("contributions")
+    return float(v) if v is not None else None
+
+
+def donor_shares(cyc: dict, share_base: str = "contributions") -> dict[str, float | None]:
+    """Shares (0-1 of the base) used by the donor meter, from one cycle's money summary.
+
+    cyc keys (dollars; None = unknown): receipts, contributions, individualUnitemized,
+    individualItemized, pac, and homeStateItemizedShare (0-1: share of itemized individual
+    money that came from the member's own state, from the FEC by-state totals).
+    """
+    base = _money_base(cyc, share_base)
+    out: dict[str, float | None] = {"small_dollar_share": None, "pac_share": None,
+                                    "home_state_share": None, "out_of_state_share": None}
+    if not base or base <= 0:
+        return out
+    if cyc.get("individualUnitemized") is not None:
+        out["small_dollar_share"] = cyc["individualUnitemized"] / base
+    if cyc.get("pac") is not None:
+        out["pac_share"] = cyc["pac"] / base
+    home = cyc.get("homeStateItemizedShare")
+    if home is not None and cyc.get("individualItemized") is not None:
+        itemized = cyc["individualItemized"] / base
+        out["home_state_share"] = itemized * home
+        out["out_of_state_share"] = itemized * (1 - home)
+    return out
+
+
+def _combine_cycles(cycles: list[dict]) -> dict:
+    """Add several cycles' dollar amounts; the home-state share is weighted by itemized money."""
+    keys = ("receipts", "contributions", "individualUnitemized", "individualItemized", "pac")
+    out: dict[str, Any] = {"cycle": "+".join(str(c.get("cycle")) for c in cycles)}
+    for k in keys:
+        vals = [c.get(k) for c in cycles]
+        out[k] = None if any(v is None for v in vals) else sum(vals)
+    homes = [(c.get("homeStateItemizedShare"), c.get("individualItemized") or 0) for c in cycles]
+    if all(h is not None for h, _ in homes) and sum(w for _, w in homes) > 0:
+        out["homeStateItemizedShare"] = sum(h * w for h, w in homes) / sum(w for _, w in homes)
+    else:
+        out["homeStateItemizedShare"] = None
+    return out
+
+
+def donor_sources(cycles: list[dict], cfg: dict) -> dict:
+    """Donor-sources meter. cycles: per-cycle money summaries, newest first (see donor_shares)."""
+    c = cfg.get("donor_sources", {})
+    share_base = c.get("share_base", "contributions")
+    min_base = float(c.get("min_receipts", 10000))
+    n = max(1, int(c.get("cycles", 1)))
+    rewards = {k: float(v) for k, v in (c.get("rewards") or {}).items()}
+    penalties = {k: float(v) for k, v in (c.get("penalties") or {}).items()}
+    caps = {k: float(v) for k, v in (c.get("caps") or {}).items()}
+    floor, ceiling = float(c.get("floor", -0.3)), float(c.get("ceiling", 0.4))
+    cycles = [x for x in cycles if x]
+    if not cycles:
+        return _meter(None, cfg, "No campaign-finance data found for this member.", {}, enough=False)
+
+    chosen = _combine_cycles(cycles[:n]) if n > 1 else cycles[0]
+    used_fallback = False
+    if (_money_base(chosen, share_base) or 0) < min_base and n == 1 and c.get("fallback_to_previous_cycle", True) \
+            and len(cycles) > 1 and (_money_base(cycles[1], share_base) or 0) >= min_base:
+        chosen, used_fallback = cycles[1], True
+    base = _money_base(chosen, share_base)
+    shares = donor_shares(chosen, share_base)
+    inputs: dict[str, Any] = {
+        "cycle": chosen.get("cycle"), "shareBase": share_base, "baseDollars": round(base) if base is not None else None,
+        "shares": {k: (round(v, 3) if v is not None else None) for k, v in shares.items()},
+        "rewardWeights": rewards, "penaltyWeights": penalties, "floor": floor, "ceiling": ceiling,
+    }
+    if used_fallback:
+        inputs["note"] = "The current cycle has too little money so far; the previous cycle is scored."
+    if base is None or base < min_base:
+        return _meter(None, cfg, f"Less than ${min_base:,.0f} raised in the cycle scored; not enough data.", inputs, enough=False)
+    missing = [k for k in (*rewards, *penalties) if shares.get(k) is None]
+    if missing:
+        inputs["missing"] = missing
+        return _meter(None, cfg, "Some money details are missing from the FEC (" + ", ".join(missing).replace("_", " ")
+                      + "); not scored.", inputs, enough=False)
+    capped = {k: min(v, caps.get(k, 1.0)) for k, v in shares.items() if v is not None}
+    raw = sum(w * capped[k] for k, w in rewards.items()) - sum(w * capped[k] for k, w in penalties.items())
+    inputs["raw"] = round(raw, 4)
+    score = 100.0 * (raw - floor) / (ceiling - floor) if ceiling != floor else 0.0
+    pct = lambda k: f"{shares[k] * 100:.0f}%"  # noqa: E731
+    base_word = "money given directly to the campaign" if share_base == "contributions" else "all money received"
+    expl = (f"Of {base_word} in {chosen.get('cycle')}: {pct('small_dollar_share')} small gifts under $200, "
+            f"{pct('home_state_share')} larger gifts from home-state donors, {pct('out_of_state_share')} from "
+            f"out-of-state donors, {pct('pac_share')} from PACs.")
+    return _meter(score, cfg, expl, inputs)

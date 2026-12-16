@@ -4005,15 +4005,15 @@
     "attendance": {
       "score": 97.2,
       "band": "good",
-      "explanation": "Voted in 311 of 320 roll calls (97.2%) held in the last 365 days.",
+      "explanation": "Voted in 310 of 319 roll calls (97.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 311,
+        "votesHeld": 319,
+        "votesCast": 310,
         "votesMissed": 9,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4027,7 +4027,7 @@
         "votesWithParty": 271,
         "votesAgainstParty": 4,
         "skippedLopsided": 13,
-        "skippedNotPartisan": 23,
+        "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -4083,8 +4083,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:01Z",
+    "donorSources": {
+      "score": 50.3,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 23% small gifts under $200, 29% larger gifts from home-state donors, 22% from out-of-state donors, 25% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 10244091,
+        "shares": {
+          "small_dollar_share": 0.229,
+          "pac_share": 0.251,
+          "home_state_share": 0.292,
+          "out_of_state_share": 0.222
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0523,
+        "committee": "C00895763",
+        "fetched": "2026-12-15T02:49:51Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 15518825.84,
+    "contributions": 10244091.32,
+    "smallDollarPct": 22.9,
+    "pacPct": 25.1,
+    "homeStatePct": 56.8,
+    "cashOnHand": 645424.85,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001244.json",
+    "committee": {
+      "id": "C00895763",
+      "name": "MOODY FOR FLORIDA",
+      "url": "https://www.fec.gov/data/committee/C00895763/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T02:49:51Z"
   }
 }

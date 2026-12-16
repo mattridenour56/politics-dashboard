@@ -8554,15 +8554,15 @@
     "attendance": {
       "score": 99.1,
       "band": "good",
-      "explanation": "Voted in 317 of 320 roll calls (99.1%) held in the last 365 days.",
+      "explanation": "Voted in 316 of 319 roll calls (99.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 317,
+        "votesHeld": 319,
+        "votesCast": 316,
         "votesMissed": 3,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -8576,7 +8576,7 @@
         "votesWithParty": 281,
         "votesAgainstParty": 0,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 24,
+        "skippedNotPartisan": 23,
         "windowDays": 365,
         "comparedWith": "Democrats"
       },
@@ -8633,8 +8633,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:01Z",
+    "donorSources": {
+      "score": 51.2,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 26% small gifts under $200, 23% larger gifts from home-state donors, 29% from out-of-state donors, 21% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 3554318,
+        "shares": {
+          "small_dollar_share": 0.255,
+          "pac_share": 0.206,
+          "home_state_share": 0.233,
+          "out_of_state_share": 0.288
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0581,
+        "committee": "C00196774",
+        "fetched": "2026-12-15T02:54:12Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 6214528.57,
+    "contributions": 3554317.98,
+    "smallDollarPct": 25.5,
+    "pacPct": 20.6,
+    "homeStatePct": 44.8,
+    "cashOnHand": 400606.25,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M000133.json",
+    "committee": {
+      "id": "C00196774",
+      "name": "THE MARKEY COMMITTEE",
+      "url": "https://www.fec.gov/data/committee/C00196774/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T02:54:12Z"
   }
 }

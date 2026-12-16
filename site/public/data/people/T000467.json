@@ -4349,15 +4349,15 @@
     "attendance": {
       "score": 98.2,
       "band": "good",
-      "explanation": "Voted in 378 of 385 roll calls (98.2%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 383 roll calls (98.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 378,
+        "votesHeld": 383,
+        "votesCast": 376,
         "votesMissed": 7,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4370,7 +4370,7 @@
         "votesCounted": 262,
         "votesWithParty": 253,
         "votesAgainstParty": 9,
-        "skippedLopsided": 83,
+        "skippedLopsided": 81,
         "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4428,8 +4428,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:04Z",
+    "donorSources": {
+      "score": 23.4,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 3% small gifts under $200, 22% larger gifts from home-state donors, 18% from out-of-state donors, 58% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2154646,
+        "shares": {
+          "small_dollar_share": 0.027,
+          "pac_share": 0.576,
+          "home_state_share": 0.218,
+          "out_of_state_share": 0.179
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1365,
+        "committee": "C00444620",
+        "fetched": "2026-12-15T07:22:39Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2232307.64,
+    "contributions": 2154645.57,
+    "smallDollarPct": 2.7,
+    "pacPct": 57.6,
+    "homeStatePct": 54.9,
+    "cashOnHand": 547093.8,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/T000467.json",
+    "committee": {
+      "id": "C00444620",
+      "name": "FRIENDS OF GLENN THOMPSON",
+      "url": "https://www.fec.gov/data/committee/C00444620/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T07:22:39Z"
   }
 }

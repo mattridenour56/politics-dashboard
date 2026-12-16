@@ -3352,15 +3352,15 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 384 of 385 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 382 of 383 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 384,
+        "votesHeld": 383,
+        "votesCast": 382,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -3373,7 +3373,7 @@
         "votesCounted": 264,
         "votesWithParty": 257,
         "votesAgainstParty": 7,
-        "skippedLopsided": 85,
+        "skippedLopsided": 83,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3429,8 +3429,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:04Z",
+    "donorSources": {
+      "score": 43.7,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 0% small gifts under $200, 32% larger gifts from home-state donors, 35% from out-of-state donors, 8% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2552250,
+        "shares": {
+          "small_dollar_share": 0.002,
+          "pac_share": 0.076,
+          "home_state_share": 0.317,
+          "out_of_state_share": 0.354
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0062,
+        "committee": "C00461822",
+        "fetched": "2026-12-15T07:33:30Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2807691.02,
+    "contributions": 2552249.98,
+    "smallDollarPct": 0.2,
+    "pacPct": 7.6,
+    "homeStatePct": 47.2,
+    "cashOnHand": 4690752.82,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/F000459.json",
+    "committee": {
+      "id": "C00461822",
+      "name": "CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC.",
+      "url": "https://www.fec.gov/data/committee/C00461822/",
+      "lastFiled": "2026-11-30"
+    },
+    "fetched": "2026-12-15T07:33:30Z"
   }
 }

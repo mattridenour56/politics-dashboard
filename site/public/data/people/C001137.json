@@ -2123,15 +2123,15 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 384 of 385 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 382 of 383 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 384,
+        "votesHeld": 383,
+        "votesCast": 382,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -2144,7 +2144,7 @@
         "votesCounted": 264,
         "votesWithParty": 259,
         "votesAgainstParty": 5,
-        "skippedLopsided": 85,
+        "skippedLopsided": 83,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2200,8 +2200,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 32.4,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 8% small gifts under $200, 28% larger gifts from home-state donors, 14% from out-of-state donors, 49% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 2273158,
+        "shares": {
+          "small_dollar_share": 0.081,
+          "pac_share": 0.493,
+          "home_state_share": 0.282,
+          "out_of_state_share": 0.144
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.0735,
+        "committee": "C00865592",
+        "fetched": "2026-12-15T04:20:41Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 3002472.08,
+    "contributions": 2273158.18,
+    "smallDollarPct": 8.1,
+    "pacPct": 49.3,
+    "homeStatePct": 66.2,
+    "cashOnHand": 62409.16,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/C001137.json",
+    "committee": {
+      "id": "C00865592",
+      "name": "JEFF CRANK FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00865592/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:20:41Z"
   }
 }

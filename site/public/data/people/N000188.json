@@ -4294,17 +4294,17 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.4,
+      "score": 96.3,
       "band": "good",
-      "explanation": "Voted in 371 of 385 roll calls (96.4%) held in the last 365 days.",
+      "explanation": "Voted in 369 of 383 roll calls (96.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 371,
+        "votesHeld": 383,
+        "votesCast": 369,
         "votesMissed": 14,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4317,7 +4317,7 @@
         "votesCounted": 261,
         "votesWithParty": 252,
         "votesAgainstParty": 9,
-        "skippedLopsided": 77,
+        "skippedLopsided": 75,
         "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4373,8 +4373,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:03Z",
+    "donorSources": {
+      "score": 23.1,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 1% small gifts under $200, 24% larger gifts from home-state donors, 19% from out-of-state donors, 57% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1902292,
+        "shares": {
+          "small_dollar_share": 0.006,
+          "pac_share": 0.568,
+          "home_state_share": 0.239,
+          "out_of_state_share": 0.187
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1386,
+        "committee": "C00558320",
+        "fetched": "2026-12-15T06:24:01Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:44Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 2149166.88,
+    "contributions": 1902292.33,
+    "smallDollarPct": 0.6,
+    "pacPct": 56.8,
+    "homeStatePct": 56.1,
+    "cashOnHand": 2485410.76,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/N000188.json",
+    "committee": {
+      "id": "C00558320",
+      "name": "DONALD NORCROSS FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00558320/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T06:24:01Z"
   }
 }

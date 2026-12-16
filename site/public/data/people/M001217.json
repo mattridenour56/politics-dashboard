@@ -4179,15 +4179,15 @@
     "attendance": {
       "score": 95.8,
       "band": "good",
-      "explanation": "Voted in 369 of 385 roll calls (95.8%) held in the last 365 days.",
+      "explanation": "Voted in 367 of 383 roll calls (95.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 385,
-        "votesCast": 369,
+        "votesHeld": 383,
+        "votesCast": 367,
         "votesMissed": 16,
         "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-16",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -4200,7 +4200,7 @@
         "votesCounted": 250,
         "votesWithParty": 228,
         "votesAgainstParty": 22,
-        "skippedLopsided": 84,
+        "skippedLopsided": 82,
         "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4257,8 +4257,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 43.3,
+      "band": "fair",
+      "explanation": "Of money given directly to the campaign in 2026: 14% small gifts under $200, 23% larger gifts from home-state donors, 45% from out-of-state donors, 18% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 5748614,
+        "shares": {
+          "small_dollar_share": 0.139,
+          "pac_share": 0.181,
+          "home_state_share": 0.233,
+          "out_of_state_share": 0.447
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": 0.0031,
+        "committee": "C00807628",
+        "fetched": "2026-12-15T04:42:50Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 6566546.62,
+    "contributions": 5748613.88,
+    "smallDollarPct": 13.9,
+    "pacPct": 18.1,
+    "homeStatePct": 34.3,
+    "cashOnHand": 181793.03,
+    "coverageEnd": "2026-11-23",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/M001217.json",
+    "committee": {
+      "id": "C00807628",
+      "name": "JARED MOSKOWITZ FOR CONGRESS",
+      "url": "https://www.fec.gov/data/committee/C00807628/",
+      "lastFiled": "2026-12-03"
+    },
+    "fetched": "2026-12-15T04:42:50Z"
   }
 }

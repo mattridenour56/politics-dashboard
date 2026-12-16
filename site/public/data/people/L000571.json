@@ -5001,15 +5001,15 @@
     "attendance": {
       "score": 97.5,
       "band": "good",
-      "explanation": "Voted in 312 of 320 roll calls (97.5%) held in the last 365 days.",
+      "explanation": "Voted in 311 of 319 roll calls (97.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 312,
+        "votesHeld": 319,
+        "votesCast": 311,
         "votesMissed": 8,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-15",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-14"
       },
       "enoughData": true
@@ -5023,7 +5023,7 @@
         "votesWithParty": 277,
         "votesAgainstParty": 0,
         "skippedLopsided": 12,
-        "skippedNotPartisan": 23,
+        "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
       },
@@ -5081,8 +5081,57 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-15T04:37:02Z",
+    "donorSources": {
+      "score": 18.8,
+      "band": "poor",
+      "explanation": "Of money given directly to the campaign in 2026: 7% small gifts under $200, 4% larger gifts from home-state donors, 24% from out-of-state donors, 60% from PACs.",
+      "inputs": {
+        "cycle": 2026,
+        "shareBase": "contributions",
+        "baseDollars": 1161694,
+        "shares": {
+          "small_dollar_share": 0.071,
+          "pac_share": 0.6,
+          "home_state_share": 0.036,
+          "out_of_state_share": 0.239
+        },
+        "rewardWeights": {
+          "small_dollar_share": 0.4,
+          "home_state_share": 0.2
+        },
+        "penaltyWeights": {
+          "pac_share": 0.3,
+          "out_of_state_share": 0.1
+        },
+        "floor": -0.3,
+        "ceiling": 0.4,
+        "raw": -0.1684,
+        "committee": "C00443580",
+        "fetched": "2026-12-15T03:17:03Z"
+      },
+      "enoughData": true
+    },
+    "computed": "2026-12-15T08:33:43Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
+  },
+  "money": {
+    "cycle": 2026,
+    "raised": 1493103.64,
+    "contributions": 1161693.58,
+    "smallDollarPct": 7.1,
+    "pacPct": 60.0,
+    "homeStatePct": 13.2,
+    "cashOnHand": 815391.08,
+    "coverageEnd": "2026-09-30",
+    "note": "Percentages are of money given directly to the campaign (contributions); home-state % is of itemized individual money.",
+    "source": "data/money/L000571.json",
+    "committee": {
+      "id": "C00443580",
+      "name": "LUMMIS FOR WYOMING INC.",
+      "url": "https://www.fec.gov/data/committee/C00443580/",
+      "lastFiled": "2026-11-25"
+    },
+    "fetched": "2026-12-15T03:17:03Z"
   }
 }
