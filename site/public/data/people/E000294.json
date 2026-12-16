@@ -1,6 +1,6 @@
 {
   "id": "E000294",
-  "generated": "2026-12-16T02:59:07Z",
+  "generated": "2026-12-16T18:04:23Z",
   "name": "Tom Emmer",
   "first": "Tom",
   "last": "Emmer",
@@ -483,7 +483,7 @@
         "id": "hr7156-119",
         "label": "H.R. 7156",
         "title": "SCAM Act",
-        "introduced": "2026-02-23",
+        "introduced": "2026-01-20",
         "policyArea": "Immigration",
         "stage": "introduced",
         "cosponsors": 52,
@@ -538,10 +538,10 @@
         "introduced": "2025-07-15",
         "policyArea": "Armed Forces and National Security",
         "stage": "committee_action",
-        "cosponsors": 159,
+        "cosponsors": 160,
         "cosponsorParties": {
           "R": 101,
-          "D": 58
+          "D": 59
         },
         "latestAction": {
           "date": "2026-06-30",
@@ -706,16 +706,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5437"
       },
       {
-        "id": "hr7300-119",
-        "label": "H.R. 7300",
-        "title": "Make Elections Great Again Act",
-        "introduced": "2026-02-04",
-        "sponsor": "S001213",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7300"
-      },
-      {
         "id": "hr7320-119",
         "label": "H.R. 7320",
         "title": "Minnesota Voter Integrity Act of 2026",
@@ -734,6 +724,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7296"
+      },
+      {
+        "id": "hr7300-119",
+        "label": "H.R. 7300",
+        "title": "Make Elections Great Again Act",
+        "introduced": "2026-01-30",
+        "sponsor": "S001213",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7300"
       },
       {
         "id": "hr6955-119",
@@ -772,7 +772,7 @@
         "introduced": "2025-07-14",
         "sponsor": "S000344",
         "sponsorParty": "D",
-        "stage": "passed_one_chamber",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4382"
       },
       {
@@ -936,16 +936,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/452"
       },
       {
-        "id": "hr142-119",
-        "label": "H.R. 142",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-01-14",
-        "sponsor": "C001039",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/142"
-      },
-      {
         "id": "hr224-119",
         "label": "H.R. 224",
         "title": "Disabled Veterans Housing Support Act",
@@ -984,6 +974,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/22"
+      },
+      {
+        "id": "hr142-119",
+        "label": "H.R. 142",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-01-03",
+        "sponsor": "C001039",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/142"
       }
     ],
     "note": "Some cosponsor lists still come from current members' own lists; former members are missing until the nightly run fetches those bills in detail.",
@@ -993,15 +993,15 @@
     "attendance": {
       "score": 97.4,
       "band": "good",
-      "explanation": "Voted in 380 of 390 roll calls (97.4%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 384 roll calls (97.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 390,
-        "votesCast": 380,
+        "votesHeld": 384,
+        "votesCast": 374,
         "votesMissed": 10,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-16",
+        "firstVote": "2025-12-17",
         "lastVote": "2026-12-15"
       },
       "enoughData": true
@@ -1009,10 +1009,10 @@
     "partyLine": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 265 of 265 party-split votes (100.0%).",
+      "explanation": "Voted with Republicans on 259 of 259 party-split votes (100.0%).",
       "inputs": {
-        "votesCounted": 265,
-        "votesWithParty": 265,
+        "votesCounted": 259,
+        "votesWithParty": 259,
         "votesAgainstParty": 0,
         "skippedLopsided": 81,
         "skippedNotPartisan": 33,
@@ -1047,14 +1047,14 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 20.0,
+      "score": 20.3,
       "band": "poor",
       "explanation": "17% of cosponsors on their bills are from the other party; 3% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 9,
         "cosponsorsOnMyBills": {
           "same": 324,
-          "other": 65
+          "other": 66
         },
         "billsICosponsored": {
           "same": 29,
@@ -1062,7 +1062,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.167,
+          "others_cosponsor_my_bills": 0.169,
           "i_cosponsor_their_bills": 0.033
         },
         "weightsUsed": {
@@ -1102,7 +1102,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-16T03:02:39Z",
+    "computed": "2026-12-16T18:54:40Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
