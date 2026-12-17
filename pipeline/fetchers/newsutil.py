@@ -31,14 +31,20 @@ class SourceError(RuntimeError):
     """A news source answered, but not with usable results (e.g. a GDELT error message)."""
 
 
-# GDELT refuses some shared machines outright (HTTP 429 on every request). After this many
-# failures in a row with no success in this run, stop asking it and let callers fall back.
+# GDELT refuses some shared machines (HTTP 429), always or now and then. A refused request is
+# not retried (Google News covers it); GDELT is dropped for the rest of the run after
+# GDELT_GIVE_UP_AFTER refusals in a row, or when more than half of at least
+# GDELT_RATIO_MIN_TRIES requests failed.
 GDELT_GIVE_UP_AFTER = 4
-_gdelt = {"ok": 0, "fail_streak": 0}
+GDELT_RATIO_MIN_TRIES = 20
+_gdelt = {"ok": 0, "fail": 0, "fail_streak": 0}
 
 
 def gdelt_available() -> bool:
-    return _gdelt["ok"] > 0 or _gdelt["fail_streak"] < GDELT_GIVE_UP_AFTER
+    if _gdelt["fail_streak"] >= GDELT_GIVE_UP_AFTER:
+        return False
+    tries = _gdelt["ok"] + _gdelt["fail"]
+    return not (tries >= GDELT_RATIO_MIN_TRIES and _gdelt["fail"] > _gdelt["ok"])
 
 
 def canonical_url(url: str) -> str:
@@ -152,9 +158,10 @@ def gdelt_search(query: str, days: int, max_records: int, min_interval: float) -
         raise SourceError("GDELT: skipped for the rest of this run after repeated refusals")
     url = gdelt_query_url(query, days, max_records)
     try:
-        resp = http_get(url, min_interval=min_interval, timeout=60, retries=2)
+        resp = http_get(url, min_interval=min_interval, timeout=60, retries=1)
     except RuntimeError:
         _gdelt["fail_streak"] += 1
+        _gdelt["fail"] += 1
         raise
     _gdelt["fail_streak"] = 0
     _gdelt["ok"] += 1

@@ -120,16 +120,17 @@
       "seconds": 613.0
     },
     "news": {
-      "lastAttempt": "2026-12-17T13:35:09Z",
+      "lastAttempt": "2026-12-17T13:55:55Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T13:35:09Z",
-      "items": 199,
+      "lastSuccess": "2026-12-17T13:55:55Z",
+      "items": 342,
       "warnings": [
-        "gdelt: 5 searches failed and 194 were skipped after that; first error: GDELT: skipped for the rest of this run after repeated refusals"
+        "gdelt: 341 searches failed and 0 were skipped after that; first error: GET failed after 1 tries: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22Susan+Collins%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=7d&maxrecords=75&sort=DateDe",
+        "google: 2 searches failed and 0 were skipped after that; first error: GET failed after 3 tries: HTTP 429 for https://news.google.com/rss/search?q=%22Gilbert+Cisneros%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
       ],
       "error": null,
-      "seconds": 608.1
+      "seconds": 1200.2
     }
   },
-  "lastRun": "2026-12-17T13:45:17Z"
+  "lastRun": "2026-12-17T14:15:55Z"
 }

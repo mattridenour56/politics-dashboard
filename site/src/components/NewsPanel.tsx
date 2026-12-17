@@ -54,7 +54,8 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
 
       <p class="muted small">
         Found by searching <a href={n.sources.gdelt} target="_blank" rel="noopener">GDELT</a> and{' '}
-        <a href={n.sources.googleNews} target="_blank" rel="noopener">Google News</a> for <span class="mono">{n.query.google}</span>.
+        <a href={n.sources.googleNews} target="_blank" rel="noopener">Google News</a> for <span class="mono">{n.query.google}</span>
+        {n.lastStatus?.gdelt && n.lastStatus.gdelt !== 'ok' && <> (GDELT could not be reached on the last search, so these came from Google News)</>}.
         {' '}Last searched {ago(n.lastSearched?.gdelt ?? n.lastSearched?.google)}; searched {n.nextSearch}.
         {' '}Links go to the outlets; some may be paywalled. <a href={dataUrl(`news/${id}.json`)} target="_blank" rel="noopener">Data file</a>.
       </p>
