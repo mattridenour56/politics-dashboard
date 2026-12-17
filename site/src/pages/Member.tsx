@@ -3,6 +3,8 @@ import { useCore } from '../context';
 import { dataUrl, ready, useMajorBills, usePerson, useVotes, votesPath } from '../data';
 import { fmtDate, money, PARTY_NAME, STAGE_TEXT } from '../format';
 import { MoneyPanel } from '../components/MoneyPanel';
+import { NewsPanel } from '../components/NewsPanel';
+import { ExecActions } from '../components/ExecActions';
 import { METERS } from '../meters';
 import { groupHref, memberHref } from '../router';
 import { POSITION_TEXT, position, voteKind } from '../votes';
@@ -111,11 +113,8 @@ function CongressPanels({ p, file }: { p: Person; file: string }) {
       <Panel title="Issue allies" summary="coming in Phase 7">
         {() => <p class="muted">Who this member works with on each issue (shared votes, cosponsorships and caucuses) arrives in Phase 7.</p>}
       </Panel>
-      <Panel title="News" summary="coming in Phase 6">
-        {() => (
-          <p class="muted">News links and footage arrive in Phase 6.
-            {p.contact?.rss && <> Meanwhile, the member's own <a href={p.contact.rss} target="_blank" rel="noopener">press feed</a>.</>}</p>
-        )}
+      <Panel title="News" id="news" summary="stories from the last 30 days, footage links">
+        {() => <NewsPanel id={p.id} rss={p.contact?.rss} />}
       </Panel>
       <Panel title="More about this person" summary="outside profiles">
         {() => (
@@ -303,14 +302,10 @@ function ExecutivePanels({ p }: { p: Person }) {
             {p.contact?.phone && <a class="btn" href={`tel:${p.contact.phone}`}>☎ {p.contact.phone}</a>}</p>
         )}
       </Panel>
-      <Panel title="Policy actions" summary="executive orders, rules — Phase 6" open>
-        {() => (
-          <p class="muted">Actions from the Federal Register arrive in Phase 6.
-            {fr?.agencyUrl && <> Meanwhile: <a href={fr.agencyUrl} target="_blank" rel="noopener">this agency on the Federal Register</a>.</>}
-            {fr?.presidentUrl && <> <a href={fr.presidentUrl} target="_blank" rel="noopener">Presidential documents</a>.</>}</p>
-        )}
+      <Panel title="Policy actions" id="actions" summary={fr?.presidentUrl ? 'executive orders, memoranda, proclamations (last 90 days)' : 'final and proposed rules, notices (last 90 days)'} open>
+        {() => <ExecActions id={p.id} />}
       </Panel>
-      <Panel title="News" summary="Phase 6">{() => <p class="muted">News links arrive in Phase 6.</p>}</Panel>
+      <Panel title="News" id="news" summary="stories from the last 30 days, footage links">{() => <NewsPanel id={p.id} />}</Panel>
       {p.notes && p.notes.length > 0 && <p class="muted small">{p.notes.join(' ')}</p>}
       <p class="muted small">Source: <Ext href={p.sources?.roster}>whitehouse.gov</Ext> · <Ext href={p.sources?.config}>config/executive.yaml</Ext>{p.sources?.checked && ` (checked ${fmtDate(p.sources.checked)})`}</p>
     </div>

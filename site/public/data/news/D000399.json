@@ -1,0 +1,61 @@
+{
+  "id": "D000399",
+  "name": "Lloyd Doggett",
+  "generated": "2026-12-17T13:44:32Z",
+  "windowDays": 30,
+  "searchDays": 7,
+  "query": {
+    "name": "Lloyd Doggett",
+    "gdelt": "\"Lloyd Doggett\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
+    "google": "\"Lloyd Doggett\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+  },
+  "lastSearched": {
+    "google": "2026-12-17T13:44:32Z"
+  },
+  "lastStatus": {
+    "gdelt": "skipped: failing tonight",
+    "google": "ok"
+  },
+  "nextSearch": "every 3 nights",
+  "sources": {
+    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Lloyd+Doggett%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
+    "googleNews": "https://news.google.com/search?q=%22Lloyd+Doggett%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
+    "googleRss": "https://news.google.com/rss/search?q=%22Lloyd+Doggett%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
+  },
+  "footage": {
+    "cspanPerson": "https://www.c-span.org/person/?36810",
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=Lloyd+Doggett",
+    "floorVideo": {
+      "label": "House floor video (Office of the Clerk)",
+      "url": "https://live.house.gov/"
+    },
+    "floorDays": null,
+    "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
+  },
+  "synopsis": "ai/news/D000399.json (written by the Phase 7 Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkt0YzNoRGUzdEJrT2g2QXM0Q09ObDNaYnd2YUU4Q1hnRndYZ1Rzc1ZMaVhScHNVNWNaYk9CbGVmQ19BVE5oU1BrbHoxN05sdUFPbmthc1NWSERJeTlKVXExUFpPYlp2V3MxV2kwSUswc1M4R1I2S0U3OElSay1Dd3VfaEJtUFA2UlY0X2NxTjhIcHhrcmlXNkU4QQ?oc=5",
+      "title": "What the State of New York Can Learn from the Texas Legislature",
+      "outlet": "Reporting Texas",
+      "domain": "reportingtexas.com",
+      "date": "2026-12-16T21:23:14Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQU10U3E4YjNoem50TllaNDFxcVpKYkJKeVBvYnprdEVjLVdGUjRXVF83c2wzUHBJcnViUkktbGFZSDFOaTZuRW5iaTE0WnRRdjJkRWFoUURfcDVlLVZuMHZCZ012QlVOMXRzbjRpNUJvOVVKUmJQQ3ItVUZ4cVBOSHNxcUFVYUxIbjM1MmlPTjNUZmVqaXFKYkxxVFZ0djFMX3hERVFKWFZTX1R6NlljdlQ1bElHUXRudW5KaWlQeGl4R0JWZmNCbFhiUjFVc1U?oc=5",
+      "title": "US Rep. Doggett gives farewell address on House floor",
+      "outlet": "KVUE",
+      "domain": "kvue.com",
+      "date": "2026-12-11T22:11:12Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    }
+  ]
+}

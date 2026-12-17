@@ -365,10 +365,15 @@ Written by: `major_bills`, using `config/major_bills.yaml` (any rule makes a bil
       "sponsor": "A000375", "sponsorParty": "R", "cosponsorCount": 3, "cosponsorParties": { "D": 1, "R": 2 },
       "floorVotes": [ { "id": "h119-2-301", "chamber": "house", "date": "...", "question": "On Passage",
                         "result": "Passed", "source": "https://clerk.house.gov/evs/2026/roll301.xml" } ],
-      "newsMentions": null }             // filled in Phase 6
+      "newsMentions": 34,                // news articles in the last news_window_days; null = not counted yet
+      "news": { "count": 34, "capped": false, "checked": "2026-12-17", "title": "Laken Riley Act",
+                "source": "https://news.google.com/search?q=..." } }   // null when not counted; source = the search behind the count
   ]
 }
 ```
+
+`newsMentions` comes from `news/bills.json` (the `bill_news` step). A count older than
+`news_window_days` is treated as null.
 
 ## `today.json` — "in DC today"
 
@@ -484,6 +489,179 @@ How it is built (about 12 API requests per member):
 Percentages in `summary`: small-dollar % and PAC % are of `contributions` (money given directly to
 the campaign); home-state % is of itemized individual money with an address.
 
+## `news/{id}.json` — news links and footage per person (nightly, rotating)
+
+Written by: `news` (`pipeline/fetchers/news.py`, helpers in `newsutil.py`). One file per person in
+`index.json`. Search = quoted name + role word, on the [GDELT DOC 2.0 API](https://api.gdeltproject.org/api/v2/doc/doc)
+and the Google News RSS search. Each night searches a rotating share of people
+(`news.rotation_groups` in `config/pipeline.yaml`) plus everyone on `config/watchlist.yaml`;
+stories are kept `keep_days` (30), so the file always holds the last month. Merged and
+de-duplicated by URL and near-identical headline.
+
+```json
+{
+  "id": "S000033", "name": "Bernard Sanders", "generated": "2026-12-17T08:10:00Z",
+  "windowDays": 30, "searchDays": 7,
+  "query": { "name": "Bernie Sanders", "gdelt": "\"Bernie Sanders\" Senator sourcelang:english",
+             "google": "\"Bernie Sanders\" (Senator OR Sen.)" },
+  "lastSearched": { "gdelt": "2026-12-17T08:10:00Z", "google": "2026-12-17T08:10:03Z" },  // per source; null = never
+  "lastStatus": { "gdelt": "ok", "google": "ok" },        // "ok" | "error" | "skipped: failing tonight"
+  "nextSearch": "every 3 nights",                          // or "nightly" (watchlist)
+  "sources": { "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?...&format=html",   // human-readable searches
+               "googleNews": "https://news.google.com/search?q=...", "googleRss": "https://news.google.com/rss/search?q=...",
+               "config": "https://github.com/.../config/pipeline.yaml" },
+  "footage": {
+    "cspanPerson": "https://www.c-span.org/person/?994",   // null without a C-SPAN id
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=Bernie+Sanders",
+    "floorVideo": { "label": "Senate floor video archive", "url": "https://www.senate.gov/floor/" },  // null for executive
+    "floorDays": null,                                     // reserved: days they spoke, when a free source exists
+    "note": "..."
+  },
+  "synopsis": "ai/news/S000033.json (written by the Phase 7 Claude task; absent until then)",
+  "items": [                                               // newest first, at most max_items_per_person
+    { "url": "https://www.example.com/story", "title": "Sanders ...", "outlet": "The Paper",   // outlet null if only the domain is known
+      "domain": "example.com", "date": "2026-12-16T15:00:00Z",
+      "video": false,                                      // YouTube, C-SPAN, network video pages, "WATCH:" headlines
+      "found": ["gdelt", "google"] }                       // which searches returned it
+  ]
+}
+```
+
+Google News links are news.google.com redirect links (they open the story). When the same story
+comes from GDELT too, the direct link is kept.
+
+## `news/bills.json` — news mention counts per candidate bill (nightly)
+
+Written by: `bill_news`, before `major_bills`. Candidates: last night's major bills, bills with at
+least `news.bill_candidate_min_cosponsors` cosponsors, and bills past "introduced" with action in the
+last `news_window_days`. At most `news.bill_max_queries_per_run` searches a night, oldest count first;
+each count is redone after `bill_recount_days`. One bill per line.
+
+```json
+{
+  "generated": "...", "congress": 119, "windowDays": 30, "source": "...", "about": "...",
+  "state": { "candidates": 1800, "dueTonight": 1500, "searched": 150, "googleFallbacks": 0, "titleRequests": 150, "minutes": 14.2 },
+  "bills": [
+    { "id": "hr1-119",
+      "searchTitle": "One Big Beautiful Bill Act",   // popular/short title from Congress.gov (null = none; number used)
+      "count": 250, "capped": true,                  // capped = at least this many
+      "checked": "2026-12-17", "via": "gdelt",       // "gdelt" | "google" (fallback when GDELT refuses)
+      "query": "\"One Big Beautiful Bill Act\" sourcelang:english",
+      "source": "https://api.gdeltproject.org/api/v2/doc/doc?...&format=html",   // human-readable search
+      "error": null }
+  ]
+}
+```
+
+## `executive/{id}.json` — Federal Register actions per executive official (nightly)
+
+Written by: `executive` (`pipeline/fetchers/executive.py`), from the
+[Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1) (no key).
+`id` = the person id from `config/executive.yaml`. Last `executive.days` (90) days.
+President: executive orders, memoranda, proclamations. Departments (agency slug in
+`config/executive.yaml`, sub-agencies included): final rules, proposed rules, and notices that are
+significant or match `executive.notice_keywords`. Press releases from `press_rss` when set.
+
+```json
+{
+  "id": "secretary-of-labor", "name": "Keith Sonderling", "title": "Secretary of Labor",
+  "department": "Department of Labor", "generated": "...", "since": "2026-09-18", "days": 90,
+  "agency": "labor-department", "agencyUrl": "https://www.federalregister.gov/agencies/labor-department",
+  "counts": { "final_rule": 13, "proposed_rule": 8, "notice": 2 },
+  "routine": 2,                         // how many items are marked routine (see below)
+  "searches": [ { "label": "Final and proposed rules", "url": "https://www.federalregister.gov/documents/search?..." } ],
+  "notes": ["No press-release feed confirmed for this department yet (...)"],
+  "error": null,                        // text when tonight's request failed (the previous items are kept)
+  "items": [                            // newest first
+    { "id": "2026-25792",               // Federal Register document number (or the link, for press releases)
+      "kind": "final_rule",             // executive_order | memorandum | proclamation | final_rule | proposed_rule | notice | press_release
+      "kindText": "Final rule", "date": "2026-12-17",   // publication date
+      "signed": null,                   // presidential documents: signing date
+      "number": null,                   // executive order number
+      "title": "...", "action": "Final rule.", "abstract": "... (max 400 chars)",
+      "significant": true,              // EO 12866 significant (null = not stated)
+      "agencies": ["Labor Department", "Wage and Hour Division"],
+      "effective": "2027-01-16", "commentsClose": null,
+      "url": "https://www.federalregister.gov/documents/...", "pdf": "https://www.govinfo.gov/...pdf",
+      "routine": false,                 // title starts with one of executive.routine_title_prefixes (hidden by default)
+      "source": "federal_register" }    // or "press_rss"
+  ]
+}
+```
+
+## `executive/summary.json` — Executive page summary
+
+Written by: `executive`. Per person: `counts`, `total`, `routine`, `searches`, and `latest` (the
+newest `executive.summary_items` non-routine items, same shape as above); `stale: true` when tonight's
+request failed and the previous file was used. Also `since`, `days`, `source`, and `kinds`
+(kind → display text).
+
+## `issues.json` — congressional action per tracked issue (nightly)
+
+Written by: `issues` (`pipeline/fetchers/issues.py`) from `config/issues.yaml`, `bills/{congress}.json`,
+the vote files, `major_bills.json` and `news/bills.json` (popular titles). No downloads.
+
+```json
+{
+  "generated": "...", "congress": 119, "config": "https://github.com/.../config/issues.yaml",
+  "about": "...", "polls": "ai/polls.json",
+  "stages": ["introduced", "committee_action", "reported", "passed_one_chamber", "passed_both", "became_law"],
+  "issues": [
+    { "id": "gun-policy", "name": "Gun policy", "description": "...", "keywords": ["gun", "..."], "policyAreas": ["..."],
+      "counts": { "bills": 137, "major": 9, "withFloorVote": 4, "floorVotes": 7,
+                  "byStage": { "introduced": 110, "committee_action": 12, "reported": 5, "passed_one_chamber": 6, "passed_both": 1, "became_law": 3 } },
+      "bills": [                         // at most max_bills_listed: major first, then furthest stage, most cosponsors
+        { "id": "hr38-119", "label": "H.R. 38", "title": "...", "popularTitle": "Constitutional Concealed Carry Reciprocity Act",
+          "url": "https://www.congress.gov/...", "stage": "reported", "policyArea": "Crime and Law Enforcement",
+          "introduced": "2025-01-03", "latestAction": { "date": "...", "text": "..." },
+          "sponsor": "H001093", "sponsorParty": "R", "cosponsorCount": 160, "cosponsorParties": { "R": 160 },
+          "major": true, "newsMentions": 12,
+          "votes": [ { "id": "h119-1-300", "chamber": "house", "date": "...", "question": "On Passage", "result": "Passed",
+                       "totals": { "yea": 220, "nay": 200, "present": 0, "notVoting": 12, "other": 0 },
+                       "byParty": { "R": { "...": 0 } }, "source": "https://clerk.house.gov/evs/..." } ],   // newest 6
+          "voteCount": 2 } ]
+    }
+  ]
+}
+```
+
+## `ai/polls.json` — public opinion per issue (monthly, Claude task; not created yet)
+
+Written ONLY by the Phase 7 Claude scheduled task, from free published polls (Pew Research, Gallup,
+YouGov, AP-NORC). Until the file exists the Issues page says "awaiting first poll update".
+Every number must be copied from the linked source; nothing is estimated.
+
+```json
+{
+  "generated": "2027-01-05T12:00:00Z",
+  "method": "Copied by hand from each pollster's published release; ...",   // shown on the page
+  "issues": {                            // keyed by issue id from config/issues.yaml
+    "gun-policy": { "summary": "Majorities back universal background checks ...", "updated": "2027-01-05" }   // summary may be null
+  },
+  "polls": [
+    { "id": "pew-2026-08-guns-1",        // unique, stable
+      "issue": "gun-policy",             // issue id from config/issues.yaml
+      "question": "Do you favor or oppose requiring background checks for private gun sales?",   // exact wording
+      "pollster": "Pew Research Center",
+      "fieldDates": { "start": "2026-07-01", "end": "2026-07-07" },
+      "published": "2026-08-01",         // or null
+      "sample": { "size": 5100, "population": "U.S. adults", "marginOfError": 1.6 },   // null where not published
+      "results": [ { "answer": "Favor", "pct": 85 }, { "answer": "Oppose", "pct": 14 } ],   // as published
+      "url": "https://www.pewresearch.org/...",   // the release the numbers come from
+      "related": {                       // what Congress did on the same question
+        "bills": ["hr715-119"],          // bill ids as in bills/{congress}.json
+        "votes": ["s119-1-12"],          // roll-call ids as in votes/*.json
+        "note": "Universal background check bill not brought to a vote." } }
+  ]
+}
+```
+
+## `ai/news/{id}.json` — news synopsis per person (Phase 7, not created yet)
+
+Written by the Phase 7 Claude task from the stories in `news/{id}.json`. Read by the member page's
+News panel ("synopsis" slot). Planned shape:
+`{ "id": "S000033", "generated": "...", "synopsis": "2–4 plain sentences", "sources": [ { "title": "...", "url": "..." } ] }`.
+
 ## Browser settings (not a data file)
 
 The site keeps the user's own choices in `localStorage` under the key
@@ -522,11 +700,15 @@ The site also reads the `bands` and `dashboard` sections of `config/scoring.yaml
   marks entries with fields not yet confirmed from an official page.
 - `config/scoring.yaml` — every meter rule and weight (read by `pipeline/scoring.py`).
 - `config/major_bills.yaml` — what counts as major legislation.
-- `config/pipeline.yaml` — request budgets and rates (e.g. Congress.gov requests per run).
+- `config/pipeline.yaml` — request budgets and rates (e.g. Congress.gov requests per run), news
+  rotation and limits (`news`), Federal Register settings (`executive`).
+- `config/watchlist.yaml` — people whose news is searched every night (separate from the
+  browser-only ★ watchlist).
+- `config/issues.yaml` — tracked issues: keywords and Congress.gov policy areas used to match bills;
+  issue ids are shared with `ai/polls.json`.
 
 ## Planned (documented as each phase adds them)
 
 | File | Phase |
 |------|-------|
-| `news/{id}.json`, `executive/{slug}.json` | 6 |
-| `ai/*` (promises, news synopses, today, issue_map, polls, runlog) | 7 |
+| `ai/*` (promises, news synopses, today, issue_map, polls, runlog) | 7 (shapes of `ai/polls.json` and `ai/news/{id}.json` above) |

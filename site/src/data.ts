@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import type {
-  GroupsFile, IndexFile, IndexPerson, MajorBillsFile, MetaFile, MetersFile, Person, TodayFile, VotesFile,
+  ExecFile, ExecSummaryFile, GroupsFile, IndexFile, IndexPerson, IssuesFile, MajorBillsFile, MetaFile, MetersFile,
+  NewsFile, NewsSynopsis, Person, PollsFile, TodayFile, VotesFile,
 } from './types';
 
 /** Every data file is fetched once and kept in memory. */
@@ -83,3 +84,10 @@ export function useVotes(chambers: ('house' | 'senate')[] | null): Loaded<Partia
 
 /** Source URL of a data file as published (for "source" links). */
 export const dataUrl = (path: string) => `data/${path}`;
+
+export const useNews = (id: string | null) => useData<NewsFile>(id ? `news/${id}.json` : null);
+export const useNewsSynopsis = (id: string | null) => useData<NewsSynopsis>(id ? `ai/news/${id}.json` : null);
+export const useExecFile = (id: string | null) => useData<ExecFile>(id ? `executive/${id}.json` : null);
+export const useExecSummary = () => useData<ExecSummaryFile>('executive/summary.json');
+export const useIssues = () => useData<IssuesFile>('issues.json');
+export const usePolls = () => useData<PollsFile>('ai/polls.json');

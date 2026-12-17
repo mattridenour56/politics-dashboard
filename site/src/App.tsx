@@ -13,6 +13,7 @@ import { Member } from './pages/Member';
 import { GroupPage, GroupsList } from './pages/Groups';
 import { Compare } from './pages/Compare';
 import { Executive } from './pages/Executive';
+import { Issues } from './pages/Issues';
 import { SettingsPage } from './pages/Settings';
 
 // A fresh visit with no route opens the user's chosen landing page.
@@ -23,7 +24,7 @@ if (!location.hash || location.hash === '#') {
 
 const NAV = [
   ['', 'Today'], ['directory', 'People'], ['groups', 'Groups'], ['compare', 'Compare'],
-  ['executive', 'Executive'], ['settings', 'My settings'],
+  ['issues', 'Issues'], ['executive', 'Executive'], ['settings', 'My settings'],
 ] as const;
 
 export function App() {
@@ -72,6 +73,7 @@ export function App() {
               : page === 'group' ? <GroupPage kind={route[1]} id={route[2]} />
               : page === 'compare' ? <Compare items={(route[1] ?? '').split(',').filter(Boolean)} />
               : page === 'executive' ? <Executive />
+              : page === 'issues' ? <Issues id={route[1]} />
               : page === 'settings' ? <SettingsPage />
               : <p class="note">No page called “{route.join('/')}”. <a href="#/">Go to Today</a>.</p>}
           </CoreContext.Provider>

@@ -9,7 +9,8 @@ A fetcher with RUN_BY_DEFAULT = False (money) runs only when named with --only.
 
 Fetchers, in order (later phases add more):
     members (Phase 2) -> votes_house, votes_senate, bills, major_bills, today, meters (Phase 3)
-    -> money (Phase 4, weekly) -> news, executive (Phase 6) -> allies (Phase 7)
+    -> money (Phase 4, weekly) -> bill_news (before major_bills), issues, executive, news (Phase 6)
+    -> allies (Phase 7)
 """
 from importlib import import_module
 
@@ -18,13 +19,18 @@ FETCHER_MODULES: list[str] = [
     "votes_house",
     "votes_senate",
     "bills",
+    "bill_news",  # news counts per candidate bill (GDELT); before major_bills so the news rule is fresh
     "major_bills",
     "today",
     "money",      # weekly only (RUN_BY_DEFAULT = False); runs before meters so the donor meter is fresh
     "meters",
+    "issues",     # bills and votes per tracked issue (config/issues.yaml)
+    "executive",  # Federal Register actions for the President and cabinet
+    "news",       # news links + footage per person (GDELT, Google News); slow, so last
 ]
 
-# Helper modules in this folder that are not fetchers: votestore (shared vote storage).
+# Helper modules in this folder that are not fetchers: votestore (shared vote storage),
+# newsutil (news searches and de-duplication).
 
 
 def load_all():
