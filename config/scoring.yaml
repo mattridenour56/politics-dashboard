@@ -155,20 +155,40 @@ donor_sources:
 
 # -----------------------------------------------------------------------------
 # PROMISE ADHERENCE: how the member is doing on their campaign promises.
-#   Each promise's latest monthly status (written by the Claude task) earns
-#   points; score = average points * 100.
+#   Promises and their monthly progress entries are written by the Claude
+#   "promise rotation" task (docs/tasks/promise-rotation.md) into
+#   site/public/data/ai/promises/{id}.json. The math is in pipeline/scoring.py:
+#   each promise's LATEST status earns the points below; score = average * 100.
 # -----------------------------------------------------------------------------
 promise_adherence:
-  min_promises: 3
+  min_promises: 3            # fewer promises on record -> "not enough data"
+  # Points (0-1) for each status. The Claude task must use exactly these
+  # status names, as defined in `status_definitions` just below.
   status_points:
-    kept: 1.0                # Kept: promise fulfilled (law passed, action done)
-    making_progress: 0.7     # Making progress: concrete steps this term
-    no_visible_action: 0.3   # No visible action: nothing found in the period
-    moved_against: 0.0       # Moved against: voted/acted against the promise
-    broken: 0.0              # Broken: explicitly abandoned or reversed
-  # Promises older than this with "no visible action" count as broken-ish.
+    kept: 1.0                # Kept
+    making_progress: 0.7     # Making progress
+    no_visible_action: 0.3   # No visible action
+    moved_against: 0.0       # Moved against
+    broken: 0.0              # Broken
+  # What each status means. The task copies these rules; the site shows them.
+  status_definitions:
+    kept: "Fulfilled: the promised law passed, the promised vote or action happened, or the goal was met, with the member's own clear part in it."
+    making_progress: "Concrete steps by the member toward the promise in the period: sponsored or cosponsored a matching bill, voted for it, pushed it in a hearing, letter or formal request, or won part of it."
+    no_visible_action: "Nothing found in the period's public record (bills, votes, hearings, letters, statements, events) that moves the promise forward or back."
+    moved_against: "Acted against the promise in the period: voted against a matching bill, cosponsored the opposite, or publicly backed the opposite policy, without abandoning the promise outright."
+    broken: "Openly abandoned or reversed the promise (said they no longer support it, or the decisive vote went the other way with their vote), or it can no longer be kept this term."
+  # A promise whose latest status is "no visible action" and that was made more
+  # than this many months ago (its campaign snapshot date) earns `stale_points`
+  # instead: a long silence counts for less than a short one.
   stale_after_months: 24
   stale_points: 0.15
+  # Display labels for the status chips on the site (same keys as above).
+  status_labels:
+    kept: "Kept"
+    making_progress: "Making progress"
+    no_visible_action: "No visible action"
+    moved_against: "Moved against"
+    broken: "Broken"
 
 # -----------------------------------------------------------------------------
 # HOME-STATE RESPONSIVENESS: do their votes match home-state opinion?
@@ -183,15 +203,42 @@ responsiveness:
 
 # -----------------------------------------------------------------------------
 # ISSUE ALLIES: who votes / cosponsors / caucuses together on an issue.
-#   Used by pipeline/allies.py (Phase 7). Weights for shared activity.
+#   Computed nightly by pipeline/fetchers/allies.py from ai/issue_map.json (which
+#   bills, roll calls and caucuses belong to each issue, and which side of each
+#   is "pro"; written monthly by the Claude task), the vote files, bills and
+#   config/caucuses.yaml. "Pro" for each issue is `pro_means` in config/issues.yaml.
 # -----------------------------------------------------------------------------
 allies:
+  # Only issue votes and bills from the last this-many days count
+  # (730 = about a whole two-year Congress).
+  window_days: 730
+  # --- ALLY SCORE between a member and another member on one issue ---
+  # Each part is a share 0-1 measured from the member's own activity:
+  #   shared_votes          = issue roll calls where both voted the same way (Yea/Nay)
+  #                           / issue roll calls the member voted on
+  #   shared_cosponsorships = issue bills both sponsored or cosponsored
+  #                           / issue bills the member sponsored or cosponsored
+  #   shared_caucuses       = issue caucuses both belong to / issue caucuses the member is in
+  # ally score = weighted sum * 100 (parts where the member has no activity are
+  # left out and the other weights rescaled).
   weights:
     shared_votes: 0.5
     shared_cosponsorships: 0.35
     shared_caucuses: 0.15
   top_n: 10                 # how many allies to list per issue
-  min_shared_items: 3
+  min_shared_items: 3       # an ally must share at least this many votes + bills + caucuses
+  # --- ALIGNMENT SCORE of a member on one issue (0-100, neutral: not good/bad) ---
+  # 100 = every counted action went the issue's `pro_means` way, 0 = every one
+  # went the `con_means` way. Parts (each a share 0-1):
+  #   votes          = issue votes cast on the "pro" side / issue votes cast (Yea or Nay)
+  #   cosponsorships = "pro" bills they (co)sponsored / all mapped bills they (co)sponsored
+  #   caucuses       = "pro" caucuses they belong to / mapped caucuses they belong to
+  alignment:
+    weights:
+      votes: 0.6
+      cosponsorships: 0.3
+      caucuses: 0.1
+    min_items: 2            # fewer counted actions than this -> "not enough data"
 
 # -----------------------------------------------------------------------------
 # DASHBOARD DISPLAY KNOBS (read by the website at build time, site/vite.config.ts)

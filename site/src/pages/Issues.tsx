@@ -1,24 +1,28 @@
 import { useState } from 'preact/hooks';
 import { useCore } from '../context';
-import { dataUrl, ready, useIssues, usePolls } from '../data';
+import { dataUrl, ready, useAlliesSummary, useIssueMap, useIssues, usePolls } from '../data';
+import { MeterBar } from '../components/Meter';
+import { PartyTag } from '../components/bits';
 import { fmtDate, STAGE_TEXT } from '../format';
 import { memberHref } from '../router';
-import type { Issue, IssueBill, Poll, PollsFile } from '../types';
+import type { AlliesSummary, Issue, IssueBill, IssueMapFile, IssueVote, Poll, PollsFile } from '../types';
 
 const issueHref = (id: string) => `#/issues/${encodeURIComponent(id)}`;
-const AWAITING = 'Awaiting first poll update. Poll results are gathered monthly from Pew, Gallup, YouGov and AP-NORC by a scheduled Claude task (Phase 7); nothing is shown until real numbers are recorded.';
+const AWAITING = 'Awaiting first poll update. Poll results are gathered monthly from Pew, Gallup, YouGov and AP-NORC by a scheduled Claude task on the 1st of each month; nothing is shown until real numbers are recorded.';
 
 export function Issues({ id }: { id?: string }) {
   const issues = useIssues();
   const polls = usePolls();
   const pf = ready(polls);
+  const imap = ready(useIssueMap());
+  const summary = ready(useAlliesSummary());
   if (issues.state === 'loading') return <p class="muted">Loading issues…</p>;
   if (issues.state === 'error') return <p class="error">Could not load issues.json ({issues.message}).</p>;
   const f = issues.data;
   if (id) {
     const issue = f.issues.find((i) => i.id === id);
     if (!issue) return <p class="note">No issue called “{id}”. <a href="#/issues">All issues</a>.</p>;
-    return <IssueDetail issue={issue} polls={pf} />;
+    return <IssueDetail issue={withDirection(issue, summary)} polls={pf} map={imap} summary={summary} />;
   }
   return (
     <>
@@ -49,6 +53,7 @@ export function Issues({ id }: { id?: string }) {
                     <strong>{i.counts.byStage.became_law ?? 0}</strong> became law
                   </p>
                   <StageBar counts={i.counts.byStage} total={i.counts.bills} />
+                  {imap?.issues[i.id] && <VoteDirection issue={withDirection(i, summary)} map={imap} />}
                 </div>
               </div>
             </a>
@@ -73,7 +78,7 @@ function StageBar({ counts, total }: { counts: Record<string, number>; total: nu
   );
 }
 
-function IssueDetail({ issue, polls }: { issue: Issue; polls: PollsFile | null }) {
+function IssueDetail({ issue, polls, map, summary }: { issue: Issue; polls: PollsFile | null; map: IssueMapFile | null; summary: AlliesSummary | null }) {
   const mine = (polls?.polls ?? []).filter((p) => p.issue === issue.id).sort((a, b) => b.fieldDates.end.localeCompare(a.fieldDates.end));
   const src = dataUrl('issues.json');
   return (
@@ -112,6 +117,7 @@ function IssueDetail({ issue, polls }: { issue: Issue; polls: PollsFile | null }
           </p>
         </section>
       </div>
+      <OpinionVsAction issue={issue} polls={polls} map={map} summary={summary} />
       <h2>Bills and votes</h2>
       <BillList bills={issue.bills} total={issue.counts.bills} />
     </article>
@@ -182,5 +188,96 @@ function BillList({ bills, total }: { bills: IssueBill[]; total: number }) {
       </table>
       {bills.length > limit && <button type="button" class="btn" onClick={() => setLimit(limit + PAGE)}>Show {Math.min(PAGE, bills.length - limit)} more</button>}
     </>
+  );
+}
+
+/** issues.json carries pro/con labels from the nightly run on; until then take them from allies/summary.json. */
+const withDirection = (i: Issue, s: AlliesSummary | null): Issue => {
+  const x = s?.issues.find((y) => y.id === i.id);
+  return { ...i, proMeans: i.proMeans ?? x?.proMeans ?? null, conMeans: i.conMeans ?? x?.conMeans ?? null };
+};
+
+const PASSED = /passed|agreed|adopted|confirmed|overridden|sustained/i;
+
+function voteLookup(issue: Issue) {
+  const m = new Map<string, IssueVote & { bill: IssueBill }>();
+  for (const b of issue.bills) for (const v of b.votes) m.set(v.id, { ...v, bill: b });
+  return m;
+}
+
+/** Of the roll calls mapped to this issue (ai/issue_map.json), how many went the "pro" way. */
+function VoteDirection({ issue, map }: { issue: Issue; map: IssueMapFile }) {
+  const mapped = map.issues[issue.id]?.votes ?? [];
+  const lookup = voteLookup(issue);
+  const known = mapped.map((e) => ({ e, v: lookup.get(e.id) })).filter((x) => x.v);
+  const proWon = known.filter(({ e, v }) => PASSED.test(v!.result) === (e.proPosition === 'Y')).length;
+  if (known.length === 0) return null;
+  return <p class="small">Mapped votes: <strong>{proWon}</strong> of {known.length} went toward “{issue.proMeans ?? 'pro'}”</p>;
+}
+
+function OpinionVsAction({ issue, polls, map, summary }: { issue: Issue; polls: PollsFile | null; map: IssueMapFile | null; summary: AlliesSummary | null }) {
+  const m = map?.issues[issue.id];
+  const lookup = voteLookup(issue);
+  const latest = (polls?.polls ?? []).filter((p) => p.issue === issue.id).sort((a, b) => b.fieldDates.end.localeCompare(a.fieldDates.end))[0];
+  const party = summary?.issues.find((i) => i.id === issue.id)?.byParty ?? {};
+  const votes = (m?.votes ?? []).map((e) => ({ e, v: lookup.get(e.id) }));
+  return (
+    <section class="card">
+      <h2>Opinion vs. action</h2>
+      <p class="muted small">
+        Direction used on this site: <strong>pro = {issue.proMeans ?? '—'}</strong>; con = {issue.conMeans ?? '—'} (set in{' '}
+        <a href="https://github.com/mattridenour56/politics-dashboard/blob/main/config/issues.yaml" target="_blank" rel="noopener">config/issues.yaml</a>; a direction, not a judgment).
+      </p>
+      <div class="grid2">
+        <div>
+          <h3>What the public said (latest poll)</h3>
+          {latest ? (
+            <p class="small"><strong>{latest.pollster}</strong>, {fmtDate(latest.fieldDates.end)}: “{latest.question}”{' '}
+              {latest.results.map((r, i) => <>{i > 0 && ' · '}{r.answer} <a href={latest.url} target="_blank" rel="noopener">{r.pct}%</a></>)}</p>
+          ) : <p class="muted small">{polls ? 'No poll recorded for this issue yet.' : 'Awaiting first poll update.'}</p>}
+          <h3>Where members stand</h3>
+          {Object.keys(party).length === 0 ? <p class="muted small">Not computed yet (needs mapped votes or bills).</p> : (
+            <table class="kvt small">
+              <tbody>
+                {Object.entries(party).map(([pt, x]) => (
+                  <tr key={pt}><th><PartyTag party={pt} /> average ({x.members} members)</th>
+                    <td><a href={dataUrl('allies/summary.json')} target="_blank" rel="noopener"><MeterBar score={x.average} neutral size="sm" /></a></td></tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          <p class="muted small">Alignment toward “{issue.proMeans}”: 100 = every counted vote, bill and caucus went that way. Each member's own score is on their page under Issue allies.</p>
+        </div>
+        <div>
+          <h3>How Congress voted on it</h3>
+          {!map ? <p class="muted small">Awaiting the first monthly issue map.</p> : votes.length === 0 ? <p class="muted small">No roll calls mapped to this issue yet.</p> : (
+            <table class="bills-t small">
+              <thead><tr><th>Vote</th><th>Pro side</th><th>Result</th></tr></thead>
+              <tbody>
+                {votes.map(({ e, v }) => {
+                  const won = v ? PASSED.test(v.result) === (e.proPosition === 'Y') : null;
+                  return (
+                    <tr key={e.id}>
+                      <td>{v ? <>{v.chamber === 'house' ? 'House' : 'Senate'} {fmtDate(v.date)}: <a href={v.bill.url} target="_blank" rel="noopener">{v.bill.label}</a> {v.question}</> : e.id}
+                        <div class="muted">{e.why}</div></td>
+                      <td>{e.proPosition === 'Y' ? 'Yea' : 'Nay'}</td>
+                      <td><a href={v?.source ?? e.source} target="_blank" rel="noopener">{v ? `${v.result}${v.totals ? ` ${v.totals.yea}–${v.totals.nay}` : ''}` : 'roll call'}</a>
+                        {won != null && <div><strong>{won ? 'went pro' : 'went con'}</strong></div>}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          )}
+          {m && m.bills.length > 0 && (
+            <p class="small">Mapped bills: {m.bills.filter((b) => b.stance === 'pro').length} pro, {m.bills.filter((b) => b.stance === 'con').length} con
+              {' '}({m.bills.map((b, i) => <>{i > 0 && ', '}<a href={b.source} target="_blank" rel="noopener">{b.id.replace(/-\d+$/, '').toUpperCase()}</a> <span class="muted">{b.stance}</span></>)}).</p>
+          )}
+          {m?.caucuses && m.caucuses.length > 0 && <p class="small">Caucuses: {m.caucuses.map((c) => `${c.id} (${c.stance})`).join(', ')}.</p>}
+          {m?.note && <p class="muted small">{m.note}</p>}
+          {map && <p class="muted small">From the monthly <a href={dataUrl('ai/issue_map.json')} target="_blank" rel="noopener">issue map</a> (through {map.month}), written by a scheduled Claude task; each entry says why it counts.</p>}
+        </div>
+      </div>
+    </section>
   );
 }

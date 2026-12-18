@@ -100,7 +100,7 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - [x] Phase 4 — Money
 - [x] Phase 5 — Dashboard UI
 - [x] Phase 6 — News, polls, cabinet
-- [ ] Phase 7 — Claude scheduled tasks
+- [x] Phase 7 — Claude scheduled tasks (Part A: playbooks, validators, allies math, UI; Part B: owner creates the three scheduled tasks)
 - [ ] Phase 8 — Polish and public
 
 ## Known limits and assumptions
@@ -134,6 +134,14 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - Federal Register "routine" documents (single-aircraft airworthiness directives, safety zones, one
   state's air plan, ...) are kept but hidden by default; the title list is in `config/pipeline.yaml`.
 - Issue matching is by title words + Congress.gov policy area (`config/issues.yaml`), so a few
-  off-topic bills can slip in; the Phase 7 Claude task may refine issue groupings.
+  off-topic bills can slip in; the monthly Claude task decides which of them really belong (ai/issue_map.json).
+- Claude scheduled tasks (Phase 7) run on the owner's Claude subscription and share its usage
+  allowance. The promise review is spread over a 28-day cycle (~19 members a day); on a smaller plan,
+  remake the rotation with more days (`python pipeline/tools/make_promise_rotation.py --days 54`).
+- Campaign promises come from archived campaign sites (Wayback Machine). Sites that were never
+  archived, or that make no specific promises, are recorded as such (no promises, no score).
+- Issue alignment needs the issue map: an issue with few mapped votes gives few members a score.
+  "Pro" is a direction label per issue (`pro_means` in config/issues.yaml), not a judgment.
+- The President and cabinet are not reviewed for campaign promises (no votes to check against).
 - The Senate has no clean "in session" feed: `today.json` uses "any roll call today" or
   "today's date is on the Senate floor activity page" (which also lists scheduled sessions).

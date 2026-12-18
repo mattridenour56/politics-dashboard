@@ -219,6 +219,12 @@ The `meters` section gains `donorSources` (same shape as the other meters; input
 share base, each share, the weights, floor/ceiling and the raw score). It is computed by the
 nightly/weekly `meters` step from `money/{id}.json` using `donor_sources` in `config/scoring.yaml`.
 
+It also gains `promiseAdherence` (Phase 7): the average points of each promise's latest status in
+`ai/promises/{id}.json` (`promise_adherence` in `config/scoring.yaml`; math in `pipeline/scoring.py`).
+Inputs: `promises`, `byStatus` (count per status), `stale`, `statusPoints`, `staleAfterMonths`,
+`stalePoints`, `lastReview`, `source`. `null` score until the member has been reviewed and has at
+least `min_promises` promises. `meters.json` rows gain `promiseAdherence` too.
+
 ### President, Vice President and cabinet (`id` = slug, e.g. `attorney-general`)
 
 Source: `config/executive.yaml` (hand/Claude-maintained, checked against whitehouse.gov).
@@ -608,6 +614,7 @@ the vote files, `major_bills.json` and `news/bills.json` (popular titles). No do
   "stages": ["introduced", "committee_action", "reported", "passed_one_chamber", "passed_both", "became_law"],
   "issues": [
     { "id": "gun-policy", "name": "Gun policy", "description": "...", "keywords": ["gun", "..."], "policyAreas": ["..."],
+      "proMeans": "stricter gun laws", "conMeans": "fewer limits on guns",   // direction labels (config/issues.yaml pro_means/con_means)
       "counts": { "bills": 137, "major": 9, "withFloorVote": 4, "floorVotes": 7,
                   "byStage": { "introduced": 110, "committee_action": 12, "reported": 5, "passed_one_chamber": 6, "passed_both": 1, "became_law": 3 } },
       "bills": [                         // at most max_bills_listed: major first, then furthest stage, most cosponsors
@@ -625,42 +632,187 @@ the vote files, `major_bills.json` and `news/bills.json` (popular titles). No do
 }
 ```
 
-## `ai/polls.json` — public opinion per issue (monthly, Claude task; not created yet)
+## `allies/{id}.json` and `allies/summary.json` — issue alignment and allies (nightly)
 
-Written ONLY by the Phase 7 Claude scheduled task, from free published polls (Pew Research, Gallup,
-YouGov, AP-NORC). Until the file exists the Issues page says "awaiting first poll update".
-Every number must be copied from the linked source; nothing is estimated.
+Written by: `allies` (`pipeline/fetchers/allies.py`; math in `pipeline/allies.py` and `pipeline/scoring.py`,
+weights in `config/scoring.yaml` → `allies`), from `ai/issue_map.json`, the vote files, `bills/{congress}.json`
+and `config/caucuses.yaml`. No downloads, no AI. Only issue votes/bills from the last `allies.window_days`
+count. Per-member files have no timestamp, so they only change when the numbers change. Until
+`ai/issue_map.json` exists only `summary.json` is written (with a `note`).
+
+```json
+// allies/S000033.json (compact JSON, ~7 KB)
+{
+  "id": "S000033", "congress": 119, "config": "https://github.com/.../config/scoring.yaml",
+  "issueMap": "data/ai/issue_map.json", "issueMapGenerated": "2026-12-18T15:00:00Z",
+  "issues": [                            // every issue in config/issues.yaml, in that order
+    { "id": "tariffs", "name": "Tariffs", "proMeans": "more or higher tariffs", "conMeans": "fewer or lower tariffs / ...",
+      "alignment": { "score": 0.0, "band": null, "explanation": "0 of 4 issue votes on the pro side; ...",
+                     "inputs": { "votes": { "pro": 0, "cast": 4 }, "cosponsorships": { "pro": 0, "all": 2 },
+                                 "caucuses": { "pro": 0, "all": 0 }, "weights": { "...": 0 } }, "enoughData": true },
+                     // 100 = always the pro_means way, 0 = always con_means; band is always null (neutral)
+      "activity": { "votes": [ { "id": "s119-1-160", "position": "Y", "pro": false } ],
+                    "bills": [ { "id": "sjres37-119", "stance": "con" } ],      // bills they sponsored or cosponsored
+                    "caucuses": [ { "id": "m4a", "stance": "pro" } ] },
+      "allies": [                        // at most allies.top_n, best first
+        { "id": "K000383", "score": 100.0,        // 0-100, see allies.weights
+          "agree": 4, "bothVoted": 4,              // issue votes cast the same way / issue votes both cast
+          "sharedBills": ["sjres37-119"], "sharedCaucuses": [],
+          "why": "Voted the same way on 4 of 4 issue votes they both cast; (co)sponsored 1 of the same issue bill." } ] }
+  ]
+}
+// allies/summary.json (compact, ~100 KB)
+{ "generated": "...", "congress": 119, "config": "...", "issueMap": "data/ai/issue_map.json", "issueMapGenerated": "...",
+  "issues": [ { "id": "tariffs", "name": "Tariffs", "proMeans": "...", "conMeans": "...",
+                "counted": { "votes": 4, "bills": 4, "caucuses": 0 },     // used (inside the window, ids found)
+                "mapped": { "votes": 4, "bills": 4, "caucuses": 0 },      // listed in the issue map
+                "byParty": { "D": { "members": 45, "average": 0.0 }, "R": { "members": 50, "average": 91.5 } } } ],
+  "members": { "S000033": { "tariffs": 0.0, "climate": 100.0, "gun-policy": null } } }
+```
+
+## `ai/` — written only by the Claude scheduled tasks
+
+Every file here is written by a Claude Code scheduled task following a playbook in `docs/tasks/`,
+checked by `pipeline/validate_ai.py` against the JSON Schemas in `schemas/` (exact field rules there),
+and committed straight to `main` as `ai: <task> <date>`. Nothing here is computed by code; scores
+made from it are (`meters`, `allies`).
+
+| File | Task (playbook) | Schedule |
+|------|-----------------|----------|
+| `ai/promises/{id}.json` | promise rotation (`docs/tasks/promise-rotation.md`) | daily slice; each member about every 28 days |
+| `ai/news/{id}.json`, `ai/today.json` | daily news (`docs/tasks/daily-news.md`) | daily |
+| `ai/issue_map.json`, `ai/polls.json` (+ `config/caucuses.yaml`) | monthly issues (`docs/tasks/monthly-issues.md`) | 1st of the month |
+| `ai/runlog.json` | all three | every run |
+
+### `ai/promises/{id}.json` — campaign promises and monthly progress (members of Congress)
+
+Who is reviewed on which day: `config/promise_rotation.yaml` (+ overdue watchlist people), listed by
+`python pipeline/tools/ai_plan.py promises`. History is append-only: the validator rejects any edit
+or deletion of an earlier promise or progress entry (compared with the last commit).
 
 ```json
 {
-  "generated": "2027-01-05T12:00:00Z",
-  "method": "Copied by hand from each pollster's published release; ...",   // shown on the page
-  "issues": {                            // keyed by issue id from config/issues.yaml
-    "gun-policy": { "summary": "Majorities back universal background checks ...", "updated": "2027-01-05" }   // summary may be null
+  "id": "U000040", "name": "Lauren Underwood",
+  "generated": "2026-12-18T16:00:00Z", "lastReview": "2026-12-18",
+  "status": "ok",                       // ok | no_campaign_site | no_snapshots | no_specific_promises
+  "note": null,                         // why there are no promises, or a caveat
+  "campaign": {
+    "election": "2024-11-05", "office": "U.S. House, Illinois 14th district",
+    "site": "https://...",              // campaign site (null if none found)
+    "siteSource": "https://ballotpedia.org/...",          // where the address was found
+    "cdxQuery": "https://web.archive.org/cdx/search/cdx?url=...",   // the archive search used
+    "snapshots": [ { "page": "Issues", "url": "https://web.archive.org/web/20241020123456/https://.../issues", "date": "2024-10-20" } ]
   },
-  "polls": [
-    { "id": "pew-2026-08-guns-1",        // unique, stable
-      "issue": "gun-policy",             // issue id from config/issues.yaml
-      "question": "Do you favor or oppose requiring background checks for private gun sales?",   // exact wording
-      "pollster": "Pew Research Center",
-      "fieldDates": { "start": "2026-07-01", "end": "2026-07-07" },
-      "published": "2026-08-01",         // or null
-      "sample": { "size": 5100, "population": "U.S. adults", "marginOfError": 1.6 },   // null where not published
-      "results": [ { "answer": "Favor", "pct": 85 }, { "answer": "Oppose", "pct": 14 } ],   // as published
-      "url": "https://www.pewresearch.org/...",   // the release the numbers come from
-      "related": {                       // what Congress did on the same question
-        "bills": ["hr715-119"],          // bill ids as in bills/{congress}.json
-        "votes": ["s119-1-12"],          // roll-call ids as in votes/*.json
-        "note": "Universal background check bill not brought to a vote." } }
+  "promises": [
+    { "id": "U000040-p1",               // {id}-p{n}, never reused
+      "text": "Lower prescription drug costs, including capping insulin at $35 a month for everyone.",   // plain paraphrase
+      "quote": "exact words from the archived page (≤ 60 words)",
+      "source": "https://web.archive.org/web/20241020123456/https://.../issues",   // archived page the quote is on
+      "snapshotDate": "2024-10-20",
+      "issue": "health-coverage",       // id from config/issues.yaml, or null
+      "topic": "Drug prices",           // short label
+      "added": "2026-12-18",
+      "retired": { "date": "...", "reason": "..." },   // optional; set instead of deleting
+      "status": "making_progress",      // = latest progress entry's status
+      "progress": [                     // oldest first; one entry per monthly review
+        { "date": "2026-12-18", "baseline": true,       // baseline = first entry, covers the term so far
+          "period": { "from": "2025-01-03", "to": "2026-12-18" },
+          "status": "making_progress",  // kept | making_progress | no_visible_action | moved_against | broken
+                                        // (definitions: config/scoring.yaml -> promise_adherence.status_definitions)
+          "summary": "1-3 plain sentences",
+          "evidence": [ { "kind": "cosponsor",          // bill | cosponsor | vote | hearing | letter | statement |
+                                                        // press_release | event | meeting | news | other
+                          "text": "Cosponsored H.R. 1234, ...", "url": "https://www.congress.gov/...",
+                          "date": "2025-03-04", "billId": "hr1234-119" } ] }   // billId / voteId optional
+      ] }
   ]
 }
 ```
 
-## `ai/news/{id}.json` — news synopsis per person (Phase 7, not created yet)
+### `ai/news/{id}.json` — news synopsis per person
 
-Written by the Phase 7 Claude task from the stories in `news/{id}.json`. Read by the member page's
-News panel ("synopsis" slot). Planned shape:
-`{ "id": "S000033", "generated": "...", "synopsis": "2–4 plain sentences", "sources": [ { "title": "...", "url": "..." } ] }`.
+From the stories in `news/{id}.json`. Watchlist people daily; everyone else in a rotating slice
+(`ai.news.rotation_days` in `config/pipeline.yaml`), and only when newer stories exist than
+`newestStory`. Shown above the story list on the member page.
+
+```json
+{ "id": "S000033", "name": "Bernard Sanders", "generated": "2026-12-18T11:20:00Z", "date": "2026-12-18",
+  "window": { "from": "2026-12-04", "to": "2026-12-18" },
+  "synopsis": "2-4 neutral sentences.",
+  "sources": [ { "title": "...", "url": "https://...", "outlet": "The Paper", "date": "2026-12-16T17:09:57Z" } ],   // 1-12
+  "footage": [ { "title": "C-SPAN person page", "url": "https://www.c-span.org/person/?994", "video": true } ],      // 0-6
+  "storiesRead": 5, "newestStory": "2026-12-16T17:09:57Z" }
+```
+
+### `ai/today.json` — home page "Today in Congress"
+
+```json
+{ "date": "2026-12-18", "generated": "2026-12-18T11:25:00Z",
+  "covers": "Floor action on Dec 17 and the schedule for Dec 18",
+  "summary": "2-5 plain sentences.",
+  "items": [ { "text": "The House passed H.R. 1234, 220-205.",
+               "sources": [ { "title": "Roll call 520", "url": "https://clerk.house.gov/evs/2026/roll520.xml" } ],
+               "bills": ["hr1234-119"], "votes": ["h119-2-520"], "people": [] } ] }    // ids optional, checked
+```
+
+### `ai/issue_map.json` — which bills, votes and caucuses belong to each issue
+
+Cumulative (the monthly task adds the past month; corrections are noted in `note`). "Pro" for an
+issue is its `pro_means` in `config/issues.yaml`. Read by `allies` and the Issues page.
+
+```json
+{ "generated": "2026-12-18T15:00:00Z", "month": "2026-11", "about": "...",
+  "issues": {
+    "tariffs": {
+      "note": null,
+      "bills": [ { "id": "sjres37-119", "stance": "con",           // supporting the bill = con_means direction
+                   "why": "Ends the national emergency behind tariffs on Canadian goods: fewer tariffs.",
+                   "source": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/37", "added": "2026-12-18" } ],
+      "votes": [ { "id": "s119-1-160", "proPosition": "N",         // the vote that goes the pro_means way
+                   "why": "...", "source": "https://www.senate.gov/...", "added": "2026-12-18" } ],
+      "caucuses": [ { "id": "second-amendment", "stance": "con", "why": "...", "source": "https://...", "added": "..." } ] } } }
+```
+
+### `ai/polls.json` — public opinion per issue (monthly)
+
+Copied from free published polls (Pew Research, Gallup, YouGov, AP-NORC). Until the file exists the
+Issues page says "awaiting first poll update". Every number must be copied from the linked source;
+nothing is estimated.
+
+```json
+{
+  "generated": "2027-01-01T12:30:00Z",
+  "method": "Copied by hand from each pollster's published release; ...",   // shown on the page
+  "issues": {                            // keyed by issue id from config/issues.yaml
+    "gun-policy": { "summary": "Majorities back universal background checks ...", "updated": "2027-01-01",   // summary may be null
+                    "note": null }       // e.g. "No new poll from the four pollsters found (checked 2027-01-01)."
+  },
+  "polls": [                             // at most 6 per issue, newest kept
+    { "id": "pew-2026-08-gun-policy-1",  // unique, stable
+      "issue": "gun-policy",
+      "question": "Do you favor or oppose requiring background checks for private gun sales?",   // exact wording
+      "pollster": "Pew Research Center", // Pew Research Center | Gallup | YouGov | AP-NORC
+      "fieldDates": { "start": "2026-07-01", "end": "2026-07-07" },
+      "published": "2026-08-01",         // or null
+      "sample": { "size": 5100, "population": "U.S. adults", "marginOfError": 1.6 },   // null where not published
+      "results": [ { "answer": "Favor", "pct": 85 }, { "answer": "Oppose", "pct": 14 } ],   // as published
+      "url": "https://www.pewresearch.org/...",
+      "related": { "bills": ["hr715-119"], "votes": ["s119-1-12"], "note": "Not brought to a vote." } }
+  ]
+}
+```
+
+### `ai/runlog.json` — one entry per task run
+
+Appended by `python pipeline/tools/ai_plan.py log ...`; keeps the last `ai.runlog_keep` runs.
+
+```json
+{ "about": "...", "generated": "2026-12-18T16:05:00Z",
+  "runs": [ { "task": "promise-rotation",      // daily-news | promise-rotation | monthly-issues | hand-test
+              "date": "2026-12-18", "started": "2026-12-18T15:40:00Z", "finished": "2026-12-18T16:05:00Z",
+              "people": ["U000040", "B001299"], "counts": { "promises": 12 },
+              "problems": ["W000000: campaign site not archived before the election"] } ] }
+```
 
 ## Browser settings (not a data file)
 
@@ -704,11 +856,17 @@ The site also reads the `bands` and `dashboard` sections of `config/scoring.yaml
   rotation and limits (`news`), Federal Register settings (`executive`).
 - `config/watchlist.yaml` — people whose news is searched every night (separate from the
   browser-only ★ watchlist).
-- `config/issues.yaml` — tracked issues: keywords and Congress.gov policy areas used to match bills;
-  issue ids are shared with `ai/polls.json`.
+- `config/issues.yaml` — tracked issues: keywords and Congress.gov policy areas used to match bills,
+  and `pro_means` / `con_means` (the direction "pro" means for alignment scores); issue ids are shared
+  with everything under `ai/`.
+- `config/promise_rotation.yaml` — which day of the 28-day cycle each member's promises are reviewed
+  (made by `pipeline/tools/make_promise_rotation.py`).
+- `config/pipeline.yaml` → `ai` — how many people each Claude task run takes on.
 
-## Planned (documented as each phase adds them)
+## Helper scripts for the Claude tasks (not data files)
 
-| File | Phase |
-|------|-------|
-| `ai/*` (promises, news synopses, today, issue_map, polls, runlog) | 7 (shapes of `ai/polls.json` and `ai/news/{id}.json` above) |
+- `pipeline/tools/ai_plan.py` — today's work lists (`promises`, `news`), a member's activity in a
+  period (`activity`), Wayback Machine snapshot lists (`wayback`), monthly issue candidates
+  (`issues`), Today-in-Congress inputs (`today`) and the run log (`log`).
+- `pipeline/validate_ai.py` — checks `ai/` before every commit (schemas in `schemas/`); also run by
+  the `test` workflow on pull requests.

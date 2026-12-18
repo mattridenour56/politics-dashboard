@@ -23,8 +23,7 @@ export const METERS: MeterDef[] = [
   { key: 'donorSources', label: 'Donor sources', short: 'Donors', yamlKey: 'donor_sources',
     about: 'Small-dollar and home-state money score higher; PAC and out-of-state money lower. Data: FEC, refreshed weekly.' },
   { key: 'promiseAdherence', label: 'Promise adherence', short: 'Promises', yamlKey: 'promise_adherence',
-    about: 'Progress on campaign promises, checked monthly.',
-    pending: 'Campaign promises are tracked from Phase 7.' },
+    about: 'Average progress on their specific campaign promises (from archived campaign sites), reviewed about once a month. Open “Campaign promises” below for each one.' },
 ];
 
 export const METER_BY_KEY = Object.fromEntries(METERS.map((m) => [m.key, m])) as Record<MeterKey, MeterDef>;

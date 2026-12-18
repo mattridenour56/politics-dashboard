@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "news.schema.json",
+  "title": "ai/news/{id}.json — news synopsis for one person",
+  "type": "object",
+  "required": ["id", "name", "generated", "date", "window", "synopsis", "sources", "footage", "storiesRead", "newestStory"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "defs.schema.json#/$defs/personId" },
+    "name": { "type": "string" },
+    "generated": { "$ref": "defs.schema.json#/$defs/datetime" },
+    "date": { "$ref": "defs.schema.json#/$defs/date" },
+    "window": {
+      "type": "object", "required": ["from", "to"], "additionalProperties": false,
+      "properties": { "from": { "$ref": "defs.schema.json#/$defs/date" }, "to": { "$ref": "defs.schema.json#/$defs/date" } }
+    },
+    "synopsis": { "type": "string", "minLength": 40, "maxLength": 900 },
+    "sources": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "$ref": "defs.schema.json#/$defs/link" } },
+    "footage": { "type": "array", "maxItems": 6, "items": { "$ref": "defs.schema.json#/$defs/link" } },
+    "storiesRead": { "type": "integer", "minimum": 1 },
+    "newestStory": { "type": "string", "description": "date of the newest story covered (copied from news/{id}.json); the next run only writes again when newer stories exist" }
+  }
+}

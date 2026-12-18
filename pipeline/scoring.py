@@ -313,3 +313,98 @@ def donor_sources(cycles: list[dict], cfg: dict) -> dict:
             f"{pct('home_state_share')} larger gifts from home-state donors, {pct('out_of_state_share')} from "
             f"out-of-state donors, {pct('pac_share')} from PACs.")
     return _meter(score, cfg, expl, inputs)
+
+
+# --------------------------------------------------------------------------- promises
+
+def _months_between(a: date, b: date) -> float:
+    return (b - a).days / 30.44
+
+
+def promise_adherence(promises: list[dict], cfg: dict, today: date) -> dict:
+    """Average points of each promise's latest status (ai/promises/{id}.json -> promises).
+
+    A promise counts when it has at least one progress entry. Its `status` is the latest
+    entry's status; `snapshotDate` (when the campaign page was archived) dates it for the
+    stale rule.
+    """
+    c = cfg.get("promise_adherence", {})
+    points = c.get("status_points", {})
+    labels = c.get("status_labels", {})
+    stale_m = c.get("stale_after_months")
+    stale_pts = float(c.get("stale_points", points.get("no_visible_action", 0)))
+    counts = {k: 0 for k in points}
+    total, n, stale = 0.0, 0, 0
+    for p in promises:
+        st = p.get("status")
+        if not p.get("progress") or st not in points:
+            continue
+        pts = float(points[st])
+        made = p.get("snapshotDate")
+        if st == "no_visible_action" and stale_m is not None and made:
+            try:
+                if _months_between(date.fromisoformat(made[:10]), today) > float(stale_m):
+                    pts, stale = stale_pts, stale + 1
+            except ValueError:
+                pass
+        counts[st] += 1
+        total += pts
+        n += 1
+    inputs = {"promises": n, "byStatus": counts, "stale": stale, "statusPoints": points,
+              "staleAfterMonths": stale_m, "stalePoints": stale_pts}
+    min_n = int(c.get("min_promises", 3))
+    if n < min_n:
+        msg = ("No campaign promises reviewed yet." if n == 0 else
+               f"Only {n} promise{'s' if n != 1 else ''} on record (need {min_n}); not enough data.")
+        return _meter(None, cfg, msg, inputs, enough=False)
+    score = 100.0 * total / n
+    parts = ", ".join(f"{counts[k]} {labels.get(k, k).lower()}" for k in points if counts[k])
+    expl = f"{n} promises tracked: {parts}. Average {score:.0f} of 100 points"
+    expl += f" ({stale} long-silent promise{'s' if stale != 1 else ''} count for less)." if stale else "."
+    return _meter(score, cfg, expl, inputs)
+
+
+# --------------------------------------------------------------------------- issue allies
+
+def alignment(votes_pro: int, votes_cast: int, bills_pro: int, bills_all: int, caucus_pro: int, caucus_all: int,
+              cfg: dict) -> dict:
+    """Alignment of one member with one issue's `pro_means` direction (0-100, neutral)."""
+    a = cfg.get("allies", {}).get("alignment", {})
+    w = a.get("weights", {})
+    parts = {"votes": (votes_pro, votes_cast), "cosponsorships": (bills_pro, bills_all), "caucuses": (caucus_pro, caucus_all)}
+    use = {k: float(w.get(k, 0)) for k, (_, d) in parts.items() if d > 0}
+    inputs = {"votes": {"pro": votes_pro, "cast": votes_cast}, "cosponsorships": {"pro": bills_pro, "all": bills_all},
+              "caucuses": {"pro": caucus_pro, "all": caucus_all}, "weights": w}
+    items = votes_cast + bills_all + caucus_all
+    min_items = int(a.get("min_items", 2))
+    if items < min_items or not use:
+        return _meter(None, cfg, f"Only {items} counted action{'s' if items != 1 else ''} on this issue; not enough data.",
+                      inputs, enough=False)
+    nw = normalized(use)
+    score = 100.0 * sum(nw[k] * parts[k][0] / parts[k][1] for k in nw)
+    bits = []
+    if votes_cast:
+        bits.append(f"{votes_pro} of {votes_cast} issue votes on the pro side")
+    if bills_all:
+        bits.append(f"{bills_pro} of {bills_all} issue bills (co)sponsored are pro")
+    if caucus_all:
+        bits.append(f"{caucus_pro} of {caucus_all} issue caucuses are pro")
+    m = _meter(score, cfg, "; ".join(bits) + ".", inputs)
+    m["band"] = None  # a direction, not good or bad
+    return m
+
+
+def ally_score(agree: int, my_votes: int, shared_bills: int, my_bills: int, shared_caucuses: int, my_caucuses: int,
+               cfg: dict) -> float | None:
+    """How closely another member works with this one on an issue (0-100), or None if too little shared."""
+    al = cfg.get("allies", {})
+    if agree + shared_bills + shared_caucuses < int(al.get("min_shared_items", 3)):
+        return None
+    w = al.get("weights", {})
+    parts = {"shared_votes": (agree, my_votes), "shared_cosponsorships": (shared_bills, my_bills),
+             "shared_caucuses": (shared_caucuses, my_caucuses)}
+    use = {k: float(w.get(k, 0)) for k, (_, d) in parts.items() if d > 0}
+    if not use:
+        return None
+    nw = normalized(use)
+    return round(100.0 * sum(nw[k] * parts[k][0] / parts[k][1] for k in nw), 1)

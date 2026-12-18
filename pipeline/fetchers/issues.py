@@ -96,6 +96,7 @@ def run() -> dict:
             })
         out.append({
             "id": issue["id"], "name": issue["name"], "description": issue.get("description"),
+            "proMeans": issue.get("pro_means"), "conMeans": issue.get("con_means"),
             "keywords": issue.get("keywords") or [], "policyAreas": issue.get("policy_areas") or [],
             "counts": {"bills": len(hits), "major": sum(1 for b in hits if b["id"] in major),
                        "withFloorVote": len(voted), "floorVotes": sum(len(b.get("floorVotes") or []) for b in hits),

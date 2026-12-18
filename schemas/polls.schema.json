@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "polls.schema.json",
+  "title": "ai/polls.json — public opinion per issue, copied from published polls",
+  "type": "object",
+  "required": ["generated", "method", "issues", "polls"],
+  "additionalProperties": false,
+  "properties": {
+    "generated": { "$ref": "defs.schema.json#/$defs/datetime" },
+    "method": { "type": "string", "minLength": 20 },
+    "issues": {
+      "type": "object",
+      "propertyNames": { "$ref": "defs.schema.json#/$defs/issueId" },
+      "additionalProperties": {
+        "type": "object", "required": ["summary", "updated"], "additionalProperties": false,
+        "properties": {
+          "summary": { "type": ["string", "null"], "maxLength": 600 },
+          "updated": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+          "note": { "type": ["string", "null"], "description": "e.g. 'No new poll found from the four pollsters this month (checked 2027-01-01).'" }
+        }
+      }
+    },
+    "polls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "issue", "question", "pollster", "fieldDates", "published", "sample", "results", "url", "related"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "issue": { "$ref": "defs.schema.json#/$defs/issueId" },
+          "question": { "type": "string", "minLength": 10 },
+          "pollster": { "enum": ["Pew Research Center", "Gallup", "YouGov", "AP-NORC"] },
+          "fieldDates": {
+            "type": "object", "required": ["start", "end"], "additionalProperties": false,
+            "properties": { "start": { "$ref": "defs.schema.json#/$defs/date" }, "end": { "$ref": "defs.schema.json#/$defs/date" } }
+          },
+          "published": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+          "sample": {
+            "type": "object", "required": ["size", "population", "marginOfError"], "additionalProperties": false,
+            "properties": {
+              "size": { "type": ["integer", "null"], "minimum": 1 },
+              "population": { "type": ["string", "null"] },
+              "marginOfError": { "type": ["number", "null"], "minimum": 0, "maximum": 20 }
+            }
+          },
+          "results": {
+            "type": "array", "minItems": 2,
+            "items": {
+              "type": "object", "required": ["answer", "pct"], "additionalProperties": false,
+              "properties": { "answer": { "type": "string" }, "pct": { "type": "number", "minimum": 0, "maximum": 100 } }
+            }
+          },
+          "url": { "$ref": "defs.schema.json#/$defs/url" },
+          "related": {
+            "type": "object", "required": ["bills", "votes", "note"], "additionalProperties": false,
+            "properties": {
+              "bills": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/billId" } },
+              "votes": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/voteId" } },
+              "note": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
