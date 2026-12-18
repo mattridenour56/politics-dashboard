@@ -1,6 +1,6 @@
 {
   "id": "M001240",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Addison P. McDowell",
   "first": "Addison",
   "last": "McDowell",
@@ -172,13 +172,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 732,
+    "held": 742,
+    "cast": 734,
     "missed": 8,
     "present": 2,
     "partyLinePct": 98.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -448,36 +478,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -573,24 +573,6 @@
           "text": "Referred to the Committee on Veterans' Affairs, and in addition to the Committees on Armed Services, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1496"
-      },
-      {
-        "id": "hr6364-119",
-        "label": "H.R. 6364",
-        "title": "Kidd’s Stuttering Act",
-        "introduced": "2026-06-24",
-        "policyArea": "Health",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "D": 14,
-          "R": 12
-        },
-        "latestAction": {
-          "date": "2025-12-02",
-          "text": "Referred to the House Committee on Energy and Commerce."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6364"
       },
       {
         "id": "hres1387-119",
@@ -698,6 +680,24 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6876"
       },
       {
+        "id": "hr6364-119",
+        "label": "H.R. 6364",
+        "title": "Kidd’s Stuttering Act",
+        "introduced": "2025-12-02",
+        "policyArea": "Health",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "D": 14,
+          "R": 12
+        },
+        "latestAction": {
+          "date": "2025-12-02",
+          "text": "Referred to the House Committee on Energy and Commerce."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6364"
+      },
+      {
         "id": "hr6152-119",
         "label": "H.R. 6152",
         "title": "Foreign Robocall Elimination Act",
@@ -754,9 +754,9 @@
         "introduced": "2025-06-04",
         "policyArea": "Immigration",
         "stage": "introduced",
-        "cosponsors": 26,
+        "cosponsors": 27,
         "cosponsorParties": {
-          "R": 26
+          "R": 27
         },
         "latestAction": {
           "date": "2025-06-04",
@@ -1108,7 +1108,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1226,16 +1226,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7745"
       },
       {
-        "id": "hconres96-119",
-        "label": "H.Con.Res. 96",
-        "title": "Expressing support for law enforcement officers.",
-        "introduced": "2026-05-12",
-        "sponsor": "N000193",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/96"
-      },
-      {
         "id": "hres1273-119",
         "label": "H.Res. 1273",
         "title": "Honoring mothers, and recognizing the significance of motherhood and the impact mothers have on raising the next generation, on the occasion of Mother's Day.",
@@ -1254,6 +1244,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6895"
+      },
+      {
+        "id": "hconres96-119",
+        "label": "H.Con.Res. 96",
+        "title": "Expressing support for law enforcement officers.",
+        "introduced": "2026-05-07",
+        "sponsor": "N000193",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/96"
       },
       {
         "id": "hres1252-119",
@@ -1296,16 +1296,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1220"
       },
       {
-        "id": "hr2675-119",
-        "label": "H.R. 2675",
-        "title": "Protecting Our Courts from Foreign Manipulation Act",
-        "introduced": "2026-04-23",
-        "sponsor": "C001118",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675"
-      },
-      {
         "id": "hr7974-119",
         "label": "H.R. 7974",
         "title": "To amend the Federal Funding Accountability and Transparency Act of 2006 to ensure real-time public access to Federal award information.",
@@ -1336,16 +1326,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8182"
       },
       {
-        "id": "hres1137-119",
-        "label": "H.Res. 1137",
-        "title": "Recognizing the 100th anniversary of the creation of the Sporting Arms and Ammunition Manufacturers' Institute, Inc., and commending its work establishing industry standards that ensure the safe interoperability of firearms and ammunition.",
-        "introduced": "2026-04-02",
-        "sponsor": "H001101",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1137"
-      },
-      {
         "id": "hr7970-119",
         "label": "H.R. 7970",
         "title": "STOP Nitazenes Act",
@@ -1364,6 +1344,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6998"
+      },
+      {
+        "id": "hres1137-119",
+        "label": "H.Res. 1137",
+        "title": "Recognizing the 100th anniversary of the creation of the Sporting Arms and Ammunition Manufacturers' Institute, Inc., and commending its work establishing industry standards that ensure the safe interoperability of firearms and ammunition.",
+        "introduced": "2026-03-25",
+        "sponsor": "H001101",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1137"
       },
       {
         "id": "hr7993-119",
@@ -1786,16 +1776,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6155"
       },
       {
-        "id": "hr5625-119",
-        "label": "H.R. 5625",
-        "title": "Cashless Bail Reporting Act",
-        "introduced": "2025-11-17",
-        "sponsor": "H001102",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
-      },
-      {
         "id": "hr6019-119",
         "label": "H.R. 6019",
         "title": "To repeal certain provisions relating to notification to Senate offices regarding legal process on disclosure of Senate data, and for other purposes.",
@@ -1834,16 +1814,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/866"
-      },
-      {
-        "id": "hr3821-119",
-        "label": "H.R. 3821",
-        "title": "ADINA Act",
-        "introduced": "2025-11-04",
-        "sponsor": "M001234",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
       },
       {
         "id": "hr5874-119",
@@ -1904,6 +1874,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5688"
+      },
+      {
+        "id": "hr5625-119",
+        "label": "H.R. 5625",
+        "title": "Cashless Bail Reporting Act",
+        "introduced": "2025-09-30",
+        "sponsor": "H001102",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
       },
       {
         "id": "hr5580-119",
@@ -2406,16 +2386,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3616"
       },
       {
-        "id": "hres220-119",
-        "label": "H.Res. 220",
-        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
-        "introduced": "2025-06-17",
-        "sponsor": "S000522",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
-      },
-      {
         "id": "hr1083-119",
         "label": "H.R. 1083",
         "title": "Incentivizing Readiness and Environmental Protection Integration Sales Act of 2025",
@@ -2464,6 +2434,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3795"
+      },
+      {
+        "id": "hr3821-119",
+        "label": "H.R. 3821",
+        "title": "ADINA Act",
+        "introduced": "2025-06-06",
+        "sponsor": "M001234",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
       },
       {
         "id": "hr3699-119",
@@ -2686,6 +2666,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2708"
       },
       {
+        "id": "hr2675-119",
+        "label": "H.R. 2675",
+        "title": "Protecting Our Courts from Foreign Manipulation Act",
+        "introduced": "2025-04-07",
+        "sponsor": "C001118",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675"
+      },
+      {
         "id": "hr2591-119",
         "label": "H.R. 2591",
         "title": "Mental Health in Aviation Act of 2025",
@@ -2854,6 +2844,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2089"
+      },
+      {
+        "id": "hres220-119",
+        "label": "H.Res. 220",
+        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
+        "introduced": "2025-03-11",
+        "sponsor": "S000522",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
       },
       {
         "id": "hr1970-119",
@@ -3206,16 +3206,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/12"
       },
       {
-        "id": "hr643-119",
-        "label": "H.R. 643",
-        "title": "Federal Insurance Office Elimination Act",
-        "introduced": "2025-02-12",
-        "sponsor": "D000634",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
-      },
-      {
         "id": "hr1229-119",
         "label": "H.R. 1229",
         "title": "United States-Israel Defense Partnership Act of 2025",
@@ -3264,16 +3254,6 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1181"
-      },
-      {
-        "id": "hr478-119",
-        "label": "H.R. 478",
-        "title": "Promoting New Bank Formation Act",
-        "introduced": "2025-02-10",
-        "sponsor": "B001282",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
       },
       {
         "id": "hr1109-119",
@@ -3426,6 +3406,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/735"
       },
       {
+        "id": "hr643-119",
+        "label": "H.R. 643",
+        "title": "Federal Insurance Office Elimination Act",
+        "introduced": "2025-01-23",
+        "sponsor": "D000634",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
+      },
+      {
         "id": "hr662-119",
         "label": "H.R. 662",
         "title": "Promoting Domestic Energy Production Act",
@@ -3534,6 +3524,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/471"
+      },
+      {
+        "id": "hr478-119",
+        "label": "H.R. 478",
+        "title": "Promoting New Bank Formation Act",
+        "introduced": "2025-01-16",
+        "sponsor": "B001282",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
       },
       {
         "id": "hr511-119",
@@ -3773,28 +3773,28 @@
     "attendance": {
       "score": 98.7,
       "band": "good",
-      "explanation": "Voted in 384 of 389 roll calls (98.7%) held in the last 365 days.",
+      "explanation": "Voted in 375 of 380 roll calls (98.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 384,
+        "votesHeld": 380,
+        "votesCast": 375,
         "votesMissed": 5,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 258 of 260 party-split votes (99.2%).",
+      "explanation": "Voted with Republicans on 247 of 249 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 260,
-        "votesWithParty": 258,
+        "votesCounted": 249,
+        "votesWithParty": 247,
         "votesAgainstParty": 2,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3882,7 +3882,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

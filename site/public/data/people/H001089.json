@@ -1,6 +1,6 @@
 {
   "id": "H001089",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Josh Hawley",
   "first": "Joshua",
   "last": "Hawley",
@@ -246,13 +246,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 931,
+    "held": 975,
+    "cast": 933,
     "missed": 42,
     "present": 0,
     "partyLinePct": 95.5,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -482,28 +512,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -511,7 +519,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 55,
-    "cosponsoredCount": 182,
+    "cosponsoredCount": 183,
     "sponsored": [
       {
         "id": "s5950-119",
@@ -1429,6 +1437,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "s5946-119",
+        "label": "S. 5946",
+        "title": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
+        "introduced": "2026-12-11",
+        "sponsor": "B001319",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5946"
+      },
       {
         "id": "sres996-119",
         "label": "S.Res. 996",
@@ -2440,16 +2458,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/268"
       },
       {
-        "id": "s1705-119",
-        "label": "S. 1705",
-        "title": "Chip Security Act",
-        "introduced": "2025-06-04",
-        "sponsor": "C001095",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
-      },
-      {
         "id": "sjres56-119",
         "label": "S.J.Res. 56",
         "title": "Life Month Resolution",
@@ -2588,6 +2596,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/220"
+      },
+      {
+        "id": "s1705-119",
+        "label": "S. 1705",
+        "title": "Chip Security Act",
+        "introduced": "2025-05-08",
+        "sponsor": "C001095",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
       },
       {
         "id": "s1634-119",
@@ -3255,30 +3273,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.2,
+      "score": 96.5,
       "band": "good",
-      "explanation": "Voted in 308 of 320 roll calls (96.2%) held in the last 365 days.",
+      "explanation": "Voted in 305 of 316 roll calls (96.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 308,
-        "votesMissed": 12,
+        "votesHeld": 316,
+        "votesCast": 305,
+        "votesMissed": 11,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 95.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 263 of 275 party-split votes (95.6%).",
+      "explanation": "Voted with Republicans on 258 of 270 party-split votes (95.6%).",
       "inputs": {
-        "votesCounted": 275,
-        "votesWithParty": 263,
+        "votesCounted": 270,
+        "votesWithParty": 258,
         "votesAgainstParty": 12,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3311,7 +3329,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 76.7,
+      "score": 76.5,
       "band": "good",
       "explanation": "62% of cosponsors on their bills are from the other party; 27% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -3321,13 +3339,13 @@
           "other": 110
         },
         "billsICosponsored": {
-          "same": 107,
+          "same": 108,
           "other": 39
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.618,
-          "i_cosponsor_their_bills": 0.267
+          "i_cosponsor_their_bills": 0.265
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -3366,7 +3384,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

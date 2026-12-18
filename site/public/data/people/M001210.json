@@ -1,6 +1,6 @@
 {
   "id": "M001210",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Gregory F. Murphy",
   "first": "Gregory",
   "last": "Murphy",
@@ -215,13 +215,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 650,
+    "held": 742,
+    "cast": 652,
     "missed": 90,
     "present": 1,
     "partyLinePct": 97.9,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -491,36 +521,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -736,23 +736,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7230"
       },
       {
-        "id": "hr6219-119",
-        "label": "H.R. 6219",
-        "title": "Conscience Protections for Medical Residents Act",
-        "introduced": "2026-01-07",
-        "policyArea": "Health",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "R": 26
-        },
-        "latestAction": {
-          "date": "2025-11-20",
-          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
-      },
-      {
         "id": "hr6721-119",
         "label": "H.R. 6721",
         "title": "MAP for Care Act",
@@ -848,6 +831,23 @@
           "text": "Message on Senate action sent to the House."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+      },
+      {
+        "id": "hr6219-119",
+        "label": "H.R. 6219",
+        "title": "Conscience Protections for Medical Residents Act",
+        "introduced": "2025-11-20",
+        "policyArea": "Health",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "R": 26
+        },
+        "latestAction": {
+          "date": "2025-11-20",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr5919-119",
@@ -1523,7 +1523,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1577,7 +1577,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1761,16 +1761,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7008"
       },
       {
-        "id": "hr1494-119",
-        "label": "H.R. 1494",
-        "title": "Sporting Goods Excise Tax Modernization Act",
-        "introduced": "2026-01-08",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1494"
-      },
-      {
         "id": "hr6466-119",
         "label": "H.R. 6466",
         "title": "Forced Abortion Prevention and Accountability Act",
@@ -1779,16 +1769,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6466"
-      },
-      {
-        "id": "hr1695-119",
-        "label": "H.R. 1695",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-12-03",
-        "sponsor": "H001101",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1695"
       },
       {
         "id": "hr5529-119",
@@ -1869,16 +1849,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/790"
-      },
-      {
-        "id": "hr5625-119",
-        "label": "H.R. 5625",
-        "title": "Cashless Bail Reporting Act",
-        "introduced": "2025-11-17",
-        "sponsor": "H001102",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
       },
       {
         "id": "hr5861-119",
@@ -1971,14 +1941,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5688"
       },
       {
-        "id": "hr262-119",
-        "label": "H.R. 262",
-        "title": "Disaster Reforestation Act",
-        "introduced": "2025-09-26",
-        "sponsor": "C001103",
+        "id": "hr5625-119",
+        "label": "H.R. 5625",
+        "title": "Cashless Bail Reporting Act",
+        "introduced": "2025-09-30",
+        "sponsor": "H001102",
         "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/262"
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
       },
       {
         "id": "hr5593-119",
@@ -2011,16 +1981,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5483"
       },
       {
-        "id": "hres716-119",
-        "label": "H.Res. 716",
-        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
-        "introduced": "2025-09-17",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
-      },
-      {
         "id": "hr5401-119",
         "label": "H.R. 5401",
         "title": "Pay Our Troops Act of 2026",
@@ -2051,6 +2011,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/711"
       },
       {
+        "id": "hres716-119",
+        "label": "H.Res. 716",
+        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
+        "introduced": "2025-09-15",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
+      },
+      {
         "id": "hres700-119",
         "label": "H.Res. 700",
         "title": "Condemning the assassination of Charlie Kirk and honoring his life and legacy.",
@@ -2079,16 +2049,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/695"
-      },
-      {
-        "id": "hr1793-119",
-        "label": "H.R. 1793",
-        "title": "Veterans Readiness and Employment Transparency Act of 2025",
-        "introduced": "2025-08-15",
-        "sponsor": "H001098",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1793"
       },
       {
         "id": "hres642-119",
@@ -2151,16 +2111,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4673"
       },
       {
-        "id": "hr4464-119",
-        "label": "H.R. 4464",
-        "title": "Preventive Health Savings Act",
-        "introduced": "2025-07-22",
-        "sponsor": "O000019",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464"
-      },
-      {
         "id": "hr4620-119",
         "label": "H.R. 4620",
         "title": "To amend title 18, United States Code, to include rioting in the definition of racketeering activity.",
@@ -2209,6 +2159,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4448"
+      },
+      {
+        "id": "hr4464-119",
+        "label": "H.R. 4464",
+        "title": "Preventive Health Savings Act",
+        "introduced": "2025-07-16",
+        "sponsor": "O000019",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464"
       },
       {
         "id": "hconres43-119",
@@ -2279,16 +2239,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4242"
-      },
-      {
-        "id": "hr2213-119",
-        "label": "H.R. 2213",
-        "title": "Medical Supply Chain Resiliency Act",
-        "introduced": "2025-06-25",
-        "sponsor": "M000317",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2213"
       },
       {
         "id": "hr4033-119",
@@ -2521,16 +2471,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2605"
       },
       {
-        "id": "hr1319-119",
-        "label": "H.R. 1319",
-        "title": "Modern Worker Empowerment Act",
-        "introduced": "2025-03-31",
-        "sponsor": "K000401",
-        "sponsorParty": "I",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
-      },
-      {
         "id": "hr2516-119",
         "label": "H.R. 2516",
         "title": "Accreditation for College Excellence Act of 2025",
@@ -2609,6 +2549,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2198"
+      },
+      {
+        "id": "hr2213-119",
+        "label": "H.R. 2213",
+        "title": "Medical Supply Chain Resiliency Act",
+        "introduced": "2025-03-18",
+        "sponsor": "M000317",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2213"
       },
       {
         "id": "hr2231-119",
@@ -2771,6 +2721,26 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1773"
       },
       {
+        "id": "hr1793-119",
+        "label": "H.R. 1793",
+        "title": "Veterans Readiness and Employment Transparency Act of 2025",
+        "introduced": "2025-03-03",
+        "sponsor": "H001098",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1793"
+      },
+      {
+        "id": "hr1695-119",
+        "label": "H.R. 1695",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "sponsor": "H001101",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1695"
+      },
+      {
         "id": "hjres65-119",
         "label": "H.J.Res. 65",
         "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to Rules for Supervisory Approval of Penalties.",
@@ -2869,6 +2839,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1447"
+      },
+      {
+        "id": "hr1494-119",
+        "label": "H.R. 1494",
+        "title": "Sporting Goods Excise Tax Modernization Act",
+        "introduced": "2025-02-21",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1494"
       },
       {
         "id": "hr1502-119",
@@ -2979,6 +2959,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1313"
+      },
+      {
+        "id": "hr1319-119",
+        "label": "H.R. 1319",
+        "title": "Modern Worker Empowerment Act",
+        "introduced": "2025-02-13",
+        "sponsor": "K000401",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
       },
       {
         "id": "hr1337-119",
@@ -3431,10 +3421,20 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/3"
       },
       {
+        "id": "hr262-119",
+        "label": "H.R. 262",
+        "title": "Disaster Reforestation Act",
+        "introduced": "2025-01-09",
+        "sponsor": "C001103",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/262"
+      },
+      {
         "id": "hr227-119",
         "label": "H.R. 227",
         "title": "Clergy Act",
-        "introduced": "2025-01-09",
+        "introduced": "2025-01-07",
         "sponsor": "F000480",
         "sponsorParty": "R",
         "stage": "became_law",
@@ -3536,18 +3536,18 @@
   },
   "meters": {
     "attendance": {
-      "score": 83.5,
+      "score": 86.1,
       "band": "good",
-      "explanation": "Voted in 325 of 389 roll calls (83.5%) held in the last 365 days.",
+      "explanation": "Voted in 327 of 380 roll calls (86.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 325,
-        "votesMissed": 64,
+        "votesHeld": 380,
+        "votesCast": 327,
+        "votesMissed": 53,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
@@ -3559,7 +3559,7 @@
         "votesCounted": 213,
         "votesWithParty": 205,
         "votesAgainstParty": 8,
-        "skippedLopsided": 79,
+        "skippedLopsided": 81,
         "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3648,7 +3648,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

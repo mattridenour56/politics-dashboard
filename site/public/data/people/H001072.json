@@ -1,6 +1,6 @@
 {
   "id": "H001072",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "J. French Hill",
   "first": "J.",
   "last": "Hill",
@@ -166,13 +166,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 731,
+    "held": 742,
+    "cast": 733,
     "missed": 9,
     "present": 2,
     "partyLinePct": 96.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -442,36 +472,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -882,7 +882,7 @@
         "id": "hr3633-119",
         "label": "H.R. 3633",
         "title": "Digital Asset Market Clarity Act",
-        "introduced": "2025-06-20",
+        "introduced": "2025-05-29",
         "policyArea": "Finance and Financial Sector",
         "stage": "passed_one_chamber",
         "cosponsors": 21,
@@ -1230,7 +1230,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1248,33 +1248,13 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9211"
       },
       {
-        "id": "hr6997-119",
-        "label": "H.R. 6997",
-        "title": "Community Passport Services Access Act",
-        "introduced": "2026-06-03",
-        "sponsor": "J000302",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6997"
-      },
-      {
-        "id": "hconres96-119",
-        "label": "H.Con.Res. 96",
-        "title": "Expressing support for law enforcement officers.",
-        "introduced": "2026-05-12",
-        "sponsor": "N000193",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/96"
-      },
-      {
         "id": "hr8730-119",
         "label": "H.R. 8730",
         "title": "Connected Vehicle Security Act of 2026",
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1286,6 +1266,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1270"
+      },
+      {
+        "id": "hconres96-119",
+        "label": "H.Con.Res. 96",
+        "title": "Expressing support for law enforcement officers.",
+        "introduced": "2026-05-07",
+        "sponsor": "N000193",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/96"
       },
       {
         "id": "hres1252-119",
@@ -1418,6 +1408,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7022"
       },
       {
+        "id": "hr6997-119",
+        "label": "H.R. 6997",
+        "title": "Community Passport Services Access Act",
+        "introduced": "2026-01-09",
+        "sponsor": "J000302",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6997"
+      },
+      {
         "id": "hres984-119",
         "label": "H.Res. 984",
         "title": "Supporting the recognition of January 9, 2026, as \"National Law Enforcement Appreciation Day\".",
@@ -1476,16 +1476,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/821"
-      },
-      {
-        "id": "hr880-119",
-        "label": "H.R. 880",
-        "title": "Household Goods Shipping Consumer Protection Act",
-        "introduced": "2025-10-08",
-        "sponsor": "N000147",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/880"
       },
       {
         "id": "hr5491-119",
@@ -1578,16 +1568,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2615"
       },
       {
-        "id": "hr1793-119",
-        "label": "H.R. 1793",
-        "title": "Veterans Readiness and Employment Transparency Act of 2025",
-        "introduced": "2025-08-15",
-        "sponsor": "H001098",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1793"
-      },
-      {
         "id": "hr4837-119",
         "label": "H.R. 4837",
         "title": "Written Informed Consent Act",
@@ -1656,16 +1636,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4074"
-      },
-      {
-        "id": "hres220-119",
-        "label": "H.Res. 220",
-        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
-        "introduced": "2025-06-17",
-        "sponsor": "S000522",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
       },
       {
         "id": "hr3843-119",
@@ -1738,16 +1708,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3463"
       },
       {
-        "id": "hres413-119",
-        "label": "H.Res. 413",
-        "title": "Condemning Hamas for its premeditated, coordinated, and brutal terrorist attacks on October 7, 2023, against Israel and demanding that Hamas immediately release all remaining hostages and return them to safety, and for other purposes.",
-        "introduced": "2025-05-15",
-        "sponsor": "S001215",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/413"
-      },
-      {
         "id": "hres412-119",
         "label": "H.Res. 412",
         "title": "Congratulating His Holiness Pope Leo XIV on his historic election as the 267th pontiff of the Holy Roman Catholic Church and the first American pontiff.",
@@ -1756,6 +1716,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/412"
+      },
+      {
+        "id": "hres413-119",
+        "label": "H.Res. 413",
+        "title": "Condemning Hamas for its premeditated, coordinated, and brutal terrorist attacks on October 7, 2023, against Israel and demanding that Hamas immediately release all remaining hostages and return them to safety, and for other purposes.",
+        "introduced": "2025-05-14",
+        "sponsor": "S001215",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/413"
       },
       {
         "id": "hr3289-119",
@@ -1818,16 +1788,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1565"
       },
       {
-        "id": "hjres87-119",
-        "label": "H.J.Res. 87",
-        "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
-        "introduced": "2025-04-28",
-        "sponsor": "J000307",
-        "sponsorParty": "R",
-        "stage": "became_law",
-        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87"
-      },
-      {
         "id": "hr2911-119",
         "label": "H.R. 2911",
         "title": "Accounting STEM Pursuit Act of 2025",
@@ -1866,6 +1826,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/139"
+      },
+      {
+        "id": "hjres87-119",
+        "label": "H.J.Res. 87",
+        "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
+        "introduced": "2025-04-02",
+        "sponsor": "J000307",
+        "sponsorParty": "R",
+        "stage": "became_law",
+        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87"
       },
       {
         "id": "hjres88-119",
@@ -1928,16 +1898,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2555"
       },
       {
-        "id": "hr2462-119",
-        "label": "H.R. 2462",
-        "title": "Black Vulture Relief Act",
-        "introduced": "2025-03-31",
-        "sponsor": "R000612",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2462"
-      },
-      {
         "id": "hr2442-119",
         "label": "H.R. 2442",
         "title": "Freedom from Unfair Gun Taxes Act of 2025",
@@ -1946,6 +1906,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2442"
+      },
+      {
+        "id": "hr2462-119",
+        "label": "H.R. 2462",
+        "title": "Black Vulture Relief Act",
+        "introduced": "2025-03-27",
+        "sponsor": "R000612",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2462"
       },
       {
         "id": "hr2477-119",
@@ -2008,14 +1978,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2126"
       },
       {
-        "id": "hr1820-119",
-        "label": "H.R. 1820",
-        "title": "FLASH Act",
+        "id": "hres220-119",
+        "label": "H.Res. 220",
+        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
         "introduced": "2025-03-11",
-        "sponsor": "C001133",
+        "sponsor": "S000522",
         "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1820"
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
       },
       {
         "id": "hr951-119",
@@ -2048,6 +2018,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1845"
       },
       {
+        "id": "hr1820-119",
+        "label": "H.R. 1820",
+        "title": "FLASH Act",
+        "introduced": "2025-03-04",
+        "sponsor": "C001133",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1820"
+      },
+      {
         "id": "hr1773-119",
         "label": "H.R. 1773",
         "title": "Federal Firearms Licensee Protection Act of 2025",
@@ -2056,6 +2036,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1773"
+      },
+      {
+        "id": "hr1793-119",
+        "label": "H.R. 1793",
+        "title": "Veterans Readiness and Employment Transparency Act of 2025",
+        "introduced": "2025-03-03",
+        "sponsor": "H001098",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1793"
       },
       {
         "id": "hconres16-119",
@@ -2236,6 +2226,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/842"
+      },
+      {
+        "id": "hr880-119",
+        "label": "H.R. 880",
+        "title": "Household Goods Shipping Consumer Protection Act",
+        "introduced": "2025-01-31",
+        "sponsor": "N000147",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/880"
       },
       {
         "id": "hres74-119",
@@ -2423,30 +2423,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 385 of 389 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 385,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.6,
+      "score": 96.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 253 of 262 party-split votes (96.6%).",
+      "explanation": "Voted with Republicans on 242 of 251 party-split votes (96.4%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 253,
+        "votesCounted": 251,
+        "votesWithParty": 242,
         "votesAgainstParty": 9,
-        "skippedLopsided": 85,
+        "skippedLopsided": 87,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2535,7 +2535,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "B001309",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Tim Burchett",
   "first": "Tim",
   "last": "Burchett",
@@ -183,13 +183,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 721,
-    "missed": 19,
+    "held": 742,
+    "cast": 722,
+    "missed": 20,
     "present": 2,
     "partyLinePct": 94.5,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -459,36 +489,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -518,9 +518,9 @@
         "label": "H.R. 11129",
         "title": "Credits for Composting Act",
         "introduced": "2026-11-20",
-        "policyArea": null,
+        "policyArea": "Taxation",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-11-20",
@@ -2080,16 +2080,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8107"
       },
       {
-        "id": "hr7983-119",
-        "label": "H.R. 7983",
-        "title": "Clean Water for All Life Act",
-        "introduced": "2026-03-24",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
-      },
-      {
         "id": "hr3719-119",
         "label": "H.R. 3719",
         "title": "Restoring American Freedom Act",
@@ -2118,6 +2108,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8026"
+      },
+      {
+        "id": "hr7983-119",
+        "label": "H.R. 7983",
+        "title": "Clean Water for All Life Act",
+        "introduced": "2026-03-18",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
       },
       {
         "id": "hr7925-119",
@@ -2310,16 +2310,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6357"
       },
       {
-        "id": "hr5330-119",
-        "label": "H.R. 5330",
-        "title": "SAFE Driving Laws Act",
-        "introduced": "2025-11-25",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
-      },
-      {
         "id": "hr5968-119",
         "label": "H.R. 5968",
         "title": "Promoting Classical Learning Act of 2025",
@@ -2408,16 +2398,6 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/58"
-      },
-      {
-        "id": "hr880-119",
-        "label": "H.R. 880",
-        "title": "Household Goods Shipping Consumer Protection Act",
-        "introduced": "2025-10-08",
-        "sponsor": "N000147",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/880"
       },
       {
         "id": "hr5722-119",
@@ -2540,6 +2520,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5324"
       },
       {
+        "id": "hr5330-119",
+        "label": "H.R. 5330",
+        "title": "SAFE Driving Laws Act",
+        "introduced": "2025-09-11",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
+      },
+      {
         "id": "hres702-119",
         "label": "H.Res. 702",
         "title": "Condemning in the strongest possible terms the September 10, 2025, assassination of Charlie Kirk.",
@@ -2590,16 +2580,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5107"
       },
       {
-        "id": "hjres116-119",
-        "label": "H.J.Res. 116",
-        "title": "Honoring the sacrifice of Marine Corps Lance Corporal David L. Espinoza, Marine Corps Sergeant Nicole L. Gee, Marine Corps Staff Sergeant Darin Taylor Hoover, Army Staff Sergeant Ryan Christian Knauss, Marine Corps Corporal Hunter Lopez, Marine Corps Lance Corporal Rylee J. McCollum, Marine Corps Lance Corporal Dylan R. Merola, Marine Corps Lance Corporal Kareem M. Nikoui, Marine Corps Corporal Daegan W. Page, Marine Corps Sergeant Johanny Rosario, Marine Corps Corporal Humberto A. Sanchez, Marine Corps Lance Corporal Jared M. Schmitz, and Navy Petty Officer Third Class Maxton W. Soviak.",
-        "introduced": "2025-08-29",
-        "sponsor": "M001222",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/116"
-      },
-      {
         "id": "hr5050-119",
         "label": "H.R. 5050",
         "title": "Safety and Opportunity for Girls Act of 2025",
@@ -2608,6 +2588,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5050"
+      },
+      {
+        "id": "hjres116-119",
+        "label": "H.J.Res. 116",
+        "title": "Honoring the sacrifice of Marine Corps Lance Corporal David L. Espinoza, Marine Corps Sergeant Nicole L. Gee, Marine Corps Staff Sergeant Darin Taylor Hoover, Army Staff Sergeant Ryan Christian Knauss, Marine Corps Corporal Hunter Lopez, Marine Corps Lance Corporal Rylee J. McCollum, Marine Corps Lance Corporal Dylan R. Merola, Marine Corps Lance Corporal Kareem M. Nikoui, Marine Corps Corporal Daegan W. Page, Marine Corps Sergeant Johanny Rosario, Marine Corps Corporal Humberto A. Sanchez, Marine Corps Lance Corporal Jared M. Schmitz, and Navy Petty Officer Third Class Maxton W. Soviak.",
+        "introduced": "2025-08-26",
+        "sponsor": "M001222",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/116"
       },
       {
         "id": "hr4851-119",
@@ -2890,16 +2880,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/447"
       },
       {
-        "id": "hr513-119",
-        "label": "H.R. 513",
-        "title": "Offshore Lands Authorities Act of 2025",
-        "introduced": "2025-05-19",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/513"
-      },
-      {
         "id": "hr3245-119",
         "label": "H.R. 3245",
         "title": "American Privacy Restoration Act",
@@ -3008,16 +2988,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2555"
-      },
-      {
-        "id": "hr1319-119",
-        "label": "H.R. 1319",
-        "title": "Modern Worker Empowerment Act",
-        "introduced": "2025-03-31",
-        "sponsor": "K000401",
-        "sponsorParty": "I",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
       },
       {
         "id": "hr2443-119",
@@ -3334,10 +3304,20 @@
         "label": "H.R. 1309",
         "title": "Protect America’s Lands Act",
         "introduced": "2025-02-13",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "G000590",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1309"
+      },
+      {
+        "id": "hr1319-119",
+        "label": "H.R. 1319",
+        "title": "Modern Worker Empowerment Act",
+        "introduced": "2025-02-13",
+        "sponsor": "K000401",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
       },
       {
         "id": "hr1329-119",
@@ -3470,6 +3450,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/925"
       },
       {
+        "id": "hr880-119",
+        "label": "H.R. 880",
+        "title": "Household Goods Shipping Consumer Protection Act",
+        "introduced": "2025-01-31",
+        "sponsor": "N000147",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/880"
+      },
+      {
         "id": "hr899-119",
         "label": "H.R. 899",
         "title": "To terminate the Department of Education.",
@@ -3578,6 +3568,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/473"
+      },
+      {
+        "id": "hr513-119",
+        "label": "H.R. 513",
+        "title": "Offshore Lands Authorities Act of 2025",
+        "introduced": "2025-01-16",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/513"
       },
       {
         "id": "hr516-119",
@@ -3805,30 +3805,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.7,
       "band": "good",
-      "explanation": "Voted in 385 of 389 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 375 of 380 roll calls (98.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 385,
-        "votesMissed": 4,
+        "votesHeld": 380,
+        "votesCast": 375,
+        "votesMissed": 5,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 91.6,
+      "score": 91.3,
       "band": "good",
-      "explanation": "Voted with Republicans on 241 of 263 party-split votes (91.6%).",
+      "explanation": "Voted with Republicans on 230 of 252 party-split votes (91.3%).",
       "inputs": {
-        "votesCounted": 263,
-        "votesWithParty": 241,
+        "votesCounted": 252,
+        "votesWithParty": 230,
         "votesAgainstParty": 22,
-        "skippedLopsided": 84,
+        "skippedLopsided": 85,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3871,13 +3871,13 @@
           "other": 28
         },
         "billsICosponsored": {
-          "same": 176,
+          "same": 177,
           "other": 18
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.235,
-          "i_cosponsor_their_bills": 0.093
+          "i_cosponsor_their_bills": 0.092
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -3916,7 +3916,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

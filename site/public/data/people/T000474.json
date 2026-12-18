@@ -1,6 +1,6 @@
 {
   "id": "T000474",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Norma J. Torres",
   "first": "Norma",
   "last": "Torres",
@@ -162,13 +162,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 731,
+    "held": 742,
+    "cast": 733,
     "missed": 9,
     "present": 2,
     "partyLinePct": 97.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -438,36 +468,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -475,7 +475,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 47,
-    "cosponsoredCount": 271,
+    "cosponsoredCount": 272,
     "sponsored": [
       {
         "id": "hr11368-119",
@@ -795,9 +795,9 @@
         "introduced": "2025-12-18",
         "policyArea": "Congress",
         "stage": "introduced",
-        "cosponsors": 26,
+        "cosponsors": 27,
         "cosponsorParties": {
-          "D": 26
+          "D": 27
         },
         "latestAction": {
           "date": "2025-12-18",
@@ -812,9 +812,10 @@
         "introduced": "2025-12-10",
         "policyArea": "Crime and Law Enforcement",
         "stage": "introduced",
-        "cosponsors": 1,
+        "cosponsors": 9,
         "cosponsorParties": {
-          "R": 1
+          "R": 2,
+          "D": 7
         },
         "latestAction": {
           "date": "2025-12-10",
@@ -841,13 +842,13 @@
         "id": "hres809-119",
         "label": "H.Res. 809",
         "title": "Expressing support for the designation of the second Monday in October 2025 as \"Indigenous Peoples' Day\" to celebrate and honor Indigenous Peoples and their shared history and culture.",
-        "introduced": "2025-10-17",
+        "introduced": "2025-10-14",
         "policyArea": "Native Americans",
         "stage": "introduced",
         "cosponsors": 22,
         "cosponsorParties": {
-          "D": 20,
-          "R": 2
+          "R": 2,
+          "D": 20
         },
         "latestAction": {
           "date": "2025-10-14",
@@ -1039,9 +1040,9 @@
         "introduced": "2025-05-13",
         "policyArea": "Commerce",
         "stage": "introduced",
-        "cosponsors": 26,
+        "cosponsors": 27,
         "cosponsorParties": {
-          "D": 26
+          "D": 27
         },
         "latestAction": {
           "date": "2025-05-13",
@@ -1252,9 +1253,19 @@
     ],
     "cosponsored": [
       {
+        "id": "hr11547-119",
+        "label": "H.R. 11547",
+        "title": "To amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors.",
+        "introduced": "2026-12-17",
+        "sponsor": "G000598",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11547"
+      },
+      {
         "id": "hr11422-119",
         "label": "H.R. 11422",
-        "title": "To rescind funds made available for U.S. Immigration and Customs Enforcement and Customs and Border Protection, and for other purposes.",
+        "title": "DHS Funding Accountability II Act",
         "introduced": "2026-12-15",
         "sponsor": "U000040",
         "sponsorParty": "D",
@@ -1574,7 +1585,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -3422,16 +3433,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/63"
       },
       {
-        "id": "hr1145-119",
-        "label": "H.R. 1145",
-        "title": "Nobody Elected Elon Musk Act",
-        "introduced": "2025-02-26",
-        "sponsor": "S001218",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
-      },
-      {
         "id": "hr1589-119",
         "label": "H.R. 1589",
         "title": "American Dream and Promise Act of 2025",
@@ -3580,6 +3581,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1269"
+      },
+      {
+        "id": "hr1145-119",
+        "label": "H.R. 1145",
+        "title": "Nobody Elected Elon Musk Act",
+        "introduced": "2025-02-07",
+        "sponsor": "S001218",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
       },
       {
         "id": "hr1065-119",
@@ -3967,30 +3978,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 385 of 389 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 385,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 252 of 260 party-split votes (96.9%).",
+      "explanation": "Voted with Democrats on 241 of 249 party-split votes (96.8%).",
       "inputs": {
-        "votesCounted": 260,
-        "votesWithParty": 252,
+        "votesCounted": 249,
+        "votesWithParty": 241,
         "votesAgainstParty": 8,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 36,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4020,23 +4031,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 32.4,
+      "score": 32.3,
       "band": "poor",
       "explanation": "13% of cosponsors on their bills are from the other party; 20% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 19,
         "cosponsorsOnMyBills": {
-          "same": 246,
-          "other": 36
+          "same": 253,
+          "other": 37
         },
         "billsICosponsored": {
-          "same": 160,
+          "same": 161,
           "other": 39
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.128,
-          "i_cosponsor_their_bills": 0.196
+          "i_cosponsor_their_bills": 0.195
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4075,7 +4086,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

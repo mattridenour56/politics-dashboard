@@ -1,6 +1,6 @@
 {
   "id": "O000174",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Jon Ossoff",
   "first": "Jon",
   "last": "Ossoff",
@@ -205,13 +205,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 922,
+    "held": 975,
+    "cast": 924,
     "missed": 51,
     "present": 0,
     "partyLinePct": 95.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -441,28 +471,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -470,7 +478,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 25,
-    "cosponsoredCount": 254,
+    "cosponsoredCount": 256,
     "sponsored": [
       {
         "id": "s5857-119",
@@ -846,24 +854,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/125"
       },
       {
-        "id": "s517-119",
-        "label": "S. 517",
-        "title": "Forest Data Modernization Act of 2025",
-        "introduced": "2025-02-25",
-        "policyArea": "Public Lands and Natural Resources",
-        "stage": "introduced",
-        "cosponsors": 3,
-        "cosponsorParties": {
-          "R": 2,
-          "D": 1
-        },
-        "latestAction": {
-          "date": "2025-02-11",
-          "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/517"
-      },
-      {
         "id": "s687-119",
         "label": "S. 687",
         "title": "BCRA of 2025",
@@ -879,6 +869,24 @@
           "text": "Read twice and referred to the Committee on the Judiciary."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/687"
+      },
+      {
+        "id": "s517-119",
+        "label": "S. 517",
+        "title": "Forest Data Modernization Act of 2025",
+        "introduced": "2025-02-11",
+        "policyArea": "Public Lands and Natural Resources",
+        "stage": "introduced",
+        "cosponsors": 3,
+        "cosponsorParties": {
+          "R": 2,
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2025-02-11",
+          "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/517"
       },
       {
         "id": "s361-119",
@@ -899,6 +907,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "s6058-119",
+        "label": "S. 6058",
+        "title": "A bill to amend chapter 131 of title 5 to prohibit Members of Congress, the President, the Vice President, Justices of the Supreme Court of the United States, and their spouses and dependents from owning or trading stocks, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "K000377",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6058"
+      },
       {
         "id": "s5899-119",
         "label": "S. 5899",
@@ -1250,16 +1268,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4777"
       },
       {
-        "id": "s1782-119",
-        "label": "S. 1782",
-        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-        "introduced": "2026-06-10",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
-      },
-      {
         "id": "s4718-119",
         "label": "S. 4718",
         "title": "Restore Military Families’ Voices Act",
@@ -1390,16 +1398,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/703"
       },
       {
-        "id": "s4148-119",
-        "label": "S. 4148",
-        "title": "Homegrown Fertilizer Act",
-        "introduced": "2026-04-27",
-        "sponsor": "K000367",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4148"
-      },
-      {
         "id": "s3894-119",
         "label": "S. 3894",
         "title": "Respect for Local Communities Act",
@@ -1448,6 +1446,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3654"
+      },
+      {
+        "id": "s4148-119",
+        "label": "S. 4148",
+        "title": "Homegrown Fertilizer Act",
+        "introduced": "2026-03-19",
+        "sponsor": "K000367",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4148"
       },
       {
         "id": "s4149-119",
@@ -2040,6 +2048,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2903"
       },
       {
+        "id": "s2913-119",
+        "label": "S. 2913",
+        "title": "Protecting Students with Disabilities Act",
+        "introduced": "2025-09-18",
+        "sponsor": "A000382",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2913"
+      },
+      {
         "id": "s2837-119",
         "label": "S. 2837",
         "title": "Protect America’s Workforce Act",
@@ -2410,6 +2428,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/236"
       },
       {
+        "id": "s1782-119",
+        "label": "S. 1782",
+        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+        "introduced": "2025-05-15",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
+      },
+      {
         "id": "s1748-119",
         "label": "S. 1748",
         "title": "Kids Online Safety Act",
@@ -2528,16 +2556,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/195"
-      },
-      {
-        "id": "s978-119",
-        "label": "S. 978",
-        "title": "HELPER Act of 2025",
-        "introduced": "2025-04-30",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
       },
       {
         "id": "s1528-119",
@@ -2918,6 +2936,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1032"
+      },
+      {
+        "id": "s978-119",
+        "label": "S. 978",
+        "title": "HELPER Act of 2025",
+        "introduced": "2025-03-12",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
       },
       {
         "id": "s944-119",
@@ -3447,28 +3475,28 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 319 of 320 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 315 of 316 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 319,
+        "votesHeld": 316,
+        "votesCast": 315,
         "votesMissed": 1,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.2,
+      "score": 97.1,
       "band": "good",
-      "explanation": "Voted with Democrats on 276 of 284 party-split votes (97.2%).",
+      "explanation": "Voted with Democrats on 270 of 278 party-split votes (97.1%).",
       "inputs": {
-        "votesCounted": 284,
-        "votesWithParty": 276,
+        "votesCounted": 278,
+        "votesWithParty": 270,
         "votesAgainstParty": 8,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -3501,9 +3529,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 80.1,
+      "score": 79.6,
       "band": "good",
-      "explanation": "32% of cosponsors on their bills are from the other party; 48% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "32% of cosponsors on their bills are from the other party; 47% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 19,
         "cosponsorsOnMyBills": {
@@ -3511,13 +3539,13 @@
           "other": 18
         },
         "billsICosponsored": {
-          "same": 102,
+          "same": 104,
           "other": 94
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.321,
-          "i_cosponsor_their_bills": 0.48
+          "i_cosponsor_their_bills": 0.475
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -3556,7 +3584,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

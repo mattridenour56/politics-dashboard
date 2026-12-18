@@ -1,6 +1,6 @@
 {
   "id": "A000369",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Mark E. Amodei",
   "first": "Mark",
   "last": "Amodei",
@@ -185,13 +185,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 721,
+    "held": 742,
+    "cast": 723,
     "missed": 19,
     "present": 2,
     "partyLinePct": 96.9,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -461,36 +491,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -771,7 +771,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -815,7 +815,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1079,16 +1079,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5490"
       },
       {
-        "id": "hres716-119",
-        "label": "H.Res. 716",
-        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
-        "introduced": "2025-09-17",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
-      },
-      {
         "id": "hres719-119",
         "label": "H.Res. 719",
         "title": "Honoring the life and legacy of Charles Charlie James Kirk.",
@@ -1097,6 +1087,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
+      },
+      {
+        "id": "hres716-119",
+        "label": "H.Res. 716",
+        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
+        "introduced": "2025-09-15",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
       },
       {
         "id": "hr5309-119",
@@ -1229,16 +1229,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4382"
       },
       {
-        "id": "hr4304-119",
-        "label": "H.R. 4304",
-        "title": "Fair Accounting for Income Realized from Betting Earnings Taxation Act",
-        "introduced": "2025-07-10",
-        "sponsor": "T000468",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4304"
-      },
-      {
         "id": "hres570-119",
         "label": "H.Res. 570",
         "title": "Commending Petty Officer 3d Class Scott Ruskan for his heroic efforts to rescue victims during the devastating flooding in central Texas.",
@@ -1247,6 +1237,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/570"
+      },
+      {
+        "id": "hr4304-119",
+        "label": "H.R. 4304",
+        "title": "Fair Accounting for Income Realized from Betting Earnings Taxation Act",
+        "introduced": "2025-07-07",
+        "sponsor": "T000468",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4304"
       },
       {
         "id": "hr4206-119",
@@ -1297,16 +1297,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3699"
-      },
-      {
-        "id": "hr3070-119",
-        "label": "H.R. 3070",
-        "title": "Canadian Snowbird Act",
-        "introduced": "2025-05-29",
-        "sponsor": "L000597",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3070"
       },
       {
         "id": "hr3583-119",
@@ -1397,6 +1387,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3095"
+      },
+      {
+        "id": "hr3070-119",
+        "label": "H.R. 3070",
+        "title": "Canadian Snowbird Act",
+        "introduced": "2025-04-29",
+        "sponsor": "L000597",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3070"
       },
       {
         "id": "hr2936-119",
@@ -1569,16 +1569,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/226"
       },
       {
-        "id": "hr1820-119",
-        "label": "H.R. 1820",
-        "title": "FLASH Act",
-        "introduced": "2025-03-11",
-        "sponsor": "C001133",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1820"
-      },
-      {
         "id": "hr2036-119",
         "label": "H.R. 2036",
         "title": "Credit for Caring Act of 2025",
@@ -1627,6 +1617,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1940"
+      },
+      {
+        "id": "hr1820-119",
+        "label": "H.R. 1820",
+        "title": "FLASH Act",
+        "introduced": "2025-03-04",
+        "sponsor": "C001133",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1820"
       },
       {
         "id": "hr1773-119",
@@ -2166,28 +2166,28 @@
     "attendance": {
       "score": 97.9,
       "band": "good",
-      "explanation": "Voted in 381 of 389 roll calls (97.9%) held in the last 365 days.",
+      "explanation": "Voted in 372 of 380 roll calls (97.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 381,
+        "votesHeld": 380,
+        "votesCast": 372,
         "votesMissed": 8,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 98.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 251 of 256 party-split votes (98.0%).",
+      "explanation": "Voted with Republicans on 240 of 245 party-split votes (98.0%).",
       "inputs": {
-        "votesCounted": 256,
-        "votesWithParty": 251,
+        "votesCounted": 245,
+        "votesWithParty": 240,
         "votesAgainstParty": 5,
-        "skippedLopsided": 87,
+        "skippedLopsided": 89,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2274,7 +2274,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

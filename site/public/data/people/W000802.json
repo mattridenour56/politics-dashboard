@@ -1,6 +1,6 @@
 {
   "id": "W000802",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Sheldon Whitehouse",
   "first": "Sheldon",
   "last": "Whitehouse",
@@ -257,13 +257,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 929,
+    "held": 975,
+    "cast": 931,
     "missed": 44,
     "present": 0,
     "partyLinePct": 94.5,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -493,28 +523,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -522,7 +530,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 105,
-    "cosponsoredCount": 471,
+    "cosponsoredCount": 474,
     "sponsored": [
       {
         "id": "s5957-119",
@@ -736,9 +744,9 @@
         "introduced": "2026-07-22",
         "policyArea": "Law",
         "stage": "introduced",
-        "cosponsors": 12,
+        "cosponsors": 13,
         "cosponsorParties": {
-          "D": 12
+          "D": 13
         },
         "latestAction": {
           "date": "2026-07-22",
@@ -815,23 +823,6 @@
           "text": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S2667)"
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/759"
-      },
-      {
-        "id": "s3581-119",
-        "label": "S. 3581",
-        "title": "No Settlements for January 6 Law Enforcement Assaulters Act",
-        "introduced": "2026-05-19",
-        "policyArea": "Crime and Law Enforcement",
-        "stage": "introduced",
-        "cosponsors": 24,
-        "cosponsorParties": {
-          "D": 24
-        },
-        "latestAction": {
-          "date": "2026-01-06",
-          "text": "Read twice and referred to the Committee on the Judiciary."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3581"
       },
       {
         "id": "s4571-119",
@@ -1208,6 +1199,23 @@
           "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3599"
+      },
+      {
+        "id": "s3581-119",
+        "label": "S. 3581",
+        "title": "No Settlements for January 6 Law Enforcement Assaulters Act",
+        "introduced": "2026-01-06",
+        "policyArea": "Crime and Law Enforcement",
+        "stage": "introduced",
+        "cosponsors": 24,
+        "cosponsorParties": {
+          "D": 24
+        },
+        "latestAction": {
+          "date": "2026-01-06",
+          "text": "Read twice and referred to the Committee on the Judiciary."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3581"
       },
       {
         "id": "s3523-119",
@@ -2272,10 +2280,10 @@
         "introduced": "2025-02-04",
         "policyArea": "Education",
         "stage": "passed_one_chamber",
-        "cosponsors": 24,
+        "cosponsors": 25,
         "cosponsorParties": {
+          "R": 5,
           "D": 18,
-          "R": 4,
           "I": 2
         },
         "latestAction": {
@@ -2286,6 +2294,36 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "s6030-119",
+        "label": "S. 6030",
+        "title": "A bill to amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors.",
+        "introduced": "2026-12-17",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6030"
+      },
+      {
+        "id": "s6048-119",
+        "label": "S. 6048",
+        "title": "A bill to amend chapter 44 of title 18, United States Code, to ensure that all firearms are traceable, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "B001277",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6048"
+      },
+      {
+        "id": "s6060-119",
+        "label": "S. 6060",
+        "title": "A bill to amend title 11, United States Code, to add a bankruptcy chapter relating to the debt of individuals, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "W000817",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6060"
+      },
       {
         "id": "s6017-119",
         "label": "S. 6017",
@@ -2507,16 +2545,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/926"
       },
       {
-        "id": "sres852-119",
-        "label": "S.Res. 852",
-        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
-        "introduced": "2026-09-28",
-        "sponsor": "V000128",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
-      },
-      {
         "id": "sres913-119",
         "label": "S.Res. 913",
         "title": "A resolution relating to the death of the Honorable Nancy Kassebaum, former United States Senator for the State of Kansas.",
@@ -2705,6 +2733,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4796"
+      },
+      {
+        "id": "sres852-119",
+        "label": "S.Res. 852",
+        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+        "introduced": "2026-09-14",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
       },
       {
         "id": "sjres213-119",
@@ -2967,16 +3005,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/806"
       },
       {
-        "id": "s2904-119",
-        "label": "S. 2904",
-        "title": "SHADOW Fleet Sanctions Act of 2026",
-        "introduced": "2026-07-15",
-        "sponsor": "R000584",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
-      },
-      {
         "id": "s5006-119",
         "label": "S. 5006",
         "title": "Work Without Worry Act of 2026",
@@ -3025,16 +3053,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/801"
-      },
-      {
-        "id": "s3524-119",
-        "label": "S. 3524",
-        "title": "American Battlefield Protection Program Amendments Act of 2026",
-        "introduced": "2026-06-24",
-        "sponsor": "M001243",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
       },
       {
         "id": "s4879-119",
@@ -3257,16 +3275,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/766"
       },
       {
-        "id": "s1782-119",
-        "label": "S. 1782",
-        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-        "introduced": "2026-06-10",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
-      },
-      {
         "id": "s4746-119",
         "label": "S. 4746",
         "title": "American Innovation and Choice Online Act",
@@ -3355,16 +3363,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4588"
-      },
-      {
-        "id": "s3582-119",
-        "label": "S. 3582",
-        "title": "No Rewards for January 6 Rioters Act",
-        "introduced": "2026-05-19",
-        "sponsor": "P000145",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3582"
       },
       {
         "id": "s4568-119",
@@ -3957,16 +3955,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/597"
       },
       {
-        "id": "s3442-119",
-        "label": "S. 3442",
-        "title": "Metastatic Breast Cancer Access to Care Act",
-        "introduced": "2026-02-04",
-        "sponsor": "M001169",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3442"
-      },
-      {
         "id": "s3754-119",
         "label": "S. 3754",
         "title": "Affordable Housing and Homeownership Protection Act of 2026",
@@ -4027,6 +4015,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-concurrent-resolution/25"
       },
       {
+        "id": "s3582-119",
+        "label": "S. 3582",
+        "title": "No Rewards for January 6 Rioters Act",
+        "introduced": "2026-01-06",
+        "sponsor": "P000145",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3582"
+      },
+      {
         "id": "sres574-119",
         "label": "S.Res. 574",
         "title": "A resolution observing the fifth anniversary of the attack on the United States Capitol on January 6, 2021, and recognizing the essential work of United States Capitol personnel, including the United States Capitol Police.",
@@ -4065,6 +4063,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3466"
+      },
+      {
+        "id": "s3524-119",
+        "label": "S. 3524",
+        "title": "American Battlefield Protection Program Amendments Act of 2026",
+        "introduced": "2025-12-17",
+        "sponsor": "M001243",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
       },
       {
         "id": "s3533-119",
@@ -4125,6 +4133,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3470"
+      },
+      {
+        "id": "s3442-119",
+        "label": "S. 3442",
+        "title": "A bill to amend title II of the Social Security Act to eliminate the waiting periods for disability insurance benefits and Medicare coverage for individuals with metastatic breast cancer, and for other purposes.",
+        "introduced": "2025-12-11",
+        "sponsor": "M001169",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3442"
       },
       {
         "id": "s3458-119",
@@ -4215,16 +4233,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/531"
-      },
-      {
-        "id": "s2429-119",
-        "label": "S. 2429",
-        "title": "Stop the Scammers Act",
-        "introduced": "2025-12-03",
-        "sponsor": "C001113",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2429"
       },
       {
         "id": "sres525-119",
@@ -4567,6 +4575,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2903"
       },
       {
+        "id": "s2904-119",
+        "label": "S. 2904",
+        "title": "SHADOW Fleet Sanctions Act of 2026",
+        "introduced": "2025-09-18",
+        "sponsor": "R000584",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
+      },
+      {
         "id": "sres406-119",
         "label": "S.Res. 406",
         "title": "A resolution designating September 30, 2025, as \"Impact Aid Recognition Day\" to recognize and celebrate the 75th anniversary of the establishment of the Impact Aid program.",
@@ -4757,16 +4775,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2763"
       },
       {
-        "id": "s2534-119",
-        "label": "S. 2534",
-        "title": "Veteran Families Health Services Act of 2025",
-        "introduced": "2025-09-08",
-        "sponsor": "M001111",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2534"
-      },
-      {
         "id": "sjres76-119",
         "label": "S.J.Res. 76",
         "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Extension of Deadlines in Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review Final Rule\".",
@@ -4835,6 +4843,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2597"
+      },
+      {
+        "id": "s2534-119",
+        "label": "S. 2534",
+        "title": "Veteran Families Health Services Act of 2025",
+        "introduced": "2025-07-30",
+        "sponsor": "M001111",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2534"
       },
       {
         "id": "s2549-119",
@@ -4945,6 +4963,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2426"
+      },
+      {
+        "id": "s2429-119",
+        "label": "S. 2429",
+        "title": "Stop the Scammers Act",
+        "introduced": "2025-07-24",
+        "sponsor": "C001113",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2429"
       },
       {
         "id": "s2461-119",
@@ -5527,16 +5555,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1955"
       },
       {
-        "id": "sres240-119",
-        "label": "S.Res. 240",
-        "title": "A resolution affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, pre-K through 12th grade and higher education systems, government programs, the military, and our society.",
-        "introduced": "2025-06-04",
-        "sponsor": "H001042",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/240"
-      },
-      {
         "id": "s1887-119",
         "label": "S. 1887",
         "title": "Vote at Home Act of 2025",
@@ -5587,6 +5605,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1843"
       },
       {
+        "id": "sres240-119",
+        "label": "S.Res. 240",
+        "title": "A resolution affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, pre-K through 12th grade and higher education systems, government programs, the military, and our society.",
+        "introduced": "2025-05-21",
+        "sponsor": "H001042",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/240"
+      },
+      {
         "id": "s1816-119",
         "label": "S. 1816",
         "title": "Improving Seniors’ Timely Access to Care Act of 2025",
@@ -5615,6 +5643,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1820"
+      },
+      {
+        "id": "s1782-119",
+        "label": "S. 1782",
+        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+        "introduced": "2025-05-15",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
       },
       {
         "id": "s1748-119",
@@ -6637,16 +6675,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/80"
       },
       {
-        "id": "s338-119",
-        "label": "S. 338",
-        "title": "Fred Korematsu Congressional Gold Medal Act of 2025",
-        "introduced": "2025-02-12",
-        "sponsor": "H001042",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/338"
-      },
-      {
         "id": "sres47-119",
         "label": "S.Res. 47",
         "title": "A resolution designating January 30, 2025, as \"Fred Korematsu Day of Civil Liberties and the Constitution\".",
@@ -6765,6 +6793,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/51"
+      },
+      {
+        "id": "s338-119",
+        "label": "S. 338",
+        "title": "Fred Korematsu Congressional Gold Medal Act of 2025",
+        "introduced": "2025-01-30",
+        "sponsor": "H001042",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/338"
       },
       {
         "id": "s339-119",
@@ -7002,30 +7040,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 93.4,
+      "score": 93.7,
       "band": "good",
-      "explanation": "Voted in 299 of 320 roll calls (93.4%) held in the last 365 days.",
+      "explanation": "Voted in 296 of 316 roll calls (93.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 299,
-        "votesMissed": 21,
+        "votesHeld": 316,
+        "votesCast": 296,
+        "votesMissed": 20,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 91.0,
+      "score": 90.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 243 of 267 party-split votes (91.0%).",
+      "explanation": "Voted with Democrats on 238 of 262 party-split votes (90.8%).",
       "inputs": {
-        "votesCounted": 267,
-        "votesWithParty": 243,
+        "votesCounted": 262,
+        "votesWithParty": 238,
         "votesAgainstParty": 24,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -7057,23 +7095,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 33.8,
+      "score": 33.5,
       "band": "poor",
-      "explanation": "12% of cosponsors on their bills are from the other party; 22% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "12% of cosponsors on their bills are from the other party; 21% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 53,
         "cosponsorsOnMyBills": {
-          "same": 385,
+          "same": 386,
           "other": 53
         },
         "billsICosponsored": {
-          "same": 275,
+          "same": 278,
           "other": 76
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.121,
-          "i_cosponsor_their_bills": 0.217
+          "i_cosponsor_their_bills": 0.215
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -7112,7 +7150,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "P000622",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Jimmy Patronis",
   "first": "Jimmy",
   "last": "Patronis",
@@ -179,13 +179,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 652,
-    "cast": 650,
+    "held": 654,
+    "cast": 652,
     "missed": 2,
     "present": 1,
     "partyLinePct": 96.5,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -455,36 +485,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -842,16 +842,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/11366"
       },
       {
-        "id": "hr629-119",
-        "label": "H.R. 629",
-        "title": "Ending Chemical Abortions Act of 2025",
-        "introduced": "2026-12-02",
-        "sponsor": "O000175",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/629"
-      },
-      {
         "id": "hr8784-119",
         "label": "H.R. 8784",
         "title": "Bereaved Parents Rights Act",
@@ -870,16 +860,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1641"
-      },
-      {
-        "id": "hr10279-119",
-        "label": "H.R. 10279",
-        "title": "To designate the facility of the United States Postal Service located at 9995 Southeast Federal Highway in Hobe Sound, Florida, as the \"Special Operations Chief Petty Officer Aaron Carson Vaughn Post Office Building\".",
-        "introduced": "2026-10-22",
-        "sponsor": "M001199",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10279"
       },
       {
         "id": "hr10328-119",
@@ -920,6 +900,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9537"
+      },
+      {
+        "id": "hr10279-119",
+        "label": "H.R. 10279",
+        "title": "To designate the facility of the United States Postal Service located at 9995 Southeast Federal Highway in Hobe Sound, Florida, as the \"Special Operations Chief Petty Officer Aaron Carson Vaughn Post Office Building\".",
+        "introduced": "2026-09-03",
+        "sponsor": "M001199",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10279"
       },
       {
         "id": "hres1511-119",
@@ -1058,7 +1048,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1112,16 +1102,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8199"
       },
       {
-        "id": "hr7983-119",
-        "label": "H.R. 7983",
-        "title": "Clean Water for All Life Act",
-        "introduced": "2026-03-24",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
-      },
-      {
         "id": "hjres152-119",
         "label": "H.J.Res. 152",
         "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
@@ -1140,6 +1120,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2565"
+      },
+      {
+        "id": "hr7983-119",
+        "label": "H.R. 7983",
+        "title": "Clean Water for All Life Act",
+        "introduced": "2026-03-18",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
       },
       {
         "id": "hr7953-119",
@@ -1392,16 +1382,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/799"
       },
       {
-        "id": "hr4972-119",
-        "label": "H.R. 4972",
-        "title": "Create Accountable Respectful Environments (CARE) for Children Act",
-        "introduced": "2025-10-08",
-        "sponsor": "S001214",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4972"
-      },
-      {
         "id": "hr5688-119",
         "label": "H.R. 5688",
         "title": "Non-Domiciled CDL Integrity Act",
@@ -1560,6 +1540,16 @@
         "sponsorParty": "R",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4805"
+      },
+      {
+        "id": "hr4972-119",
+        "label": "H.R. 4972",
+        "title": "Create Accountable Respectful Environments (CARE) for Children Act",
+        "introduced": "2025-08-15",
+        "sponsor": "S001214",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4972"
       },
       {
         "id": "hr4863-119",
@@ -1742,16 +1732,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3699"
       },
       {
-        "id": "hr3070-119",
-        "label": "H.R. 3070",
-        "title": "Canadian Snowbird Act",
-        "introduced": "2025-05-29",
-        "sponsor": "L000597",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3070"
-      },
-      {
         "id": "hr3608-119",
         "label": "H.R. 3608",
         "title": "Connor’s Law",
@@ -1840,6 +1820,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3132"
+      },
+      {
+        "id": "hr3070-119",
+        "label": "H.R. 3070",
+        "title": "Canadian Snowbird Act",
+        "introduced": "2025-04-29",
+        "sponsor": "L000597",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3070"
       },
       {
         "id": "hr3033-119",
@@ -2012,16 +2002,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1285"
       },
       {
-        "id": "hr643-119",
-        "label": "H.R. 643",
-        "title": "Federal Insurance Office Elimination Act",
-        "introduced": "2025-02-12",
-        "sponsor": "D000634",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
-      },
-      {
         "id": "hr1241-119",
         "label": "H.R. 1241",
         "title": "SAFE for America Act of 2025",
@@ -2082,6 +2062,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/722"
       },
       {
+        "id": "hr643-119",
+        "label": "H.R. 643",
+        "title": "Federal Insurance Office Elimination Act",
+        "introduced": "2025-01-23",
+        "sponsor": "D000634",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
+      },
+      {
         "id": "hr682-119",
         "label": "H.R. 682",
         "title": "Heartbeat Protection Act of 2025",
@@ -2120,6 +2110,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7"
+      },
+      {
+        "id": "hr629-119",
+        "label": "H.R. 629",
+        "title": "Ending Chemical Abortions Act of 2025",
+        "introduced": "2025-01-22",
+        "sponsor": "O000175",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/629"
       },
       {
         "id": "hr632-119",
@@ -2229,28 +2229,28 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 388 of 389 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 379 of 380 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 388,
+        "votesHeld": 380,
+        "votesCast": 379,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.6,
+      "score": 96.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 254 of 263 party-split votes (96.6%).",
+      "explanation": "Voted with Republicans on 243 of 252 party-split votes (96.4%).",
       "inputs": {
-        "votesCounted": 263,
-        "votesWithParty": 254,
+        "votesCounted": 252,
+        "votesWithParty": 243,
         "votesAgainstParty": 9,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 36,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2336,7 +2336,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

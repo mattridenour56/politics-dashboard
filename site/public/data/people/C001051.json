@@ -1,6 +1,6 @@
 {
   "id": "C001051",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John R. Carter",
   "first": "John",
   "last": "Carter",
@@ -157,13 +157,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 725,
+    "held": 742,
+    "cast": 727,
     "missed": 15,
     "present": 2,
     "partyLinePct": 98.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -433,36 +463,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -470,7 +470,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 4,
-    "cosponsoredCount": 113,
+    "cosponsoredCount": 114,
     "sponsored": [
       {
         "id": "hr8469-119",
@@ -479,7 +479,7 @@
         "introduced": "2026-04-23",
         "policyArea": "Economics and Public Finance",
         "stage": "passed_one_chamber",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-11-20",
@@ -537,6 +537,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "hconres129-119",
+        "label": "H.Con.Res. 129",
+        "title": "Recognizing the mission, contributions, and achievements of the American Folklife Center in the Library of Congress in preserving, supporting, revitalizing, and disseminating American folklife for the American people, on the occasion of the American Folklife Center's 50th anniversary.",
+        "introduced": "2026-12-11",
+        "sponsor": "K000009",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/129"
+      },
       {
         "id": "hr5993-119",
         "label": "H.R. 5993",
@@ -738,16 +748,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7932"
       },
       {
-        "id": "hr4105-119",
-        "label": "H.R. 4105",
-        "title": "VET Act of 2025",
-        "introduced": "2026-02-24",
-        "sponsor": "K000399",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4105"
-      },
-      {
         "id": "hr7651-119",
         "label": "H.R. 7651",
         "title": "Chloe Cole Act of 2026",
@@ -878,16 +878,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5832"
       },
       {
-        "id": "hr5455-119",
-        "label": "H.R. 5455",
-        "title": "Aviation Funding Stability Act of 2025",
-        "introduced": "2025-10-14",
-        "sponsor": "B001314",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5455"
-      },
-      {
         "id": "hres765-119",
         "label": "H.Res. 765",
         "title": "Recognizing the 10-year anniversary of the TORQE 62 crash in Jalalabad, Afghanistan.",
@@ -906,6 +896,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/782"
+      },
+      {
+        "id": "hr5455-119",
+        "label": "H.R. 5455",
+        "title": "Aviation Funding Stability Act of 2025",
+        "introduced": "2025-09-18",
+        "sponsor": "B001314",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5455"
       },
       {
         "id": "hr5401-119",
@@ -1018,6 +1018,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3861"
       },
       {
+        "id": "hr4105-119",
+        "label": "H.R. 4105",
+        "title": "VET Act of 2025",
+        "introduced": "2025-06-24",
+        "sponsor": "K000399",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4105"
+      },
+      {
         "id": "hres483-119",
         "label": "H.Res. 483",
         "title": "Recognizing the 250th birthday of the United States Army.",
@@ -1106,16 +1116,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3392"
-      },
-      {
-        "id": "hr1056-119",
-        "label": "H.R. 1056",
-        "title": "To include the Czech Republic in the list of foreign states whose nationals are eligible for admission into the United States as E1 nonimmigrants if United States nationals are treated similarly by the Government of the Czech Republic.",
-        "introduced": "2025-05-13",
-        "sponsor": "C001068",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1056"
       },
       {
         "id": "hr3033-119",
@@ -1346,6 +1346,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1046"
+      },
+      {
+        "id": "hr1056-119",
+        "label": "H.R. 1056",
+        "title": "To include the Czech Republic in the list of foreign states whose nationals are eligible for admission into the United States as E1 nonimmigrants if United States nationals are treated similarly by the Government of the Czech Republic.",
+        "introduced": "2025-02-06",
+        "sponsor": "C001068",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1056"
       },
       {
         "id": "hr1094-119",
@@ -1673,30 +1683,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.5,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted in 383 of 389 roll calls (98.5%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 380 roll calls (98.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 383,
+        "votesHeld": 380,
+        "votesCast": 374,
         "votesMissed": 6,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.5,
+      "score": 96.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 250 of 259 party-split votes (96.5%).",
+      "explanation": "Voted with Republicans on 239 of 248 party-split votes (96.4%).",
       "inputs": {
-        "votesCounted": 259,
-        "votesWithParty": 250,
+        "votesCounted": 248,
+        "votesWithParty": 239,
         "votesAgainstParty": 9,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -1781,7 +1791,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

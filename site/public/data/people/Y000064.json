@@ -1,6 +1,6 @@
 {
   "id": "Y000064",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Todd Young",
   "first": "Todd",
   "last": "Young",
@@ -236,13 +236,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 965,
+    "held": 975,
+    "cast": 967,
     "missed": 8,
     "present": 0,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -472,37 +502,32 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 72,
+    "sponsoredCount": 73,
     "cosponsoredCount": 262,
     "sponsored": [
+      {
+        "id": "s6040-119",
+        "label": "S. 6040",
+        "title": "A bill to amend title XIX of the Social Security Act to add medically-related social services for certain populations as an optional benefit under Medicaid to improve quality of care or outcomes, reduce disparities, improve beneficiary experience, reduce program costs, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Read twice and referred to the Committee on Finance."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6040"
+      },
       {
         "id": "s5999-119",
         "label": "S. 5999",
@@ -1467,24 +1492,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2416"
       },
       {
-        "id": "s691-119",
-        "label": "S. 691",
-        "title": "Leveling the Playing Field 2.0 Act",
-        "introduced": "2025-06-16",
-        "policyArea": "Foreign Trade and International Finance",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "D": 10,
-          "R": 12
-        },
-        "latestAction": {
-          "date": "2025-02-24",
-          "text": "Read twice and referred to the Committee on Finance."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/691"
-      },
-      {
         "id": "s1895-119",
         "label": "S. 1895",
         "title": "Mental Health Excellence in Schools Act",
@@ -1648,15 +1655,33 @@
         "introduced": "2025-03-13",
         "policyArea": "Government Operations and Politics",
         "stage": "introduced",
-        "cosponsors": 21,
+        "cosponsors": 23,
         "cosponsorParties": {
-          "R": 21
+          "R": 23
         },
         "latestAction": {
           "date": "2025-03-13",
           "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1064"
+      },
+      {
+        "id": "s691-119",
+        "label": "S. 691",
+        "title": "Leveling the Playing Field 2.0 Act",
+        "introduced": "2025-02-24",
+        "policyArea": "Foreign Trade and International Finance",
+        "stage": "introduced",
+        "cosponsors": 23,
+        "cosponsorParties": {
+          "D": 10,
+          "R": 13
+        },
+        "latestAction": {
+          "date": "2025-02-24",
+          "text": "Read twice and referred to the Committee on Finance."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/691"
       },
       {
         "id": "sres89-119",
@@ -1800,16 +1825,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/981"
-      },
-      {
-        "id": "s4576-119",
-        "label": "S. 4576",
-        "title": "Jewish American Security Act",
-        "introduced": "2026-11-19",
-        "sponsor": "R000608",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "s5787-119",
@@ -2280,6 +2295,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4578"
+      },
+      {
+        "id": "s4576-119",
+        "label": "S. 4576",
+        "title": "Jewish American Security Act",
+        "introduced": "2026-05-19",
+        "sponsor": "R000608",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "sres739-119",
@@ -3152,16 +3177,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2327"
       },
       {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
-      },
-      {
         "id": "s1847-119",
         "label": "S. 1847",
         "title": "Association Health Plans Act",
@@ -3882,16 +3897,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/732"
       },
       {
-        "id": "s167-119",
-        "label": "S. 167",
-        "title": "Protect and Serve Act of 2025",
-        "introduced": "2025-02-24",
-        "sponsor": "T000476",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/167"
-      },
-      {
         "id": "s300-119",
         "label": "S. 300",
         "title": "DLARA",
@@ -4030,6 +4035,16 @@
         "sponsorParty": "R",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/478"
+      },
+      {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "sres64-119",
@@ -4252,6 +4267,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/187"
       },
       {
+        "id": "s167-119",
+        "label": "S. 167",
+        "title": "Protect and Serve Act of 2025",
+        "introduced": "2025-01-21",
+        "sponsor": "T000476",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/167"
+      },
+      {
         "id": "s128-119",
         "label": "S. 128",
         "title": "SAVE Act",
@@ -4379,28 +4404,28 @@
     "attendance": {
       "score": 99.4,
       "band": "good",
-      "explanation": "Voted in 318 of 320 roll calls (99.4%) held in the last 365 days.",
+      "explanation": "Voted in 314 of 316 roll calls (99.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 318,
+        "votesHeld": 316,
+        "votesCast": 314,
         "votesMissed": 2,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 98.9,
       "band": "good",
-      "explanation": "Voted with Republicans on 281 of 284 party-split votes (98.9%).",
+      "explanation": "Voted with Republicans on 275 of 278 party-split votes (98.9%).",
       "inputs": {
-        "votesCounted": 284,
-        "votesWithParty": 281,
+        "votesCounted": 278,
+        "votesWithParty": 275,
         "votesAgainstParty": 3,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4408,15 +4433,15 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 12.9,
+      "score": 12.6,
       "band": "poor",
-      "explanation": "5 of 63 sponsored bills got out of committee; average 0.26 progress points per bill (2 = full score).",
+      "explanation": "5 of 64 sponsored bills got out of committee; average 0.25 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 63,
+        "billsIntroduced": 64,
         "advancedPastCommittee": 5,
         "byStage": {
           "committee_action": 4,
-          "introduced": 54,
+          "introduced": 55,
           "reported": 4,
           "passed_one_chamber": 1
         },
@@ -4435,12 +4460,12 @@
     "bipartisanship": {
       "score": 88.0,
       "band": "good",
-      "explanation": "55% of cosponsors on their bills are from the other party; 38% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "56% of cosponsors on their bills are from the other party; 38% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 55,
+        "myBillsWithCosponsors": 56,
         "cosponsorsOnMyBills": {
           "same": 135,
-          "other": 168
+          "other": 169
         },
         "billsICosponsored": {
           "same": 119,
@@ -4448,7 +4473,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.554,
+          "others_cosponsor_my_bills": 0.556,
           "i_cosponsor_their_bills": 0.38
         },
         "weightsUsed": {
@@ -4488,7 +4513,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

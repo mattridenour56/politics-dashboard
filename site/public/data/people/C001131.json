@@ -1,6 +1,6 @@
 {
   "id": "C001131",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Greg Casar",
   "first": "Gregorio",
   "last": "Casar",
@@ -181,13 +181,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 637,
+    "held": 742,
+    "cast": 639,
     "missed": 103,
     "present": 2,
     "partyLinePct": 100.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -457,36 +487,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -494,7 +494,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 11,
-    "cosponsoredCount": 363,
+    "cosponsoredCount": 365,
     "sponsored": [
       {
         "id": "hres1642-119",
@@ -537,9 +537,9 @@
         "introduced": "2026-08-06",
         "policyArea": "Taxation",
         "stage": "introduced",
-        "cosponsors": 5,
+        "cosponsors": 6,
         "cosponsorParties": {
-          "D": 5
+          "D": 6
         },
         "latestAction": {
           "date": "2026-08-06",
@@ -585,7 +585,7 @@
         "id": "hr8568-119",
         "label": "H.R. 8568",
         "title": "Lowering Utility Bills Act",
-        "introduced": "2026-06-03",
+        "introduced": "2026-04-29",
         "policyArea": "Energy",
         "stage": "introduced",
         "cosponsors": 27,
@@ -685,6 +685,26 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "hr11564-119",
+        "label": "H.R. 11564",
+        "title": "Panama Canal Zone Veterans Act of 2026",
+        "introduced": "2026-12-17",
+        "sponsor": "S000168",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11564"
+      },
+      {
+        "id": "hres1708-119",
+        "label": "H.Res. 1708",
+        "title": "Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.",
+        "introduced": "2026-12-17",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1708"
+      },
       {
         "id": "hr11489-119",
         "label": "H.R. 11489",
@@ -854,16 +874,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10820"
-      },
-      {
-        "id": "hr8254-119",
-        "label": "H.R. 8254",
-        "title": "Water Access and Affordability Act",
-        "introduced": "2026-10-06",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8254"
       },
       {
         "id": "hr10642-119",
@@ -1326,16 +1336,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9134"
       },
       {
-        "id": "hconres84-119",
-        "label": "H.Con.Res. 84",
-        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
-        "introduced": "2026-06-03",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
-      },
-      {
         "id": "hconres106-119",
         "label": "H.Con.Res. 106",
         "title": "To direct the removal of United States Armed Forces from hostilities within or against the Republic of Cuba that have not been authorized by Congress.",
@@ -1374,16 +1374,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8915"
-      },
-      {
-        "id": "hr8494-119",
-        "label": "H.R. 8494",
-        "title": "To prohibit the Department of Homeland Security from entering into, modifying, extending, or renewing, any contract or intergovernmental service agreement to establish or operate any new immigration detention model, including the use of warehouses, modular facilities, soft-sided structures, tent systems, and processing centers.",
-        "introduced": "2026-05-19",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8494"
       },
       {
         "id": "hr8581-119",
@@ -1536,16 +1526,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8555"
       },
       {
-        "id": "hr7957-119",
-        "label": "H.R. 7957",
-        "title": "Preserve the Traditional Cultural Place Chí’chil Biłdagoteel Historic District Act",
-        "introduced": "2026-04-27",
-        "sponsor": "G000606",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7957"
-      },
-      {
         "id": "hr8475-119",
         "label": "H.R. 8475",
         "title": "Savings Opportunity and Affordable Repayment Act",
@@ -1566,6 +1546,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8484"
       },
       {
+        "id": "hr8494-119",
+        "label": "H.R. 8494",
+        "title": "To prohibit the Department of Homeland Security from entering into, modifying, extending, or renewing, any contract or intergovernmental service agreement to establish or operate any new immigration detention model, including the use of warehouses, modular facilities, soft-sided structures, tent systems, and processing centers.",
+        "introduced": "2026-04-23",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8494"
+      },
+      {
         "id": "hconres89-119",
         "label": "H.Con.Res. 89",
         "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
@@ -1584,6 +1574,26 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/153"
+      },
+      {
+        "id": "hr8254-119",
+        "label": "H.R. 8254",
+        "title": "Water Access and Affordability Act",
+        "introduced": "2026-04-13",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8254"
+      },
+      {
+        "id": "hconres84-119",
+        "label": "H.Con.Res. 84",
+        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
+        "introduced": "2026-04-13",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
       },
       {
         "id": "hr8103-119",
@@ -1614,6 +1624,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7973"
+      },
+      {
+        "id": "hr7957-119",
+        "label": "H.R. 7957",
+        "title": "Preserve the Traditional Cultural Place Chí’chil Biłdagoteel Historic District Act",
+        "introduced": "2026-03-17",
+        "sponsor": "G000606",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7957"
       },
       {
         "id": "hr7960-119",
@@ -1986,16 +2006,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6751"
       },
       {
-        "id": "hr6318-119",
-        "label": "H.R. 6318",
-        "title": "No GOUGE Act",
-        "introduced": "2025-12-11",
-        "sponsor": "D000216",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6318"
-      },
-      {
         "id": "hr6646-119",
         "label": "H.R. 6646",
         "title": "Empowering App-Based Workers Act",
@@ -2066,14 +2076,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/64"
       },
       {
-        "id": "hr4872-119",
-        "label": "H.R. 4872",
-        "title": "Ending Homelessness Act of 2025",
+        "id": "hr6318-119",
+        "label": "H.R. 6318",
+        "title": "No GOUGE Act",
         "introduced": "2025-11-28",
-        "sponsor": "W000187",
+        "sponsor": "D000216",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6318"
       },
       {
         "id": "hres899-119",
@@ -2276,16 +2286,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/825"
       },
       {
-        "id": "hconres51-119",
-        "label": "H.Con.Res. 51",
-        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
-        "introduced": "2025-10-21",
-        "sponsor": "O000173",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
-      },
-      {
         "id": "hr5740-119",
         "label": "H.R. 5740",
         "title": "WIC Benefits Protection Act",
@@ -2324,6 +2324,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5604"
+      },
+      {
+        "id": "hconres51-119",
+        "label": "H.Con.Res. 51",
+        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
+        "introduced": "2025-09-23",
+        "sponsor": "O000173",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
       },
       {
         "id": "hres748-119",
@@ -2384,16 +2394,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5408"
-      },
-      {
-        "id": "hr3049-119",
-        "label": "H.R. 3049",
-        "title": "Tenants’ Right to Organize Act",
-        "introduced": "2025-09-15",
-        "sponsor": "R000617",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3049"
       },
       {
         "id": "hr5350-119",
@@ -2566,16 +2566,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4966"
       },
       {
-        "id": "hr923-119",
-        "label": "H.R. 923",
-        "title": "Stop Arming Cartels Act of 2025",
-        "introduced": "2025-08-08",
-        "sponsor": "C001091",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/923"
-      },
-      {
         "id": "hr3828-119",
         "label": "H.R. 3828",
         "title": "Combating Deceptive Immigration Enforcement Practices Act of 2025",
@@ -2586,16 +2576,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3828"
       },
       {
-        "id": "hr4337-119",
-        "label": "H.R. 4337",
-        "title": "Congressional Oversight Access Act",
-        "introduced": "2025-08-08",
-        "sponsor": "L000602",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4337"
-      },
-      {
         "id": "hr3779-119",
         "label": "H.R. 3779",
         "title": "STOCK Act 2.0",
@@ -2604,6 +2584,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3779"
+      },
+      {
+        "id": "hr4872-119",
+        "label": "H.R. 4872",
+        "title": "Ending Homelessness Act of 2025",
+        "introduced": "2025-08-05",
+        "sponsor": "W000187",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
       },
       {
         "id": "hr4797-119",
@@ -2754,6 +2744,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4365"
+      },
+      {
+        "id": "hr4337-119",
+        "label": "H.R. 4337",
+        "title": "Congressional Oversight Access Act",
+        "introduced": "2025-07-10",
+        "sponsor": "L000602",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4337"
       },
       {
         "id": "hr4358-119",
@@ -3224,6 +3224,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3036"
+      },
+      {
+        "id": "hr3049-119",
+        "label": "H.R. 3049",
+        "title": "Tenants’ Right to Organize Act",
+        "introduced": "2025-04-28",
+        "sponsor": "R000617",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3049"
       },
       {
         "id": "hr2851-119",
@@ -4066,6 +4076,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1035"
       },
       {
+        "id": "hr923-119",
+        "label": "H.R. 923",
+        "title": "Stop Arming Cartels Act of 2025",
+        "introduced": "2025-02-04",
+        "sponsor": "C001091",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/923"
+      },
+      {
         "id": "hr924-119",
         "label": "H.R. 924",
         "title": "NO BAN Act",
@@ -4321,18 +4341,18 @@
   },
   "meters": {
     "attendance": {
-      "score": 86.1,
+      "score": 88.7,
       "band": "good",
-      "explanation": "Voted in 335 of 389 roll calls (86.1%) held in the last 365 days.",
+      "explanation": "Voted in 337 of 380 roll calls (88.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 335,
-        "votesMissed": 54,
+        "votesHeld": 380,
+        "votesCast": 337,
+        "votesMissed": 43,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
@@ -4344,7 +4364,7 @@
         "votesCounted": 232,
         "votesWithParty": 232,
         "votesAgainstParty": 0,
-        "skippedLopsided": 69,
+        "skippedLopsided": 71,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4374,23 +4394,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 3.8,
+      "score": 4.1,
       "band": "poor",
       "explanation": "0% of cosponsors on their bills are from the other party; 4% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 9,
         "cosponsorsOnMyBills": {
-          "same": 164,
+          "same": 165,
           "other": 0
         },
         "billsICosponsored": {
           "same": 305,
-          "other": 12
+          "other": 13
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.0,
-          "i_cosponsor_their_bills": 0.038
+          "i_cosponsor_their_bills": 0.041
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4429,7 +4449,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

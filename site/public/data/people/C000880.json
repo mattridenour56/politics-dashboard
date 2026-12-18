@@ -1,6 +1,6 @@
 {
   "id": "C000880",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Mike Crapo",
   "first": "Michael",
   "last": "Crapo",
@@ -269,13 +269,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 962,
+    "held": 975,
+    "cast": 964,
     "missed": 11,
     "present": 0,
     "partyLinePct": 99.9,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -505,28 +535,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -599,9 +607,9 @@
         "introduced": "2026-09-30",
         "policyArea": "Public Lands and Natural Resources",
         "stage": "committee_action",
-        "cosponsors": 24,
+        "cosponsors": 27,
         "cosponsorParties": {
-          "D": 10,
+          "D": 13,
           "R": 13,
           "I": 1
         },
@@ -759,8 +767,8 @@
         "stage": "introduced",
         "cosponsors": 27,
         "cosponsorParties": {
-          "R": 15,
-          "D": 12
+          "D": 12,
+          "R": 15
         },
         "latestAction": {
           "date": "2025-12-04",
@@ -920,8 +928,8 @@
         "stage": "introduced",
         "cosponsors": 26,
         "cosponsorParties": {
-          "R": 12,
           "D": 13,
+          "R": 12,
           "I": 1
         },
         "latestAction": {
@@ -955,9 +963,9 @@
         "introduced": "2025-03-12",
         "policyArea": "Environmental Protection",
         "stage": "introduced",
-        "cosponsors": 24,
+        "cosponsors": 25,
         "cosponsorParties": {
-          "R": 24
+          "R": 25
         },
         "latestAction": {
           "date": "2025-03-12",
@@ -1079,9 +1087,9 @@
         "introduced": "2025-01-24",
         "policyArea": "Taxation",
         "stage": "introduced",
-        "cosponsors": 32,
+        "cosponsors": 33,
         "cosponsorParties": {
-          "D": 14,
+          "D": 15,
           "R": 18
         },
         "latestAction": {
@@ -1231,16 +1239,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/971"
-      },
-      {
-        "id": "s4576-119",
-        "label": "S. 4576",
-        "title": "Jewish American Security Act",
-        "introduced": "2026-11-19",
-        "sponsor": "R000608",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "sres964-119",
@@ -1681,6 +1679,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4632"
+      },
+      {
+        "id": "s4576-119",
+        "label": "S. 4576",
+        "title": "Jewish American Security Act",
+        "introduced": "2026-05-19",
+        "sponsor": "R000608",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "sres739-119",
@@ -2253,16 +2261,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3020"
       },
       {
-        "id": "s807-119",
-        "label": "S. 807",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-10-20",
-        "sponsor": "L000577",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
-      },
-      {
         "id": "s3012-119",
         "label": "S. 3012",
         "title": "Shutdown Fairness Act",
@@ -2683,16 +2681,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2339"
       },
       {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
-      },
-      {
         "id": "s2278-119",
         "label": "S. 2278",
         "title": "Graham Hoffman Act",
@@ -2941,16 +2929,6 @@
         "sponsorParty": "R",
         "stage": "became_law",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/222"
-      },
-      {
-        "id": "s1162-119",
-        "label": "S. 1162",
-        "title": "SHORT Act",
-        "introduced": "2025-05-19",
-        "sponsor": "M001198",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162"
       },
       {
         "id": "s246-119",
@@ -3413,6 +3391,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/153"
       },
       {
+        "id": "s1162-119",
+        "label": "S. 1162",
+        "title": "SHORT Act",
+        "introduced": "2025-03-27",
+        "sponsor": "M001198",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162"
+      },
+      {
         "id": "s1169-119",
         "label": "S. 1169",
         "title": "Freedom from Unfair Gun Taxes Act",
@@ -3523,16 +3511,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1064"
       },
       {
-        "id": "s424-119",
-        "label": "S. 424",
-        "title": "Retirement Fairness for Charities and Educational Institutions Act of 2025",
-        "introduced": "2025-03-12",
-        "sponsor": "B001319",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/424"
-      },
-      {
         "id": "s970-119",
         "label": "S. 970",
         "title": "Helping More Families Save Act",
@@ -3557,8 +3535,8 @@
         "label": "S. 996",
         "title": "Preserving Choice in Vehicle Purchases Act of 2025",
         "introduced": "2025-03-12",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "M001190",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/996"
       },
@@ -3673,6 +3651,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/796"
       },
       {
+        "id": "s807-119",
+        "label": "S. 807",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "sponsor": "L000577",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
+      },
+      {
         "id": "s707-119",
         "label": "S. 707",
         "title": "No Bailout for Sanctuary Cities Act",
@@ -3711,16 +3699,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/725"
-      },
-      {
-        "id": "s167-119",
-        "label": "S. 167",
-        "title": "Protect and Serve Act of 2025",
-        "introduced": "2025-02-24",
-        "sponsor": "T000476",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/167"
       },
       {
         "id": "s592-119",
@@ -3983,6 +3961,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/478"
       },
       {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
+      },
+      {
         "id": "sres66-119",
         "label": "S.Res. 66",
         "title": "A resolution supporting the goals and ideals of \"Career and Technical Education Month\".",
@@ -4001,6 +3989,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/16"
+      },
+      {
+        "id": "s424-119",
+        "label": "S. 424",
+        "title": "Retirement Fairness for Charities and Educational Institutions Act of 2025",
+        "introduced": "2025-02-05",
+        "sponsor": "B001319",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/424"
       },
       {
         "id": "s382-119",
@@ -4211,6 +4209,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/165"
+      },
+      {
+        "id": "s167-119",
+        "label": "S. 167",
+        "title": "Protect and Serve Act of 2025",
+        "introduced": "2025-01-21",
+        "sponsor": "T000476",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/167"
       },
       {
         "id": "s112-119",
@@ -4430,28 +4438,28 @@
     "attendance": {
       "score": 98.1,
       "band": "good",
-      "explanation": "Voted in 314 of 320 roll calls (98.1%) held in the last 365 days.",
+      "explanation": "Voted in 310 of 316 roll calls (98.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 314,
+        "votesHeld": 316,
+        "votesCast": 310,
         "votesMissed": 6,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 279 of 279 party-split votes (100.0%).",
+      "explanation": "Voted with Republicans on 273 of 273 party-split votes (100.0%).",
       "inputs": {
-        "votesCounted": 279,
-        "votesWithParty": 279,
+        "votesCounted": 273,
+        "votesWithParty": 273,
         "votesAgainstParty": 0,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4485,23 +4493,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 63.3,
+      "score": 63.6,
       "band": "fair",
-      "explanation": "45% of cosponsors on their bills are from the other party; 18% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "46% of cosponsors on their bills are from the other party; 18% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 26,
         "cosponsorsOnMyBills": {
           "same": 225,
-          "other": 185
+          "other": 188
         },
         "billsICosponsored": {
-          "same": 189,
+          "same": 190,
           "other": 42
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.451,
-          "i_cosponsor_their_bills": 0.182
+          "others_cosponsor_my_bills": 0.455,
+          "i_cosponsor_their_bills": 0.181
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4540,7 +4548,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

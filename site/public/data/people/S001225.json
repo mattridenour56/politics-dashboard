@@ -1,6 +1,6 @@
 {
   "id": "S001225",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Eric Sorensen",
   "first": "Eric",
   "last": "Sorensen",
@@ -176,13 +176,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 735,
+    "held": 742,
+    "cast": 737,
     "missed": 5,
     "present": 2,
     "partyLinePct": 91.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -452,36 +482,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -658,24 +658,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4865"
       },
       {
-        "id": "hr1027-119",
-        "label": "H.R. 1027",
-        "title": "QUIET Act",
-        "introduced": "2025-12-16",
-        "policyArea": "Science, Technology, Communications",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "D": 21,
-          "R": 5
-        },
-        "latestAction": {
-          "date": "2025-02-06",
-          "text": "Sponsor introductory remarks on measure. (CR H519)"
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1027"
-      },
-      {
         "id": "hr6478-119",
         "label": "H.R. 6478",
         "title": "Air Guard STATUS Act of 2025",
@@ -742,6 +724,24 @@
           "text": "Referred to the House Committee on Armed Services."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1955"
+      },
+      {
+        "id": "hr1027-119",
+        "label": "H.R. 1027",
+        "title": "QUIET Act",
+        "introduced": "2025-02-05",
+        "policyArea": "Science, Technology, Communications",
+        "stage": "introduced",
+        "cosponsors": 28,
+        "cosponsorParties": {
+          "R": 5,
+          "D": 23
+        },
+        "latestAction": {
+          "date": "2025-02-06",
+          "text": "Sponsor introductory remarks on measure. (CR H519)"
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1027"
       }
     ],
     "cosponsored": [
@@ -806,16 +806,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1653"
       },
       {
-        "id": "hr2339-119",
-        "label": "H.R. 2339",
-        "title": "Children’s Health Protection Act of 2025",
-        "introduced": "2026-10-29",
-        "sponsor": "N000002",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2339"
-      },
-      {
         "id": "hres1641-119",
         "label": "H.Res. 1641",
         "title": "Honoring the contributions of Indian Americans and supporting the designation of July as \"Indian American Heritage Month\".",
@@ -876,16 +866,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10486"
       },
       {
-        "id": "hr3597-119",
-        "label": "H.R. 3597",
-        "title": "Protecting Circuit Boards and Substrates Act",
-        "introduced": "2026-09-16",
-        "sponsor": "M001213",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3597"
-      },
-      {
         "id": "hr10429-119",
         "label": "H.R. 10429",
         "title": "To designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\".",
@@ -914,16 +894,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10394"
-      },
-      {
-        "id": "hr7732-119",
-        "label": "H.R. 7732",
-        "title": "Promoting Innovation in Blockchain Development Act",
-        "introduced": "2026-09-14",
-        "sponsor": "F000471",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7732"
       },
       {
         "id": "hres1537-119",
@@ -1066,16 +1036,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9599"
       },
       {
-        "id": "hr5123-119",
-        "label": "H.R. 5123",
-        "title": "Indoor Air Quality and Healthy Schools Act of 2025",
-        "introduced": "2026-07-02",
-        "sponsor": "T000469",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5123"
-      },
-      {
         "id": "hres1415-119",
         "label": "H.Res. 1415",
         "title": "Celebrating the country's history of church-state separation and recognizing the 250th anniversary of the founding of the United States.",
@@ -1128,7 +1088,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1192,7 +1152,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1256,16 +1216,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8520"
       },
       {
-        "id": "hr8403-119",
-        "label": "H.R. 8403",
-        "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
-        "introduced": "2026-04-22",
-        "sponsor": "C001087",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8403"
-      },
-      {
         "id": "hr6400-119",
         "label": "H.R. 6400",
         "title": "Rx ACCESS Act",
@@ -1274,6 +1224,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6400"
+      },
+      {
+        "id": "hr8403-119",
+        "label": "H.R. 8403",
+        "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
+        "introduced": "2026-04-21",
+        "sponsor": "C001087",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8403"
       },
       {
         "id": "hr8375-119",
@@ -1364,16 +1324,6 @@
         "sponsorParty": "D",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8041"
-      },
-      {
-        "id": "hr2627-119",
-        "label": "H.R. 2627",
-        "title": "Keep STEM Talent Act of 2025",
-        "introduced": "2026-03-18",
-        "sponsor": "F000454",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2627"
       },
       {
         "id": "hr7973-119",
@@ -1474,6 +1424,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1106"
+      },
+      {
+        "id": "hr7732-119",
+        "label": "H.R. 7732",
+        "title": "Promoting Innovation in Blockchain Development Act",
+        "introduced": "2026-02-26",
+        "sponsor": "F000471",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7732"
       },
       {
         "id": "hr7622-119",
@@ -1636,16 +1596,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/69"
       },
       {
-        "id": "hr5334-119",
-        "label": "H.R. 5334",
-        "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
-        "introduced": "2026-01-07",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
-        "stage": "became_law",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5334"
-      },
-      {
         "id": "hr5435-119",
         "label": "H.R. 5435",
         "title": "Stop CMV Act of 2025",
@@ -1786,16 +1736,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6635"
       },
       {
-        "id": "hr6075-119",
-        "label": "H.R. 6075",
-        "title": "Water Infrastructure Modernization Act of 2025",
-        "introduced": "2025-12-09",
-        "sponsor": "B001327",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6075"
-      },
-      {
         "id": "hr6024-119",
         "label": "H.R. 6024",
         "title": "BRAVE Act of 2025",
@@ -1824,16 +1764,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6426"
-      },
-      {
-        "id": "hr1695-119",
-        "label": "H.R. 1695",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-12-03",
-        "sponsor": "H001101",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1695"
       },
       {
         "id": "hr6367-119",
@@ -1966,6 +1896,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6152"
       },
       {
+        "id": "hr6075-119",
+        "label": "H.R. 6075",
+        "title": "Water Infrastructure Modernization Act of 2025",
+        "introduced": "2025-11-18",
+        "sponsor": "B001327",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6075"
+      },
+      {
         "id": "hr6088-119",
         "label": "H.R. 6088",
         "title": "Restoring Food Security for American Families and Farmers Act of 2025",
@@ -1996,16 +1936,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6056"
       },
       {
-        "id": "hr439-119",
-        "label": "H.R. 439",
-        "title": "Veterans Foreign Medical Coverage Equality and Modernization Act of 2025",
-        "introduced": "2025-11-07",
-        "sponsor": "L000598",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/439"
-      },
-      {
         "id": "hr5941-119",
         "label": "H.R. 5941",
         "title": "Restoring Access for Detainees Act",
@@ -2026,16 +1956,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5950"
       },
       {
-        "id": "hr3821-119",
-        "label": "H.R. 3821",
-        "title": "ADINA Act",
-        "introduced": "2025-11-04",
-        "sponsor": "M001234",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
-      },
-      {
         "id": "hres856-119",
         "label": "H.Res. 856",
         "title": "Expressing the sense of the House of Representatives that the United States Department of Agriculture should use its contingency funds and interchange authority to finance the supplemental nutrition assistance program.",
@@ -2044,16 +1964,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/856"
-      },
-      {
-        "id": "hr2577-119",
-        "label": "H.R. 2577",
-        "title": "PLAN for School Safety Act of 2025",
-        "introduced": "2025-10-31",
-        "sponsor": "R000609",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2577"
       },
       {
         "id": "hres846-119",
@@ -2096,16 +2006,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5862"
       },
       {
-        "id": "hr3564-119",
-        "label": "H.R. 3564",
-        "title": "The Nuclear First-Strike Security Act of 2025",
-        "introduced": "2025-10-24",
-        "sponsor": "P000608",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3564"
-      },
-      {
         "id": "hr5773-119",
         "label": "H.R. 5773",
         "title": "To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
@@ -2114,16 +2014,6 @@
         "sponsorParty": "D",
         "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5773"
-      },
-      {
-        "id": "hr1538-119",
-        "label": "H.R. 1538",
-        "title": "Delivering for Rural Seniors Act of 2025",
-        "introduced": "2025-10-14",
-        "sponsor": "N000193",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1538"
       },
       {
         "id": "hr4186-119",
@@ -2256,16 +2146,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5434"
       },
       {
-        "id": "hres716-119",
-        "label": "H.Res. 716",
-        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
-        "introduced": "2025-09-17",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
-      },
-      {
         "id": "hr5390-119",
         "label": "H.R. 5390",
         "title": "FAMILY Act",
@@ -2296,6 +2176,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5408"
       },
       {
+        "id": "hres716-119",
+        "label": "H.Res. 716",
+        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
+        "introduced": "2025-09-15",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
+      },
+      {
         "id": "hr5105-119",
         "label": "H.R. 5105",
         "title": "UNLOCK Act",
@@ -2304,6 +2194,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5105"
+      },
+      {
+        "id": "hr5334-119",
+        "label": "H.R. 5334",
+        "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+        "introduced": "2025-09-11",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "became_law",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5334"
       },
       {
         "id": "hjres121-119",
@@ -2336,16 +2236,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2264"
       },
       {
-        "id": "hr2296-119",
-        "label": "H.R. 2296",
-        "title": "National Weather Service Communications Improvement Act",
-        "introduced": "2025-09-09",
-        "sponsor": "F000446",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2296"
-      },
-      {
         "id": "hr5222-119",
         "label": "H.R. 5222",
         "title": "ESP, Paraprofessional, and Education Support Staff Family Leave Act",
@@ -2376,16 +2266,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5168"
       },
       {
-        "id": "hr2756-119",
-        "label": "H.R. 2756",
-        "title": "National Biotechnology Initiative Act of 2025",
-        "introduced": "2025-09-03",
-        "sponsor": "B000740",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2756"
-      },
-      {
         "id": "hr5106-119",
         "label": "H.R. 5106",
         "title": "Restore Trust in Congress Act",
@@ -2394,6 +2274,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5106"
+      },
+      {
+        "id": "hr5123-119",
+        "label": "H.R. 5123",
+        "title": "Indoor Air Quality and Healthy Schools Act of 2025",
+        "introduced": "2025-09-03",
+        "sponsor": "T000469",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5123"
       },
       {
         "id": "hr4996-119",
@@ -2414,16 +2304,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4713"
-      },
-      {
-        "id": "hr1648-119",
-        "label": "H.R. 1648",
-        "title": "A–PLUS Act",
-        "introduced": "2025-08-19",
-        "sponsor": "A000379",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1648"
       },
       {
         "id": "hr4805-119",
@@ -2454,16 +2334,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4966"
-      },
-      {
-        "id": "hr4239-119",
-        "label": "H.R. 4239",
-        "title": "Rural Weather Monitoring Systems Act",
-        "introduced": "2025-08-08",
-        "sponsor": "M001224",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4239"
       },
       {
         "id": "hr4876-119",
@@ -2646,16 +2516,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4482"
       },
       {
-        "id": "hr3986-119",
-        "label": "H.R. 3986",
-        "title": "Small Business Liberation Act",
-        "introduced": "2025-07-16",
-        "sponsor": "M001234",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
-      },
-      {
         "id": "hr4382-119",
         "label": "H.R. 4382",
         "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
@@ -2736,6 +2596,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4231"
       },
       {
+        "id": "hr4239-119",
+        "label": "H.R. 4239",
+        "title": "Rural Weather Monitoring Systems Act",
+        "introduced": "2025-06-27",
+        "sponsor": "M001224",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4239"
+      },
+      {
         "id": "hres558-119",
         "label": "H.Res. 558",
         "title": "Remembering the lives lost and honoring the survivors 3 years after the Independence Day Parade shooting that occurred on July 4, 2022, in Highland Park, Illinois.",
@@ -2766,16 +2636,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/550"
       },
       {
-        "id": "hr1246-119",
-        "label": "H.R. 1246",
-        "title": "Investing in Rural America Act of 2025",
-        "introduced": "2025-06-25",
-        "sponsor": "F000470",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1246"
-      },
-      {
         "id": "hr4134-119",
         "label": "H.R. 4134",
         "title": "Flood Resiliency and Land Stewardship Act",
@@ -2804,16 +2664,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4099"
-      },
-      {
-        "id": "hr2533-119",
-        "label": "H.R. 2533",
-        "title": "EASE Act of 2025",
-        "introduced": "2025-06-23",
-        "sponsor": "A000375",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2533"
       },
       {
         "id": "hconres40-119",
@@ -2856,6 +2706,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3946"
       },
       {
+        "id": "hr3986-119",
+        "label": "H.R. 3986",
+        "title": "Small Business Liberation Act",
+        "introduced": "2025-06-12",
+        "sponsor": "M001234",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
+      },
+      {
         "id": "hr18-119",
         "label": "H.R. 18",
         "title": "Bipartisan Background Checks Act of 2025",
@@ -2894,6 +2754,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3816"
+      },
+      {
+        "id": "hr3821-119",
+        "label": "H.R. 3821",
+        "title": "ADINA Act",
+        "introduced": "2025-06-06",
+        "sponsor": "M001234",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
       },
       {
         "id": "hres483-119",
@@ -2986,6 +2856,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3639"
       },
       {
+        "id": "hr3597-119",
+        "label": "H.R. 3597",
+        "title": "Protecting Circuit Boards and Substrates Act",
+        "introduced": "2025-05-23",
+        "sponsor": "M001213",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3597"
+      },
+      {
         "id": "hres444-119",
         "label": "H.Res. 444",
         "title": "Calling upon all Americans on this Memorial Day, 2025, to honor the men and women of the Armed Forces who have died in the pursuit of freedom and peace.",
@@ -3014,6 +2894,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3544"
+      },
+      {
+        "id": "hr3564-119",
+        "label": "H.R. 3564",
+        "title": "The Nuclear First-Strike Security Act of 2025",
+        "introduced": "2025-05-21",
+        "sponsor": "P000608",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3564"
       },
       {
         "id": "hr3569-119",
@@ -3436,6 +3326,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/303"
       },
       {
+        "id": "hr2756-119",
+        "label": "H.R. 2756",
+        "title": "National Biotechnology Initiative Act of 2025",
+        "introduced": "2025-04-09",
+        "sponsor": "B000740",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2756"
+      },
+      {
         "id": "hr2763-119",
         "label": "H.R. 2763",
         "title": "American Family Act",
@@ -3464,16 +3364,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2799"
-      },
-      {
-        "id": "hr1896-119",
-        "label": "H.R. 1896",
-        "title": "Renewable Fuel for Ocean-Going Vessels Act",
-        "introduced": "2025-04-08",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1896"
       },
       {
         "id": "hr2711-119",
@@ -3536,6 +3426,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/297"
       },
       {
+        "id": "hr2627-119",
+        "label": "H.R. 2627",
+        "title": "Keep STEM Talent Act of 2025",
+        "introduced": "2025-04-03",
+        "sponsor": "F000454",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2627"
+      },
+      {
         "id": "hr2598-119",
         "label": "H.R. 2598",
         "title": "IDEA Full Funding Act",
@@ -3556,6 +3456,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2514"
       },
       {
+        "id": "hr2533-119",
+        "label": "H.R. 2533",
+        "title": "EASE Act of 2025",
+        "introduced": "2025-04-01",
+        "sponsor": "A000375",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2533"
+      },
+      {
         "id": "hr2548-119",
         "label": "H.R. 2548",
         "title": "Sanctioning Russia Act of 2025",
@@ -3574,6 +3484,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2550"
+      },
+      {
+        "id": "hr2577-119",
+        "label": "H.R. 2577",
+        "title": "PLAN for School Safety Act of 2025",
+        "introduced": "2025-04-01",
+        "sponsor": "R000609",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2577"
       },
       {
         "id": "hr2585-119",
@@ -3714,6 +3634,26 @@
         "sponsorParty": "R",
         "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
+      },
+      {
+        "id": "hr2339-119",
+        "label": "H.R. 2339",
+        "title": "Children’s Health Protection Act of 2025",
+        "introduced": "2025-03-25",
+        "sponsor": "N000002",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2339"
+      },
+      {
+        "id": "hr2296-119",
+        "label": "H.R. 2296",
+        "title": "National Weather Service Communications Improvement Act",
+        "introduced": "2025-03-24",
+        "sponsor": "F000446",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2296"
       },
       {
         "id": "hjres80-119",
@@ -3906,6 +3846,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1719"
       },
       {
+        "id": "hr1896-119",
+        "label": "H.R. 1896",
+        "title": "Renewable Fuel for Ocean-Going Vessels Act",
+        "introduced": "2025-03-06",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1896"
+      },
+      {
         "id": "hr1965-119",
         "label": "H.R. 1965",
         "title": "Veteran Education Assistance Adjustment Act",
@@ -4006,6 +3956,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1810"
       },
       {
+        "id": "hr1648-119",
+        "label": "H.R. 1648",
+        "title": "A–PLUS Act",
+        "introduced": "2025-02-27",
+        "sponsor": "A000379",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1648"
+      },
+      {
         "id": "hr1657-119",
         "label": "H.R. 1657",
         "title": "Humane Cosmetics Act of 2025",
@@ -4054,6 +4014,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1684"
+      },
+      {
+        "id": "hr1695-119",
+        "label": "H.R. 1695",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "sponsor": "H001101",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1695"
       },
       {
         "id": "hr1732-119",
@@ -4174,6 +4144,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1522"
+      },
+      {
+        "id": "hr1538-119",
+        "label": "H.R. 1538",
+        "title": "Delivering for Rural Seniors Act of 2025",
+        "introduced": "2025-02-24",
+        "sponsor": "N000193",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1538"
       },
       {
         "id": "hr1542-119",
@@ -4394,6 +4374,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1229"
+      },
+      {
+        "id": "hr1246-119",
+        "label": "H.R. 1246",
+        "title": "Investing in Rural America Act of 2025",
+        "introduced": "2025-02-12",
+        "sponsor": "F000470",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1246"
       },
       {
         "id": "hr1262-119",
@@ -4846,6 +4836,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/433"
       },
       {
+        "id": "hr439-119",
+        "label": "H.R. 439",
+        "title": "Veterans Foreign Medical Coverage Equality and Modernization Act of 2025",
+        "introduced": "2025-01-15",
+        "sponsor": "L000598",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/439"
+      },
+      {
         "id": "hr452-119",
         "label": "H.R. 452",
         "title": "Miracle on Ice Congressional Gold Medal Act",
@@ -4943,28 +4943,28 @@
     "attendance": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted in 386 of 389 roll calls (99.2%) held in the last 365 days.",
+      "explanation": "Voted in 377 of 380 roll calls (99.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 386,
+        "votesHeld": 380,
+        "votesCast": 377,
         "votesMissed": 3,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 93.9,
+      "score": 93.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 246 of 262 party-split votes (93.9%).",
+      "explanation": "Voted with Democrats on 235 of 251 party-split votes (93.6%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 246,
+        "votesCounted": 251,
+        "votesWithParty": 235,
         "votesAgainstParty": 16,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5050,7 +5050,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

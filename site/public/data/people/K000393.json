@@ -1,6 +1,6 @@
 {
   "id": "K000393",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John Kennedy",
   "first": "John",
   "last": "Kennedy",
@@ -331,13 +331,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 956,
+    "held": 975,
+    "cast": 958,
     "missed": 17,
     "present": 0,
     "partyLinePct": 99.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -567,28 +597,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -596,12 +604,12 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 92,
-    "cosponsoredCount": 218,
+    "cosponsoredCount": 220,
     "sponsored": [
       {
         "id": "s5961-119",
         "label": "S. 5961",
-        "title": "A bill to amend the Sarbanes-Oxley Act of 2002 to address the trading prohibition under that Act with respect to certain issuers, and for other purposes.",
+        "title": "Strengthening Holding Foreign Companies Accountable Act",
         "introduced": "2026-12-15",
         "policyArea": null,
         "stage": "introduced",
@@ -745,24 +753,6 @@
           "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5487"
-      },
-      {
-        "id": "s1454-119",
-        "label": "S. 1454",
-        "title": "FIGHT Act of 2025",
-        "introduced": "2026-09-22",
-        "policyArea": "Animals",
-        "stage": "introduced",
-        "cosponsors": 23,
-        "cosponsorParties": {
-          "D": 13,
-          "R": 10
-        },
-        "latestAction": {
-          "date": "2025-04-10",
-          "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "s5423-119",
@@ -1237,24 +1227,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/543"
       },
       {
-        "id": "s1924-119",
-        "label": "S. 1924",
-        "title": "Improving Mental Health Access for Students Act",
-        "introduced": "2025-12-08",
-        "policyArea": "Education",
-        "stage": "introduced",
-        "cosponsors": 8,
-        "cosponsorParties": {
-          "D": 4,
-          "R": 4
-        },
-        "latestAction": {
-          "date": "2025-06-02",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1924"
-      },
-      {
         "id": "s3293-119",
         "label": "S. 3293",
         "title": "Energy and Water Development and Related Agencies Appropriations Act, 2026",
@@ -1609,6 +1581,24 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1923"
       },
       {
+        "id": "s1924-119",
+        "label": "S. 1924",
+        "title": "Improving Mental Health Access for Students Act",
+        "introduced": "2025-06-02",
+        "policyArea": "Education",
+        "stage": "introduced",
+        "cosponsors": 8,
+        "cosponsorParties": {
+          "D": 4,
+          "R": 4
+        },
+        "latestAction": {
+          "date": "2025-06-02",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1924"
+      },
+      {
         "id": "s1811-119",
         "label": "S. 1811",
         "title": "Embracing Anti-Discrimination, Unbiased Curricula, and Advancing Truth in Education Act",
@@ -1673,6 +1663,24 @@
           "text": "Read twice and referred to the Committee on Finance."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1629"
+      },
+      {
+        "id": "s1454-119",
+        "label": "S. 1454",
+        "title": "FIGHT Act of 2025",
+        "introduced": "2025-04-10",
+        "policyArea": "Animals",
+        "stage": "introduced",
+        "cosponsors": 23,
+        "cosponsorParties": {
+          "D": 13,
+          "R": 10
+        },
+        "latestAction": {
+          "date": "2025-04-10",
+          "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "s1153-119",
@@ -2106,6 +2114,26 @@
     ],
     "cosponsored": [
       {
+        "id": "s6045-119",
+        "label": "S. 6045",
+        "title": "A bill to amend title 17, United States Code, to reform the proceedings of the Copyright Claims Board established by the CASE Act of 2020.",
+        "introduced": "2026-12-17",
+        "sponsor": "S001150",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6045"
+      },
+      {
+        "id": "s6061-119",
+        "label": "S. 6061",
+        "title": "A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "S001184",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6061"
+      },
+      {
         "id": "s5946-119",
         "label": "S. 5946",
         "title": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
@@ -2434,16 +2462,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/801"
-      },
-      {
-        "id": "s3524-119",
-        "label": "S. 3524",
-        "title": "American Battlefield Protection Program Amendments Act of 2026",
-        "introduced": "2026-06-24",
-        "sponsor": "M001243",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
       },
       {
         "id": "s4805-119",
@@ -2856,6 +2874,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3584"
       },
       {
+        "id": "s3524-119",
+        "label": "S. 3524",
+        "title": "American Battlefield Protection Program Amendments Act of 2026",
+        "introduced": "2025-12-17",
+        "sponsor": "M001243",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
+      },
+      {
         "id": "s3492-119",
         "label": "S. 3492",
         "title": "Essential Caregivers Act of 2025",
@@ -3034,16 +3062,6 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3021"
-      },
-      {
-        "id": "s494-119",
-        "label": "S. 494",
-        "title": "National Plan for Epilepsy Act",
-        "introduced": "2025-10-20",
-        "sponsor": "S001227",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/494"
       },
       {
         "id": "s2953-119",
@@ -3346,16 +3364,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1015"
       },
       {
-        "id": "s1705-119",
-        "label": "S. 1705",
-        "title": "Chip Security Act",
-        "introduced": "2025-06-04",
-        "sponsor": "C001095",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
-      },
-      {
         "id": "s930-119",
         "label": "S. 930",
         "title": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income capital gains from the sale of certain farmland property which are reinvested in individual retirement plans.",
@@ -3474,6 +3482,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1691"
+      },
+      {
+        "id": "s1705-119",
+        "label": "S. 1705",
+        "title": "Chip Security Act",
+        "introduced": "2025-05-08",
+        "sponsor": "C001095",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
       },
       {
         "id": "s1639-119",
@@ -3786,16 +3804,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1064"
       },
       {
-        "id": "s424-119",
-        "label": "S. 424",
-        "title": "Retirement Fairness for Charities and Educational Institutions Act of 2025",
-        "introduced": "2025-03-12",
-        "sponsor": "B001319",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/424"
-      },
-      {
         "id": "s987-119",
         "label": "S. 987",
         "title": "Protecting Life and Integrity in Research Act of 2025",
@@ -3864,16 +3872,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/24"
-      },
-      {
-        "id": "s167-119",
-        "label": "S. 167",
-        "title": "Protect and Serve Act of 2025",
-        "introduced": "2025-02-24",
-        "sponsor": "T000476",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/167"
       },
       {
         "id": "s300-119",
@@ -3976,6 +3974,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/83"
       },
       {
+        "id": "s494-119",
+        "label": "S. 494",
+        "title": "National Plan for Epilepsy Act",
+        "introduced": "2025-02-10",
+        "sponsor": "S001227",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/494"
+      },
+      {
         "id": "sjres4-119",
         "label": "S.J.Res. 4",
         "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters\".",
@@ -4004,6 +4012,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/410"
+      },
+      {
+        "id": "s424-119",
+        "label": "S. 424",
+        "title": "Retirement Fairness for Charities and Educational Institutions Act of 2025",
+        "introduced": "2025-02-05",
+        "sponsor": "B001319",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/424"
       },
       {
         "id": "s401-119",
@@ -4166,6 +4184,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/186"
       },
       {
+        "id": "s167-119",
+        "label": "S. 167",
+        "title": "Protect and Serve Act of 2025",
+        "introduced": "2025-01-21",
+        "sponsor": "T000476",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/167"
+      },
+      {
         "id": "s121-119",
         "label": "S. 121",
         "title": "Recover Fraudulent COVID Funds Act",
@@ -4293,28 +4321,28 @@
     "attendance": {
       "score": 99.1,
       "band": "good",
-      "explanation": "Voted in 317 of 320 roll calls (99.1%) held in the last 365 days.",
+      "explanation": "Voted in 313 of 316 roll calls (99.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 317,
+        "votesHeld": 316,
+        "votesCast": 313,
         "votesMissed": 3,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 98.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 278 of 283 party-split votes (98.2%).",
+      "explanation": "Voted with Republicans on 272 of 277 party-split votes (98.2%).",
       "inputs": {
-        "votesCounted": 283,
-        "votesWithParty": 278,
+        "votesCounted": 277,
+        "votesWithParty": 272,
         "votesAgainstParty": 5,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4348,7 +4376,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 41.4,
+      "score": 41.7,
       "band": "fair",
       "explanation": "23% of cosponsors on their bills are from the other party; 18% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -4358,13 +4386,13 @@
           "other": 49
         },
         "billsICosponsored": {
-          "same": 140,
-          "other": 31
+          "same": 141,
+          "other": 32
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.232,
-          "i_cosponsor_their_bills": 0.181
+          "i_cosponsor_their_bills": 0.185
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4403,7 +4431,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "M001246",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Analilia Mejia",
   "first": "Analilia",
   "last": "Mejia",
@@ -128,13 +128,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 253,
-    "cast": 253,
+    "held": 255,
+    "cast": 255,
     "missed": 0,
     "present": 0,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -404,36 +434,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -441,7 +441,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 5,
-    "cosponsoredCount": 179,
+    "cosponsoredCount": 180,
     "sponsored": [
       {
         "id": "hr10785-119",
@@ -529,6 +529,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "hr11547-119",
+        "label": "H.R. 11547",
+        "title": "To amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors.",
+        "introduced": "2026-12-17",
+        "sponsor": "G000598",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11547"
+      },
       {
         "id": "hr11355-119",
         "label": "H.R. 11355",
@@ -733,7 +743,7 @@
         "id": "hr10401-119",
         "label": "H.R. 10401",
         "title": "No ICE Deaths in the Dark Act of 2026",
-        "introduced": "2026-09-16",
+        "introduced": "2026-09-15",
         "sponsor": "T000488",
         "sponsorParty": "D",
         "stage": "introduced",
@@ -992,22 +1002,12 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9250"
-      },
-      {
-        "id": "hconres84-119",
-        "label": "H.Con.Res. 84",
-        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
-        "introduced": "2026-06-03",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
       },
       {
         "id": "hconres108-119",
@@ -1138,6 +1138,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8326"
+      },
+      {
+        "id": "hconres84-119",
+        "label": "H.Con.Res. 84",
+        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
+        "introduced": "2026-04-13",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
       },
       {
         "id": "hr8205-119",
@@ -2327,16 +2337,16 @@
     "attendance": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted in 253 of 253 roll calls (100.0%) held in the last 365 days.",
+      "explanation": "Voted in 255 of 255 roll calls (100.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 253,
-        "votesCast": 253,
+        "votesHeld": 255,
+        "votesCast": 255,
         "votesMissed": 0,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-04-20",
-        "lastVote": "2026-12-16"
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
@@ -2348,7 +2358,7 @@
         "votesCounted": 155,
         "votesWithParty": 154,
         "votesAgainstParty": 1,
-        "skippedLopsided": 71,
+        "skippedLopsided": 73,
         "skippedNotPartisan": 27,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -2379,7 +2389,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 25.8,
+      "score": 25.6,
       "band": "poor",
       "explanation": "13% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -2389,12 +2399,12 @@
           "other": 1
         },
         "billsICosponsored": {
-          "same": 135,
+          "same": 136,
           "other": 20
         },
         "targetShare": 0.5,
         "shares": {
-          "i_cosponsor_their_bills": 0.129
+          "i_cosponsor_their_bills": 0.128
         },
         "weightsUsed": {
           "i_cosponsor_their_bills": 1.0
@@ -2432,7 +2442,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

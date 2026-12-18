@@ -1,6 +1,6 @@
 {
   "id": "B000944",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Sherrod Brown",
   "first": "Sherrod",
   "last": "Brown",
@@ -77,13 +77,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 7,
-    "cast": 7,
+    "held": 9,
+    "cast": 9,
     "missed": 0,
     "present": 0,
     "partyLinePct": 100.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -167,9 +197,20 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 0,
-    "cosponsoredCount": 0,
+    "cosponsoredCount": 1,
     "sponsored": [],
-    "cosponsored": [],
+    "cosponsored": [
+      {
+        "id": "s6035-119",
+        "label": "S. 6035",
+        "title": "A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "B001303",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6035"
+      }
+    ],
     "note": null,
     "source": "data/bills/119.json"
   },
@@ -177,16 +218,16 @@
     "attendance": {
       "score": null,
       "band": null,
-      "explanation": "Only 7 roll-call votes held while in office in the last 365 days; not enough data.",
+      "explanation": "Only 9 roll-call votes held while in office in the last 365 days; not enough data.",
       "inputs": {
-        "votesHeld": 7,
-        "votesCast": 7,
+        "votesHeld": 9,
+        "votesCast": 9,
         "votesMissed": 0,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-12-15",
-        "lastVote": "2026-12-16"
+        "lastVote": "2026-12-17"
       },
       "enoughData": false
     },
@@ -198,7 +239,7 @@
         "votesCounted": 7,
         "votesWithParty": 7,
         "votesAgainstParty": 0,
-        "skippedLopsided": 0,
+        "skippedLopsided": 2,
         "skippedNotPartisan": 0,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -236,7 +277,7 @@
           "other": 0
         },
         "billsICosponsored": {
-          "same": 0,
+          "same": 1,
           "other": 0
         },
         "targetShare": 0.5,
@@ -251,7 +292,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   }

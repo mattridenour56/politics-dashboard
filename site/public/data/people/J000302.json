@@ -1,6 +1,6 @@
 {
   "id": "J000302",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John Joyce",
   "first": "John",
   "last": "Joyce",
@@ -174,13 +174,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 738,
+    "held": 742,
+    "cast": 740,
     "missed": 2,
     "present": 2,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -450,36 +480,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "V",
-        "positionText": "Not Voting",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -509,7 +509,7 @@
       {
         "id": "hr11304-119",
         "label": "H.R. 11304",
-        "title": "To amend title XVIII of the Social Security Act to exclude certain home ventilators from the durable medical equipment competitive acquisition program under Medicare.",
+        "title": "Access to Ventilators Act of 2026",
         "introduced": "2026-12-09",
         "policyArea": null,
         "stage": "introduced",
@@ -591,24 +591,6 @@
           "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9693"
-      },
-      {
-        "id": "hr6997-119",
-        "label": "H.R. 6997",
-        "title": "Community Passport Services Access Act",
-        "introduced": "2026-06-03",
-        "policyArea": "International Affairs",
-        "stage": "introduced",
-        "cosponsors": 25,
-        "cosponsorParties": {
-          "R": 12,
-          "D": 13
-        },
-        "latestAction": {
-          "date": "2026-01-09",
-          "text": "Referred to the House Committee on Foreign Affairs."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6997"
       },
       {
         "id": "hr1703-119",
@@ -698,6 +680,24 @@
           "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7905"
+      },
+      {
+        "id": "hr6997-119",
+        "label": "H.R. 6997",
+        "title": "Community Passport Services Access Act",
+        "introduced": "2026-01-09",
+        "policyArea": "International Affairs",
+        "stage": "introduced",
+        "cosponsors": 25,
+        "cosponsorParties": {
+          "D": 13,
+          "R": 12
+        },
+        "latestAction": {
+          "date": "2026-01-09",
+          "text": "Referred to the House Committee on Foreign Affairs."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6997"
       },
       {
         "id": "hr6046-119",
@@ -964,9 +964,9 @@
         "introduced": "2025-01-13",
         "policyArea": "Environmental Protection",
         "stage": "introduced",
-        "cosponsors": 6,
+        "cosponsors": 7,
         "cosponsorParties": {
-          "R": 6
+          "R": 7
         },
         "latestAction": {
           "date": "2025-01-13",
@@ -1243,7 +1243,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1290,7 +1290,7 @@
         "id": "hr8076-119",
         "label": "H.R. 8076",
         "title": "PREDICT Act",
-        "introduced": "2026-03-26",
+        "introduced": "2026-03-25",
         "sponsor": "B001315",
         "sponsorParty": "D",
         "stage": "introduced",
@@ -1377,16 +1377,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6972"
       },
       {
-        "id": "hr6219-119",
-        "label": "H.R. 6219",
-        "title": "Conscience Protections for Medical Residents Act",
-        "introduced": "2026-01-07",
-        "sponsor": "M001210",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
-      },
-      {
         "id": "hr6766-119",
         "label": "H.R. 6766",
         "title": "Essential Caregivers Act of 2025",
@@ -1397,14 +1387,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6766"
       },
       {
-        "id": "hr3006-119",
-        "label": "H.R. 3006",
-        "title": "To amend title XVIII of the Social Security Act to limit the coinsurance amount for certain services furnished in an ambulatory surgical center.",
-        "introduced": "2025-12-10",
-        "sponsor": "K000376",
+        "id": "hr6219-119",
+        "label": "H.R. 6219",
+        "title": "Conscience Protections for Medical Residents Act",
+        "introduced": "2025-11-20",
+        "sponsor": "M001210",
         "sponsorParty": "R",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3006"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr6130-119",
@@ -1557,16 +1547,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/700"
       },
       {
-        "id": "hjres118-119",
-        "label": "H.J.Res. 118",
-        "title": "Expressing support for designating September 12, 2025, as \"The Day of the Bible\" in the United States of America.",
-        "introduced": "2025-09-11",
-        "sponsor": "C001115",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/118"
-      },
-      {
         "id": "hr5269-119",
         "label": "H.R. 5269",
         "title": "RESULTS Act",
@@ -1575,6 +1555,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5269"
+      },
+      {
+        "id": "hjres118-119",
+        "label": "H.J.Res. 118",
+        "title": "Expressing support for designating September 12, 2025, as \"The Day of the Bible\" in the United States of America.",
+        "introduced": "2025-09-02",
+        "sponsor": "C001115",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/118"
       },
       {
         "id": "hr4890-119",
@@ -1605,16 +1595,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4415"
-      },
-      {
-        "id": "hr1870-119",
-        "label": "H.R. 1870",
-        "title": "SPEED for BEAD Act",
-        "introduced": "2025-07-14",
-        "sponsor": "H001067",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1870"
       },
       {
         "id": "hr4317-119",
@@ -1767,14 +1747,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3062"
       },
       {
-        "id": "hjres87-119",
-        "label": "H.J.Res. 87",
-        "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
-        "introduced": "2025-04-28",
-        "sponsor": "J000307",
+        "id": "hr3006-119",
+        "label": "H.R. 3006",
+        "title": "To amend title XVIII of the Social Security Act to limit the coinsurance amount for certain services furnished in an ambulatory surgical center.",
+        "introduced": "2025-04-24",
+        "sponsor": "K000376",
         "sponsorParty": "R",
-        "stage": "became_law",
-        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87"
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3006"
       },
       {
         "id": "hr2853-119",
@@ -1795,6 +1775,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2767"
+      },
+      {
+        "id": "hjres87-119",
+        "label": "H.J.Res. 87",
+        "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
+        "introduced": "2025-04-02",
+        "sponsor": "J000307",
+        "sponsorParty": "R",
+        "stage": "became_law",
+        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87"
       },
       {
         "id": "hjres89-119",
@@ -1955,6 +1945,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1949"
+      },
+      {
+        "id": "hr1870-119",
+        "label": "H.R. 1870",
+        "title": "SPEED for BEAD Act",
+        "introduced": "2025-03-05",
+        "sponsor": "H001067",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1870"
       },
       {
         "id": "hr1881-119",
@@ -2534,28 +2534,28 @@
     "attendance": {
       "score": 99.5,
       "band": "good",
-      "explanation": "Voted in 387 of 389 roll calls (99.5%) held in the last 365 days.",
+      "explanation": "Voted in 378 of 380 roll calls (99.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 387,
+        "votesHeld": 380,
+        "votesCast": 378,
         "votesMissed": 2,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 259 of 261 party-split votes (99.2%).",
+      "explanation": "Voted with Republicans on 248 of 250 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 261,
-        "votesWithParty": 259,
+        "votesCounted": 250,
+        "votesWithParty": 248,
         "votesAgainstParty": 2,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2643,7 +2643,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

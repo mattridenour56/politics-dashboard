@@ -1,6 +1,6 @@
 {
   "id": "W000187",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Maxine Waters",
   "first": "Maxine",
   "last": "Waters",
@@ -124,13 +124,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 707,
+    "held": 742,
+    "cast": 709,
     "missed": 33,
     "present": 3,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -400,45 +430,32 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 48,
+    "sponsoredCount": 49,
     "cosponsoredCount": 282,
     "sponsored": [
+      {
+        "id": "hr11533-119",
+        "label": "H.R. 11533",
+        "title": "To require the Bureau of Consumer Financial Protection to meets its statutory purpose, to stabilize the funding mechanism of such Bureau, and to secure adequate staffing for such Bureau, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "D": 22
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on Financial Services."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11533"
+      },
       {
         "id": "hr11529-119",
         "label": "H.R. 11529",
@@ -805,23 +822,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6830"
       },
       {
-        "id": "hr4872-119",
-        "label": "H.R. 4872",
-        "title": "Ending Homelessness Act of 2025",
-        "introduced": "2025-11-28",
-        "policyArea": "Housing and Community Development",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "D": 26
-        },
-        "latestAction": {
-          "date": "2025-08-05",
-          "text": "Referred to the Committee on Financial Services, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
-      },
-      {
         "id": "hr6241-119",
         "label": "H.R. 6241",
         "title": "Urban and Rural Diabetes Initiative Act",
@@ -935,6 +935,23 @@
           "text": "Referred to the House Committee on Financial Services."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5077"
+      },
+      {
+        "id": "hr4872-119",
+        "label": "H.R. 4872",
+        "title": "Ending Homelessness Act of 2025",
+        "introduced": "2025-08-05",
+        "policyArea": "Housing and Community Development",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "D": 26
+        },
+        "latestAction": {
+          "date": "2025-08-05",
+          "text": "Referred to the Committee on Financial Services, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
       },
       {
         "id": "hr4551-119",
@@ -1350,16 +1367,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9442"
       },
       {
-        "id": "hr10401-119",
-        "label": "H.R. 10401",
-        "title": "No ICE Deaths in the Dark Act of 2026",
-        "introduced": "2026-09-16",
-        "sponsor": "T000488",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10401"
-      },
-      {
         "id": "hr10476-119",
         "label": "H.R. 10476",
         "title": "Glaucoma Vision Act of 2026",
@@ -1378,6 +1385,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1546"
+      },
+      {
+        "id": "hr10401-119",
+        "label": "H.R. 10401",
+        "title": "No ICE Deaths in the Dark Act of 2026",
+        "introduced": "2026-09-15",
+        "sponsor": "T000488",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10401"
       },
       {
         "id": "hr10273-119",
@@ -1646,7 +1663,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -2170,16 +2187,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5950"
       },
       {
-        "id": "hr903-119",
-        "label": "H.R. 903",
-        "title": "Smoke and Heat Ready Communities Act of 2025",
-        "introduced": "2025-10-31",
-        "sponsor": "T000460",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/903"
-      },
-      {
         "id": "hr5862-119",
         "label": "H.R. 5862",
         "title": "American Energy Independence and Affordability Act",
@@ -2514,8 +2521,8 @@
         "label": "H.R. 4529",
         "title": "Black Farmers and Socially Disadvantaged Farmers Increased Market Share Act",
         "introduced": "2025-07-17",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "S001157",
+        "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4529"
       },
@@ -2584,20 +2591,10 @@
         "label": "H.Res. 579",
         "title": "Supporting the designation of July as Uterine Fibroids Awareness Month.",
         "introduced": "2025-07-14",
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/579"
-      },
-      {
-        "id": "hr3442-119",
-        "label": "H.R. 3442",
-        "title": "SNAP Administrator Retention Act of 2025",
-        "introduced": "2025-07-02",
-        "sponsor": "H001081",
+        "sponsor": "S001157",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3442"
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/579"
       },
       {
         "id": "hr4288-119",
@@ -2858,6 +2855,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3501"
+      },
+      {
+        "id": "hr3442-119",
+        "label": "H.R. 3442",
+        "title": "SNAP Administrator Retention Act of 2025",
+        "introduced": "2025-05-15",
+        "sponsor": "H001081",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3442"
       },
       {
         "id": "hr3449-119",
@@ -3560,16 +3567,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/63"
       },
       {
-        "id": "hr1145-119",
-        "label": "H.R. 1145",
-        "title": "Nobody Elected Elon Musk Act",
-        "introduced": "2025-02-26",
-        "sponsor": "S001218",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
-      },
-      {
         "id": "hr1589-119",
         "label": "H.R. 1589",
         "title": "American Dream and Promise Act of 2025",
@@ -3598,16 +3595,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1564"
-      },
-      {
-        "id": "hr1183-119",
-        "label": "H.R. 1183",
-        "title": "Fair Play for Women Act",
-        "introduced": "2025-02-24",
-        "sponsor": "A000370",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1183"
       },
       {
         "id": "hr1522-119",
@@ -3690,6 +3677,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1262"
       },
       {
+        "id": "hr1183-119",
+        "label": "H.R. 1183",
+        "title": "Fair Play for Women Act",
+        "introduced": "2025-02-11",
+        "sponsor": "A000370",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1183"
+      },
+      {
         "id": "hr1196-119",
         "label": "H.R. 1196",
         "title": "Protect U.S. National Security Act",
@@ -3718,6 +3715,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1111"
+      },
+      {
+        "id": "hr1145-119",
+        "label": "H.R. 1145",
+        "title": "Nobody Elected Elon Musk Act",
+        "introduced": "2025-02-07",
+        "sponsor": "S001218",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
       },
       {
         "id": "hr1061-119",
@@ -3900,6 +3907,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/879"
       },
       {
+        "id": "hr903-119",
+        "label": "H.R. 903",
+        "title": "Smoke and Heat Ready Communities Act of 2025",
+        "introduced": "2025-01-31",
+        "sponsor": "T000460",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/903"
+      },
+      {
         "id": "hr764-119",
         "label": "H.R. 764",
         "title": "Global Health, Empowerment and Rights Act",
@@ -4045,30 +4062,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.4,
+      "score": 96.6,
       "band": "good",
-      "explanation": "Voted in 371 of 389 roll calls (95.4%) held in the last 365 days.",
+      "explanation": "Voted in 367 of 380 roll calls (96.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 371,
-        "votesMissed": 18,
+        "votesHeld": 380,
+        "votesCast": 367,
+        "votesMissed": 13,
         "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Democrats on 250 of 252 party-split votes (99.2%).",
+      "explanation": "Voted with Democrats on 244 of 246 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 252,
-        "votesWithParty": 250,
+        "votesCounted": 246,
+        "votesWithParty": 244,
         "votesAgainstParty": 2,
-        "skippedLopsided": 80,
+        "skippedLopsided": 82,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4076,14 +4093,14 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 14.6,
+      "score": 14.3,
       "band": "poor",
-      "explanation": "3 of 41 sponsored bills got out of committee; average 0.29 progress points per bill (2 = full score).",
+      "explanation": "3 of 42 sponsored bills got out of committee; average 0.29 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 41,
+        "billsIntroduced": 42,
         "advancedPastCommittee": 3,
         "byStage": {
-          "introduced": 38,
+          "introduced": 39,
           "passed_one_chamber": 3
         },
         "commemorative": 0,
@@ -4099,23 +4116,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 9.9,
+      "score": 9.8,
       "band": "poor",
       "explanation": "0% of cosponsors on their bills are from the other party; 10% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 24,
+        "myBillsWithCosponsors": 25,
         "cosponsorsOnMyBills": {
-          "same": 451,
+          "same": 473,
           "other": 1
         },
         "billsICosponsored": {
-          "same": 224,
+          "same": 225,
           "other": 24
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.002,
-          "i_cosponsor_their_bills": 0.097
+          "i_cosponsor_their_bills": 0.096
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4154,7 +4171,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

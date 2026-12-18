@@ -1,6 +1,6 @@
 {
   "id": "M001226",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Robert Menendez",
   "first": "Robert",
   "last": "Menendez",
@@ -136,13 +136,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 740,
+    "held": 742,
+    "cast": 742,
     "missed": 0,
     "present": 2,
     "partyLinePct": 98.8,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -412,36 +442,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -556,7 +556,7 @@
         "introduced": "2026-07-09",
         "policyArea": "Government Operations and Politics",
         "stage": "passed_one_chamber",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-11-10",
@@ -1174,16 +1174,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1355"
       },
       {
-        "id": "hr8694-119",
-        "label": "H.R. 8694",
-        "title": "Assault Weapon Financing Accountability Act",
-        "introduced": "2026-06-08",
-        "sponsor": "L000557",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8694"
-      },
-      {
         "id": "hr9208-119",
         "label": "H.R. 9208",
         "title": "HEAR Act of 2026",
@@ -1250,8 +1240,18 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+      },
+      {
+        "id": "hr8694-119",
+        "label": "H.R. 8694",
+        "title": "Assault Weapon Financing Accountability Act",
+        "introduced": "2026-05-07",
+        "sponsor": "L000557",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8694"
       },
       {
         "id": "hres1260-119",
@@ -1374,16 +1374,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1143"
       },
       {
-        "id": "hr8076-119",
-        "label": "H.R. 8076",
-        "title": "PREDICT Act",
-        "introduced": "2026-03-26",
-        "sponsor": "B001315",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8076"
-      },
-      {
         "id": "hconres81-119",
         "label": "H.Con.Res. 81",
         "title": "Recognizing the significance of equal pay and the disparity between wages paid to men and women.",
@@ -1392,6 +1382,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/81"
+      },
+      {
+        "id": "hr8076-119",
+        "label": "H.R. 8076",
+        "title": "PREDICT Act",
+        "introduced": "2026-03-25",
+        "sponsor": "B001315",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8076"
       },
       {
         "id": "hr8041-119",
@@ -1752,16 +1752,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6736"
-      },
-      {
-        "id": "hr3006-119",
-        "label": "H.R. 3006",
-        "title": "To amend title XVIII of the Social Security Act to limit the coinsurance amount for certain services furnished in an ambulatory surgical center.",
-        "introduced": "2025-12-10",
-        "sponsor": "K000376",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3006"
       },
       {
         "id": "hr6574-119",
@@ -2134,26 +2124,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122"
       },
       {
-        "id": "hr3128-119",
-        "label": "H.R. 3128",
-        "title": "Improving Diaper Affordability Act of 2025",
-        "introduced": "2025-09-16",
-        "sponsor": "W000822",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3128"
-      },
-      {
-        "id": "hr3962-119",
-        "label": "H.R. 3962",
-        "title": "ESTUARIES Act",
-        "introduced": "2025-09-16",
-        "sponsor": "F000481",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3962"
-      },
-      {
         "id": "hr5387-119",
         "label": "H.R. 5387",
         "title": "Saving the American Dream Act",
@@ -2282,16 +2252,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4966"
-      },
-      {
-        "id": "hr4413-119",
-        "label": "H.R. 4413",
-        "title": "End the Cyprus Embargo Act",
-        "introduced": "2025-08-05",
-        "sponsor": "P000614",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4413"
       },
       {
         "id": "hr4876-119",
@@ -2454,6 +2414,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4392"
       },
       {
+        "id": "hr4413-119",
+        "label": "H.R. 4413",
+        "title": "End the Cyprus Embargo Act",
+        "introduced": "2025-07-15",
+        "sponsor": "P000614",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4413"
+      },
+      {
         "id": "hr4418-119",
         "label": "H.R. 4418",
         "title": "Child Care for Working Families Act",
@@ -2478,8 +2448,8 @@
         "label": "H.Res. 579",
         "title": "Supporting the designation of July as Uterine Fibroids Awareness Month.",
         "introduced": "2025-07-14",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "S001157",
+        "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/579"
       },
@@ -2642,6 +2612,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/533"
+      },
+      {
+        "id": "hr3962-119",
+        "label": "H.R. 3962",
+        "title": "ESTUARIES Act",
+        "introduced": "2025-06-12",
+        "sponsor": "F000481",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3962"
       },
       {
         "id": "hr3971-119",
@@ -3014,6 +2994,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115"
       },
       {
+        "id": "hr3128-119",
+        "label": "H.R. 3128",
+        "title": "Improving Diaper Affordability Act of 2025",
+        "introduced": "2025-04-30",
+        "sponsor": "W000822",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3128"
+      },
+      {
         "id": "hr15-119",
         "label": "H.R. 15",
         "title": "Equality Act",
@@ -3042,6 +3032,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3045"
+      },
+      {
+        "id": "hr3006-119",
+        "label": "H.R. 3006",
+        "title": "To amend title XVIII of the Social Security Act to limit the coinsurance amount for certain services furnished in an ambulatory surgical center.",
+        "introduced": "2025-04-24",
+        "sponsor": "K000376",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3006"
       },
       {
         "id": "hr2913-119",
@@ -4291,28 +4291,28 @@
     "attendance": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted in 389 of 389 roll calls (100.0%) held in the last 365 days.",
+      "explanation": "Voted in 380 of 380 roll calls (100.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 389,
+        "votesHeld": 380,
+        "votesCast": 380,
         "votesMissed": 0,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Democrats on 261 of 263 party-split votes (99.2%).",
+      "explanation": "Voted with Democrats on 250 of 252 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 263,
-        "votesWithParty": 261,
+        "votesCounted": 252,
+        "votesWithParty": 250,
         "votesAgainstParty": 2,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4399,7 +4399,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

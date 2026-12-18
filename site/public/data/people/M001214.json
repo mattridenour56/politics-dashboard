@@ -1,6 +1,6 @@
 {
   "id": "M001214",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Frank J. Mrvan",
   "first": "Frank",
   "last": "Mrvan",
@@ -128,13 +128,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 721,
+    "held": 742,
+    "cast": 723,
     "missed": 19,
     "present": 5,
     "partyLinePct": 91.5,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -404,36 +434,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -662,7 +662,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -698,16 +698,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8238"
-      },
-      {
-        "id": "hr8568-119",
-        "label": "H.R. 8568",
-        "title": "Lowering Utility Bills Act",
-        "introduced": "2026-06-03",
-        "sponsor": "C001131",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8568"
       },
       {
         "id": "hres1329-119",
@@ -756,7 +746,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -768,6 +758,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1240"
+      },
+      {
+        "id": "hr8568-119",
+        "label": "H.R. 8568",
+        "title": "Lowering Utility Bills Act",
+        "introduced": "2026-04-29",
+        "sponsor": "C001131",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8568"
       },
       {
         "id": "hr8582-119",
@@ -1560,16 +1560,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4876"
       },
       {
-        "id": "hr3538-119",
-        "label": "H.R. 3538",
-        "title": "Wildlife Confiscations Network Act of 2025",
-        "introduced": "2025-08-01",
-        "sponsor": "G000597",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3538"
-      },
-      {
         "id": "hr4797-119",
         "label": "H.R. 4797",
         "title": "EATS Act of 2025",
@@ -1850,6 +1840,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3532"
       },
       {
+        "id": "hr3538-119",
+        "label": "H.R. 3538",
+        "title": "Wildlife Confiscations Network Act of 2025",
+        "introduced": "2025-05-21",
+        "sponsor": "G000597",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3538"
+      },
+      {
         "id": "hr3513-119",
         "label": "H.R. 3513",
         "title": "Supreme Court Ethics, Recusal, and Transparency Act of 2025",
@@ -1878,16 +1878,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3449"
-      },
-      {
-        "id": "hr2005-119",
-        "label": "H.R. 2005",
-        "title": "DMEPOS Relief Act of 2025",
-        "introduced": "2025-05-13",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
       },
       {
         "id": "hr3277-119",
@@ -2028,16 +2018,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/15"
-      },
-      {
-        "id": "hr1559-119",
-        "label": "H.R. 1559",
-        "title": "Postal Employee Appeal Rights Amendment Act of 2025",
-        "introduced": "2025-04-29",
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1559"
       },
       {
         "id": "hr3045-119",
@@ -2510,6 +2490,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1993"
       },
       {
+        "id": "hr2005-119",
+        "label": "H.R. 2005",
+        "title": "DMEPOS Relief Act of 2025",
+        "introduced": "2025-03-10",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
+      },
+      {
         "id": "hr2021-119",
         "label": "H.R. 2021",
         "title": "American Teacher Act",
@@ -2740,14 +2730,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/166"
       },
       {
-        "id": "hr1437-119",
-        "label": "H.R. 1437",
-        "title": "Buffalo Soldiers Congressional Gold Medal Act of 2025",
+        "id": "hr1559-119",
+        "label": "H.R. 1559",
+        "title": "Postal Employee Appeal Rights Amendment Act of 2025",
         "introduced": "2025-02-25",
-        "sponsor": "S001159",
+        "sponsor": "C001078",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1437"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1559"
       },
       {
         "id": "hr1564-119",
@@ -2858,6 +2848,16 @@
         "sponsorParty": "D",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1423"
+      },
+      {
+        "id": "hr1437-119",
+        "label": "H.R. 1437",
+        "title": "Buffalo Soldiers Congressional Gold Medal Act of 2025",
+        "introduced": "2025-02-18",
+        "sponsor": "S001159",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1437"
       },
       {
         "id": "hr1394-119",
@@ -3355,30 +3355,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 385 of 389 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 385,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
         "presentAnswers": 3,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 92.3,
+      "score": 92.0,
       "band": "good",
-      "explanation": "Voted with Democrats on 240 of 260 party-split votes (92.3%).",
+      "explanation": "Voted with Democrats on 229 of 249 party-split votes (92.0%).",
       "inputs": {
-        "votesCounted": 260,
-        "votesWithParty": 240,
+        "votesCounted": 249,
+        "votesWithParty": 229,
         "votesAgainstParty": 20,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 36,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -3408,9 +3408,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 73.0,
+      "score": 72.7,
       "band": "good",
-      "explanation": "37% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "36% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 2,
         "cosponsorsOnMyBills": {
@@ -3418,12 +3418,12 @@
           "other": 2
         },
         "billsICosponsored": {
-          "same": 160,
+          "same": 161,
           "other": 92
         },
         "targetShare": 0.5,
         "shares": {
-          "i_cosponsor_their_bills": 0.365
+          "i_cosponsor_their_bills": 0.364
         },
         "weightsUsed": {
           "i_cosponsor_their_bills": 1.0
@@ -3461,7 +3461,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

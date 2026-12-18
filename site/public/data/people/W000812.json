@@ -1,6 +1,6 @@
 {
   "id": "W000812",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Ann Wagner",
   "first": "Ann",
   "last": "Wagner",
@@ -171,13 +171,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
+    "held": 742,
     "cast": 717,
-    "missed": 23,
+    "missed": 25,
     "present": 1,
     "partyLinePct": 97.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -447,36 +477,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -700,8 +700,8 @@
         "stage": "introduced",
         "cosponsors": 3,
         "cosponsorParties": {
-          "D": 2,
-          "R": 1
+          "R": 1,
+          "D": 2
         },
         "latestAction": {
           "date": "2025-06-25",
@@ -894,16 +894,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10582"
       },
       {
-        "id": "hr7945-119",
-        "label": "H.R. 7945",
-        "title": "Nitrous Oxide Safety Act of 2026",
-        "introduced": "2026-09-15",
-        "sponsor": "M001225",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7945"
-      },
-      {
         "id": "hres1522-119",
         "label": "H.Res. 1522",
         "title": "Recognizing the 30th anniversary of the Missouri-Panama State Partnership Program and celebrating the enduring partnership between the State of Missouri and the Republic of Panama.",
@@ -964,16 +954,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10076"
       },
       {
-        "id": "hr6324-119",
-        "label": "H.R. 6324",
-        "title": "Retirement Simplification and Clarity Act",
-        "introduced": "2026-08-03",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
-      },
-      {
         "id": "hr9680-119",
         "label": "H.R. 9680",
         "title": "Replace UNRWA with Real Humanitarian Assistance Act",
@@ -996,7 +976,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1060,7 +1040,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1092,16 +1072,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7328"
-      },
-      {
-        "id": "hr2675-119",
-        "label": "H.R. 2675",
-        "title": "Protecting Our Courts from Foreign Manipulation Act",
-        "introduced": "2026-04-23",
-        "sponsor": "C001118",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675"
       },
       {
         "id": "hr7746-119",
@@ -1142,6 +1112,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8092"
+      },
+      {
+        "id": "hr7945-119",
+        "label": "H.R. 7945",
+        "title": "Nitrous Oxide Safety Act of 2026",
+        "introduced": "2026-03-16",
+        "sponsor": "M001225",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7945"
       },
       {
         "id": "hr7864-119",
@@ -1194,16 +1174,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7081"
       },
       {
-        "id": "hr7145-119",
-        "label": "H.R. 7145",
-        "title": "To amend title XIX of the Social Security Act to establish a definition of essential health system in statute and for other related purposes.",
-        "introduced": "2026-02-04",
-        "sponsor": "T000482",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7145"
-      },
-      {
         "id": "hr7296-119",
         "label": "H.R. 7296",
         "title": "SAVE America Act",
@@ -1212,6 +1182,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7296"
+      },
+      {
+        "id": "hr7145-119",
+        "label": "H.R. 7145",
+        "title": "To amend title XIX of the Social Security Act to establish a definition of essential health system in statute and for other related purposes.",
+        "introduced": "2026-01-16",
+        "sponsor": "T000482",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7145"
       },
       {
         "id": "hr7008-119",
@@ -1254,16 +1234,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6809"
       },
       {
-        "id": "hr3959-119",
-        "label": "H.R. 3959",
-        "title": "Protecting Private Job Creators Act",
-        "introduced": "2025-12-16",
-        "sponsor": "D000634",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3959"
-      },
-      {
         "id": "hr6732-119",
         "label": "H.R. 6732",
         "title": "Coercion and Sexual Abuse Free Environment Act",
@@ -1292,6 +1262,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/921"
+      },
+      {
+        "id": "hr6324-119",
+        "label": "H.R. 6324",
+        "title": "Retirement Simplification and Clarity Act",
+        "introduced": "2025-11-28",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
       },
       {
         "id": "hr6212-119",
@@ -1584,6 +1564,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1397"
       },
       {
+        "id": "hr3959-119",
+        "label": "H.R. 3959",
+        "title": "Protecting Private Job Creators Act",
+        "introduced": "2025-06-12",
+        "sponsor": "D000634",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3959"
+      },
+      {
         "id": "hres481-119",
         "label": "H.Res. 481",
         "title": "Condemning the rise in ideologically motivated attacks on Jewish individuals in the United States, including the recent violent assault in Boulder, Colorado, and reaffirming the House of Representatives commitment to combating antisemitism and politically motivated violence.",
@@ -1824,16 +1814,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/320"
       },
       {
-        "id": "hr2225-119",
-        "label": "H.R. 2225",
-        "title": "Access to Small Business Investor Capital Act",
-        "introduced": "2025-04-08",
-        "sponsor": "S000344",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2225"
-      },
-      {
         "id": "hr2702-119",
         "label": "H.R. 2702",
         "title": "FIRM Act",
@@ -1862,6 +1842,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2666"
+      },
+      {
+        "id": "hr2675-119",
+        "label": "H.R. 2675",
+        "title": "Protecting Our Courts from Foreign Manipulation Act",
+        "introduced": "2025-04-07",
+        "sponsor": "C001118",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675"
       },
       {
         "id": "hres292-119",
@@ -1972,6 +1962,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2199"
+      },
+      {
+        "id": "hr2225-119",
+        "label": "H.R. 2225",
+        "title": "Access to Small Business Investor Capital Act",
+        "introduced": "2025-03-18",
+        "sponsor": "S000344",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2225"
       },
       {
         "id": "hr2036-119",
@@ -2519,28 +2519,28 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.9,
+      "score": 95.3,
       "band": "good",
-      "explanation": "Voted in 373 of 389 roll calls (95.9%) held in the last 365 days.",
+      "explanation": "Voted in 362 of 380 roll calls (95.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 373,
-        "votesMissed": 16,
+        "votesHeld": 380,
+        "votesCast": 362,
+        "votesMissed": 18,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.5,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 258 of 262 party-split votes (98.5%).",
+      "explanation": "Voted with Republicans on 247 of 251 party-split votes (98.4%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 258,
+        "votesCounted": 251,
+        "votesWithParty": 247,
         "votesAgainstParty": 4,
         "skippedLopsided": 76,
         "skippedNotPartisan": 35,
@@ -2630,7 +2630,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

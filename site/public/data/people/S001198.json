@@ -1,6 +1,6 @@
 {
   "id": "S001198",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Dan Sullivan",
   "first": "Dan",
   "last": "Sullivan",
@@ -267,13 +267,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 943,
+    "held": 975,
+    "cast": 945,
     "missed": 30,
     "present": 0,
     "partyLinePct": 96.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -503,28 +533,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -539,7 +547,7 @@
         "label": "S. 19",
         "title": "Anaktuvuk Pass Food Security Access Act",
         "introduced": "2026-12-08",
-        "policyArea": "Public Lands and Natural Resources",
+        "policyArea": "Native Americans",
         "stage": "introduced",
         "cosponsors": 0,
         "cosponsorParties": {},
@@ -3264,16 +3272,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2323"
       },
       {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
-      },
-      {
         "id": "s2265-119",
         "label": "S. 2265",
         "title": "America's Olympic and Paralympic Games Commemorative Coins Act",
@@ -3684,16 +3682,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1582"
       },
       {
-        "id": "s978-119",
-        "label": "S. 978",
-        "title": "HELPER Act of 2025",
-        "introduced": "2025-04-30",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
-      },
-      {
         "id": "s1532-119",
         "label": "S. 1532",
         "title": "A bill to amend the Internal Revenue Code of 1986 to modify the railroad track maintenance credit.",
@@ -3974,6 +3962,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1053"
       },
       {
+        "id": "s978-119",
+        "label": "S. 978",
+        "title": "HELPER Act of 2025",
+        "introduced": "2025-03-12",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
+      },
+      {
         "id": "s980-119",
         "label": "S. 980",
         "title": "Alleviating Spaceport Traffic by Rewarding Operators Act of 2025",
@@ -3998,8 +3996,8 @@
         "label": "S. 996",
         "title": "Preserving Choice in Vehicle Purchases Act of 2025",
         "introduced": "2025-03-12",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "M001190",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/996"
       },
@@ -4364,6 +4362,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/478"
       },
       {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
+      },
+      {
         "id": "s410-119",
         "label": "S. 410",
         "title": "Love Lives On Act of 2025",
@@ -4719,30 +4727,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted in 310 of 320 roll calls (96.9%) held in the last 365 days.",
+      "explanation": "Voted in 306 of 316 roll calls (96.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 310,
+        "votesHeld": 316,
+        "votesCast": 306,
         "votesMissed": 10,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 93.5,
+      "score": 93.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 260 of 278 party-split votes (93.5%).",
+      "explanation": "Voted with Republicans on 254 of 272 party-split votes (93.4%).",
       "inputs": {
-        "votesCounted": 278,
-        "votesWithParty": 260,
+        "votesCounted": 272,
+        "votesWithParty": 254,
         "votesAgainstParty": 18,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 20,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4776,7 +4784,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 57.7,
+      "score": 57.5,
       "band": "fair",
       "explanation": "32% of cosponsors on their bills are from the other party; 26% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -4786,13 +4794,13 @@
           "other": 93
         },
         "billsICosponsored": {
-          "same": 162,
+          "same": 163,
           "other": 57
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.316,
-          "i_cosponsor_their_bills": 0.26
+          "i_cosponsor_their_bills": 0.259
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4831,7 +4839,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

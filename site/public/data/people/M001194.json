@@ -1,6 +1,6 @@
 {
   "id": "M001194",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John R. Moolenaar",
   "first": "John",
   "last": "Moolenaar",
@@ -171,13 +171,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 731,
+    "held": 742,
+    "cast": 733,
     "missed": 9,
     "present": 2,
     "partyLinePct": 97.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -447,36 +477,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -854,15 +854,15 @@
         "title": "Connected Vehicle Security Act of 2026",
         "introduced": "2026-05-11",
         "policyArea": "Foreign Trade and International Finance",
-        "stage": "introduced",
+        "stage": "passed_both",
         "cosponsors": 176,
         "cosponsorParties": {
           "D": 72,
           "R": 104
         },
         "latestAction": {
-          "date": "2026-12-16",
-          "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed."
+          "date": "2026-12-17",
+          "text": "Motion to reconsider laid on the table Agreed to without objection."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
@@ -1140,23 +1140,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4519"
       },
       {
-        "id": "hr3194-119",
-        "label": "H.R. 3194",
-        "title": "LOCOMOTIVES Act",
-        "introduced": "2025-07-22",
-        "policyArea": "Environmental Protection",
-        "stage": "reported",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "R": 26
-        },
-        "latestAction": {
-          "date": "2026-09-02",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 26 - 23."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3194"
-      },
-      {
         "id": "hr4142-119",
         "label": "H.R. 4142",
         "title": "No Adversarial AI Act",
@@ -1207,6 +1190,23 @@
           "text": "Referred to the House Committee on Ways and Means."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1172"
+      },
+      {
+        "id": "hr3194-119",
+        "label": "H.R. 3194",
+        "title": "LOCOMOTIVES Act",
+        "introduced": "2025-05-05",
+        "policyArea": "Environmental Protection",
+        "stage": "reported",
+        "cosponsors": 27,
+        "cosponsorParties": {
+          "R": 27
+        },
+        "latestAction": {
+          "date": "2026-09-02",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 26 - 23."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3194"
       },
       {
         "id": "hr2914-119",
@@ -1783,7 +1783,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1819,16 +1819,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9085"
-      },
-      {
-        "id": "hres1278-119",
-        "label": "H.Res. 1278",
-        "title": "Reaffirming congressional support for the Taiwan Relations Act and longstanding bipartisan Taiwan policy.",
-        "introduced": "2026-05-26",
-        "sponsor": "T000487",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1278"
       },
       {
         "id": "hres1320-119",
@@ -1871,16 +1861,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8889"
       },
       {
-        "id": "hr3461-119",
-        "label": "H.R. 3461",
-        "title": "Confronting CCP Human Rights Abusers Act",
-        "introduced": "2026-05-14",
-        "sponsor": "O000175",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3461"
-      },
-      {
         "id": "hr8782-119",
         "label": "H.R. 8782",
         "title": "PLOW Storms Act",
@@ -1919,6 +1899,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1259"
+      },
+      {
+        "id": "hres1278-119",
+        "label": "H.Res. 1278",
+        "title": "Reaffirming congressional support for the Taiwan Relations Act and longstanding bipartisan Taiwan policy.",
+        "introduced": "2026-05-12",
+        "sponsor": "T000487",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1278"
       },
       {
         "id": "hconres98-119",
@@ -2871,16 +2861,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4148"
       },
       {
-        "id": "hres515-119",
-        "label": "H.Res. 515",
-        "title": "Commemorating the 90th birthday of His Holiness the Dalai Lama on July 6, 2025, as \"A Day of Compassion\", and expressing support for the human rights, religious freedom, and cultural and linguistic protection of the Tibetan people.",
-        "introduced": "2025-06-25",
-        "sponsor": "M001157",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/515"
-      },
-      {
         "id": "hres527-119",
         "label": "H.Res. 527",
         "title": "Expressing support for the designation of June 2025 as \"National Dairy Month\" to recognize the critical role dairy plays in maintaining a healthy diet and preserving our Nation's agricultural economy.",
@@ -2899,6 +2879,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/521"
+      },
+      {
+        "id": "hres515-119",
+        "label": "H.Res. 515",
+        "title": "Commemorating the 90th birthday of His Holiness the Dalai Lama on July 6, 2025, as \"A Day of Compassion\", and expressing support for the human rights, religious freedom, and cultural and linguistic protection of the Tibetan people.",
+        "introduced": "2025-06-13",
+        "sponsor": "M001157",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/515"
       },
       {
         "id": "hr3966-119",
@@ -2929,16 +2919,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3880"
-      },
-      {
-        "id": "hres470-119",
-        "label": "H.Res. 470",
-        "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
-        "introduced": "2025-06-10",
-        "sponsor": "B001287",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/470"
       },
       {
         "id": "hres483-119",
@@ -2989,6 +2969,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3699"
+      },
+      {
+        "id": "hres470-119",
+        "label": "H.Res. 470",
+        "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+        "introduced": "2025-06-04",
+        "sponsor": "B001287",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/470"
       },
       {
         "id": "hr3694-119",
@@ -3101,6 +3091,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447"
       },
       {
+        "id": "hr3461-119",
+        "label": "H.R. 3461",
+        "title": "Confronting CCP Human Rights Abusers Act",
+        "introduced": "2025-05-15",
+        "sponsor": "O000175",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3461"
+      },
+      {
         "id": "hres421-119",
         "label": "H.Res. 421",
         "title": "Resolution memorializing law enforcement officers killed in the line of duty.",
@@ -3119,16 +3119,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3411"
-      },
-      {
-        "id": "hr1056-119",
-        "label": "H.R. 1056",
-        "title": "To include the Czech Republic in the list of foreign states whose nationals are eligible for admission into the United States as E1 nonimmigrants if United States nationals are treated similarly by the Government of the Czech Republic.",
-        "introduced": "2025-05-13",
-        "sponsor": "C001068",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1056"
       },
       {
         "id": "hr3277-119",
@@ -3249,16 +3239,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3034"
-      },
-      {
-        "id": "hr295-119",
-        "label": "H.R. 295",
-        "title": "Fair Milk Pricing for Farmers Act",
-        "introduced": "2025-04-17",
-        "sponsor": "L000600",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/295"
       },
       {
         "id": "hr2930-119",
@@ -3399,16 +3379,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2570"
-      },
-      {
-        "id": "hr1319-119",
-        "label": "H.R. 1319",
-        "title": "Modern Worker Empowerment Act",
-        "introduced": "2025-03-31",
-        "sponsor": "K000401",
-        "sponsorParty": "I",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
       },
       {
         "id": "hr2522-119",
@@ -3925,10 +3895,20 @@
         "label": "H.R. 1309",
         "title": "Protect America’s Lands Act",
         "introduced": "2025-02-13",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "G000590",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1309"
+      },
+      {
+        "id": "hr1319-119",
+        "label": "H.R. 1319",
+        "title": "Modern Worker Empowerment Act",
+        "introduced": "2025-02-13",
+        "sponsor": "K000401",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
       },
       {
         "id": "hr1329-119",
@@ -4119,6 +4099,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1048"
+      },
+      {
+        "id": "hr1056-119",
+        "label": "H.R. 1056",
+        "title": "To include the Czech Republic in the list of foreign states whose nationals are eligible for admission into the United States as E1 nonimmigrants if United States nationals are treated similarly by the Government of the Czech Republic.",
+        "introduced": "2025-02-06",
+        "sponsor": "C001068",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1056"
       },
       {
         "id": "hr987-119",
@@ -4561,6 +4551,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/284"
       },
       {
+        "id": "hr295-119",
+        "label": "H.R. 295",
+        "title": "Fair Milk Pricing for Farmers Act",
+        "introduced": "2025-01-09",
+        "sponsor": "L000600",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/295"
+      },
+      {
         "id": "hr309-119",
         "label": "H.R. 309",
         "title": "National Law Enforcement Officers Remembrance, Support, and Community Outreach Act",
@@ -4686,30 +4686,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.7,
+      "score": 97.6,
       "band": "good",
-      "explanation": "Voted in 380 of 389 roll calls (97.7%) held in the last 365 days.",
+      "explanation": "Voted in 371 of 380 roll calls (97.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 380,
+        "votesHeld": 380,
+        "votesCast": 371,
         "votesMissed": 9,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.1,
+      "score": 98.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 252 of 257 party-split votes (98.1%).",
+      "explanation": "Voted with Republicans on 241 of 246 party-split votes (98.0%).",
       "inputs": {
-        "votesCounted": 257,
-        "votesWithParty": 252,
+        "votesCounted": 246,
+        "votesWithParty": 241,
         "votesAgainstParty": 5,
-        "skippedLopsided": 85,
+        "skippedLopsided": 87,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4717,20 +4717,21 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 16.7,
+      "score": 22.9,
       "band": "poor",
-      "explanation": "5 of 48 sponsored bills got out of committee; average 0.33 progress points per bill (2 = full score).",
+      "explanation": "6 of 48 sponsored bills got out of committee; average 0.46 progress points per bill (2 = full score).",
       "inputs": {
         "billsIntroduced": 48,
-        "advancedPastCommittee": 5,
+        "advancedPastCommittee": 6,
         "byStage": {
-          "introduced": 41,
+          "introduced": 40,
           "passed_one_chamber": 2,
           "reported": 3,
-          "committee_action": 2
+          "committee_action": 2,
+          "passed_both": 1
         },
         "commemorative": 0,
-        "weightedPoints": 16.0,
+        "weightedPoints": 22.0,
         "fullScorePointsPerBill": 2.0,
         "billTypes": [
           "HJRES",
@@ -4752,7 +4753,7 @@
           "other": 124
         },
         "billsICosponsored": {
-          "same": 221,
+          "same": 222,
           "other": 36
         },
         "targetShare": 0.5,
@@ -4797,7 +4798,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

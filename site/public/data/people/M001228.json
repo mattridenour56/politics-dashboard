@@ -1,6 +1,6 @@
 {
   "id": "M001228",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Celeste Maloy",
   "first": "Celeste",
   "last": "Maloy",
@@ -200,13 +200,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 734,
+    "held": 742,
+    "cast": 736,
     "missed": 6,
     "present": 2,
     "partyLinePct": 96.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -476,36 +506,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -687,24 +687,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6802"
       },
       {
-        "id": "hr3777-119",
-        "label": "H.R. 3777",
-        "title": "Public Land Search and Rescue Act",
-        "introduced": "2025-11-04",
-        "policyArea": "Public Lands and Natural Resources",
-        "stage": "introduced",
-        "cosponsors": 7,
-        "cosponsorParties": {
-          "R": 4,
-          "D": 3
-        },
-        "latestAction": {
-          "date": "2025-06-05",
-          "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3777"
-      },
-      {
         "id": "hr5091-119",
         "label": "H.R. 5091",
         "title": "To amend section 5545 of title 5, United States Code, to provide hazard pay for carrying out prescribed burns, and for other purposes.",
@@ -769,6 +751,24 @@
           "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4285"
+      },
+      {
+        "id": "hr3777-119",
+        "label": "H.R. 3777",
+        "title": "Public Land Search and Rescue Act",
+        "introduced": "2025-06-05",
+        "policyArea": "Public Lands and Natural Resources",
+        "stage": "introduced",
+        "cosponsors": 7,
+        "cosponsorParties": {
+          "R": 4,
+          "D": 3
+        },
+        "latestAction": {
+          "date": "2025-06-05",
+          "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3777"
       },
       {
         "id": "hr3073-119",
@@ -1082,7 +1082,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1133,7 +1133,7 @@
         "id": "hconres96-119",
         "label": "H.Con.Res. 96",
         "title": "Expressing support for law enforcement officers.",
-        "introduced": "2026-05-12",
+        "introduced": "2026-05-07",
         "sponsor": "N000193",
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
@@ -1620,16 +1620,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4033"
       },
       {
-        "id": "hr2496-119",
-        "label": "H.R. 2496",
-        "title": "Dairy Nutrition Incentive Program Act of 2025",
-        "introduced": "2025-06-06",
-        "sponsor": "C001059",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2496"
-      },
-      {
         "id": "hr3824-119",
         "label": "H.R. 3824",
         "title": "Reducing Regulatory Burdens Act of 2025",
@@ -1788,6 +1778,16 @@
         "sponsorParty": "D",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1077"
+      },
+      {
+        "id": "hr2496-119",
+        "label": "H.R. 2496",
+        "title": "Dairy Nutrition Incentive Program Act of 2025",
+        "introduced": "2025-03-31",
+        "sponsor": "C001059",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2496"
       },
       {
         "id": "hr2442-119",
@@ -2024,8 +2024,8 @@
         "label": "H.R. 1309",
         "title": "Protect America’s Lands Act",
         "introduced": "2025-02-13",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "G000590",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1309"
       },
@@ -2377,28 +2377,28 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 388 of 389 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 379 of 380 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 388,
+        "votesHeld": 380,
+        "votesCast": 379,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.2,
+      "score": 96.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 252 of 262 party-split votes (96.2%).",
+      "explanation": "Voted with Republicans on 241 of 251 party-split votes (96.0%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 252,
+        "votesCounted": 251,
+        "votesWithParty": 241,
         "votesAgainstParty": 10,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2432,7 +2432,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 36.4,
+      "score": 36.2,
       "band": "poor",
       "explanation": "17% of cosponsors on their bills are from the other party; 19% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -2442,13 +2442,13 @@
           "other": 22
         },
         "billsICosponsored": {
-          "same": 102,
+          "same": 103,
           "other": 24
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.173,
-          "i_cosponsor_their_bills": 0.19
+          "i_cosponsor_their_bills": 0.189
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -2487,7 +2487,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

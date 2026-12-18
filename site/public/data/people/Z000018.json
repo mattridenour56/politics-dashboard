@@ -1,6 +1,6 @@
 {
   "id": "Z000018",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Ryan K. Zinke",
   "first": "Ryan",
   "last": "Zinke",
@@ -182,13 +182,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 718,
+    "held": 742,
+    "cast": 720,
     "missed": 22,
     "present": 2,
     "partyLinePct": 97.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -458,36 +488,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -859,7 +859,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -903,7 +903,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -967,16 +967,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7146"
       },
       {
-        "id": "hr5217-119",
-        "label": "H.R. 5217",
-        "title": "Rural Behavioral Health Improvement Act of 2025",
-        "introduced": "2025-12-09",
-        "sponsor": "T000487",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5217"
-      },
-      {
         "id": "hr6207-119",
         "label": "H.R. 6207",
         "title": "Chip EQUIP Act",
@@ -1037,16 +1027,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/128"
       },
       {
-        "id": "hr5517-119",
-        "label": "H.R. 5517",
-        "title": "Northern Border Security Enhancement and Review Act",
-        "introduced": "2025-09-26",
-        "sponsor": "L000600",
-        "sponsorParty": "R",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
-      },
-      {
         "id": "hr5518-119",
         "label": "H.R. 5518",
         "title": "Integrated Cross-Border Law Enforcement Operations Expansion Act",
@@ -1055,6 +1035,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5518"
+      },
+      {
+        "id": "hr5517-119",
+        "label": "H.R. 5517",
+        "title": "Northern Border Security Enhancement and Review Act",
+        "introduced": "2025-09-19",
+        "sponsor": "L000600",
+        "sponsorParty": "R",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
       },
       {
         "id": "hres742-119",
@@ -1087,16 +1077,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
       },
       {
-        "id": "hr5199-119",
-        "label": "H.R. 5199",
-        "title": "Modernizing Rural Physician Assistant and Nurse Practitioner Utilization Act of 2025",
-        "introduced": "2025-09-15",
-        "sponsor": "M000871",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5199"
-      },
-      {
         "id": "hr5198-119",
         "label": "H.R. 5198",
         "title": "Rural Health Clinic Location Modernization Act of 2025",
@@ -1105,6 +1085,26 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5198"
+      },
+      {
+        "id": "hr5199-119",
+        "label": "H.R. 5199",
+        "title": "Modernizing Rural Physician Assistant and Nurse Practitioner Utilization Act of 2025",
+        "introduced": "2025-09-08",
+        "sponsor": "M000871",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5199"
+      },
+      {
+        "id": "hr5217-119",
+        "label": "H.R. 5217",
+        "title": "Rural Behavioral Health Improvement Act of 2025",
+        "introduced": "2025-09-08",
+        "sponsor": "T000487",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5217"
       },
       {
         "id": "hr4712-119",
@@ -1125,16 +1125,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4731"
-      },
-      {
-        "id": "hr3194-119",
-        "label": "H.R. 3194",
-        "title": "LOCOMOTIVES Act",
-        "introduced": "2025-07-22",
-        "sponsor": "M001194",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3194"
       },
       {
         "id": "hr4604-119",
@@ -1447,6 +1437,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231"
       },
       {
+        "id": "hr3194-119",
+        "label": "H.R. 3194",
+        "title": "LOCOMOTIVES Act",
+        "introduced": "2025-05-05",
+        "sponsor": "M001194",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3194"
+      },
+      {
         "id": "hr3151-119",
         "label": "H.R. 3151",
         "title": "SHIPS for America Act of 2025",
@@ -1757,16 +1757,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/166"
       },
       {
-        "id": "hr1437-119",
-        "label": "H.R. 1437",
-        "title": "Buffalo Soldiers Congressional Gold Medal Act of 2025",
-        "introduced": "2025-02-25",
-        "sponsor": "S001159",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1437"
-      },
-      {
         "id": "hr1575-119",
         "label": "H.R. 1575",
         "title": "No American Land for Communist China Act",
@@ -1807,6 +1797,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1422"
       },
       {
+        "id": "hr1437-119",
+        "label": "H.R. 1437",
+        "title": "Buffalo Soldiers Congressional Gold Medal Act of 2025",
+        "introduced": "2025-02-18",
+        "sponsor": "S001159",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1437"
+      },
+      {
         "id": "hr1383-119",
         "label": "H.R. 1383",
         "title": "Secure Rural Schools Reauthorization Act of 2025",
@@ -1831,8 +1831,8 @@
         "label": "H.R. 1309",
         "title": "Protect America’s Lands Act",
         "introduced": "2025-02-13",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "G000590",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1309"
       },
@@ -2332,30 +2332,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted in 377 of 389 roll calls (96.9%) held in the last 365 days.",
+      "explanation": "Voted in 368 of 380 roll calls (96.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 377,
+        "votesHeld": 380,
+        "votesCast": 368,
         "votesMissed": 12,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted with Republicans on 251 of 259 party-split votes (96.9%).",
+      "explanation": "Voted with Republicans on 240 of 248 party-split votes (96.8%).",
       "inputs": {
-        "votesCounted": 259,
-        "votesWithParty": 251,
+        "votesCounted": 248,
+        "votesWithParty": 240,
         "votesAgainstParty": 8,
-        "skippedLopsided": 85,
+        "skippedLopsided": 87,
         "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2397,7 +2397,7 @@
           "other": 27
         },
         "billsICosponsored": {
-          "same": 129,
+          "same": 130,
           "other": 16
         },
         "targetShare": 0.5,
@@ -2425,7 +2425,7 @@
       },
       "enoughData": false
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

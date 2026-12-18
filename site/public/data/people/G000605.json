@@ -1,6 +1,6 @@
 {
   "id": "G000605",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Adam Gray",
   "first": "Adam",
   "last": "Gray",
@@ -160,13 +160,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 698,
+    "held": 742,
+    "cast": 700,
     "missed": 42,
     "present": 3,
     "partyLinePct": 75.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -436,36 +466,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -616,7 +616,7 @@
       {
         "id": "hr11340-119",
         "label": "H.R. 11340",
-        "title": "To amend the Federal Alcohol Administration Act to prohibit the consideration of land within an American Viticultural Area as a factor affecting permitting, zoning, or land valuation.",
+        "title": "American Viticulture Area (AVA) Clarification Act",
         "introduced": "2026-12-10",
         "sponsor": "F000480",
         "sponsorParty": "R",
@@ -654,16 +654,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10780"
       },
       {
-        "id": "hr9884-119",
-        "label": "H.R. 9884",
-        "title": "CHILE Act of 2026",
-        "introduced": "2026-09-24",
-        "sponsor": "V000136",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9884"
-      },
-      {
         "id": "hr10297-119",
         "label": "H.R. 10297",
         "title": "El Salvador TPS Act of 2026",
@@ -692,6 +682,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9845"
+      },
+      {
+        "id": "hr9884-119",
+        "label": "H.R. 9884",
+        "title": "CHILE Act of 2026",
+        "introduced": "2026-07-22",
+        "sponsor": "V000136",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9884"
       },
       {
         "id": "hr9535-119",
@@ -726,7 +726,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1074,16 +1074,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3572"
       },
       {
-        "id": "hr3884-119",
-        "label": "H.R. 3884",
-        "title": "Telemental Health Care Access Act of 2025",
-        "introduced": "2025-10-17",
-        "sponsor": "M001163",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3884"
-      },
-      {
         "id": "hr5573-119",
         "label": "H.R. 5573",
         "title": "Combatting Fentanyl Poisonings Act of 2025",
@@ -1374,16 +1364,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4398"
       },
       {
-        "id": "hr4304-119",
-        "label": "H.R. 4304",
-        "title": "Fair Accounting for Income Realized from Betting Earnings Taxation Act",
-        "introduced": "2025-07-10",
-        "sponsor": "T000468",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4304"
-      },
-      {
         "id": "hr4322-119",
         "label": "H.R. 4322",
         "title": "Livestock Indemnity Program Improvement Act of 2025",
@@ -1412,6 +1392,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4299"
+      },
+      {
+        "id": "hr4304-119",
+        "label": "H.R. 4304",
+        "title": "Fair Accounting for Income Realized from Betting Earnings Taxation Act",
+        "introduced": "2025-07-07",
+        "sponsor": "T000468",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4304"
       },
       {
         "id": "hr4288-119",
@@ -1524,14 +1514,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3876"
       },
       {
-        "id": "hr2496-119",
-        "label": "H.R. 2496",
-        "title": "Dairy Nutrition Incentive Program Act of 2025",
-        "introduced": "2025-06-06",
-        "sponsor": "C001059",
+        "id": "hr3884-119",
+        "label": "H.R. 3884",
+        "title": "Telemental Health Care Access Act of 2025",
+        "introduced": "2025-06-10",
+        "sponsor": "M001163",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2496"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3884"
       },
       {
         "id": "hr3699-119",
@@ -1772,6 +1762,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2488"
+      },
+      {
+        "id": "hr2496-119",
+        "label": "H.R. 2496",
+        "title": "Dairy Nutrition Incentive Program Act of 2025",
+        "introduced": "2025-03-31",
+        "sponsor": "C001059",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2496"
       },
       {
         "id": "hr2398-119",
@@ -2179,30 +2179,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 94.3,
+      "score": 94.2,
       "band": "good",
-      "explanation": "Voted in 367 of 389 roll calls (94.3%) held in the last 365 days.",
+      "explanation": "Voted in 358 of 380 roll calls (94.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 367,
+        "votesHeld": 380,
+        "votesCast": 358,
         "votesMissed": 22,
         "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 77.5,
+      "score": 77.7,
       "band": "good",
-      "explanation": "Voted with Democrats on 200 of 258 party-split votes (77.5%).",
+      "explanation": "Voted with Democrats on 192 of 247 party-split votes (77.7%).",
       "inputs": {
-        "votesCounted": 258,
-        "votesWithParty": 200,
-        "votesAgainstParty": 58,
-        "skippedLopsided": 75,
+        "votesCounted": 247,
+        "votesWithParty": 192,
+        "votesAgainstParty": 55,
+        "skippedLopsided": 77,
         "skippedNotPartisan": 32,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -2288,7 +2288,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

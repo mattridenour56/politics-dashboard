@@ -1,6 +1,6 @@
 {
   "id": "K000376",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Mike Kelly",
   "first": "Mike",
   "last": "Kelly",
@@ -160,13 +160,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 727,
+    "held": 742,
+    "cast": 729,
     "missed": 13,
     "present": 2,
     "partyLinePct": 97.8,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -436,36 +466,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -497,7 +497,7 @@
         "label": "H.R. 11178",
         "title": "Powering America Act of 2026",
         "introduced": "2026-12-01",
-        "policyArea": null,
+        "policyArea": "Taxation",
         "stage": "introduced",
         "cosponsors": 1,
         "cosponsorParties": {
@@ -717,7 +717,7 @@
         "id": "hres1156-119",
         "label": "H.Res. 1156",
         "title": "Expressing support for tax policies that support working families.",
-        "introduced": "2026-04-14",
+        "introduced": "2026-04-09",
         "policyArea": "Taxation",
         "stage": "passed_one_chamber",
         "cosponsors": 25,
@@ -783,24 +783,6 @@
           "text": "Referred to the House Committee on Ways and Means."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6446"
-      },
-      {
-        "id": "hr3006-119",
-        "label": "H.R. 3006",
-        "title": "To amend title XVIII of the Social Security Act to limit the coinsurance amount for certain services furnished in an ambulatory surgical center.",
-        "introduced": "2025-12-10",
-        "policyArea": "Health",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "R": 11,
-          "D": 11
-        },
-        "latestAction": {
-          "date": "2025-04-24",
-          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3006"
       },
       {
         "id": "hres732-119",
@@ -976,6 +958,24 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3105"
       },
       {
+        "id": "hr3006-119",
+        "label": "H.R. 3006",
+        "title": "To amend title XVIII of the Social Security Act to limit the coinsurance amount for certain services furnished in an ambulatory surgical center.",
+        "introduced": "2025-04-24",
+        "policyArea": "Health",
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "D": 11,
+          "R": 11
+        },
+        "latestAction": {
+          "date": "2025-04-24",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3006"
+      },
+      {
         "id": "hr2854-119",
         "label": "H.R. 2854",
         "title": "Neighborhood Homes Investment Act",
@@ -1069,13 +1069,13 @@
         "id": "hr1705-119",
         "label": "H.R. 1705",
         "title": "Supporting Innovation in Agriculture Act of 2025",
-        "introduced": "2025-03-03",
+        "introduced": "2025-02-27",
         "policyArea": "Taxation",
         "stage": "introduced",
-        "cosponsors": 21,
+        "cosponsors": 22,
         "cosponsorParties": {
           "D": 14,
-          "R": 7
+          "R": 8
         },
         "latestAction": {
           "date": "2025-02-27",
@@ -1210,16 +1210,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8784"
       },
       {
-        "id": "hr9921-119",
-        "label": "H.R. 9921",
-        "title": "American Shipyard Investment Act of 2026",
-        "introduced": "2026-11-17",
-        "sponsor": "M001224",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9921"
-      },
-      {
         "id": "hres1660-119",
         "label": "H.Res. 1660",
         "title": "Expressing support for the goals of National Adoption Day and National Adoption Month by promoting national awareness of adoption and the children awaiting families, celebrating children and families involved in adoption, and encouraging the people of the United States to secure safety, permanency, and well-being for all children.",
@@ -1320,16 +1310,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1552"
       },
       {
-        "id": "hr7945-119",
-        "label": "H.R. 7945",
-        "title": "Nitrous Oxide Safety Act of 2026",
-        "introduced": "2026-09-15",
-        "sponsor": "M001225",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7945"
-      },
-      {
         "id": "hr10356-119",
         "label": "H.R. 10356",
         "title": "Empowering Moms Act",
@@ -1420,14 +1400,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8000"
       },
       {
-        "id": "hr6324-119",
-        "label": "H.R. 6324",
-        "title": "Retirement Simplification and Clarity Act",
-        "introduced": "2026-08-03",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
+        "id": "hr9921-119",
+        "label": "H.R. 9921",
+        "title": "American Shipyard Investment Act of 2026",
+        "introduced": "2026-07-23",
+        "sponsor": "M001224",
+        "sponsorParty": "R",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9921"
       },
       {
         "id": "hr9641-119",
@@ -1438,16 +1418,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9641"
-      },
-      {
-        "id": "hr3223-119",
-        "label": "H.R. 3223",
-        "title": "To amend the Internal Revenue Code of 1986 to establish procedures relating to the attribution of errors in the case of third party payors of payroll taxes, and for other purposes.",
-        "introduced": "2026-07-09",
-        "sponsor": "T000460",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3223"
       },
       {
         "id": "hr9632-119",
@@ -1520,16 +1490,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4687"
       },
       {
-        "id": "hr8313-119",
-        "label": "H.R. 8313",
-        "title": "Trump Accounts for All Generations Act",
-        "introduced": "2026-06-24",
-        "sponsor": "S001172",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8313"
-      },
-      {
         "id": "hr9304-119",
         "label": "H.R. 9304",
         "title": "Juice Access Improvement Act",
@@ -1572,7 +1532,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1716,7 +1676,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1770,6 +1730,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1414"
       },
       {
+        "id": "hr8313-119",
+        "label": "H.R. 8313",
+        "title": "Trump Accounts for All Generations Act",
+        "introduced": "2026-04-15",
+        "sponsor": "S001172",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8313"
+      },
+      {
         "id": "hr8261-119",
         "label": "H.R. 8261",
         "title": "Chronic Care Management Improvement Act of 2026",
@@ -1778,26 +1748,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8261"
-      },
-      {
-        "id": "hr3858-119",
-        "label": "H.R. 3858",
-        "title": "Sport Fish Restoration, Recreational Boating Safety, and Wildlife Restoration Act of 2025",
-        "introduced": "2026-04-09",
-        "sponsor": "D000624",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3858"
-      },
-      {
-        "id": "hr7983-119",
-        "label": "H.R. 7983",
-        "title": "Clean Water for All Life Act",
-        "introduced": "2026-03-24",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
       },
       {
         "id": "hr8050-119",
@@ -1840,6 +1790,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8025"
       },
       {
+        "id": "hr7983-119",
+        "label": "H.R. 7983",
+        "title": "Clean Water for All Life Act",
+        "introduced": "2026-03-18",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
+      },
+      {
         "id": "hres1122-119",
         "label": "H.Res. 1122",
         "title": "Honoring the life and legacy of Coach Louis Leo \"Lou\" Holtz.",
@@ -1858,6 +1818,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1121"
+      },
+      {
+        "id": "hr7945-119",
+        "label": "H.R. 7945",
+        "title": "Nitrous Oxide Safety Act of 2026",
+        "introduced": "2026-03-16",
+        "sponsor": "M001225",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7945"
       },
       {
         "id": "hr7905-119",
@@ -2020,16 +1990,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6975"
       },
       {
-        "id": "hr6219-119",
-        "label": "H.R. 6219",
-        "title": "Conscience Protections for Medical Residents Act",
-        "introduced": "2026-01-07",
-        "sponsor": "M001210",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
-      },
-      {
         "id": "hr6766-119",
         "label": "H.R. 6766",
         "title": "Essential Caregivers Act of 2025",
@@ -2090,6 +2050,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5529"
       },
       {
+        "id": "hr6324-119",
+        "label": "H.R. 6324",
+        "title": "Retirement Simplification and Clarity Act",
+        "introduced": "2025-11-28",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
+      },
+      {
         "id": "hr6280-119",
         "label": "H.R. 6280",
         "title": "Access to Genetic Counselor Services Act of 2025",
@@ -2108,6 +2078,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6214"
+      },
+      {
+        "id": "hr6219-119",
+        "label": "H.R. 6219",
+        "title": "Conscience Protections for Medical Residents Act",
+        "introduced": "2025-11-20",
+        "sponsor": "M001210",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr6231-119",
@@ -2200,16 +2180,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5493"
       },
       {
-        "id": "hr5517-119",
-        "label": "H.R. 5517",
-        "title": "Northern Border Security Enhancement and Review Act",
-        "introduced": "2025-09-26",
-        "sponsor": "L000600",
-        "sponsorParty": "R",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
-      },
-      {
         "id": "hr5494-119",
         "label": "H.R. 5494",
         "title": "Essential Workers for Economic Advancement Act",
@@ -2228,6 +2198,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5509"
+      },
+      {
+        "id": "hr5517-119",
+        "label": "H.R. 5517",
+        "title": "Northern Border Security Enhancement and Review Act",
+        "introduced": "2025-09-19",
+        "sponsor": "L000600",
+        "sponsorParty": "R",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
       },
       {
         "id": "hr5536-119",
@@ -2288,16 +2268,6 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
-      },
-      {
-        "id": "hr3312-119",
-        "label": "H.R. 3312",
-        "title": "SERVICE Act of 2025",
-        "introduced": "2025-09-15",
-        "sponsor": "S001220",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3312"
       },
       {
         "id": "hr5343-119",
@@ -2398,16 +2368,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4806"
-      },
-      {
-        "id": "hr4093-119",
-        "label": "H.R. 4093",
-        "title": "Apples to Apples Comparison Act of 2025",
-        "introduced": "2025-07-23",
-        "sponsor": "B001314",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4093"
       },
       {
         "id": "hr4708-119",
@@ -2570,16 +2530,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4206"
       },
       {
-        "id": "hr2213-119",
-        "label": "H.R. 2213",
-        "title": "Medical Supply Chain Resiliency Act",
-        "introduced": "2025-06-25",
-        "sponsor": "M000317",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2213"
-      },
-      {
         "id": "hr4145-119",
         "label": "H.R. 4145",
         "title": "Ensuring Justice for Camp Lejeune Victims Act of 2025",
@@ -2590,6 +2540,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4145"
       },
       {
+        "id": "hr4093-119",
+        "label": "H.R. 4093",
+        "title": "Apples to Apples Comparison Act of 2025",
+        "introduced": "2025-06-24",
+        "sponsor": "B001314",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4093"
+      },
+      {
         "id": "hres506-119",
         "label": "H.Res. 506",
         "title": "Expressing the sense of the House of Representatives that Social Security should be preserved and protected for current beneficiaries, and for future generations to come.",
@@ -2598,6 +2558,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/506"
+      },
+      {
+        "id": "hr3858-119",
+        "label": "H.R. 3858",
+        "title": "Sport Fish Restoration, Recreational Boating Safety, and Wildlife Restoration Act of 2025",
+        "introduced": "2025-06-10",
+        "sponsor": "D000624",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3858"
       },
       {
         "id": "hr3881-119",
@@ -2690,16 +2660,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3699"
       },
       {
-        "id": "hr3070-119",
-        "label": "H.R. 3070",
-        "title": "Canadian Snowbird Act",
-        "introduced": "2025-05-29",
-        "sponsor": "L000597",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3070"
-      },
-      {
         "id": "hr3512-119",
         "label": "H.R. 3512",
         "title": "Tackling Predatory Litigation Funding Act",
@@ -2750,6 +2710,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3277"
       },
       {
+        "id": "hr3312-119",
+        "label": "H.R. 3312",
+        "title": "SERVICE Act of 2025",
+        "introduced": "2025-05-08",
+        "sponsor": "S001220",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3312"
+      },
+      {
         "id": "hr3228-119",
         "label": "H.R. 3228",
         "title": "Constitutional Hearing Protection Act",
@@ -2758,6 +2728,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3228"
+      },
+      {
+        "id": "hr3223-119",
+        "label": "H.R. 3223",
+        "title": "To amend the Internal Revenue Code of 1986 to establish procedures relating to the attribution of errors in the case of third party payors of payroll taxes, and for other purposes.",
+        "introduced": "2025-05-06",
+        "sponsor": "T000460",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3223"
       },
       {
         "id": "hconres30-119",
@@ -2828,6 +2808,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3104"
+      },
+      {
+        "id": "hr3070-119",
+        "label": "H.R. 3070",
+        "title": "Canadian Snowbird Act",
+        "introduced": "2025-04-29",
+        "sponsor": "L000597",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3070"
       },
       {
         "id": "hr1130-119",
@@ -2988,6 +2978,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2314"
+      },
+      {
+        "id": "hr2213-119",
+        "label": "H.R. 2213",
+        "title": "Medical Supply Chain Resiliency Act",
+        "introduced": "2025-03-18",
+        "sponsor": "M000317",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2213"
       },
       {
         "id": "hr2094-119",
@@ -3940,16 +3940,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/354"
       },
       {
-        "id": "hr227-119",
-        "label": "H.R. 227",
-        "title": "Clergy Act",
-        "introduced": "2025-01-09",
-        "sponsor": "F000480",
-        "sponsorParty": "R",
-        "stage": "became_law",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/227"
-      },
-      {
         "id": "hr250-119",
         "label": "H.R. 250",
         "title": "To direct the Joint Committee on the Library to procure a statue of Benjamin Franklin for placement in the Capitol.",
@@ -4008,6 +3998,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/309"
+      },
+      {
+        "id": "hr227-119",
+        "label": "H.R. 227",
+        "title": "Clergy Act",
+        "introduced": "2025-01-07",
+        "sponsor": "F000480",
+        "sponsorParty": "R",
+        "stage": "became_law",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/227"
       },
       {
         "id": "hr236-119",
@@ -4097,28 +4097,28 @@
     "attendance": {
       "score": 99.5,
       "band": "good",
-      "explanation": "Voted in 387 of 389 roll calls (99.5%) held in the last 365 days.",
+      "explanation": "Voted in 378 of 380 roll calls (99.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 387,
+        "votesHeld": 380,
+        "votesCast": 378,
         "votesMissed": 2,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.7,
+      "score": 97.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 257 of 263 party-split votes (97.7%).",
+      "explanation": "Voted with Republicans on 246 of 252 party-split votes (97.6%).",
       "inputs": {
-        "votesCounted": 263,
-        "votesWithParty": 257,
+        "votesCounted": 252,
+        "votesWithParty": 246,
         "votesAgainstParty": 6,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4205,7 +4205,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

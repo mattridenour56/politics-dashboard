@@ -1,6 +1,6 @@
 {
   "id": "S001217",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Rick Scott",
   "first": "Rick",
   "last": "Scott",
@@ -294,13 +294,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 971,
+    "held": 975,
+    "cast": 973,
     "missed": 2,
     "present": 0,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -530,37 +560,30 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 193,
+    "sponsoredCount": 194,
     "cosponsoredCount": 412,
     "sponsored": [
+      {
+        "id": "s6036-119",
+        "label": "S. 6036",
+        "title": "A bill to require institutions of higher education participating in the Federal Direct Loan program to share financial responsibility for borrowers who default on loans first disbursed after the effective date, based on the size of the institution's endowment.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 0,
+        "cosponsorParties": {},
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6036"
+      },
       {
         "id": "s15-119",
         "label": "S. 15",
@@ -3717,7 +3740,7 @@
         "introduced": "2025-01-08",
         "policyArea": "Economics and Public Finance",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2025-01-08",
@@ -3934,16 +3957,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/897"
-      },
-      {
-        "id": "s1454-119",
-        "label": "S. 1454",
-        "title": "FIGHT Act of 2025",
-        "introduced": "2026-09-22",
-        "sponsor": "K000393",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "sres870-119",
@@ -4244,16 +4257,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4775"
-      },
-      {
-        "id": "s1782-119",
-        "label": "S. 1782",
-        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-        "introduced": "2026-06-10",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
       },
       {
         "id": "s1225-119",
@@ -4796,16 +4799,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3713"
       },
       {
-        "id": "s3627-119",
-        "label": "S. 3627",
-        "title": "Pregnant Students’ Rights Act",
-        "introduced": "2026-01-27",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
-      },
-      {
         "id": "s3697-119",
         "label": "S. 3697",
         "title": "SAVE Moms and Babies Act of 2026",
@@ -4866,6 +4859,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3644"
       },
       {
+        "id": "s3627-119",
+        "label": "S. 3627",
+        "title": "Pregnant Students’ Rights Act",
+        "introduced": "2026-01-13",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
+      },
+      {
         "id": "sres582-119",
         "label": "S.Res. 582",
         "title": "A resolution expressing the sense of the Senate in support of Operation Absolute Resolve.",
@@ -4924,16 +4927,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519"
-      },
-      {
-        "id": "s2355-119",
-        "label": "S. 2355",
-        "title": "Patients Deserve Price Tags Act",
-        "introduced": "2025-12-09",
-        "sponsor": "M001198",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2355"
       },
       {
         "id": "s766-119",
@@ -5756,6 +5749,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2353"
       },
       {
+        "id": "s2355-119",
+        "label": "S. 2355",
+        "title": "Patients Deserve Price Tags Act",
+        "introduced": "2025-07-17",
+        "sponsor": "M001198",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2355"
+      },
+      {
         "id": "s1124-119",
         "label": "S. 1124",
         "title": "Anti-CBDC Surveillance State Act",
@@ -5764,16 +5767,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1124"
-      },
-      {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "s1847-119",
@@ -5886,16 +5879,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/288"
       },
       {
-        "id": "s961-119",
-        "label": "S. 961",
-        "title": "Protect Our Military Families’ 2nd Amendment Rights Act",
-        "introduced": "2025-06-17",
-        "sponsor": "R000605",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/961"
-      },
-      {
         "id": "s900-119",
         "label": "S. 900",
         "title": "Make American Flags in America Act of 2025",
@@ -5944,16 +5927,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1983"
-      },
-      {
-        "id": "s1705-119",
-        "label": "S. 1705",
-        "title": "Chip Security Act",
-        "introduced": "2025-06-04",
-        "sponsor": "C001095",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
       },
       {
         "id": "s1945-119",
@@ -6076,16 +6049,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/238"
       },
       {
-        "id": "s1162-119",
-        "label": "S. 1162",
-        "title": "SHORT Act",
-        "introduced": "2025-05-19",
-        "sponsor": "M001198",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162"
-      },
-      {
         "id": "s1779-119",
         "label": "S. 1779",
         "title": "LOCOMOTIVES Act",
@@ -6094,6 +6057,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1779"
+      },
+      {
+        "id": "s1782-119",
+        "label": "S. 1782",
+        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+        "introduced": "2025-05-15",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
       },
       {
         "id": "s1784-119",
@@ -6226,6 +6199,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1692"
       },
       {
+        "id": "s1705-119",
+        "label": "S. 1705",
+        "title": "Chip Security Act",
+        "introduced": "2025-05-08",
+        "sponsor": "C001095",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
+      },
+      {
         "id": "s1641-119",
         "label": "S. 1641",
         "title": "RESTORE Act",
@@ -6284,16 +6267,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1583"
-      },
-      {
-        "id": "s978-119",
-        "label": "S. 978",
-        "title": "HELPER Act of 2025",
-        "introduced": "2025-04-30",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
       },
       {
         "id": "s1502-119",
@@ -6404,6 +6377,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1435"
+      },
+      {
+        "id": "s1454-119",
+        "label": "S. 1454",
+        "title": "FIGHT Act of 2025",
+        "introduced": "2025-04-10",
+        "sponsor": "K000393",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "s1467-119",
@@ -6544,6 +6527,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1241"
+      },
+      {
+        "id": "s1162-119",
+        "label": "S. 1162",
+        "title": "SHORT Act",
+        "introduced": "2025-03-27",
+        "sponsor": "M001198",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162"
       },
       {
         "id": "s1182-119",
@@ -6706,6 +6699,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/977"
       },
       {
+        "id": "s978-119",
+        "label": "S. 978",
+        "title": "HELPER Act of 2025",
+        "introduced": "2025-03-12",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
+      },
+      {
         "id": "s990-119",
         "label": "S. 990",
         "title": "Freedom to Haul Act of 2025",
@@ -6730,8 +6733,8 @@
         "label": "S. 996",
         "title": "Preserving Choice in Vehicle Purchases Act of 2025",
         "introduced": "2025-03-12",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "M001190",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/996"
       },
@@ -6744,6 +6747,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/929"
+      },
+      {
+        "id": "s961-119",
+        "label": "S. 961",
+        "title": "Protect Our Military Families’ 2nd Amendment Rights Act",
+        "introduced": "2025-03-11",
+        "sponsor": "R000605",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/961"
       },
       {
         "id": "s963-119",
@@ -7274,6 +7287,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/484"
+      },
+      {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "s418-119",
@@ -7873,28 +7896,28 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 319 of 320 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 315 of 316 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 319,
+        "votesHeld": 316,
+        "votesCast": 315,
         "votesMissed": 1,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 98.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 280 of 284 party-split votes (98.6%).",
+      "explanation": "Voted with Republicans on 274 of 278 party-split votes (98.6%).",
       "inputs": {
-        "votesCounted": 284,
-        "votesWithParty": 280,
+        "votesCounted": 278,
+        "votesWithParty": 274,
         "votesAgainstParty": 4,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -7904,12 +7927,12 @@
     "effectiveness": {
       "score": 6.0,
       "band": "poor",
-      "explanation": "7 of 158 sponsored bills got out of committee; average 0.12 progress points per bill (2 = full score).",
+      "explanation": "7 of 159 sponsored bills got out of committee; average 0.12 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 158,
+        "billsIntroduced": 159,
         "advancedPastCommittee": 7,
         "byStage": {
-          "introduced": 150,
+          "introduced": 151,
           "reported": 6,
           "passed_both": 1,
           "committee_action": 1
@@ -7937,13 +7960,13 @@
           "other": 51
         },
         "billsICosponsored": {
-          "same": 278,
+          "same": 279,
           "other": 49
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.181,
-          "i_cosponsor_their_bills": 0.15
+          "i_cosponsor_their_bills": 0.149
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -7982,7 +8005,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

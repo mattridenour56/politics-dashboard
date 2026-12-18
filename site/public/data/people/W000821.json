@@ -1,6 +1,6 @@
 {
   "id": "W000821",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Bruce Westerman",
   "first": "Bruce",
   "last": "Westerman",
@@ -179,13 +179,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 737,
+    "held": 742,
+    "cast": 739,
     "missed": 3,
     "present": 2,
     "partyLinePct": 97.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -455,45 +485,32 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 15,
+    "sponsoredCount": 16,
     "cosponsoredCount": 107,
     "sponsored": [
+      {
+        "id": "hr11576-119",
+        "label": "H.R. 11576",
+        "title": "To improve forest management activities on National Forest System land, public land under the jurisdiction of the Bureau of Land Management, and Tribal land to return resilience to overgrown, fire-prone forested land, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the Committee on Natural Resources, and in addition to the Committees on Agriculture, Science, Space, and Technology, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11576"
+      },
       {
         "id": "hres1704-119",
         "label": "H.Res. 1704",
@@ -562,7 +579,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "policyArea": "Public Lands and Natural Resources",
         "stage": "reported",
@@ -708,9 +725,9 @@
         "introduced": "2025-03-06",
         "policyArea": "Environmental Protection",
         "stage": "reported",
-        "cosponsors": 25,
+        "cosponsors": 26,
         "cosponsorParties": {
-          "R": 25
+          "R": 26
         },
         "latestAction": {
           "date": "2026-04-20",
@@ -892,7 +909,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -906,16 +923,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5133"
       },
       {
-        "id": "hr8403-119",
-        "label": "H.R. 8403",
-        "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
-        "introduced": "2026-04-22",
-        "sponsor": "C001087",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8403"
-      },
-      {
         "id": "hr6400-119",
         "label": "H.R. 6400",
         "title": "Rx ACCESS Act",
@@ -924,6 +931,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6400"
+      },
+      {
+        "id": "hr8403-119",
+        "label": "H.R. 8403",
+        "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
+        "introduced": "2026-04-21",
+        "sponsor": "C001087",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8403"
       },
       {
         "id": "hres1164-119",
@@ -984,16 +1001,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7230"
-      },
-      {
-        "id": "hr1494-119",
-        "label": "H.R. 1494",
-        "title": "Sporting Goods Excise Tax Modernization Act",
-        "introduced": "2026-01-08",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1494"
       },
       {
         "id": "hr1776-119",
@@ -1096,16 +1103,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5769"
       },
       {
-        "id": "hr880-119",
-        "label": "H.R. 880",
-        "title": "Household Goods Shipping Consumer Protection Act",
-        "introduced": "2025-10-08",
-        "sponsor": "N000147",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/880"
-      },
-      {
         "id": "hr5710-119",
         "label": "H.R. 5710",
         "title": "Bridge the Gap for Rural Communities Act",
@@ -1124,16 +1121,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5688"
-      },
-      {
-        "id": "hr262-119",
-        "label": "H.R. 262",
-        "title": "Disaster Reforestation Act",
-        "introduced": "2025-09-26",
-        "sponsor": "C001103",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/262"
       },
       {
         "id": "hr5563-119",
@@ -1164,16 +1151,6 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
-      },
-      {
-        "id": "hr4312-119",
-        "label": "H.R. 4312",
-        "title": "SCORE Act",
-        "introduced": "2025-09-09",
-        "sponsor": "B001257",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4312"
       },
       {
         "id": "hr2615-119",
@@ -1216,14 +1193,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4382"
       },
       {
-        "id": "hr2350-119",
-        "label": "H.R. 2350",
-        "title": "Cellphone Jamming Reform Act of 2025",
-        "introduced": "2025-06-30",
-        "sponsor": "K000392",
+        "id": "hr4312-119",
+        "label": "H.R. 4312",
+        "title": "SCORE Act",
+        "introduced": "2025-07-10",
+        "sponsor": "B001257",
         "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2350"
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4312"
       },
       {
         "id": "hr4206-119",
@@ -1294,16 +1271,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3469"
-      },
-      {
-        "id": "hr2202-119",
-        "label": "H.R. 2202",
-        "title": "End Taxpayer Funding of Gender Experimentation Act of 2025",
-        "introduced": "2025-05-07",
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2202"
       },
       {
         "id": "hr3132-119",
@@ -1406,6 +1373,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/262"
       },
       {
+        "id": "hr2350-119",
+        "label": "H.R. 2350",
+        "title": "Cellphone Jamming Reform Act of 2025",
+        "introduced": "2025-03-26",
+        "sponsor": "K000392",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2350"
+      },
+      {
         "id": "hr2192-119",
         "label": "H.R. 2192",
         "title": "Air America Act of 2025",
@@ -1414,6 +1391,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2192"
+      },
+      {
+        "id": "hr2202-119",
+        "label": "H.R. 2202",
+        "title": "End Taxpayer Funding of Gender Experimentation Act of 2025",
+        "introduced": "2025-03-18",
+        "sponsor": "L000578",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2202"
       },
       {
         "id": "hr2222-119",
@@ -1459,7 +1446,7 @@
         "id": "hr1820-119",
         "label": "H.R. 1820",
         "title": "FLASH Act",
-        "introduced": "2025-03-11",
+        "introduced": "2025-03-04",
         "sponsor": "C001133",
         "sponsorParty": "R",
         "stage": "committee_action",
@@ -1504,6 +1491,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1521"
+      },
+      {
+        "id": "hr1494-119",
+        "label": "H.R. 1494",
+        "title": "Sporting Goods Excise Tax Modernization Act",
+        "introduced": "2025-02-21",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1494"
       },
       {
         "id": "hr1502-119",
@@ -1676,6 +1673,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/842"
       },
       {
+        "id": "hr880-119",
+        "label": "H.R. 880",
+        "title": "Household Goods Shipping Consumer Protection Act",
+        "introduced": "2025-01-31",
+        "sponsor": "N000147",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/880"
+      },
+      {
         "id": "hr740-119",
         "label": "H.R. 740",
         "title": "Veterans’ ACCESS Act of 2025",
@@ -1776,6 +1783,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/343"
       },
       {
+        "id": "hr262-119",
+        "label": "H.R. 262",
+        "title": "Disaster Reforestation Act",
+        "introduced": "2025-01-09",
+        "sponsor": "C001103",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/262"
+      },
+      {
         "id": "hr21-119",
         "label": "H.R. 21",
         "title": "Born-Alive Abortion Survivors Protection Act",
@@ -1833,28 +1850,28 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 388 of 389 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 379 of 380 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 388,
+        "votesHeld": 380,
+        "votesCast": 379,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.1,
+      "score": 98.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 257 of 262 party-split votes (98.1%).",
+      "explanation": "Voted with Republicans on 246 of 251 party-split votes (98.0%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 257,
+        "votesCounted": 251,
+        "votesWithParty": 246,
         "votesAgainstParty": 5,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -1862,15 +1879,15 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 100.0,
+      "score": 90.0,
       "band": "good",
-      "explanation": "5 of 9 sponsored bills got out of committee; average 2.00 progress points per bill (2 = full score).",
+      "explanation": "5 of 10 sponsored bills got out of committee; average 1.80 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 9,
+        "billsIntroduced": 10,
         "advancedPastCommittee": 5,
         "byStage": {
           "passed_one_chamber": 2,
-          "introduced": 4,
+          "introduced": 5,
           "reported": 2,
           "passed_both": 1
         },
@@ -1889,21 +1906,21 @@
     "bipartisanship": {
       "score": 57.2,
       "band": "fair",
-      "explanation": "46% of cosponsors on their bills are from the other party; 12% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "46% of cosponsors on their bills are from the other party; 11% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 7,
+        "myBillsWithCosponsors": 8,
         "cosponsorsOnMyBills": {
           "same": 209,
-          "other": 175
+          "other": 176
         },
         "billsICosponsored": {
-          "same": 84,
+          "same": 85,
           "other": 11
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.456,
-          "i_cosponsor_their_bills": 0.116
+          "others_cosponsor_my_bills": 0.457,
+          "i_cosponsor_their_bills": 0.115
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -1942,7 +1959,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

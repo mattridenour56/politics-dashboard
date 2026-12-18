@@ -1,6 +1,6 @@
 {
   "id": "L000570",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Ben Ray Luján",
   "first": "Ben",
   "last": "Luján",
@@ -278,13 +278,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 957,
+    "held": 975,
+    "cast": 959,
     "missed": 16,
     "present": 0,
     "partyLinePct": 97.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -514,28 +544,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -543,7 +551,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 92,
-    "cosponsoredCount": 527,
+    "cosponsoredCount": 529,
     "sponsored": [
       {
         "id": "s5956-119",
@@ -563,7 +571,7 @@
       {
         "id": "s5914-119",
         "label": "S. 5914",
-        "title": "A bill to amend title XVIII of the Social Security Act to ensure transparency in the national coverage determination process under the Medicare program, and to improve access to items and services under Medicare local coverage determinations.",
+        "title": "Coverage Determination Efficiency Act",
         "introduced": "2026-12-10",
         "policyArea": null,
         "stage": "introduced",
@@ -2087,6 +2095,26 @@
     ],
     "cosponsored": [
       {
+        "id": "s6027-119",
+        "label": "S. 6027",
+        "title": "A bill to amend the Federal Election Campaign Act of 1971 to reduce the number of members of the Federal Election Commission from 6 to 5, to revise the method of selection and terms of service of members of the Commission, to distribute the powers of the Commission between the Chair and the remaining members, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6027"
+      },
+      {
+        "id": "s6029-119",
+        "label": "S. 6029",
+        "title": "A bill to amend chapters 95 and 96 of the Internal Revenue Code of 1986 to reform the system of public financing for Presidential election campaigns, to amend the Federal Election Campaign Act of 1971 to clarify the treatment of coordinated expenditures as contributions to candidates, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6029"
+      },
+      {
         "id": "s5991-119",
         "label": "S. 5991",
         "title": "A bill to amend titles XVIII and XIX of the Social Security Act to reform and improve mental health and substance use care under the Medicare and Medicaid programs, and for other purposes.",
@@ -2227,16 +2255,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5685"
       },
       {
-        "id": "s5559-119",
-        "label": "S. 5559",
-        "title": "BASIC Act of 2026",
-        "introduced": "2026-09-30",
-        "sponsor": "P000145",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5559"
-      },
-      {
         "id": "s5626-119",
         "label": "S. 5626",
         "title": "Higher Education Grant Flexibility Act of 2026",
@@ -2317,16 +2335,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/927"
       },
       {
-        "id": "sres852-119",
-        "label": "S.Res. 852",
-        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
-        "introduced": "2026-09-28",
-        "sponsor": "V000128",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
-      },
-      {
         "id": "sres900-119",
         "label": "S.Res. 900",
         "title": "A resolution expressing support for the designation of the second Monday in October 2026 as \"Indigenous Peoples' Day\" to celebrate and honor Indigenous Peoples and their shared history and culture.",
@@ -2355,6 +2363,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5549"
+      },
+      {
+        "id": "s5559-119",
+        "label": "S. 5559",
+        "title": "BASIC Act of 2026",
+        "introduced": "2026-09-24",
+        "sponsor": "P000145",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5559"
       },
       {
         "id": "s5565-119",
@@ -2405,16 +2423,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/897"
-      },
-      {
-        "id": "s1454-119",
-        "label": "S. 1454",
-        "title": "FIGHT Act of 2025",
-        "introduced": "2026-09-22",
-        "sponsor": "K000393",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "s2612-119",
@@ -2507,16 +2515,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/854"
       },
       {
-        "id": "s343-119",
-        "label": "S. 343",
-        "title": "Keep Our PACT Act",
-        "introduced": "2026-09-14",
-        "sponsor": "V000128",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/343"
-      },
-      {
         "id": "s5390-119",
         "label": "S. 5390",
         "title": "End Trump’s Tariff Tax Act",
@@ -2535,6 +2533,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/851"
+      },
+      {
+        "id": "sres852-119",
+        "label": "S.Res. 852",
+        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+        "introduced": "2026-09-14",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
       },
       {
         "id": "s5275-119",
@@ -4237,16 +4245,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2120"
       },
       {
-        "id": "s2429-119",
-        "label": "S. 2429",
-        "title": "Stop the Scammers Act",
-        "introduced": "2025-12-03",
-        "sponsor": "C001113",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2429"
-      },
-      {
         "id": "s3322-119",
         "label": "S. 3322",
         "title": "Upholding Protections for Unaccompanied Children Act of 2025",
@@ -4627,16 +4625,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2963"
       },
       {
-        "id": "s1716-119",
-        "label": "S. 1716",
-        "title": "Vision Lab Choice Act of 2025",
-        "introduced": "2025-09-30",
-        "sponsor": "C001096",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1716"
-      },
-      {
         "id": "sres428-119",
         "label": "S.Res. 428",
         "title": "A resolution recognizing Hispanic Heritage Month and celebrating the heritage and culture of Latinos in the United States and the immense contributions of Latinos to the United States.",
@@ -4937,16 +4925,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2667"
       },
       {
-        "id": "s2557-119",
-        "label": "S. 2557",
-        "title": "Epstein Files Transparency Act",
-        "introduced": "2025-07-31",
-        "sponsor": "M001176",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2557"
-      },
-      {
         "id": "s2564-119",
         "label": "S. 2564",
         "title": "Tribal Gaming Regulatory Compliance Act",
@@ -4975,6 +4953,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2556"
+      },
+      {
+        "id": "s2557-119",
+        "label": "S. 2557",
+        "title": "Epstein Files Transparency Act",
+        "introduced": "2025-07-30",
+        "sponsor": "M001176",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2557"
       },
       {
         "id": "s2511-119",
@@ -5085,6 +5073,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2379"
+      },
+      {
+        "id": "s2429-119",
+        "label": "S. 2429",
+        "title": "Stop the Scammers Act",
+        "introduced": "2025-07-24",
+        "sponsor": "C001113",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2429"
       },
       {
         "id": "s2447-119",
@@ -5757,6 +5755,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/224"
       },
       {
+        "id": "s1716-119",
+        "label": "S. 1716",
+        "title": "Vision Lab Choice Act of 2025",
+        "introduced": "2025-05-12",
+        "sponsor": "C001096",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1716"
+      },
+      {
         "id": "s1593-119",
         "label": "S. 1593",
         "title": "Small Business Liberation Act",
@@ -5877,16 +5885,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/198"
       },
       {
-        "id": "s978-119",
-        "label": "S. 978",
-        "title": "HELPER Act of 2025",
-        "introduced": "2025-04-30",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
-      },
-      {
         "id": "s1458-119",
         "label": "S. 1458",
         "title": "Adoption Tax Credit Refundability Act of 2025",
@@ -5977,16 +5975,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/186"
       },
       {
-        "id": "s317-119",
-        "label": "S. 317",
-        "title": "Charitable Act",
-        "introduced": "2025-04-10",
-        "sponsor": "L000575",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/317"
-      },
-      {
         "id": "s1404-119",
         "label": "S. 1404",
         "title": "Combating Organized Retail Crime Act",
@@ -6015,6 +6003,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1441"
+      },
+      {
+        "id": "s1454-119",
+        "label": "S. 1454",
+        "title": "FIGHT Act of 2025",
+        "introduced": "2025-04-10",
+        "sponsor": "K000393",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "s1464-119",
@@ -6587,6 +6585,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1068"
       },
       {
+        "id": "s978-119",
+        "label": "S. 978",
+        "title": "HELPER Act of 2025",
+        "introduced": "2025-03-12",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
+      },
+      {
         "id": "s980-119",
         "label": "S. 980",
         "title": "Alleviating Spaceport Traffic by Rewarding Operators Act of 2025",
@@ -7127,6 +7135,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/51"
       },
       {
+        "id": "s343-119",
+        "label": "S. 343",
+        "title": "Keep Our PACT Act",
+        "introduced": "2025-01-30",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/343"
+      },
+      {
         "id": "s306-119",
         "label": "S. 306",
         "title": "Fire Ready Nation Act of 2025",
@@ -7155,6 +7173,16 @@
         "sponsorParty": "D",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/315"
+      },
+      {
+        "id": "s317-119",
+        "label": "S. 317",
+        "title": "Charitable Act",
+        "introduced": "2025-01-29",
+        "sponsor": "L000575",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/317"
       },
       {
         "id": "s319-119",
@@ -7362,30 +7390,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted in 310 of 320 roll calls (96.9%) held in the last 365 days.",
+      "explanation": "Voted in 306 of 316 roll calls (96.8%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 310,
+        "votesHeld": 316,
+        "votesCast": 306,
         "votesMissed": 10,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted with Democrats on 275 of 275 party-split votes (100.0%).",
+      "explanation": "Voted with Democrats on 269 of 269 party-split votes (100.0%).",
       "inputs": {
-        "votesCounted": 275,
-        "votesWithParty": 275,
+        "votesCounted": 269,
+        "votesWithParty": 269,
         "votesAgainstParty": 0,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -7418,7 +7446,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 42.0,
+      "score": 41.9,
       "band": "fair",
       "explanation": "14% of cosponsors on their bills are from the other party; 28% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -7428,13 +7456,13 @@
           "other": 48
         },
         "billsICosponsored": {
-          "same": 293,
+          "same": 295,
           "other": 116
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.137,
-          "i_cosponsor_their_bills": 0.284
+          "i_cosponsor_their_bills": 0.282
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -7473,7 +7501,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

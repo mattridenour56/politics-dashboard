@@ -1,6 +1,6 @@
 {
   "id": "L000607",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Sam T. Liccardo",
   "first": "Sam",
   "last": "Liccardo",
@@ -137,13 +137,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 728,
+    "held": 742,
+    "cast": 730,
     "missed": 12,
     "present": 2,
     "partyLinePct": 97.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -413,36 +443,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -450,7 +450,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 21,
-    "cosponsoredCount": 207,
+    "cosponsoredCount": 209,
     "sponsored": [
       {
         "id": "hr11500-119",
@@ -459,9 +459,9 @@
         "introduced": "2026-12-16",
         "policyArea": null,
         "stage": "introduced",
-        "cosponsors": 7,
+        "cosponsors": 8,
         "cosponsorParties": {
-          "D": 7
+          "D": 8
         },
         "latestAction": {
           "date": "2026-12-16",
@@ -820,6 +820,26 @@
     ],
     "cosponsored": [
       {
+        "id": "hr11533-119",
+        "label": "H.R. 11533",
+        "title": "To require the Bureau of Consumer Financial Protection to meets its statutory purpose, to stabilize the funding mechanism of such Bureau, and to secure adequate staffing for such Bureau, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "W000187",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11533"
+      },
+      {
+        "id": "hr11547-119",
+        "label": "H.R. 11547",
+        "title": "To amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors.",
+        "introduced": "2026-12-17",
+        "sponsor": "G000598",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11547"
+      },
+      {
         "id": "hres1641-119",
         "label": "H.Res. 1641",
         "title": "Honoring the contributions of Indian Americans and supporting the designation of July as \"Indian American Heritage Month\".",
@@ -878,16 +898,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215"
-      },
-      {
-        "id": "hr9914-119",
-        "label": "H.R. 9914",
-        "title": "Collaboration on Adversarial Threats and Security Risks Act",
-        "introduced": "2026-09-08",
-        "sponsor": "L000566",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9914"
       },
       {
         "id": "hr10255-119",
@@ -960,6 +970,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9902"
       },
       {
+        "id": "hr9914-119",
+        "label": "H.R. 9914",
+        "title": "Collaboration on Adversarial Threats and Security Risks Act",
+        "introduced": "2026-07-23",
+        "sponsor": "L000566",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9914"
+      },
+      {
         "id": "hr9929-119",
         "label": "H.R. 9929",
         "title": "To designate the facility of the United States Postal Service located at 4640 Cass Street in San Diego, California, as the \"Mary Wilding Memorial Post Office Building\".",
@@ -1000,16 +1020,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5741"
       },
       {
-        "id": "hr9282-119",
-        "label": "H.R. 9282",
-        "title": "Encouraging Public Service in Our National Parks and Public Land Act",
-        "introduced": "2026-06-23",
-        "sponsor": "K000400",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9282"
-      },
-      {
         "id": "hr6849-119",
         "label": "H.R. 6849",
         "title": "To designate the facility of the United States Postal Service located at 2121 Meridian Park Boulevard in Concord, California, as the \"Carl Jefferson Post Office Building\".",
@@ -1048,6 +1058,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9270"
+      },
+      {
+        "id": "hr9282-119",
+        "label": "H.R. 9282",
+        "title": "Encouraging Public Service in Our National Parks and Public Land Act",
+        "introduced": "2026-06-11",
+        "sponsor": "K000400",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9282"
       },
       {
         "id": "hconres110-119",
@@ -1200,16 +1220,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/154"
       },
       {
-        "id": "hr2627-119",
-        "label": "H.R. 2627",
-        "title": "Keep STEM Talent Act of 2025",
-        "introduced": "2026-03-18",
-        "sponsor": "F000454",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2627"
-      },
-      {
         "id": "hr7973-119",
         "label": "H.R. 7973",
         "title": "Momnibus Act",
@@ -1290,16 +1300,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7697"
       },
       {
-        "id": "hr2766-119",
-        "label": "H.R. 2766",
-        "title": "Special District Fairness and Accessibility Act",
-        "introduced": "2026-02-23",
-        "sponsor": "F000246",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2766"
-      },
-      {
         "id": "hr7645-119",
         "label": "H.R. 7645",
         "title": "Ceasefire Compliance Act of 2026",
@@ -1360,16 +1360,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/144"
       },
       {
-        "id": "hr7038-119",
-        "label": "H.R. 7038",
-        "title": "Protecting Taxpayers from Risky Investments in Venezuela Act",
-        "introduced": "2026-01-21",
-        "sponsor": "L000593",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7038"
-      },
-      {
         "id": "hr7137-119",
         "label": "H.R. 7137",
         "title": "Shutdown Fairness Act",
@@ -1428,6 +1418,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/996"
+      },
+      {
+        "id": "hr7038-119",
+        "label": "H.R. 7038",
+        "title": "Protecting Taxpayers from Risky Investments in Venezuela Act",
+        "introduced": "2026-01-13",
+        "sponsor": "L000593",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7038"
       },
       {
         "id": "hres993-119",
@@ -1650,16 +1650,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/846"
       },
       {
-        "id": "hr3564-119",
-        "label": "H.R. 3564",
-        "title": "The Nuclear First-Strike Security Act of 2025",
-        "introduced": "2025-10-24",
-        "sponsor": "P000608",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3564"
-      },
-      {
         "id": "hr5325-119",
         "label": "H.R. 5325",
         "title": "Unclaimed Retirement Rescue Plan",
@@ -1668,16 +1658,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5325"
-      },
-      {
-        "id": "hr3884-119",
-        "label": "H.R. 3884",
-        "title": "Telemental Health Care Access Act of 2025",
-        "introduced": "2025-10-17",
-        "sponsor": "M001163",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3884"
       },
       {
         "id": "hr5081-119",
@@ -2070,6 +2050,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/18"
       },
       {
+        "id": "hr3884-119",
+        "label": "H.R. 3884",
+        "title": "Telemental Health Care Access Act of 2025",
+        "introduced": "2025-06-10",
+        "sponsor": "M001163",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3884"
+      },
+      {
         "id": "hr3757-119",
         "label": "H.R. 3757",
         "title": "Pride In Mental Health Act of 2025",
@@ -2148,6 +2138,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3562"
+      },
+      {
+        "id": "hr3564-119",
+        "label": "H.R. 3564",
+        "title": "The Nuclear First-Strike Security Act of 2025",
+        "introduced": "2025-05-21",
+        "sponsor": "P000608",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3564"
       },
       {
         "id": "hr3565-119",
@@ -2380,6 +2380,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2763"
       },
       {
+        "id": "hr2766-119",
+        "label": "H.R. 2766",
+        "title": "Special District Fairness and Accessibility Act",
+        "introduced": "2025-04-09",
+        "sponsor": "F000246",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2766"
+      },
+      {
         "id": "hr2725-119",
         "label": "H.R. 2725",
         "title": "Affordable Housing Credit Improvement Act of 2025",
@@ -2428,6 +2438,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/25"
+      },
+      {
+        "id": "hr2627-119",
+        "label": "H.R. 2627",
+        "title": "Keep STEM Talent Act of 2025",
+        "introduced": "2025-04-03",
+        "sponsor": "F000454",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2627"
       },
       {
         "id": "hr2598-119",
@@ -2895,30 +2915,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.2,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted in 382 of 389 roll calls (98.2%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 380 roll calls (98.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 382,
-        "votesMissed": 7,
+        "votesHeld": 380,
+        "votesCast": 374,
+        "votesMissed": 6,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.9,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 253 of 261 party-split votes (96.9%).",
+      "explanation": "Voted with Democrats on 243 of 251 party-split votes (96.8%).",
       "inputs": {
-        "votesCounted": 261,
-        "votesWithParty": 253,
+        "votesCounted": 251,
+        "votesWithParty": 243,
         "votesAgainstParty": 8,
-        "skippedLopsided": 84,
+        "skippedLopsided": 86,
         "skippedNotPartisan": 36,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -2948,23 +2968,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 32.4,
+      "score": 32.1,
       "band": "poor",
-      "explanation": "13% of cosponsors on their bills are from the other party; 20% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "13% of cosponsors on their bills are from the other party; 19% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 19,
         "cosponsorsOnMyBills": {
-          "same": 267,
+          "same": 268,
           "other": 39
         },
         "billsICosponsored": {
-          "same": 139,
+          "same": 141,
           "other": 34
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.127,
-          "i_cosponsor_their_bills": 0.197
+          "i_cosponsor_their_bills": 0.194
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -3003,7 +3023,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
