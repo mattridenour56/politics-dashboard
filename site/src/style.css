@@ -292,3 +292,50 @@ tbody tr:hover { background: #fafbfc; }
 .money-tops { margin-top: 4px; }
 .money-outside { border-top: 1px solid var(--line); padding-top: 10px; }
 .money-outside > summary { font-weight: 600; }
+
+/* Executive timeline */
+.exec-list { display: flex; flex-direction: column; gap: 14px; }
+.exec-block { display: grid; grid-template-columns: 300px 1fr; gap: 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+.exec-block .exec-card { align-self: start; }
+.exec-actions p { margin: 0 0 6px; }
+.timeline { list-style: none; padding: 0; margin: 0 0 10px; }
+.tl-item { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.timeline.compact .tl-abs { display: none; }
+.tl-date { color: var(--muted); font-size: 13px; padding-top: 1px; }
+.tl-abs { margin-top: 3px; color: var(--text); }
+.tl-who { padding: 6px 0 0; }
+.kind { font-size: 12px; padding: 1px 7px; border-radius: 4px; background: var(--soft); white-space: nowrap; }
+.kind-executive_order { background: #fdeee0; color: #7a3d00; }
+.kind-final_rule { background: #e6f5ec; color: #145c34; }
+.kind-proposed_rule, .kind-memorandum { background: var(--accent-soft); color: #1f3f99; }
+
+/* News */
+.synopsis { background: var(--soft); border-radius: 8px; padding: 8px 14px; margin: 0 0 12px; }
+.synopsis h3 { margin-top: 4px; }
+.news-list { list-style: none; padding: 0; margin: 0 0 10px; }
+.story { padding: 7px 0; border-bottom: 1px solid var(--line); }
+.video-tag { font-size: 12px; background: #fdeee0; color: #7a3d00; border-radius: 4px; padding: 0 6px; margin-right: 6px; }
+
+/* Issues */
+.issue-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; margin: 14px 0; }
+.issue-card { display: block; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; color: var(--text); }
+.issue-card:hover { border-color: var(--accent); text-decoration: none; }
+.issue-card h2 { color: var(--accent); margin-bottom: 4px; }
+.issue-card p { margin: 0 0 6px; }
+.issue-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 8px; }
+.side-label { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 4px; }
+.stage-bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: #e8eaee; margin: 6px 0; max-width: 520px; }
+.sb { display: block; height: 100%; min-width: 3px; }
+.sb + .sb { border-left: 2px solid #fff; }
+.sb-0 { background: #c9ced8; } .sb-1 { background: #a3abba; } .sb-2 { background: #7d98e0; }
+.sb-3 { background: #4f73d4; } .sb-4 { background: var(--accent); } .sb-5 { background: #1f7a46; }
+.kvt { border-collapse: collapse; margin-bottom: 8px; }
+.kvt th { text-align: left; font-weight: 400; padding: 3px 18px 3px 0; }
+.kvt th.sub-th { padding-left: 16px; color: var(--muted); }
+.kvt td { text-align: right; font-variant-numeric: tabular-nums; }
+.poll { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
+.tag-major { font-size: 11px; background: #fdeee0; color: #7a3d00; border-radius: 4px; padding: 0 5px; margin-left: 6px; }
+@media (max-width: 1100px) {
+  .exec-block { grid-template-columns: 1fr; }
+  .issue-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "W000816",
+  "name": "Roger Williams",
+  "generated": "2026-12-17T14:14:25Z",
+  "windowDays": 30,
+  "searchDays": 7,
+  "query": {
+    "name": "Roger Williams",
+    "gdelt": "\"Roger Williams\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
+    "google": "\"Roger Williams\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+  },
+  "lastSearched": {
+    "google": "2026-12-17T14:14:25Z"
+  },
+  "lastStatus": {
+    "gdelt": "error",
+    "google": "ok"
+  },
+  "nextSearch": "every 3 nights",
+  "sources": {
+    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Roger+Williams%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
+    "googleNews": "https://news.google.com/search?q=%22Roger+Williams%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
+    "googleRss": "https://news.google.com/rss/search?q=%22Roger+Williams%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
+  },
+  "footage": {
+    "cspanPerson": "https://www.c-span.org/person/?623742",
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=Roger+Williams",
+    "floorVideo": {
+      "label": "House floor video (Office of the Clerk)",
+      "url": "https://live.house.gov/"
+    },
+    "floorDays": null,
+    "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
+  },
+  "synopsis": "ai/news/W000816.json (written by the Phase 7 Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEpsVTJZOU1icmdVNTlmeDg5Qk1SY0g4aWQ0S0RzVnh5R3d6R1gxOVVhYl9SdFRNS3JONlFlal9KQWNhb2J4cnhXbHVhTjFGLTJPd1gwc0VWVWJxSVdTVUcwR2hldGlyeGVKQWd6VjdaalRBSFU1cGh4bVJNenZld21qMG9XTWtn?oc=5",
+      "title": "House passes Protect College Sports Act: What it could mean for student athletes",
+      "outlet": "AOL.co.uk",
+      "domain": "aol.co.uk",
+      "date": "2026-12-16T20:29:52Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc210Q1dTN0tkMkpGLUZkRVkwYlROTjVWUnhrRGF3MXFicEtZT013d0dUNzByRFNsa1l5YzdXbzFIdWVqOUR0SFJZeVNoM09taURCcFlTcjFJZWNaZnYzRVZORm13RlJ6WWVraE1JazdvOUxzNU9KNFNPMEF2R2VEeE1KcUdUalJlWERtYlp5YURsT2h3a3FVY1hVSzIwM1hqNVR2MG9zZ1hyQVNOdDVzSEdwVF9Ta2ctZEp0NDI3aG8?oc=5",
+      "title": "Congressman Williams Recognizes Granbury ISD's Career and Technical Education Programs",
+      "outlet": "TexasGOPVote",
+      "domain": "texasgopvote.com",
+      "date": "2026-12-14T15:43:39Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    }
+  ]
+}

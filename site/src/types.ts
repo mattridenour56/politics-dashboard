@@ -135,6 +135,8 @@ export interface MajorBill {
   cosponsorParties: Record<string, number>;
   floorVotes: FloorVoteRef[];
   newsMentions: number | null;
+  /** Where the news count came from (news/bills.json); null = not counted yet. */
+  news?: { count: number; capped: boolean; checked: string; title: string | null; source: string } | null;
 }
 
 export interface MajorBillsFile {
@@ -302,4 +304,129 @@ export interface MoneyFile {
   summary: { cycle: number; raised: number | null; contributions: number | null; smallDollarPct: number | null; pacPct: number | null; homeStatePct: number | null; cashOnHand: number | null; coverageEnd: string | null; note: string } | null;
   notes: string[];
   sources: Record<string, string>;
+}
+
+/* ---------------- Phase 6: news, executive actions, issues, polls ---------------- */
+
+export interface NewsItem {
+  url: string;
+  title: string;
+  outlet: string | null;
+  domain: string;
+  date: string | null;
+  video: boolean;
+  found: ('gdelt' | 'google')[];
+}
+
+export interface NewsFile {
+  id: string;
+  name: string;
+  generated: string;
+  windowDays: number;
+  searchDays: number;
+  query: { name: string; gdelt: string; google: string };
+  lastSearched: Partial<Record<'gdelt' | 'google', string>> | null;
+  lastStatus: Partial<Record<'gdelt' | 'google', string>> | null;
+  nextSearch: string;
+  sources: { gdelt: string; googleNews: string; googleRss: string; config: string };
+  footage: {
+    cspanPerson: string | null;
+    cspanSearch: string;
+    floorVideo: { label: string; url: string } | null;
+    floorDays: { date: string; url: string }[] | null;
+    note: string | null;
+  };
+  synopsis: string;
+  items: NewsItem[];
+}
+
+/** ai/news/{id}.json — written by the Phase 7 Claude task. */
+export interface NewsSynopsis {
+  id: string;
+  generated: string;
+  synopsis: string;
+  sources?: { title: string; url: string }[];
+}
+
+export interface ExecItem {
+  id: string;
+  kind: string;
+  kindText: string;
+  date: string | null;
+  signed: string | null;
+  number: string | null;
+  title: string;
+  action: string | null;
+  abstract: string | null;
+  significant: boolean | null;
+  agencies: string[];
+  effective: string | null;
+  commentsClose: string | null;
+  url: string;
+  pdf: string | null;
+  routine: boolean;
+  source: 'federal_register' | 'press_rss';
+}
+
+export interface ExecSearch { label: string; url: string }
+
+export interface ExecFile {
+  id: string; name: string; title: string; department: string;
+  generated: string; since: string; days: number;
+  agency: string | null; agencyUrl: string | null;
+  counts: Record<string, number>; routine: number;
+  searches: ExecSearch[]; notes: string[]; error: string | null;
+  items: ExecItem[];
+}
+
+export interface ExecSummaryFile {
+  generated: string; since: string; days: number; source: string;
+  kinds: Record<string, string>;
+  people: { id: string; name: string; title: string; department: string; counts: Record<string, number>;
+            total: number; routine: number; searches: ExecSearch[]; latest: ExecItem[]; stale?: boolean }[];
+}
+
+export interface IssueVote {
+  id: string; chamber: 'house' | 'senate'; date: string; question: string; result: string;
+  totals: Tally | null; byParty: Record<string, Tally> | null; source: string;
+}
+
+export interface IssueBill {
+  id: string; label: string; title: string; popularTitle: string | null; url: string; stage: string;
+  policyArea: string | null; introduced: string; latestAction: { date: string; text: string } | null;
+  sponsor: string | null; sponsorParty: string | null; cosponsorCount: number | null;
+  cosponsorParties: Record<string, number> | null; major: boolean; newsMentions: number | null;
+  votes: IssueVote[]; voteCount: number;
+}
+
+export interface Issue {
+  id: string; name: string; description: string | null; keywords: string[]; policyAreas: string[];
+  counts: { bills: number; major: number; withFloorVote: number; floorVotes: number; byStage: Record<string, number> };
+  bills: IssueBill[];
+}
+
+export interface IssuesFile {
+  generated: string; congress: number; config: string; about: string; polls: string; stages: string[];
+  issues: Issue[];
+}
+
+/** ai/polls.json — written monthly by the Phase 7 Claude task (shape in docs/DATA.md). */
+export interface Poll {
+  id: string;
+  issue: string;
+  question: string;
+  pollster: string;
+  fieldDates: { start: string; end: string };
+  published: string | null;
+  sample: { size: number | null; population: string | null; marginOfError: number | null };
+  results: { answer: string; pct: number }[];
+  url: string;
+  related: { bills: string[]; votes: string[]; note: string | null };
+}
+
+export interface PollsFile {
+  generated: string;
+  method: string;
+  issues: Record<string, { summary: string | null; updated: string | null }>;
+  polls: Poll[];
 }

@@ -99,7 +99,7 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - [x] Phase 3 — Votes and bills
 - [x] Phase 4 — Money
 - [x] Phase 5 — Dashboard UI
-- [ ] Phase 6 — News, polls, cabinet
+- [x] Phase 6 — News, polls, cabinet
 - [ ] Phase 7 — Claude scheduled tasks
 - [ ] Phase 8 — Polish and public
 
@@ -125,5 +125,15 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - A bill's `stage` is judged from its latest action text, public law number, committee
   reports and our roll calls, not its full action history (that would cost one more
   request per bill). Good enough for the effectiveness meter; may be refined later.
+- News: GDELT asks for one request every 5 seconds, so each person is searched every 3rd night
+  (plus everyone on `config/watchlist.yaml` nightly); stories are kept 30 days. GDELT refuses some
+  shared cloud machines outright (HTTP 429 every time); both news steps then fall back to Google
+  News RSS, which returns at most ~100 stories, so a bill count of 100 there means "100+".
+- Footage: there is no free machine-readable list of the days a member spoke on the floor, so the
+  member page links to C-SPAN (person page and video search) and the chamber's floor video archive.
+- Federal Register "routine" documents (single-aircraft airworthiness directives, safety zones, one
+  state's air plan, ...) are kept but hidden by default; the title list is in `config/pipeline.yaml`.
+- Issue matching is by title words + Congress.gov policy area (`config/issues.yaml`), so a few
+  off-topic bills can slip in; the Phase 7 Claude task may refine issue groupings.
 - The Senate has no clean "in session" feed: `today.json` uses "any roll call today" or
   "today's date is on the Senate floor activity page" (which also lists scheduled sessions).

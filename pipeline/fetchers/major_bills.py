@@ -1,17 +1,20 @@
 """Major legislation: bills that meet any rule in config/major_bills.yaml.
 
-Reads (no downloads): bills/{congress}.json and votes/{chamber}-{congress}.json.
+Reads (no downloads): bills/{congress}.json, votes/{chamber}-{congress}.json and news/bills.json.
 A bill is major if ANY rule is true:
   - it got a recorded roll-call vote in either chamber (any_floor_vote), unless its title
     matches floor_vote_exclude_title_keywords (procedural "rule" resolutions)
   - it has at least min_cosponsors cosponsors, unless its title matches exclude_title_keywords
   - it has at least min_news_mentions news mentions in news_window_days
-    (newsMentions is null until Phase 6 adds news counts, so this rule never fires yet)
+    (counts from news/bills.json, written by the bill_news step; a count older than
+    news_window_days, or a bill not counted yet, is null and never meets the rule)
   - it became law (became_law)
 
 Writes: major_bills.json (shape in docs/DATA.md).
 """
 from __future__ import annotations
+
+from datetime import date, timedelta
 
 from common import congress_for, eastern_now, load_config, now_iso, read_json, write_json
 
@@ -54,9 +57,17 @@ def run() -> dict:
         for v in (read_json(f"votes/{ch}-{congress}.json", default=None) or {}).get("votes") or []:
             votes[v["id"]] = {"id": v["id"], "chamber": ch, "date": v["date"], "question": v.get("question"),
                               "result": v.get("result"), "source": v.get("source")}
+    window = int((cfg.get("rules") or {}).get("news_window_days", 30))
+    fresh_since = (date.today() - timedelta(days=window)).isoformat()
+    news_file = read_json("news/bills.json", default=None) or {}
+    news_counts = {r["id"]: r for r in news_file.get("bills") or []
+                   if r.get("count") is not None and (r.get("checked") or "") >= fresh_since}
+    if not news_file:
+        warnings.append("news/bills.json not found yet; no bill is major from news coverage this run.")
     out = []
     for b in bills:
-        news = None  # Phase 6 fills news counts
+        nc = news_counts.get(b["id"])
+        news = nc["count"] if nc else None
         reasons = reasons_for(b, cfg, news)
         if not reasons:
             continue
@@ -69,6 +80,8 @@ def run() -> dict:
             "cosponsorCount": b.get("cosponsorCount"), "cosponsorParties": b.get("cosponsorParties"),
             "floorVotes": [votes[v] for v in b.get("floorVotes") or [] if v in votes],
             "newsMentions": news,
+            "news": {"count": news, "capped": nc.get("capped"), "checked": nc.get("checked"),
+                     "title": nc.get("searchTitle"), "source": nc.get("source")} if nc else None,
         })
     out.sort(key=lambda r: ((r["latestAction"] or {}).get("date") or "", r["id"]), reverse=True)
     counts = {k: sum(1 for r in out if k in r["reasons"]) for k in ("floor_vote", "cosponsors", "news", "became_law")}
@@ -78,7 +91,8 @@ def run() -> dict:
         "rules": cfg.get("rules"),
         "config": CONFIG_URL,
         "counts": counts,
-        "notes": ["newsMentions is null until news counts arrive (Phase 6), so no bill is major from news yet."],
+        "notes": [f"newsMentions = news articles in the last {window} days (GDELT), counted for {len(news_counts)} bills; "
+                  "null = not counted yet, so a bill with null cannot be major from news."],
         "bills": out,
     }, compact=True)
     print(f"    {len(out)} major bills: {counts}", flush=True)

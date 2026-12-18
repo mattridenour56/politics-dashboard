@@ -1,0 +1,61 @@
+{
+  "id": "G000559",
+  "name": "John Garamendi",
+  "generated": "2026-12-17T14:00:10Z",
+  "windowDays": 30,
+  "searchDays": 7,
+  "query": {
+    "name": "John Garamendi",
+    "gdelt": "\"John Garamendi\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
+    "google": "\"John Garamendi\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+  },
+  "lastSearched": {
+    "google": "2026-12-17T14:00:10Z"
+  },
+  "lastStatus": {
+    "gdelt": "error",
+    "google": "ok"
+  },
+  "nextSearch": "every 3 nights",
+  "sources": {
+    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22John+Garamendi%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
+    "googleNews": "https://news.google.com/search?q=%22John+Garamendi%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
+    "googleRss": "https://news.google.com/rss/search?q=%22John+Garamendi%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
+  },
+  "footage": {
+    "cspanPerson": "https://www.c-span.org/person/?18413",
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=John+Garamendi",
+    "floorVideo": {
+      "label": "House floor video (Office of the Clerk)",
+      "url": "https://live.house.gov/"
+    },
+    "floorDays": null,
+    "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
+  },
+  "synopsis": "ai/news/G000559.json (written by the Phase 7 Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaWZQM0NTWnZpYk5ud3RZVDhQb1hacUFQSmFoTFphVUk3MTVIcHdldFhsejdxRWpKY0trRWZ2TEFySlRvM1FqVG91NDIyTEI4eGZ4N201MnRfVUQwWmNPMmlxSVZ3dERZY2xSQXM5Q3A5RjN3OUpJckRhQmNERG5tdlREa2hYam1YNkZkcmtULTEzdjFHR0hrR3NrSTFLWFNtenlkV1IwSDRDaXZMdUVZQV9MT1I4MmRMUmVKbkx3?oc=5",
+      "title": "Trump’s must-pass bill is ‘as dead as fried chicken’: GOP senator",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "domain": "newsbreak.com",
+      "date": "2026-12-16T21:39:41Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS2xKb2lUTU9lWFVmbjJ2ME1xRjd4ZTJmemxnckhXYjJpRTU1LWtEY1NrRTNQOE14S1dUSENiQXVrR1hBRzNQcF9DcnBSUENmNVVzZDhqQlN6cUR6eDBodVpTc2ZtQ1Q0TzZpNEdoR1RnV3pqREJGUHJWRkIwcmlyRjM2N0ZkTU9QYWxIY3QzM1VTeUU?oc=5",
+      "title": "Garamendi votes yes on Bipartisan Farm Bill",
+      "outlet": "Vallejo Times Herald",
+      "domain": "timesheraldonline.com",
+      "date": "2026-12-12T20:43:28Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    }
+  ]
+}

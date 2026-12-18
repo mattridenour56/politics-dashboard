@@ -1,0 +1,50 @@
+{
+  "id": "L000562",
+  "name": "Stephen F. Lynch",
+  "generated": "2026-12-17T13:41:09Z",
+  "windowDays": 30,
+  "searchDays": 7,
+  "query": {
+    "name": "Stephen Lynch",
+    "gdelt": "\"Stephen Lynch\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
+    "google": "\"Stephen Lynch\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+  },
+  "lastSearched": {
+    "google": "2026-12-17T13:41:09Z"
+  },
+  "lastStatus": {
+    "gdelt": "skipped: failing tonight",
+    "google": "ok"
+  },
+  "nextSearch": "every 3 nights",
+  "sources": {
+    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Stephen+Lynch%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
+    "googleNews": "https://news.google.com/search?q=%22Stephen+Lynch%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
+    "googleRss": "https://news.google.com/rss/search?q=%22Stephen+Lynch%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
+  },
+  "footage": {
+    "cspanPerson": "https://www.c-span.org/person/?1000222",
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=Stephen+Lynch",
+    "floorVideo": {
+      "label": "House floor video (Office of the Clerk)",
+      "url": "https://live.house.gov/"
+    },
+    "floorDays": null,
+    "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
+  },
+  "synopsis": "ai/news/L000562.json (written by the Phase 7 Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWZZZlZLcEFVd2I1TnVucXVxX0hRRmNUX2g2ZmFKQ3pKWXExMTRvcDdOdmFKeXJwc3NlTFJLM1hyNkRZanBvd0JEdlo2WlY3eWdkbzcwMTY1WTIyRnZtenRXcThhLUl0VGUwNlkwc3ZMUTBaT0Z2VkJnU1V6cWZIcnBaajl6MTJXa1U4NC1GY1BaSWlYVlRTajZXWnlJbHY5MDdMMUVxRzNFZ9IBrwFBVV95cUxON0NDRDM5LUFBYkFyb1ZFQnoxTEpYSHJBcHVBQ295N2hnSjlPby1hUldZVTlLaXUtbVdWSzJrZW4xekl6MnFDYlJLU3ZUUXdXM3hkSkVnY3FlZzl3cmF6ajVodnM2dU00OWIyVEZfUm1weFplcjctOVVFR0llV3k4Q3FER1lNZGstTXl4QVJkQ0ZsNlJpeVJhWTZHVE4wUXA4LUtsQ0oyakVOREY1MTlr?oc=5",
+      "title": "Massachusetts Sen. Ed Markey will defeat challenger Rep. Seth Moulton in Democratic primary, AP projects",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "domain": "abcnews.com",
+      "date": "2026-12-17T09:43:52Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+# =============================================================================
+# TRACKED ISSUES — public opinion vs. what Congress does
+# =============================================================================
+# Read by the `issues` step (pipeline/fetchers/issues.py), which writes
+# site/public/data/issues.json (the "congressional action" side), and by the
+# monthly Claude task in Phase 7, which writes site/public/data/ai/polls.json
+# (the "public opinion" side). Nothing here is a poll number.
+#
+# How a bill is matched to an issue:
+#   1. one of the issue's `keywords` appears in the bill's title (official or
+#      popular/short title). Matching ignores case and matches word STARTS, so
+#      "immigra" matches "immigration" and "immigrant", and "gun" does not
+#      match "begun".
+#   2. AND, when the bill has a Congress.gov policy area, it is one of the
+#      issue's `policy_areas` (this stops e.g. "border" in a Canada trade bill
+#      from counting as immigration). Bills with no policy area yet pass step 2.
+#   Words in `exclude_keywords` remove a bill even if it matched.
+#
+# Fields:
+#   id             short slug used in URLs (#/issues/gun-policy) and in polls.json; never change
+#   name           shown on the page
+#   description    one line shown under the name
+#   keywords       title words (see matching above)
+#   exclude_keywords  optional title words that remove a match
+#   policy_areas   Congress.gov policy areas (exact names, as on congress.gov)
+# =============================================================================
+
+# Most bills listed per issue (major bills first, then by furthest stage and
+# most cosponsors). Counts on the page always include every matched bill.
+max_bills_listed: 40
+
+issues:
+  - id: gun-policy
+    name: "Gun policy"
+    description: "Firearm purchases, background checks, carry permits, assault weapons."
+    keywords: ["gun", "firearm", "ammunition", "assault weapon", "background check", "concealed carry",
+               "second amendment", "red flag", "extreme risk protection", "ghost gun", "bump stock", "suppressor"]
+    policy_areas: ["Crime and Law Enforcement", "Civil Rights and Liberties, Minority Issues", "Law",
+                   "Commerce", "Taxation", "Armed Forces and National Security", "Public Lands and Natural Resources"]
+
+  - id: health-coverage
+    name: "Medicare for All / health coverage"
+    description: "Who gets health insurance and how: Medicare, Medicaid, ACA marketplaces, single payer."
+    keywords: ["medicare for all", "single payer", "single-payer", "public option", "universal health",
+               "affordable care act", "health insurance", "health coverage", "medicaid", "medicare",
+               "premium tax credit", "uninsured"]
+    exclude_keywords: ["medicare advantage audit"]
+    policy_areas: ["Health", "Taxation", "Social Welfare"]
+
+  - id: immigration
+    name: "Immigration"
+    description: "Border security, asylum, visas, deportation, legal status."
+    keywords: ["immigra", "asylum", "border", "deport", "visa", "alien", "daca", "dreamer", "refugee",
+               "naturaliz", "citizenship", "sanctuary", "ice ", "detention", "e-verify", "migrant"]
+    policy_areas: ["Immigration", "Crime and Law Enforcement", "Armed Forces and National Security",
+                   "Labor and Employment", "Emergency Management"]
+
+  - id: abortion
+    name: "Abortion"
+    description: "Abortion access and limits, mifepristone, related funding rules."
+    keywords: ["abortion", "unborn", "pregnan", "mifepristone", "reproductive", "born-alive", "pain-capable",
+               "hyde", "planned parenthood", "roe", "pro-life", "contracepti", "in vitro", "ivf"]
+    policy_areas: ["Health", "Families", "Civil Rights and Liberties, Minority Issues", "Crime and Law Enforcement",
+                   "Social Welfare", "Taxation", "International Affairs"]
+
+  - id: minimum-wage
+    name: "Minimum wage"
+    description: "The federal minimum wage, tipped wages and overtime pay."
+    keywords: ["minimum wage", "raise the wage", "tipped", "living wage", "overtime", "fair labor standards",
+               "wage theft", "no tax on tips"]
+    policy_areas: ["Labor and Employment", "Taxation", "Economics and Public Finance", "Commerce"]
+
+  - id: climate
+    name: "Climate"
+    description: "Greenhouse gases, clean energy, fossil fuels, climate resilience."
+    keywords: ["climate", "greenhouse", "carbon", "emission", "clean energy", "renewable", "methane",
+               "fossil fuel", "paris agreement", "green new deal", "electric vehicle", "solar", "wind energy",
+               "offshore wind"]
+    policy_areas: ["Environmental Protection", "Energy", "Taxation", "Transportation and Public Works",
+                   "International Affairs", "Science, Technology, Communications", "Public Lands and Natural Resources"]
+
+  - id: ukraine-aid
+    name: "Ukraine aid"
+    description: "Military and economic aid to Ukraine, sanctions on Russia."
+    keywords: ["ukrain", "russia", "putin", "kyiv"]
+    policy_areas: ["International Affairs", "Armed Forces and National Security", "Foreign Trade and International Finance",
+                   "Economics and Public Finance"]
+
+  - id: tariffs
+    name: "Tariffs"
+    description: "Tariffs and trade deals, and who decides them (Congress or the President)."
+    keywords: ["tariff", "duty", "duties", "trade agreement", "trade deficit", "trade review",
+               "reciprocal trade", "section 232", "section 301", "import tax", "customs"]
+    exclude_keywords: ["active duty", "duty station", "jury duty", "duty-free entry for", "line of duty"]
+    policy_areas: ["Foreign Trade and International Finance", "Taxation", "Commerce", "Agriculture and Food",
+                   "Economics and Public Finance", "International Affairs"]
+
+  - id: ai-regulation
+    name: "AI regulation"
+    description: "Rules for artificial intelligence: safety, deepfakes, liability, state preemption."
+    keywords: ["artificial intelligence", "ai ", "a.i.", "deepfake", "deep fake", "machine learning",
+               "algorithm", "chatbot", "generative", "automated decision", "synthetic media", "digital replica"]
+    policy_areas: ["Science, Technology, Communications", "Commerce", "Crime and Law Enforcement",
+                   "Government Operations and Politics", "Civil Rights and Liberties, Minority Issues", "Education",
+                   "Armed Forces and National Security", "Health", "Labor and Employment"]

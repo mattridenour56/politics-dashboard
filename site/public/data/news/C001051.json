@@ -1,0 +1,61 @@
+{
+  "id": "C001051",
+  "name": "John R. Carter",
+  "generated": "2026-12-17T14:14:37Z",
+  "windowDays": 30,
+  "searchDays": 7,
+  "query": {
+    "name": "John Carter",
+    "gdelt": "\"John Carter\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
+    "google": "\"John Carter\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+  },
+  "lastSearched": {
+    "google": "2026-12-17T14:14:37Z"
+  },
+  "lastStatus": {
+    "gdelt": "error",
+    "google": "ok"
+  },
+  "nextSearch": "every 3 nights",
+  "sources": {
+    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22John+Carter%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
+    "googleNews": "https://news.google.com/search?q=%22John+Carter%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
+    "googleRss": "https://news.google.com/rss/search?q=%22John+Carter%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
+  },
+  "footage": {
+    "cspanPerson": "https://www.c-span.org/person/?1004257",
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=John+Carter",
+    "floorVideo": {
+      "label": "House floor video (Office of the Clerk)",
+      "url": "https://live.house.gov/"
+    },
+    "floorDays": null,
+    "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
+  },
+  "synopsis": "ai/news/C001051.json (written by the Phase 7 Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQk5QQmpuNzRaajdpRWlmS29paTVMU2RfajFkRC1pNFRtb0NKNmR4LUJHc2Q2aWZHb3F1d0RmTU9CR2FRWkhxOTZmd25YRmpXUm5GZUo0QmpPeU5KaFZEdXozRmhIQ2dTVk1Qa0VGNV9RQTBpOWJoQ2tDLWIwRktRU2pkNzNmR2VObmZMVWxqdXhhX3dvSUJ6VA?oc=5",
+      "title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
+      "outlet": "Yahoo",
+      "domain": "yahoo.com",
+      "date": "2026-12-15T15:00:23Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uUjFVbDQzM0RpNzZhTWllVjdkaDNmNS1qVW1qMHlnMlFnNHhkMVVOV1BZWjl5NDRTd3d0OU1kcXg2bVpXZnBDVTZWdy1QUFRHMzVPeWJCZElJTzFwc09INmd1VQ?oc=5",
+      "title": "Jasmine Crockett",
+      "outlet": "Britannica",
+      "domain": "britannica.com",
+      "date": "2026-12-14T08:00:00Z",
+      "video": false,
+      "found": [
+        "google"
+      ]
+    }
+  ]
+}

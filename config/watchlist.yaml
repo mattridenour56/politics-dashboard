@@ -1,0 +1,18 @@
+# =============================================================================
+# NEWS WATCHLIST — people whose news is searched EVERY night
+# =============================================================================
+# Everyone else is searched once every few nights (see `news.rotation_groups`
+# in config/pipeline.yaml), to stay inside GDELT's request limit.
+#
+# This is separate from the ★ "My watchlist" on the website: that one lives only
+# in your browser, and the nightly robot cannot see it. To have someone's news
+# refreshed daily, add their id here (the id is the last part of their page
+# address, e.g. #/member/S000033 -> S000033).
+# =============================================================================
+
+# Also search these groups every night:
+include_executive: true     # President, Vice President and cabinet
+include_leadership: true    # anyone with a current leadership title (Speaker, leaders, whips)
+
+people:
+  # - S000033   # example: Bernie Sanders

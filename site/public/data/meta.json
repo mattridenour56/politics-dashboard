@@ -52,13 +52,13 @@
       "seconds": 3001.9
     },
     "major_bills": {
-      "lastAttempt": "2026-12-17T15:18:12Z",
+      "lastAttempt": "2026-12-18T13:06:28Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T15:18:12Z",
-      "items": 1234,
+      "lastSuccess": "2026-12-18T13:06:28Z",
+      "items": 1239,
       "warnings": [],
       "error": null,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "today": {
       "lastAttempt": "2026-12-18T06:16:04Z",
@@ -88,7 +88,49 @@
       ],
       "error": null,
       "seconds": 1.2
+    },
+    "bill_news": {
+      "lastAttempt": "2026-12-17T13:24:52Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-17T13:24:52Z",
+      "items": 150,
+      "warnings": [
+        "GDELT unavailable for 150 of 150 bills, counted with Google News instead (first GDELT error: GET failed after 2 tries: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+        "3021 candidate bills still waiting for a news count (budget 150 per night)."
+      ],
+      "error": null,
+      "seconds": 613.0
+    },
+    "issues": {
+      "lastAttempt": "2026-12-18T13:06:28Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-18T13:06:28Z",
+      "items": 9,
+      "warnings": [],
+      "error": null,
+      "seconds": 2.4
+    },
+    "executive": {
+      "lastAttempt": "2026-12-17T13:16:58Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-17T13:16:58Z",
+      "items": 1287,
+      "warnings": [],
+      "error": null,
+      "seconds": 42.3
+    },
+    "news": {
+      "lastAttempt": "2026-12-17T13:55:55Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-17T13:55:55Z",
+      "items": 342,
+      "warnings": [
+        "gdelt: 341 searches failed and 0 were skipped after that; first error: GET failed after 1 tries: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22Susan+Collins%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=7d&maxrecords=75&sort=DateDe",
+        "google: 2 searches failed and 0 were skipped after that; first error: GET failed after 3 tries: HTTP 429 for https://news.google.com/rss/search?q=%22Gilbert+Cisneros%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+      ],
+      "error": null,
+      "seconds": 1200.2
     }
   },
-  "lastRun": "2026-12-18T06:16:04Z"
+  "lastRun": "2026-12-18T13:06:31Z"
 }
