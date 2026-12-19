@@ -1,0 +1,23 @@
+{
+  "about": "One entry per Claude scheduled-task run (newest last). Written by pipeline/tools/ai_plan.py log.",
+  "runs": [
+    {
+      "task": "hand-test",
+      "date": "2026-12-18",
+      "started": "2026-12-19T03:01:26Z",
+      "finished": "2026-12-19T03:11:15Z",
+      "people": [
+        "B001299",
+        "U000040"
+      ],
+      "counts": {
+        "promises": 19
+      },
+      "problems": [
+        "cbo.gov refused automated access: the CBO figure cited on B001299-p10 was confirmed through search results, not by opening the letter",
+        "bills/119.json has wrong introduced dates for some bills (e.g. hr3091-119 says 2026-08-31, govinfo says 2025-04-30); evidence dates were taken from govinfo instead"
+      ]
+    }
+  ],
+  "generated": "2026-12-19T03:11:15Z"
+}
