@@ -1,6 +1,6 @@
 {
   "id": "C001108",
-  "generated": "2026-12-18T13:59:22Z",
+  "generated": "2026-12-19T13:21:32Z",
   "name": "James Comer",
   "first": "James",
   "last": "Comer",
@@ -540,15 +540,15 @@
         "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
         "introduced": "2026-04-23",
         "policyArea": "Government Operations and Politics",
-        "stage": "passed_one_chamber",
+        "stage": "passed_both",
         "cosponsors": 3,
         "cosponsorParties": {
           "R": 2,
           "D": 1
         },
         "latestAction": {
-          "date": "2026-12-09",
-          "text": "Motion to reconsider laid on the table Agreed to without objection."
+          "date": "2026-12-18",
+          "text": "Presented to President."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8463"
       },
@@ -629,7 +629,7 @@
         "introduced": "2025-02-13",
         "policyArea": "Public Lands and Natural Resources",
         "stage": "became_law",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-09-11",
@@ -1053,8 +1053,8 @@
         "label": "H.R. 3490",
         "title": "Gerald E. Connolly Esophageal Cancer Awareness Act of 2025",
         "introduced": "2025-05-19",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "C001078",
+        "sponsorParty": "D",
         "stage": "became_law",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3490"
       },
@@ -1235,7 +1235,7 @@
         "introduced": "2025-02-26",
         "sponsor": "P000609",
         "sponsorParty": "R",
-        "stage": "passed_one_chamber",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1628"
       },
       {
@@ -1557,7 +1557,7 @@
     "effectiveness": {
       "score": 100.0,
       "band": "good",
-      "explanation": "7 of 10 sponsored bills got out of committee; average 2.80 progress points per bill (2 = full score).",
+      "explanation": "7 of 10 sponsored bills got out of committee; average 3.00 progress points per bill (2 = full score).",
       "inputs": {
         "billsIntroduced": 10,
         "advancedPastCommittee": 7,
@@ -1565,10 +1565,11 @@
           "introduced": 3,
           "became_law": 1,
           "reported": 2,
-          "passed_one_chamber": 4
+          "passed_one_chamber": 3,
+          "passed_both": 1
         },
         "commemorative": 0,
-        "weightedPoints": 28.0,
+        "weightedPoints": 30.0,
         "fullScorePointsPerBill": 2.0,
         "billTypes": [
           "HJRES",
@@ -1580,9 +1581,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 13.1,
+      "score": 14.3,
       "band": "poor",
-      "explanation": "2% of cosponsors on their bills are from the other party; 11% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "2% of cosponsors on their bills are from the other party; 12% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 9,
         "cosponsorsOnMyBills": {
@@ -1591,12 +1592,12 @@
         },
         "billsICosponsored": {
           "same": 67,
-          "other": 8
+          "other": 9
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.025,
-          "i_cosponsor_their_bills": 0.107
+          "i_cosponsor_their_bills": 0.118
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -1635,7 +1636,14 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-18T16:46:50Z",
+    "promiseAdherence": {
+      "score": null,
+      "band": null,
+      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
+      "inputs": {},
+      "enoughData": false
+    },
+    "computed": "2026-12-19T14:24:47Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

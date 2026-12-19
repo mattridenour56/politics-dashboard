@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:46:53Z",
+  "generated": "2026-12-19T14:24:53Z",
   "congress": 119,
   "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/issues.yaml",
   "about": "Bills whose title matches an issue's keywords (and policy area), from Congress.gov via bills/119.json; floor votes from the House Clerk and senate.gov. Opinion side: ai/polls.json.",
@@ -17,6 +17,8 @@
       "id": "gun-policy",
       "name": "Gun policy",
       "description": "Firearm purchases, background checks, carry permits, assault weapons.",
+      "proMeans": "stricter gun laws",
+      "conMeans": "fewer limits on guns",
       "keywords": [
         "gun",
         "firearm",
@@ -41,12 +43,12 @@
         "Public Lands and Natural Resources"
       ],
       "counts": {
-        "bills": 139,
+        "bills": 140,
         "major": 18,
         "withFloorVote": 1,
         "floorVotes": 1,
         "byStage": {
-          "introduced": 133,
+          "introduced": 134,
           "committee_action": 1,
           "reported": 3,
           "passed_one_chamber": 2,
@@ -1067,6 +1069,8 @@
       "id": "health-coverage",
       "name": "Medicare for All / health coverage",
       "description": "Who gets health insurance and how: Medicare, Medicaid, ACA marketplaces, single payer.",
+      "proMeans": "expanding government-backed health coverage",
+      "conMeans": "limiting government-backed health coverage",
       "keywords": [
         "medicare for all",
         "single payer",
@@ -1087,12 +1091,12 @@
         "Social Welfare"
       ],
       "counts": {
-        "bills": 246,
+        "bills": 244,
         "major": 13,
         "withFloorVote": 4,
         "floorVotes": 5,
         "byStage": {
-          "introduced": 235,
+          "introduced": 233,
           "committee_action": 3,
           "reported": 7,
           "passed_one_chamber": 1,
@@ -2235,25 +2239,24 @@
           "voteCount": 0
         },
         {
-          "id": "s3442-119",
-          "label": "S. 3442",
-          "title": "A bill to amend title II of the Social Security Act to eliminate the waiting periods for disability insurance benefits and Medicare coverage for individuals with metastatic breast cancer, and for other purposes.",
+          "id": "hr5454-119",
+          "label": "H.R. 5454",
+          "title": "Medicare Advantage Prompt Pay Act",
           "popularTitle": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3442",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5454",
           "stage": "introduced",
-          "policyArea": "Social Welfare",
-          "introduced": "2025-12-11",
+          "policyArea": "Health",
+          "introduced": "2025-09-18",
           "latestAction": {
-            "date": "2025-12-11",
-            "text": "Read twice and referred to the Committee on Finance."
+            "date": "2025-09-18",
+            "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
           },
-          "sponsor": "M001169",
-          "sponsorParty": "D",
+          "sponsor": "A000375",
+          "sponsorParty": "R",
           "cosponsorCount": 20,
           "cosponsorParties": {
-            "R": 4,
-            "D": 15,
-            "I": 1
+            "D": 9,
+            "R": 11
           },
           "major": false,
           "newsMentions": null,
@@ -2266,6 +2269,8 @@
       "id": "immigration",
       "name": "Immigration",
       "description": "Border security, asylum, visas, deportation, legal status.",
+      "proMeans": "stricter immigration enforcement",
+      "conMeans": "looser immigration enforcement / more legal pathways",
       "keywords": [
         "immigra",
         "asylum",
@@ -2292,12 +2297,12 @@
         "Emergency Management"
       ],
       "counts": {
-        "bills": 346,
+        "bills": 344,
         "major": 19,
         "withFloorVote": 9,
         "floorVotes": 11,
         "byStage": {
-          "introduced": 323,
+          "introduced": 321,
           "committee_action": 0,
           "reported": 12,
           "passed_one_chamber": 10,
@@ -3149,8 +3154,8 @@
           "policyArea": "Immigration",
           "introduced": "2025-09-19",
           "latestAction": {
-            "date": "2026-12-09",
-            "text": "Message on Senate action sent to the House."
+            "date": "2026-12-18",
+            "text": "Presented to President."
           },
           "sponsor": "L000600",
           "sponsorParty": "R",
@@ -3196,16 +3201,16 @@
           "url": "https://www.congress.gov/bill/119th-congress/house-bill/176",
           "stage": "passed_one_chamber",
           "policyArea": "Immigration",
-          "introduced": "2025-01-09",
+          "introduced": "2025-01-03",
           "latestAction": {
             "date": "2025-12-02",
             "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
           },
           "sponsor": "M001177",
           "sponsorParty": "R",
-          "cosponsorCount": 18,
+          "cosponsorCount": 19,
           "cosponsorParties": {
-            "R": 18
+            "R": 19
           },
           "major": false,
           "newsMentions": null,
@@ -3445,7 +3450,7 @@
           },
           "sponsor": "F000475",
           "sponsorParty": "R",
-          "cosponsorCount": null,
+          "cosponsorCount": 0,
           "cosponsorParties": {},
           "major": false,
           "newsMentions": null,
@@ -3649,6 +3654,8 @@
       "id": "abortion",
       "name": "Abortion",
       "description": "Abortion access and limits, mifepristone, related funding rules.",
+      "proMeans": "protecting abortion access",
+      "conMeans": "restricting abortion",
       "keywords": [
         "abortion",
         "unborn",
@@ -4546,9 +4553,9 @@
           },
           "sponsor": "B001299",
           "sponsorParty": "R",
-          "cosponsorCount": 28,
+          "cosponsorCount": 29,
           "cosponsorParties": {
-            "R": 28
+            "R": 29
           },
           "major": false,
           "newsMentions": null,
@@ -4827,6 +4834,8 @@
       "id": "minimum-wage",
       "name": "Minimum wage",
       "description": "The federal minimum wage, tipped wages and overtime pay.",
+      "proMeans": "raising pay floors and overtime protections",
+      "conMeans": "keeping or loosening pay rules",
       "keywords": [
         "minimum wage",
         "raise the wage",
@@ -4849,15 +4858,71 @@
         "withFloorVote": 1,
         "floorVotes": 1,
         "byStage": {
-          "introduced": 26,
+          "introduced": 25,
           "committee_action": 0,
-          "reported": 0,
+          "reported": 1,
           "passed_one_chamber": 1,
           "passed_both": 0,
           "became_law": 0
         }
       },
       "bills": [
+        {
+          "id": "hr2312-119",
+          "label": "H.R. 2312",
+          "title": "Tipped Employee Protection Act",
+          "popularTitle": null,
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2312",
+          "stage": "reported",
+          "policyArea": "Labor and Employment",
+          "introduced": "2025-03-24",
+          "latestAction": {
+            "date": "2026-01-13",
+            "text": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2312 is postponed."
+          },
+          "sponsor": "W000809",
+          "sponsorParty": "R",
+          "cosponsorCount": 6,
+          "cosponsorParties": {
+            "R": 6
+          },
+          "major": true,
+          "newsMentions": null,
+          "votes": [
+            {
+              "id": "h119-2-21",
+              "chamber": "house",
+              "date": "2026-01-13",
+              "question": "On Motion to Recommit",
+              "result": "Failed",
+              "totals": {
+                "yea": 209,
+                "nay": 215,
+                "present": 0,
+                "notVoting": 7,
+                "other": 0
+              },
+              "byParty": {
+                "D": {
+                  "yea": 209,
+                  "nay": 0,
+                  "present": 0,
+                  "notVoting": 4,
+                  "other": 0
+                },
+                "R": {
+                  "yea": 0,
+                  "nay": 215,
+                  "present": 0,
+                  "notVoting": 3,
+                  "other": 0
+                }
+              },
+              "source": "https://clerk.house.gov/evs/2026/roll021.xml"
+            }
+          ],
+          "voteCount": 1
+        },
         {
           "id": "hr2743-119",
           "label": "H.R. 2743",
@@ -4906,62 +4971,6 @@
           "newsMentions": null,
           "votes": [],
           "voteCount": 0
-        },
-        {
-          "id": "hr2312-119",
-          "label": "H.R. 2312",
-          "title": "Tipped Employee Protection Act",
-          "popularTitle": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2312",
-          "stage": "introduced",
-          "policyArea": "Labor and Employment",
-          "introduced": "2025-11-07",
-          "latestAction": {
-            "date": "2026-01-13",
-            "text": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2312 is postponed."
-          },
-          "sponsor": "W000809",
-          "sponsorParty": "R",
-          "cosponsorCount": 6,
-          "cosponsorParties": {
-            "R": 6
-          },
-          "major": true,
-          "newsMentions": null,
-          "votes": [
-            {
-              "id": "h119-2-21",
-              "chamber": "house",
-              "date": "2026-01-13",
-              "question": "On Motion to Recommit",
-              "result": "Failed",
-              "totals": {
-                "yea": 209,
-                "nay": 215,
-                "present": 0,
-                "notVoting": 7,
-                "other": 0
-              },
-              "byParty": {
-                "D": {
-                  "yea": 209,
-                  "nay": 0,
-                  "present": 0,
-                  "notVoting": 4,
-                  "other": 0
-                },
-                "R": {
-                  "yea": 0,
-                  "nay": 215,
-                  "present": 0,
-                  "notVoting": 3,
-                  "other": 0
-                }
-              },
-              "source": "https://clerk.house.gov/evs/2026/roll021.xml"
-            }
-          ],
-          "voteCount": 1
         },
         {
           "id": "s129-119",
@@ -5542,6 +5551,8 @@
       "id": "climate",
       "name": "Climate",
       "description": "Greenhouse gases, clean energy, fossil fuels, climate resilience.",
+      "proMeans": "stronger climate and clean-energy action",
+      "conMeans": "favoring fossil fuels / fewer climate rules",
       "keywords": [
         "climate",
         "greenhouse",
@@ -6978,9 +6989,9 @@
           },
           "sponsor": "F000463",
           "sponsorParty": "R",
-          "cosponsorCount": 20,
+          "cosponsorCount": 21,
           "cosponsorParties": {
-            "R": 20
+            "R": 21
           },
           "major": false,
           "newsMentions": null,
@@ -7191,6 +7202,8 @@
       "id": "ukraine-aid",
       "name": "Ukraine aid",
       "description": "Military and economic aid to Ukraine, sanctions on Russia.",
+      "proMeans": "more aid to Ukraine",
+      "conMeans": "less or no aid to Ukraine",
       "keywords": [
         "ukrain",
         "russia",
@@ -7204,12 +7217,12 @@
         "Economics and Public Finance"
       ],
       "counts": {
-        "bills": 86,
+        "bills": 87,
         "major": 7,
         "withFloorVote": 2,
         "floorVotes": 7,
         "byStage": {
-          "introduced": 81,
+          "introduced": 82,
           "committee_action": 0,
           "reported": 3,
           "passed_one_chamber": 1,
@@ -7676,8 +7689,8 @@
             "date": "2025-10-30",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 246."
           },
-          "sponsor": null,
-          "sponsorParty": null,
+          "sponsor": "G000359",
+          "sponsorParty": "R",
           "cosponsorCount": 3,
           "cosponsorParties": {
             "D": 2,
@@ -7970,7 +7983,7 @@
           "url": "https://www.congress.gov/bill/119th-congress/house-resolution/154",
           "stage": "introduced",
           "policyArea": "International Affairs",
-          "introduced": "2025-02-25",
+          "introduced": "2025-02-24",
           "latestAction": {
             "date": "2025-02-24",
             "text": "Referred to the House Committee on Foreign Affairs."
@@ -7979,8 +7992,8 @@
           "sponsorParty": "D",
           "cosponsorCount": 20,
           "cosponsorParties": {
-            "D": 18,
-            "R": 2
+            "R": 2,
+            "D": 18
           },
           "major": false,
           "newsMentions": null,
@@ -8491,6 +8504,8 @@
       "id": "tariffs",
       "name": "Tariffs",
       "description": "Tariffs and trade deals, and who decides them (Congress or the President).",
+      "proMeans": "more or higher tariffs",
+      "conMeans": "fewer or lower tariffs / Congress limiting tariffs",
       "keywords": [
         "tariff",
         "duty",
@@ -8513,12 +8528,12 @@
         "International Affairs"
       ],
       "counts": {
-        "bills": 70,
+        "bills": 69,
         "major": 6,
         "withFloorVote": 5,
         "floorVotes": 6,
         "byStage": {
-          "introduced": 65,
+          "introduced": 64,
           "committee_action": 0,
           "reported": 0,
           "passed_one_chamber": 5,
@@ -9746,6 +9761,8 @@
       "id": "ai-regulation",
       "name": "AI regulation",
       "description": "Rules for artificial intelligence: safety, deepfakes, liability, state preemption.",
+      "proMeans": "more AI regulation",
+      "conMeans": "less AI regulation / preempting state AI laws",
       "keywords": [
         "artificial intelligence",
         "ai ",
@@ -10528,7 +10545,7 @@
           "url": "https://www.congress.gov/bill/119th-congress/house-bill/9442",
           "stage": "introduced",
           "policyArea": "Science, Technology, Communications",
-          "introduced": "2026-09-17",
+          "introduced": "2026-06-24",
           "latestAction": {
             "date": "2026-06-24",
             "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."

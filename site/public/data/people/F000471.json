@@ -1,6 +1,6 @@
 {
   "id": "F000471",
-  "generated": "2026-12-18T13:59:22Z",
+  "generated": "2026-12-19T13:21:32Z",
   "name": "Scott Fitzgerald",
   "first": "Scott",
   "last": "Fitzgerald",
@@ -905,7 +905,7 @@
         "introduced": "2025-05-14",
         "policyArea": "Finance and Financial Sector",
         "stage": "reported",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2025-06-25",
@@ -1501,8 +1501,8 @@
         "label": "H.R. 6161",
         "title": "SEC Data Protection Act",
         "introduced": "2025-11-19",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "S001157",
+        "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6161"
       },
@@ -2273,7 +2273,7 @@
         "introduced": "2025-02-26",
         "sponsor": "P000609",
         "sponsorParty": "R",
-        "stage": "passed_one_chamber",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1628"
       },
       {
@@ -3017,9 +3017,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 32.9,
+      "score": 33.4,
       "band": "poor",
-      "explanation": "26% of cosponsors on their bills are from the other party; 6% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "26% of cosponsors on their bills are from the other party; 7% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 20,
         "cosponsorsOnMyBills": {
@@ -3028,12 +3028,12 @@
         },
         "billsICosponsored": {
           "same": 161,
-          "other": 11
+          "other": 12
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.265,
-          "i_cosponsor_their_bills": 0.064
+          "i_cosponsor_their_bills": 0.069
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -3072,7 +3072,14 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-18T16:46:51Z",
+    "promiseAdherence": {
+      "score": null,
+      "band": null,
+      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
+      "inputs": {},
+      "enoughData": false
+    },
+    "computed": "2026-12-19T14:24:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
