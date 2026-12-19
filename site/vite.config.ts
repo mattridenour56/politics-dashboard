@@ -12,6 +12,15 @@ const scoring = parse(readFileSync(new URL('../config/scoring.yaml', import.meta
 export default defineConfig({
   base: './',
   plugins: [preact()],
-  define: { __SCORING__: JSON.stringify({ bands: scoring.bands, dashboard: scoring.dashboard }) },
+  define: {
+    __SCORING__: JSON.stringify({
+      bands: scoring.bands,
+      dashboard: scoring.dashboard,
+      promises: {
+        labels: scoring.promise_adherence.status_labels,
+        definitions: scoring.promise_adherence.status_definitions,
+      },
+    }),
+  },
   build: { outDir: 'dist', emptyOutDir: true },
 });

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "runlog.schema.json",
+  "title": "ai/runlog.json — one entry per scheduled-task run",
+  "type": "object",
+  "required": ["about", "generated", "runs"],
+  "additionalProperties": false,
+  "properties": {
+    "about": { "type": "string" },
+    "generated": { "$ref": "defs.schema.json#/$defs/datetime" },
+    "runs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["task", "date", "started", "finished", "people", "counts", "problems"],
+        "additionalProperties": false,
+        "properties": {
+          "task": { "enum": ["daily-news", "promise-rotation", "monthly-issues", "hand-test"] },
+          "date": { "$ref": "defs.schema.json#/$defs/date" },
+          "started": { "$ref": "defs.schema.json#/$defs/datetime" },
+          "finished": { "$ref": "defs.schema.json#/$defs/datetime" },
+          "people": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/personId" } },
+          "counts": { "type": "object", "additionalProperties": { "type": ["integer", "string"] } },
+          "problems": { "type": "array", "items": { "type": "string", "maxLength": 500 } }
+        }
+      }
+    }
+  }
+}

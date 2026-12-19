@@ -340,12 +340,20 @@ export interface NewsFile {
   items: NewsItem[];
 }
 
-/** ai/news/{id}.json — written by the Phase 7 Claude task. */
+export interface AiLink { title: string; url: string; outlet?: string | null; date?: string | null; video?: boolean }
+
+/** ai/news/{id}.json — written by the daily Claude task (docs/tasks/daily-news.md). */
 export interface NewsSynopsis {
   id: string;
+  name: string;
   generated: string;
+  date: string;
+  window: { from: string; to: string };
   synopsis: string;
-  sources?: { title: string; url: string }[];
+  sources: AiLink[];
+  footage: AiLink[];
+  storiesRead: number;
+  newestStory: string;
 }
 
 export interface ExecItem {
@@ -401,6 +409,7 @@ export interface IssueBill {
 
 export interface Issue {
   id: string; name: string; description: string | null; keywords: string[]; policyAreas: string[];
+  proMeans?: string | null; conMeans?: string | null;   // direction labels from config/issues.yaml (pro_means / con_means)
   counts: { bills: number; major: number; withFloorVote: number; floorVotes: number; byStage: Record<string, number> };
   bills: IssueBill[];
 }
@@ -429,4 +438,81 @@ export interface PollsFile {
   method: string;
   issues: Record<string, { summary: string | null; updated: string | null }>;
   polls: Poll[];
+}
+
+/* ---------------- Phase 7: Claude scheduled tasks (ai/*) and computed allies ---------------- */
+
+export type PromiseStatus = 'kept' | 'making_progress' | 'no_visible_action' | 'moved_against' | 'broken';
+
+export interface PromiseEvidence {
+  kind: string; text: string; url: string; date: string | null; billId?: string; voteId?: string;
+}
+
+export interface PromiseProgress {
+  date: string; baseline?: boolean; period: { from: string; to: string };
+  status: PromiseStatus; summary: string; evidence: PromiseEvidence[];
+}
+
+export interface CampaignPromise {
+  id: string; text: string; quote: string; source: string; snapshotDate: string;
+  issue: string | null; topic: string; added: string;
+  retired?: { date: string; reason: string };
+  status: PromiseStatus; progress: PromiseProgress[];
+}
+
+/** ai/promises/{id}.json — written by the promise-rotation Claude task. */
+export interface PromisesFile {
+  id: string; name: string; generated: string; lastReview: string;
+  status: 'ok' | 'no_campaign_site' | 'no_snapshots' | 'no_specific_promises';
+  note: string | null;
+  campaign: {
+    election: string | null; office: string | null; site: string | null; siteSource: string | null; cdxQuery: string | null;
+    snapshots: { page: string; url: string; date: string }[];
+  };
+  promises: CampaignPromise[];
+}
+
+/** ai/today.json — "Today in Congress" from the daily Claude task. */
+export interface TodayAi {
+  date: string; generated: string; covers: string; summary: string;
+  items: { text: string; sources: AiLink[]; bills?: string[]; votes?: string[]; people?: string[] }[];
+}
+
+export interface IssueMapEntry { id: string; why: string; source: string; added: string; stance?: 'pro' | 'con'; proPosition?: 'Y' | 'N' }
+
+/** ai/issue_map.json — monthly Claude task. */
+export interface IssueMapFile {
+  generated: string; month: string; about: string;
+  issues: Record<string, { note?: string | null; bills: IssueMapEntry[]; votes: IssueMapEntry[]; caucuses: IssueMapEntry[] }>;
+}
+
+export interface Ally {
+  id: string; score: number; agree: number; bothVoted: number; sharedBills: string[]; sharedCaucuses: string[]; why: string;
+}
+
+export interface AllyIssue {
+  id: string; name: string; proMeans: string | null; conMeans: string | null;
+  alignment: MeterDetail;
+  activity: {
+    votes: { id: string; position: 'Y' | 'N'; pro: boolean }[];
+    bills: { id: string; stance: 'pro' | 'con' }[];
+    caucuses: { id: string; stance: 'pro' | 'con' }[];
+  };
+  allies: Ally[];
+}
+
+/** allies/{id}.json — computed nightly by pipeline/allies.py. */
+export interface AlliesFile {
+  id: string; congress: number; config: string; issueMap: string; issueMapGenerated: string | null;
+  issues: AllyIssue[];
+}
+
+/** allies/summary.json */
+export interface AlliesSummary {
+  generated: string; congress: number; config: string; issueMapGenerated: string | null; note?: string;
+  issues: { id: string; name: string; proMeans: string | null; conMeans: string | null;
+            counted: { votes: number; bills: number; caucuses: number };
+            mapped: { votes: number; bills: number; caucuses: number };
+            byParty: Record<string, { members: number; average: number }> }[];
+  members: Record<string, Record<string, number | null>>;
 }

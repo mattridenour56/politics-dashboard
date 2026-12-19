@@ -204,3 +204,37 @@ executive:
   # Most press-release RSS items kept per department (only where press_rss is set
   # in config/executive.yaml).
   press_items: 30
+
+# -----------------------------------------------------------------------------
+# CLAUDE SCHEDULED TASKS (Phase 7) — how much work each daily run takes on.
+# Read by pipeline/tools/ai_plan.py, which tells each task whom to process
+# today. The tasks themselves follow docs/tasks/*.md.
+# -----------------------------------------------------------------------------
+ai:
+  promises:
+    # The rotation (who is reviewed on which day of the cycle) lives in
+    # config/promise_rotation.yaml; remake it with
+    #   python pipeline/tools/make_promise_rotation.py --days 28
+    # More days = fewer people per day (e.g. --days 54 for about 10 a day).
+    #
+    # People on config/watchlist.yaml are also reviewed whenever their last
+    # review is older than this many days, whatever their rotation day.
+    watchlist_max_age_days: 30
+    # Hard cap on people per run (rotation slice + overdue watchlist). Anyone
+    # over the cap waits for the next day (the oldest reviews go first).
+    max_people_per_run: 25
+    # Longest exact quote from a campaign page, in words ("quote sparingly").
+    max_quote_words: 60
+    # Most promises recorded per person.
+    max_promises_per_person: 10
+  news:
+    # Everyone NOT on the watchlist gets a fresh synopsis once every this many
+    # days (a rotating slice each day), and only if they have stories newer
+    # than their last synopsis. Watchlist people are checked every day.
+    rotation_days: 7
+    # Hard cap on synopses written per run.
+    max_people_per_run: 90
+    # Only stories from the last this-many days are summarized.
+    window_days: 14
+  # How many runs ai/runlog.json keeps (oldest dropped first).
+  runlog_keep: 400

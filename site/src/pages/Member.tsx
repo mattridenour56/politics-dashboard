@@ -4,6 +4,8 @@ import { dataUrl, ready, useMajorBills, usePerson, useVotes, votesPath } from '.
 import { fmtDate, money, PARTY_NAME, STAGE_TEXT } from '../format';
 import { MoneyPanel } from '../components/MoneyPanel';
 import { NewsPanel } from '../components/NewsPanel';
+import { PromisesPanel } from '../components/PromisesPanel';
+import { AlliesPanel } from '../components/AlliesPanel';
 import { ExecActions } from '../components/ExecActions';
 import { METERS } from '../meters';
 import { groupHref, memberHref } from '../router';
@@ -107,11 +109,12 @@ function CongressPanels({ p, file }: { p: Person; file: string }) {
       <Panel title="Committees and caucuses" summary={`${p.committees?.length ?? 0} committees · ${p.caucuses?.length ?? 0} caucuses`}>
         {() => <Committees p={p} />}
       </Panel>
-      <Panel title="Campaign promises" summary="coming in Phase 7">
-        {() => <p class="muted">Campaign promises and their monthly progress will be researched by a scheduled Claude task (Phase 7). Nothing is shown until then.</p>}
+      <Panel title="Campaign promises" id="promises"
+        summary={p.meters?.promiseAdherence?.score != null ? <>adherence {Math.round(p.meters.promiseAdherence.score)}/100 · {p.meters.promiseAdherence.inputs?.promises as number} promises, reviewed monthly</> : 'from their archived campaign site, reviewed monthly'}>
+        {() => <PromisesPanel id={p.id} meter={p.meters?.promiseAdherence} />}
       </Panel>
-      <Panel title="Issue allies" summary="coming in Phase 7">
-        {() => <p class="muted">Who this member works with on each issue (shared votes, cosponsorships and caucuses) arrives in Phase 7.</p>}
+      <Panel title="Issue allies" id="allies" summary="where they stand on each issue, and who works with them">
+        {() => <AlliesPanel id={p.id} />}
       </Panel>
       <Panel title="News" id="news" summary="stories from the last 30 days, footage links">
         {() => <NewsPanel id={p.id} rss={p.contact?.rss} />}

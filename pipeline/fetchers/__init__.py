@@ -10,7 +10,7 @@ A fetcher with RUN_BY_DEFAULT = False (money) runs only when named with --only.
 Fetchers, in order (later phases add more):
     members (Phase 2) -> votes_house, votes_senate, bills, major_bills, today, meters (Phase 3)
     -> money (Phase 4, weekly) -> bill_news (before major_bills), issues, executive, news (Phase 6)
-    -> allies (Phase 7)
+    -> allies (Phase 7, after issues; reads ai/issue_map.json)
 """
 from importlib import import_module
 
@@ -25,6 +25,7 @@ FETCHER_MODULES: list[str] = [
     "money",      # weekly only (RUN_BY_DEFAULT = False); runs before meters so the donor meter is fresh
     "meters",
     "issues",     # bills and votes per tracked issue (config/issues.yaml)
+    "allies",     # issue alignment + allies per member, from ai/issue_map.json (Claude monthly task)
     "executive",  # Federal Register actions for the President and cabinet
     "news",       # news links + footage per person (GDELT, Google News); slow, so last
 ]

@@ -24,9 +24,17 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
         {syn ? (
           <>
             <p>{syn.synopsis}</p>
-            <p class="muted small">Written by a Claude scheduled task on {fmtDate(syn.generated)} from the stories below. <a href={dataUrl(`ai/news/${id}.json`)} target="_blank" rel="noopener">Source file</a>.</p>
+            {syn.sources?.length > 0 && (
+              <p class="small">Sources: {syn.sources.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">{x.outlet ?? x.title}</a></>)}</p>
+            )}
+            {syn.footage?.length > 0 && (
+              <p class="small">Footage: {syn.footage.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">▶ {x.title}</a></>)}</p>
+            )}
+            <p class="muted small">Written by a scheduled Claude task on {fmtDate(syn.date ?? syn.generated)} from {syn.storiesRead ?? 'the'} stories
+              {syn.window ? ` published ${fmtDate(syn.window.from)} – ${fmtDate(syn.window.to)}` : ''}. Neutral summary; every fact comes from the linked stories.{' '}
+              <a href={dataUrl(`ai/news/${id}.json`)} target="_blank" rel="noopener">Source file</a>.</p>
           </>
-        ) : <p class="muted small">A short summary of these stories will be written by a scheduled Claude task (Phase 7). Not written yet.</p>}
+        ) : <p class="muted small">No summary yet. A scheduled Claude task writes one when new stories arrive (daily for watchlist people, about weekly for everyone else).</p>}
       </div>
 
       <div class="toolbar">

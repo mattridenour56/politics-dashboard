@@ -1,7 +1,7 @@
 import { useMemo } from 'preact/hooks';
 import { SCORING } from '../config';
 import { useCore } from '../context';
-import { dataUrl, ready, useMajorBills, useVotes } from '../data';
+import { dataUrl, ready, useMajorBills, useTodayAi, useVotes } from '../data';
 import { ago, fmtDate, fmtDateTime, seat, STAGE_TEXT } from '../format';
 import { memberHref } from '../router';
 import { useSettings } from '../store';
@@ -31,6 +31,8 @@ export function Home() {
   return (
     <>
       <h1>Today{today && <span class="muted h-sub"> · {fmtDate(today.date)}</span>}</h1>
+
+      <TodayInCongress />
 
       {settings.watchlist.length > 0 && (
         <section class="card">
@@ -178,5 +180,28 @@ function PeopleInline({ people }: { people: IndexPerson[] }) {
     <p class="inline-people small">
       {people.map((p, i) => <>{i > 0 && ', '}<a href={memberHref(p.id)}>{p.name}</a> <span class="muted">({p.party}-{seat(p)})</span></>)}
     </p>
+  );
+}
+
+/** "Today in Congress" summary written each morning by a Claude scheduled task (ai/today.json). */
+function TodayInCongress() {
+  const t = ready(useTodayAi());
+  if (!t) return null;
+  return (
+    <section class="card today-ai">
+      <h2>Today in Congress <span class="muted small">· {t.covers}</span></h2>
+      <p>{t.summary}</p>
+      {t.items.length > 0 && (
+        <ul class="plain">
+          {t.items.map((it, i) => (
+            <li key={i}>{it.text}{' '}
+              <span class="small">{it.sources.map((x, j) => <>{j > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">{x.title}</a></>)}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      <p class="muted small">Written by a scheduled Claude task on {fmtDate(t.date)} from official floor records and roll calls; every line links to its source.{' '}
+        <a href={dataUrl('ai/today.json')} target="_blank" rel="noopener">Data file</a>.</p>
+    </section>
   );
 }

@@ -23,6 +23,13 @@
 #   keywords       title words (see matching above)
 #   exclude_keywords  optional title words that remove a match
 #   policy_areas   Congress.gov policy areas (exact names, as on congress.gov)
+#   pro_means      which direction counts as "pro" for the Issue allies alignment score
+#                  (pipeline/allies.py) and the monthly issue map (ai/issue_map.json).
+#                  A label for a DIRECTION, not a judgment: 100 = always acts this way,
+#                  0 = always acts the other way (con_means). Directions alternate between
+#                  issues on purpose. Changing one later flips the meaning of past
+#                  "pro"/"con" entries in ai/issue_map.json, so don't, once mapped.
+#   con_means      the opposite direction, in the same plain words
 # =============================================================================
 
 # Most bills listed per issue (major bills first, then by furthest stage and
@@ -32,6 +39,8 @@ max_bills_listed: 40
 issues:
   - id: gun-policy
     name: "Gun policy"
+    pro_means: "stricter gun laws"
+    con_means: "fewer limits on guns"
     description: "Firearm purchases, background checks, carry permits, assault weapons."
     keywords: ["gun", "firearm", "ammunition", "assault weapon", "background check", "concealed carry",
                "second amendment", "red flag", "extreme risk protection", "ghost gun", "bump stock", "suppressor"]
@@ -40,6 +49,8 @@ issues:
 
   - id: health-coverage
     name: "Medicare for All / health coverage"
+    pro_means: "expanding government-backed health coverage"
+    con_means: "limiting government-backed health coverage"
     description: "Who gets health insurance and how: Medicare, Medicaid, ACA marketplaces, single payer."
     keywords: ["medicare for all", "single payer", "single-payer", "public option", "universal health",
                "affordable care act", "health insurance", "health coverage", "medicaid", "medicare",
@@ -49,6 +60,8 @@ issues:
 
   - id: immigration
     name: "Immigration"
+    pro_means: "stricter immigration enforcement"
+    con_means: "looser immigration enforcement / more legal pathways"
     description: "Border security, asylum, visas, deportation, legal status."
     keywords: ["immigra", "asylum", "border", "deport", "visa", "alien", "daca", "dreamer", "refugee",
                "naturaliz", "citizenship", "sanctuary", "ice ", "detention", "e-verify", "migrant"]
@@ -57,6 +70,8 @@ issues:
 
   - id: abortion
     name: "Abortion"
+    pro_means: "protecting abortion access"
+    con_means: "restricting abortion"
     description: "Abortion access and limits, mifepristone, related funding rules."
     keywords: ["abortion", "unborn", "pregnan", "mifepristone", "reproductive", "born-alive", "pain-capable",
                "hyde", "planned parenthood", "roe", "pro-life", "contracepti", "in vitro", "ivf"]
@@ -65,6 +80,8 @@ issues:
 
   - id: minimum-wage
     name: "Minimum wage"
+    pro_means: "raising pay floors and overtime protections"
+    con_means: "keeping or loosening pay rules"
     description: "The federal minimum wage, tipped wages and overtime pay."
     keywords: ["minimum wage", "raise the wage", "tipped", "living wage", "overtime", "fair labor standards",
                "wage theft", "no tax on tips"]
@@ -72,6 +89,8 @@ issues:
 
   - id: climate
     name: "Climate"
+    pro_means: "stronger climate and clean-energy action"
+    con_means: "favoring fossil fuels / fewer climate rules"
     description: "Greenhouse gases, clean energy, fossil fuels, climate resilience."
     keywords: ["climate", "greenhouse", "carbon", "emission", "clean energy", "renewable", "methane",
                "fossil fuel", "paris agreement", "green new deal", "electric vehicle", "solar", "wind energy",
@@ -81,6 +100,8 @@ issues:
 
   - id: ukraine-aid
     name: "Ukraine aid"
+    pro_means: "more aid to Ukraine"
+    con_means: "less or no aid to Ukraine"
     description: "Military and economic aid to Ukraine, sanctions on Russia."
     keywords: ["ukrain", "russia", "putin", "kyiv"]
     policy_areas: ["International Affairs", "Armed Forces and National Security", "Foreign Trade and International Finance",
@@ -88,6 +109,8 @@ issues:
 
   - id: tariffs
     name: "Tariffs"
+    pro_means: "more or higher tariffs"
+    con_means: "fewer or lower tariffs / Congress limiting tariffs"
     description: "Tariffs and trade deals, and who decides them (Congress or the President)."
     keywords: ["tariff", "duty", "duties", "trade agreement", "trade deficit", "trade review",
                "reciprocal trade", "section 232", "section 301", "import tax", "customs"]
@@ -97,6 +120,8 @@ issues:
 
   - id: ai-regulation
     name: "AI regulation"
+    pro_means: "more AI regulation"
+    con_means: "less AI regulation / preempting state AI laws"
     description: "Rules for artificial intelligence: safety, deepfakes, liability, state preemption."
     keywords: ["artificial intelligence", "ai ", "a.i.", "deepfake", "deep fake", "machine learning",
                "algorithm", "chatbot", "generative", "automated decision", "synthetic media", "digital replica"]

@@ -1,8 +1,8 @@
 """Per-member summaries and meters (attendance, party line, effectiveness, bipartisanship).
 
 Reads (no downloads): index.json, people/*.json, votes/{chamber}-{congress}.json,
-bills/{congress}.json, money/{id}.json (weekly) and config/scoring.yaml (all math in
-pipeline/scoring.py).
+bills/{congress}.json, money/{id}.json (weekly), ai/promises/{id}.json (written by the
+Claude promise task) and config/scoring.yaml (all math in pipeline/scoring.py).
 
 Writes (shapes in docs/DATA.md)
   - meters.json           compact scores for list pages
@@ -104,7 +104,7 @@ def run() -> dict:
 
     recent_n = int(pcfg.get("person_files", {}).get("recent_votes", 20))
     out_rows: dict[str, dict] = {}
-    counts = {"attendance": 0, "partyLine": 0, "effectiveness": 0, "bipartisanship": 0, "donorSources": 0}
+    counts = {"attendance": 0, "partyLine": 0, "effectiveness": 0, "bipartisanship": 0, "donorSources": 0, "promiseAdherence": 0}
     for m in members:
         pid = m["id"]
         person = people[pid]
@@ -208,6 +208,19 @@ def run() -> dict:
             meters["donorSources"]["inputs"]["committee"] = (money.get("committee") or {}).get("id")
             meters["donorSources"]["inputs"]["fetched"] = money.get("fetched")
 
+        # ---- promises (Claude "promise rotation" task writes ai/promises/{id}.json)
+        prom = read_json(f"ai/promises/{pid}.json", default=None)
+        if prom is None:
+            meters["promiseAdherence"] = scoring._meter(
+                None, cfg, "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
+                {}, enough=False)
+        else:
+            meters["promiseAdherence"] = scoring.promise_adherence(prom.get("promises") or [], cfg, today)
+            meters["promiseAdherence"]["inputs"]["lastReview"] = prom.get("lastReview")
+            meters["promiseAdherence"]["inputs"]["source"] = f"data/ai/promises/{pid}.json"
+            if prom.get("note") and meters["promiseAdherence"]["score"] is None:
+                meters["promiseAdherence"]["inputs"]["note"] = prom["note"]
+
         for k, mtr in meters.items():
             counts[k] += mtr["score"] is not None
         person["votes"] = votes_section
@@ -230,7 +243,7 @@ def run() -> dict:
         "members": out_rows,
     }, compact=True)
     for k, n in counts.items():
-        if n < len(out_rows) * 0.5 and bills:
+        if k != "promiseAdherence" and n < len(out_rows) * 0.5 and bills:
             warnings.append(f"Only {n} of {len(out_rows)} members have a {k} score.")
     print(f"    meters for {len(out_rows)} members; scored: {counts}", flush=True)
     return {"items": len(out_rows), "warnings": warnings}
