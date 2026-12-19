@@ -1,6 +1,6 @@
 {
   "id": "H001086",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Diana Harshbarger",
   "first": "Diana",
   "last": "Harshbarger",
@@ -150,13 +150,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 729,
+    "held": 742,
+    "cast": 731,
     "missed": 11,
     "present": 2,
     "partyLinePct": 99.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -426,36 +456,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -949,8 +949,8 @@
         "stage": "reported",
         "cosponsors": 26,
         "cosponsorParties": {
-          "R": 16,
-          "D": 10
+          "D": 10,
+          "R": 16
         },
         "latestAction": {
           "date": "2025-04-29",
@@ -967,8 +967,8 @@
         "stage": "introduced",
         "cosponsors": 22,
         "cosponsorParties": {
-          "R": 16,
-          "D": 6
+          "D": 6,
+          "R": 16
         },
         "latestAction": {
           "date": "2025-03-25",
@@ -1019,9 +1019,9 @@
         "introduced": "2025-02-13",
         "policyArea": "Government Operations and Politics",
         "stage": "introduced",
-        "cosponsors": 23,
+        "cosponsors": 25,
         "cosponsorParties": {
-          "R": 23
+          "R": 25
         },
         "latestAction": {
           "date": "2025-02-13",
@@ -1487,7 +1487,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1581,16 +1581,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6001"
       },
       {
-        "id": "hr7983-119",
-        "label": "H.R. 7983",
-        "title": "Clean Water for All Life Act",
-        "introduced": "2026-03-24",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
-      },
-      {
         "id": "hr8049-119",
         "label": "H.R. 8049",
         "title": "End Special Treatment for Congress at Airports Act of 2026",
@@ -1609,6 +1599,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152"
+      },
+      {
+        "id": "hr7983-119",
+        "label": "H.R. 7983",
+        "title": "Clean Water for All Life Act",
+        "introduced": "2026-03-18",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
       },
       {
         "id": "hr7964-119",
@@ -1709,16 +1709,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6604"
-      },
-      {
-        "id": "hr1698-119",
-        "label": "H.R. 1698",
-        "title": "Law Enforcement Protection and Privacy Act of 2025",
-        "introduced": "2026-02-03",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1698"
       },
       {
         "id": "hr6170-119",
@@ -1881,16 +1871,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6372"
       },
       {
-        "id": "hr5330-119",
-        "label": "H.R. 5330",
-        "title": "SAFE Driving Laws Act",
-        "introduced": "2025-11-25",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
-      },
-      {
         "id": "hr6278-119",
         "label": "H.R. 6278",
         "title": "Charlie Kirk Congressional Gold Medal Act",
@@ -1981,16 +1961,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/818"
       },
       {
-        "id": "hres858-119",
-        "label": "H.Res. 858",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-11-07",
-        "sponsor": "G000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
-      },
-      {
         "id": "hres864-119",
         "label": "H.Res. 864",
         "title": "Honoring the service and sacrifice of America's veterans on Veterans Day, 2025.",
@@ -1999,6 +1969,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/864"
+      },
+      {
+        "id": "hres858-119",
+        "label": "H.Res. 858",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-11-04",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
       },
       {
         "id": "hr5391-119",
@@ -2181,6 +2161,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
       },
       {
+        "id": "hr5330-119",
+        "label": "H.R. 5330",
+        "title": "SAFE Driving Laws Act",
+        "introduced": "2025-09-11",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
+      },
+      {
         "id": "hres700-119",
         "label": "H.Res. 700",
         "title": "Condemning the assassination of Charlie Kirk and honoring his life and legacy.",
@@ -2201,16 +2191,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/702"
       },
       {
-        "id": "hjres118-119",
-        "label": "H.J.Res. 118",
-        "title": "Expressing support for designating September 12, 2025, as \"The Day of the Bible\" in the United States of America.",
-        "introduced": "2025-09-11",
-        "sponsor": "C001115",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/118"
-      },
-      {
         "id": "hr865-119",
         "label": "H.R. 865",
         "title": "Service-Disabled Veteran Opportunities in Small Business Act",
@@ -2219,16 +2199,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/865"
-      },
-      {
-        "id": "hr1623-119",
-        "label": "H.R. 1623",
-        "title": "SCREEN Act",
-        "introduced": "2025-09-10",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1623"
       },
       {
         "id": "hr5256-119",
@@ -2279,6 +2249,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5107"
+      },
+      {
+        "id": "hjres118-119",
+        "label": "H.J.Res. 118",
+        "title": "Expressing support for designating September 12, 2025, as \"The Day of the Bible\" in the United States of America.",
+        "introduced": "2025-09-02",
+        "sponsor": "C001115",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/118"
       },
       {
         "id": "hr5050-119",
@@ -2551,16 +2531,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3616"
       },
       {
-        "id": "hres220-119",
-        "label": "H.Res. 220",
-        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
-        "introduced": "2025-06-17",
-        "sponsor": "S000522",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
-      },
-      {
         "id": "hr4011-119",
         "label": "H.R. 4011",
         "title": "Community Paramedicine Act of 2025",
@@ -2761,16 +2731,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1931"
       },
       {
-        "id": "hr2005-119",
-        "label": "H.R. 2005",
-        "title": "DMEPOS Relief Act of 2025",
-        "introduced": "2025-05-13",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
-      },
-      {
         "id": "hr3269-119",
         "label": "H.R. 3269",
         "title": "ETHIC Act",
@@ -2941,16 +2901,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2230"
       },
       {
-        "id": "hres229-119",
-        "label": "H.Res. 229",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-03-21",
-        "sponsor": "G000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/229"
-      },
-      {
         "id": "hr2172-119",
         "label": "H.R. 2172",
         "title": "Preserving Patient Access to Home Infusion Act",
@@ -2969,6 +2919,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2231"
+      },
+      {
+        "id": "hres229-119",
+        "label": "H.Res. 229",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-03-18",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/229"
       },
       {
         "id": "hr2102-119",
@@ -3011,6 +2971,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2065"
       },
       {
+        "id": "hres220-119",
+        "label": "H.Res. 220",
+        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
+        "introduced": "2025-03-11",
+        "sponsor": "S000522",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
+      },
+      {
         "id": "hr1990-119",
         "label": "H.R. 1990",
         "title": "American Innovation and R&D Competitiveness Act of 2025",
@@ -3019,6 +2989,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1990"
+      },
+      {
+        "id": "hr2005-119",
+        "label": "H.R. 2005",
+        "title": "DMEPOS Relief Act of 2025",
+        "introduced": "2025-03-10",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
       },
       {
         "id": "hr1919-119",
@@ -3069,6 +3049,26 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1822"
+      },
+      {
+        "id": "hr1698-119",
+        "label": "H.R. 1698",
+        "title": "Law Enforcement Protection and Privacy Act of 2025",
+        "introduced": "2025-02-27",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1698"
+      },
+      {
+        "id": "hr1623-119",
+        "label": "H.R. 1623",
+        "title": "SCREEN Act",
+        "introduced": "2025-02-26",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1623"
       },
       {
         "id": "hr1628-119",
@@ -3531,16 +3531,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/465"
       },
       {
-        "id": "hr327-119",
-        "label": "H.R. 327",
-        "title": "Valor Earned Not Stolen Act of 2025",
-        "introduced": "2025-01-14",
-        "sponsor": "V000134",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/327"
-      },
-      {
         "id": "hr400-119",
         "label": "H.R. 400",
         "title": "No taxpayer funding for United Nations Human Rights Council Act",
@@ -3629,6 +3619,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/318"
+      },
+      {
+        "id": "hr327-119",
+        "label": "H.R. 327",
+        "title": "Valor Earned Not Stolen Act of 2025",
+        "introduced": "2025-01-09",
+        "sponsor": "V000134",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/327"
       },
       {
         "id": "hres24-119",
@@ -3778,28 +3778,28 @@
     "attendance": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted in 386 of 389 roll calls (99.2%) held in the last 365 days.",
+      "explanation": "Voted in 377 of 380 roll calls (99.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 386,
+        "votesHeld": 380,
+        "votesCast": 377,
         "votesMissed": 3,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.5,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 258 of 262 party-split votes (98.5%).",
+      "explanation": "Voted with Republicans on 247 of 251 party-split votes (98.4%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 258,
+        "votesCounted": 251,
+        "votesWithParty": 247,
         "votesAgainstParty": 4,
-        "skippedLopsided": 87,
+        "skippedLopsided": 89,
         "skippedNotPartisan": 36,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3887,7 +3887,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

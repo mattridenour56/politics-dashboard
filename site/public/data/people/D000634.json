@@ -1,6 +1,6 @@
 {
   "id": "D000634",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Troy Downing",
   "first": "Troy",
   "last": "Downing",
@@ -183,13 +183,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 736,
+    "held": 742,
+    "cast": 738,
     "missed": 4,
     "present": 2,
     "partyLinePct": 99.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -459,36 +489,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -501,7 +501,7 @@
       {
         "id": "hr11482-119",
         "label": "H.R. 11482",
-        "title": "To authorize the Secretary of Agriculture to transfer title to certain aircraft and related parts loaned under the Federal Excess Personal Property program to authorized users after a qualifying period of use, and for other purposes.",
+        "title": "WINGS Act",
         "introduced": "2026-12-16",
         "policyArea": null,
         "stage": "introduced",
@@ -698,24 +698,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6788"
       },
       {
-        "id": "hr3959-119",
-        "label": "H.R. 3959",
-        "title": "Protecting Private Job Creators Act",
-        "introduced": "2025-12-16",
-        "policyArea": "Finance and Financial Sector",
-        "stage": "reported",
-        "cosponsors": 6,
-        "cosponsorParties": {
-          "D": 2,
-          "R": 4
-        },
-        "latestAction": {
-          "date": "2026-02-25",
-          "text": "Placed on the Union Calendar, Calendar No. 448."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3959"
-      },
-      {
         "id": "hr6568-119",
         "label": "H.R. 6568",
         "title": "Lower Yellowstone River Native Fish Conservation Act",
@@ -817,6 +799,24 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104"
       },
       {
+        "id": "hr3959-119",
+        "label": "H.R. 3959",
+        "title": "Protecting Private Job Creators Act",
+        "introduced": "2025-06-12",
+        "policyArea": "Finance and Financial Sector",
+        "stage": "reported",
+        "cosponsors": 7,
+        "cosponsorParties": {
+          "D": 3,
+          "R": 4
+        },
+        "latestAction": {
+          "date": "2026-02-25",
+          "text": "Placed on the Union Calendar, Calendar No. 448."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3959"
+      },
+      {
         "id": "hr3870-119",
         "label": "H.R. 3870",
         "title": "COAL POWER Act",
@@ -900,23 +900,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1677"
       },
       {
-        "id": "hr643-119",
-        "label": "H.R. 643",
-        "title": "Federal Insurance Office Elimination Act",
-        "introduced": "2025-02-12",
-        "policyArea": "Finance and Financial Sector",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "R": 26
-        },
-        "latestAction": {
-          "date": "2025-01-23",
-          "text": "Referred to the House Committee on Financial Services."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
-      },
-      {
         "id": "hr1190-119",
         "label": "H.R. 1190",
         "title": "Expanding Access to Capital for Rural Job Creators Act",
@@ -984,6 +967,23 @@
           "text": "Placed on the Union Calendar, Calendar No. 670."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/726"
+      },
+      {
+        "id": "hr643-119",
+        "label": "H.R. 643",
+        "title": "Federal Insurance Office Elimination Act",
+        "introduced": "2025-01-23",
+        "policyArea": "Finance and Financial Sector",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "R": 26
+        },
+        "latestAction": {
+          "date": "2025-01-23",
+          "text": "Referred to the House Committee on Financial Services."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
       }
     ],
     "cosponsored": [
@@ -1008,16 +1008,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10529"
       },
       {
-        "id": "hr3593-119",
-        "label": "H.R. 3593",
-        "title": "Title VIII Nursing Workforce Reauthorization Act of 2025",
-        "introduced": "2026-09-24",
-        "sponsor": "J000295",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3593"
-      },
-      {
         "id": "hr10184-119",
         "label": "H.R. 10184",
         "title": "Consumer Financial Protection Accountability and Reform Act of 2026",
@@ -1026,26 +1016,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10184"
-      },
-      {
-        "id": "hr8691-119",
-        "label": "H.R. 8691",
-        "title": "Nursing is a Professional Degree Act",
-        "introduced": "2026-08-20",
-        "sponsor": "K000399",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8691"
-      },
-      {
-        "id": "hr6324-119",
-        "label": "H.R. 6324",
-        "title": "Retirement Simplification and Clarity Act",
-        "introduced": "2026-08-03",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
       },
       {
         "id": "hr10017-119",
@@ -1150,7 +1120,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1226,6 +1196,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8781"
+      },
+      {
+        "id": "hr8691-119",
+        "label": "H.R. 8691",
+        "title": "Nursing is a Professional Degree Act",
+        "introduced": "2026-05-07",
+        "sponsor": "K000399",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8691"
       },
       {
         "id": "hr8700-119",
@@ -1436,6 +1416,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6336"
+      },
+      {
+        "id": "hr6324-119",
+        "label": "H.R. 6324",
+        "title": "Retirement Simplification and Clarity Act",
+        "introduced": "2025-11-28",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
       },
       {
         "id": "hr6327-119",
@@ -1746,6 +1736,16 @@
         "sponsorParty": "R",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3619"
+      },
+      {
+        "id": "hr3593-119",
+        "label": "H.R. 3593",
+        "title": "Title VIII Nursing Workforce Reauthorization Act of 2025",
+        "introduced": "2025-05-23",
+        "sponsor": "J000295",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3593"
       },
       {
         "id": "hr3285-119",
@@ -2172,8 +2172,8 @@
         "label": "H.R. 1309",
         "title": "Protect America’s Lands Act",
         "introduced": "2025-02-13",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "G000590",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1309"
       },
@@ -2266,16 +2266,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1189"
-      },
-      {
-        "id": "hr478-119",
-        "label": "H.R. 478",
-        "title": "Promoting New Bank Formation Act",
-        "introduced": "2025-02-10",
-        "sponsor": "B001282",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
       },
       {
         "id": "hr1109-119",
@@ -2608,6 +2598,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/563"
       },
       {
+        "id": "hr478-119",
+        "label": "H.R. 478",
+        "title": "Promoting New Bank Formation Act",
+        "introduced": "2025-01-16",
+        "sponsor": "B001282",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
+      },
+      {
         "id": "hr511-119",
         "label": "H.R. 511",
         "title": "AMERICANS Act",
@@ -2845,28 +2845,28 @@
     "attendance": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted in 386 of 389 roll calls (99.2%) held in the last 365 days.",
+      "explanation": "Voted in 377 of 380 roll calls (99.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 386,
+        "votesHeld": 380,
+        "votesCast": 377,
         "votesMissed": 3,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.1,
+      "score": 98.0,
       "band": "good",
-      "explanation": "Voted with Republicans on 257 of 262 party-split votes (98.1%).",
+      "explanation": "Voted with Republicans on 246 of 251 party-split votes (98.0%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 257,
+        "votesCounted": 251,
+        "votesWithParty": 246,
         "votesAgainstParty": 5,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2910,13 +2910,13 @@
           "other": 46
         },
         "billsICosponsored": {
-          "same": 160,
+          "same": 161,
           "other": 12
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.206,
-          "i_cosponsor_their_bills": 0.07
+          "i_cosponsor_their_bills": 0.069
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -2955,7 +2955,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

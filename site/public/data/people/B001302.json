@@ -1,6 +1,6 @@
 {
   "id": "B001302",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Andy Biggs",
   "first": "Andy",
   "last": "Biggs",
@@ -160,13 +160,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 674,
+    "held": 742,
+    "cast": 676,
     "missed": 66,
     "present": 2,
     "partyLinePct": 97.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -436,36 +466,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -1284,9 +1284,9 @@
         "introduced": "2025-01-03",
         "policyArea": "International Affairs",
         "stage": "introduced",
-        "cosponsors": 21,
+        "cosponsors": 22,
         "cosponsorParties": {
-          "R": 21
+          "R": 22
         },
         "latestAction": {
           "date": "2025-01-03",
@@ -2258,16 +2258,6 @@
     ],
     "cosponsored": [
       {
-        "id": "hr629-119",
-        "label": "H.R. 629",
-        "title": "Ending Chemical Abortions Act of 2025",
-        "introduced": "2026-12-02",
-        "sponsor": "O000175",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/629"
-      },
-      {
         "id": "hr8784-119",
         "label": "H.R. 8784",
         "title": "Bereaved Parents Rights Act",
@@ -2538,16 +2528,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8077"
       },
       {
-        "id": "hr7983-119",
-        "label": "H.R. 7983",
-        "title": "Clean Water for All Life Act",
-        "introduced": "2026-03-24",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
-      },
-      {
         "id": "hr8017-119",
         "label": "H.R. 8017",
         "title": "Defeat Sharia Law in America Act",
@@ -2556,6 +2536,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8017"
+      },
+      {
+        "id": "hr7983-119",
+        "label": "H.R. 7983",
+        "title": "Clean Water for All Life Act",
+        "introduced": "2026-03-18",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7983"
       },
       {
         "id": "hr7759-119",
@@ -2591,7 +2581,7 @@
         "id": "hr7555-119",
         "label": "H.R. 7555",
         "title": "Audit the Pentagon Act of 2026",
-        "introduced": "2026-02-17",
+        "introduced": "2026-02-12",
         "sponsor": "P000607",
         "sponsorParty": "D",
         "stage": "introduced",
@@ -2708,16 +2698,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/888"
       },
       {
-        "id": "hr5625-119",
-        "label": "H.R. 5625",
-        "title": "Cashless Bail Reporting Act",
-        "introduced": "2025-11-17",
-        "sponsor": "H001102",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
-      },
-      {
         "id": "hr3493-119",
         "label": "H.R. 3493",
         "title": "Global Fairness in Drug Pricing Act",
@@ -2748,16 +2728,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5890"
       },
       {
-        "id": "hres858-119",
-        "label": "H.Res. 858",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-11-07",
-        "sponsor": "G000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
-      },
-      {
         "id": "hres866-119",
         "label": "H.Res. 866",
         "title": "Condemning the persecution of Christians in Nigeria and standing ready to support President Donald J. Trump in taking decisive action to end the existential threat that persecuted Christians face in Nigeria.",
@@ -2766,6 +2736,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/866"
+      },
+      {
+        "id": "hres858-119",
+        "label": "H.Res. 858",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-11-04",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
       },
       {
         "id": "hr5874-119",
@@ -2816,6 +2796,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5321"
+      },
+      {
+        "id": "hr5625-119",
+        "label": "H.R. 5625",
+        "title": "Cashless Bail Reporting Act",
+        "introduced": "2025-09-30",
+        "sponsor": "H001102",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
       },
       {
         "id": "hr5580-119",
@@ -3188,16 +3178,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/433"
       },
       {
-        "id": "hr513-119",
-        "label": "H.R. 513",
-        "title": "Offshore Lands Authorities Act of 2025",
-        "introduced": "2025-05-19",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/513"
-      },
-      {
         "id": "hr3492-119",
         "label": "H.R. 3492",
         "title": "Protect Children’s Innocence Act",
@@ -3388,16 +3368,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1216"
       },
       {
-        "id": "hr2184-119",
-        "label": "H.R. 2184",
-        "title": "Firearm Due Process Protection Act of 2025",
-        "introduced": "2025-03-25",
-        "sponsor": "E000294",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2184"
-      },
-      {
         "id": "hr2315-119",
         "label": "H.R. 2315",
         "title": "Fairness for High-Skilled Americans Act of 2025",
@@ -3428,14 +3398,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/850"
       },
       {
-        "id": "hres229-119",
-        "label": "H.Res. 229",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-03-21",
-        "sponsor": "G000603",
+        "id": "hr2184-119",
+        "label": "H.R. 2184",
+        "title": "Firearm Due Process Protection Act of 2025",
+        "introduced": "2025-03-18",
+        "sponsor": "E000294",
         "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/229"
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2184"
       },
       {
         "id": "hr2189-119",
@@ -3446,6 +3416,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2189"
+      },
+      {
+        "id": "hres229-119",
+        "label": "H.Res. 229",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-03-18",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/229"
       },
       {
         "id": "hr2096-119",
@@ -4018,16 +3998,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/956"
       },
       {
-        "id": "hr778-119",
-        "label": "H.R. 778",
-        "title": "Safeguarding American Workers’ Benefits Act",
-        "introduced": "2025-01-31",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
-      },
-      {
         "id": "hr845-119",
         "label": "H.R. 845",
         "title": "Pet and Livestock Protection Act",
@@ -4096,6 +4066,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/755"
+      },
+      {
+        "id": "hr778-119",
+        "label": "H.R. 778",
+        "title": "Safeguarding American Workers’ Benefits Act",
+        "introduced": "2025-01-28",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
       },
       {
         "id": "hr722-119",
@@ -4218,6 +4198,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/627"
       },
       {
+        "id": "hr629-119",
+        "label": "H.R. 629",
+        "title": "Ending Chemical Abortions Act of 2025",
+        "introduced": "2025-01-22",
+        "sponsor": "O000175",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/629"
+      },
+      {
         "id": "hr632-119",
         "label": "H.R. 632",
         "title": "Protecting Life on College Campus Act of 2025",
@@ -4316,6 +4306,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/507"
+      },
+      {
+        "id": "hr513-119",
+        "label": "H.R. 513",
+        "title": "Offshore Lands Authorities Act of 2025",
+        "introduced": "2025-01-16",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/513"
       },
       {
         "id": "hr547-119",
@@ -4693,30 +4693,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 85.1,
+      "score": 84.7,
       "band": "good",
-      "explanation": "Voted in 331 of 389 roll calls (85.1%) held in the last 365 days.",
+      "explanation": "Voted in 322 of 380 roll calls (84.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 331,
+        "votesHeld": 380,
+        "votesCast": 322,
         "votesMissed": 58,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 95.6,
+      "score": 95.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 218 of 228 party-split votes (95.6%).",
+      "explanation": "Voted with Republicans on 207 of 217 party-split votes (95.4%).",
       "inputs": {
-        "votesCounted": 228,
-        "votesWithParty": 218,
+        "votesCounted": 217,
+        "votesWithParty": 207,
         "votesAgainstParty": 10,
-        "skippedLopsided": 73,
+        "skippedLopsided": 75,
         "skippedNotPartisan": 29,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4803,7 +4803,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

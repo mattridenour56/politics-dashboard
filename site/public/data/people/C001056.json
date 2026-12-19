@@ -1,6 +1,6 @@
 {
   "id": "C001056",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John Cornyn",
   "first": "John",
   "last": "Cornyn",
@@ -319,13 +319,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 941,
+    "held": 975,
+    "cast": 943,
     "missed": 32,
     "present": 0,
     "partyLinePct": 99.9,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -555,28 +585,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -658,7 +666,7 @@
         "label": "S. 5809",
         "title": "A bill to amend the Internal Revenue Code of 1986 to extend the advanced manufacturing investment credit.",
         "introduced": "2026-11-19",
-        "policyArea": null,
+        "policyArea": "Taxation",
         "stage": "introduced",
         "cosponsors": 1,
         "cosponsorParties": {
@@ -917,9 +925,9 @@
         "stage": "passed_one_chamber",
         "cosponsors": 22,
         "cosponsorParties": {
-          "R": 7,
           "D": 13,
-          "I": 2
+          "I": 2,
+          "R": 7
         },
         "latestAction": {
           "date": "2026-07-27",
@@ -1576,10 +1584,10 @@
         "introduced": "2025-12-03",
         "policyArea": "Taxation",
         "stage": "introduced",
-        "cosponsors": 24,
+        "cosponsors": 25,
         "cosponsorParties": {
-          "R": 19,
-          "D": 5
+          "D": 5,
+          "R": 20
         },
         "latestAction": {
           "date": "2025-12-03",
@@ -1864,7 +1872,7 @@
         },
         "latestAction": {
           "date": "2026-12-17",
-          "text": "Passed Senate with an amendment by Unanimous Consent."
+          "text": "Held at the desk."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2807"
       },
@@ -3293,16 +3301,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/897"
       },
       {
-        "id": "s1454-119",
-        "label": "S. 1454",
-        "title": "FIGHT Act of 2025",
-        "introduced": "2026-09-22",
-        "sponsor": "K000393",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
-      },
-      {
         "id": "s3285-119",
         "label": "S. 3285",
         "title": "ADOPT Act of 2025",
@@ -3413,16 +3411,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5025"
       },
       {
-        "id": "s2904-119",
-        "label": "S. 2904",
-        "title": "SHADOW Fleet Sanctions Act of 2026",
-        "introduced": "2026-07-15",
-        "sponsor": "R000584",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
-      },
-      {
         "id": "s4378-119",
         "label": "S. 4378",
         "title": "Protecting American Taxpayers Act",
@@ -3481,16 +3469,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/801"
-      },
-      {
-        "id": "s3524-119",
-        "label": "S. 3524",
-        "title": "American Battlefield Protection Program Amendments Act of 2026",
-        "introduced": "2026-06-24",
-        "sponsor": "M001243",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
       },
       {
         "id": "s4932-119",
@@ -4033,16 +4011,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3713"
       },
       {
-        "id": "s3627-119",
-        "label": "S. 3627",
-        "title": "Pregnant Students’ Rights Act",
-        "introduced": "2026-01-27",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
-      },
-      {
         "id": "s3697-119",
         "label": "S. 3697",
         "title": "SAVE Moms and Babies Act of 2026",
@@ -4103,6 +4071,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/573"
       },
       {
+        "id": "s3627-119",
+        "label": "S. 3627",
+        "title": "Pregnant Students’ Rights Act",
+        "introduced": "2026-01-13",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
+      },
+      {
         "id": "s3023-119",
         "label": "S. 3023",
         "title": "Safe Cloud Storage Act",
@@ -4111,6 +4089,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3023"
+      },
+      {
+        "id": "s3524-119",
+        "label": "S. 3524",
+        "title": "American Battlefield Protection Program Amendments Act of 2026",
+        "introduced": "2025-12-17",
+        "sponsor": "M001243",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
       },
       {
         "id": "s3492-119",
@@ -4511,6 +4499,16 @@
         "sponsorParty": null,
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2898"
+      },
+      {
+        "id": "s2904-119",
+        "label": "S. 2904",
+        "title": "SHADOW Fleet Sanctions Act of 2026",
+        "introduced": "2025-09-18",
+        "sponsor": "R000584",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
       },
       {
         "id": "sjres79-119",
@@ -5351,6 +5349,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1441"
+      },
+      {
+        "id": "s1454-119",
+        "label": "S. 1454",
+        "title": "FIGHT Act of 2025",
+        "introduced": "2025-04-10",
+        "sponsor": "K000393",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "sres180-119",
@@ -6408,30 +6416,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 90.6,
+      "score": 90.5,
       "band": "good",
-      "explanation": "Voted in 290 of 320 roll calls (90.6%) held in the last 365 days.",
+      "explanation": "Voted in 286 of 316 roll calls (90.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 290,
+        "votesHeld": 316,
+        "votesCast": 286,
         "votesMissed": 30,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 262 of 263 party-split votes (99.6%).",
+      "explanation": "Voted with Republicans on 256 of 257 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 263,
-        "votesWithParty": 262,
+        "votesCounted": 257,
+        "votesWithParty": 256,
         "votesAgainstParty": 1,
-        "skippedLopsided": 9,
+        "skippedLopsided": 11,
         "skippedNotPartisan": 18,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -6521,7 +6529,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

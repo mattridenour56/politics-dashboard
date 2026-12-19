@@ -1,6 +1,6 @@
 {
   "id": "J000307",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John James",
   "first": "John",
   "last": "James",
@@ -150,13 +150,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 663,
+    "held": 742,
+    "cast": 665,
     "missed": 77,
     "present": 2,
     "partyLinePct": 96.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -426,36 +456,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -775,13 +775,12 @@
         "id": "hjres87-119",
         "label": "H.J.Res. 87",
         "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
-        "introduced": "2025-04-28",
+        "introduced": "2025-04-02",
         "policyArea": "Environmental Protection",
         "stage": "became_law",
-        "cosponsors": 23,
+        "cosponsors": 24,
         "cosponsorParties": {
-          "R": 22,
-          "I": 1
+          "R": 24
         },
         "latestAction": {
           "date": "2025-06-12",
@@ -1041,7 +1040,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1155,7 +1154,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1429,16 +1428,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/860"
       },
       {
-        "id": "hr2577-119",
-        "label": "H.R. 2577",
-        "title": "PLAN for School Safety Act of 2025",
-        "introduced": "2025-10-31",
-        "sponsor": "R000609",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2577"
-      },
-      {
         "id": "hr5357-119",
         "label": "H.R. 5357",
         "title": "College Students Continuation of Mental Health Care Act of 2025",
@@ -1462,7 +1451,7 @@
         "id": "hr5398-119",
         "label": "H.R. 5398",
         "title": "Pay Our Homeland Defenders Act of 2026",
-        "introduced": "2025-09-30",
+        "introduced": "2025-09-16",
         "sponsor": "H001058",
         "sponsorParty": "R",
         "stage": "introduced",
@@ -1537,16 +1526,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3453"
-      },
-      {
-        "id": "hr3194-119",
-        "label": "H.R. 3194",
-        "title": "LOCOMOTIVES Act",
-        "introduced": "2025-07-22",
-        "sponsor": "M001194",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3194"
       },
       {
         "id": "hr4620-119",
@@ -1669,16 +1648,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1682"
       },
       {
-        "id": "hr2005-119",
-        "label": "H.R. 2005",
-        "title": "DMEPOS Relief Act of 2025",
-        "introduced": "2025-05-13",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
-      },
-      {
         "id": "hr3277-119",
         "label": "H.R. 3277",
         "title": "Ensuring Lasting Smiles Act",
@@ -1707,6 +1676,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3255"
+      },
+      {
+        "id": "hr3194-119",
+        "label": "H.R. 3194",
+        "title": "LOCOMOTIVES Act",
+        "introduced": "2025-05-05",
+        "sponsor": "M001194",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3194"
       },
       {
         "id": "hr3132-119",
@@ -1799,6 +1778,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2540"
       },
       {
+        "id": "hr2577-119",
+        "label": "H.R. 2577",
+        "title": "PLAN for School Safety Act of 2025",
+        "introduced": "2025-04-01",
+        "sponsor": "R000609",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2577"
+      },
+      {
         "id": "hr2450-119",
         "label": "H.R. 2450",
         "title": "Prescription Drug Transparency and Affordability Act",
@@ -1887,6 +1876,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1987"
+      },
+      {
+        "id": "hr2005-119",
+        "label": "H.R. 2005",
+        "title": "DMEPOS Relief Act of 2025",
+        "introduced": "2025-03-10",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
       },
       {
         "id": "hres98-119",
@@ -2224,30 +2223,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 89.5,
+      "score": 89.2,
       "band": "good",
-      "explanation": "Voted in 348 of 389 roll calls (89.5%) held in the last 365 days.",
+      "explanation": "Voted in 339 of 380 roll calls (89.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 348,
+        "votesHeld": 380,
+        "votesCast": 339,
         "votesMissed": 41,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.3,
+      "score": 97.1,
       "band": "good",
-      "explanation": "Voted with Republicans on 249 of 256 party-split votes (97.3%).",
+      "explanation": "Voted with Republicans on 238 of 245 party-split votes (97.1%).",
       "inputs": {
-        "votesCounted": 256,
-        "votesWithParty": 249,
+        "votesCounted": 245,
+        "votesWithParty": 238,
         "votesAgainstParty": 7,
-        "skippedLopsided": 61,
+        "skippedLopsided": 63,
         "skippedNotPartisan": 30,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2335,7 +2334,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

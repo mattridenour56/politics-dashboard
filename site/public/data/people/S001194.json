@@ -1,6 +1,6 @@
 {
   "id": "S001194",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Brian Schatz",
   "first": "Brian",
   "last": "Schatz",
@@ -262,13 +262,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 962,
+    "held": 975,
+    "cast": 964,
     "missed": 11,
     "present": 0,
     "partyLinePct": 98.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -498,37 +528,32 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 72,
-    "cosponsoredCount": 344,
+    "sponsoredCount": 73,
+    "cosponsoredCount": 345,
     "sponsored": [
+      {
+        "id": "sres1003-119",
+        "label": "S.Res. 1003",
+        "title": "A resolution recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the Committee on the Judiciary."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1003"
+      },
       {
         "id": "s6009-119",
         "label": "S. 6009",
@@ -603,7 +628,7 @@
         "label": "S. 5816",
         "title": "Grow Your Own Food Act",
         "introduced": "2026-11-20",
-        "policyArea": null,
+        "policyArea": "Agriculture and Food",
         "stage": "introduced",
         "cosponsors": 1,
         "cosponsorParties": {
@@ -1783,6 +1808,16 @@
     ],
     "cosponsored": [
       {
+        "id": "s6028-119",
+        "label": "S. 6028",
+        "title": "A bill to provide emergency assistance to States, territories, Tribal nations, and local areas affected by substance use disorder, including the use of opioids and stimulants, and to make financial assistance available to States, territories, Tribal nations, local areas, public or private nonprofit entities, and certain health providers, to provide for the development, organization, coordination, and operation of more effective and cost efficient systems for the delivery of essential services to individuals with substance use disorder and their families.",
+        "introduced": "2026-12-17",
+        "sponsor": "W000817",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6028"
+      },
+      {
         "id": "s5939-119",
         "label": "S. 5939",
         "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes.",
@@ -1833,16 +1868,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/977"
       },
       {
-        "id": "s4844-119",
-        "label": "S. 4844",
-        "title": "PFAS Alternatives Act",
-        "introduced": "2026-12-01",
-        "sponsor": "H001046",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4844"
-      },
-      {
         "id": "sres969-119",
         "label": "S.Res. 969",
         "title": "A resolution recognizing National Native American Heritage Month and celebrating the heritages and cultures of Native Americans and the contributions of Native Americans to the United States.",
@@ -1851,16 +1876,6 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/969"
-      },
-      {
-        "id": "s4576-119",
-        "label": "S. 4576",
-        "title": "Jewish American Security Act",
-        "introduced": "2026-11-19",
-        "sponsor": "R000608",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "sres963-119",
@@ -1951,16 +1966,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5578"
-      },
-      {
-        "id": "sres852-119",
-        "label": "S.Res. 852",
-        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
-        "introduced": "2026-09-28",
-        "sponsor": "V000128",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
       },
       {
         "id": "sres900-119",
@@ -2091,6 +2096,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5390"
+      },
+      {
+        "id": "sres852-119",
+        "label": "S.Res. 852",
+        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+        "introduced": "2026-09-14",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
       },
       {
         "id": "s5281-119",
@@ -2293,6 +2308,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4833"
       },
       {
+        "id": "s4844-119",
+        "label": "S. 4844",
+        "title": "PFAS Alternatives Act",
+        "introduced": "2026-06-18",
+        "sponsor": "H001046",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4844"
+      },
+      {
         "id": "s4814-119",
         "label": "S. 4814",
         "title": "A bill to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
@@ -2441,6 +2466,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4571"
+      },
+      {
+        "id": "s4576-119",
+        "label": "S. 4576",
+        "title": "Jewish American Security Act",
+        "introduced": "2026-05-19",
+        "sponsor": "R000608",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "sres739-119",
@@ -2743,16 +2778,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3959"
       },
       {
-        "id": "sjres104-119",
-        "label": "S.J.Res. 104",
-        "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-        "introduced": "2026-03-02",
-        "sponsor": "K000384",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/104"
-      },
-      {
         "id": "s3940-119",
         "label": "S. 3940",
         "title": "Access to Fair Financing for Opportunity and Resilient Development Act",
@@ -2861,6 +2886,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/601"
+      },
+      {
+        "id": "sjres104-119",
+        "label": "S.J.Res. 104",
+        "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
+        "introduced": "2026-01-29",
+        "sponsor": "K000384",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/104"
       },
       {
         "id": "sjres103-119",
@@ -4023,16 +4058,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1965"
       },
       {
-        "id": "s1705-119",
-        "label": "S. 1705",
-        "title": "Chip Security Act",
-        "introduced": "2025-06-04",
-        "sponsor": "C001095",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
-      },
-      {
         "id": "s1953-119",
         "label": "S. 1953",
         "title": "Complete Streets Act of 2025",
@@ -4171,6 +4196,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/224"
+      },
+      {
+        "id": "s1705-119",
+        "label": "S. 1705",
+        "title": "Chip Security Act",
+        "introduced": "2025-05-08",
+        "sponsor": "C001095",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
       },
       {
         "id": "sres208-119",
@@ -5228,30 +5263,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.8,
+      "score": 98.7,
       "band": "good",
-      "explanation": "Voted in 316 of 320 roll calls (98.8%) held in the last 365 days.",
+      "explanation": "Voted in 312 of 316 roll calls (98.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 316,
+        "votesHeld": 316,
+        "votesCast": 312,
         "votesMissed": 4,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 95.7,
       "band": "good",
-      "explanation": "Voted with Democrats on 270 of 282 party-split votes (95.7%).",
+      "explanation": "Voted with Democrats on 264 of 276 party-split votes (95.7%).",
       "inputs": {
-        "votesCounted": 282,
-        "votesWithParty": 270,
+        "votesCounted": 276,
+        "votesWithParty": 264,
         "votesAgainstParty": 12,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5283,9 +5318,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 37.6,
+      "score": 37.5,
       "band": "poor",
-      "explanation": "18% of cosponsors on their bills are from the other party; 20% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "18% of cosponsors on their bills are from the other party; 19% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 52,
         "cosponsorsOnMyBills": {
@@ -5293,13 +5328,13 @@
           "other": 72
         },
         "billsICosponsored": {
-          "same": 198,
+          "same": 199,
           "other": 48
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.18,
-          "i_cosponsor_their_bills": 0.195
+          "i_cosponsor_their_bills": 0.194
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -5338,7 +5373,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

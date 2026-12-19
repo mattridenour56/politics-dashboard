@@ -1,6 +1,6 @@
 {
   "id": "C001114",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "John R. Curtis",
   "first": "John",
   "last": "Curtis",
@@ -212,13 +212,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 949,
+    "held": 975,
+    "cast": 951,
     "missed": 24,
     "present": 0,
     "partyLinePct": 99.1,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -448,37 +478,32 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 59,
-    "cosponsoredCount": 254,
+    "sponsoredCount": 60,
+    "cosponsoredCount": 255,
     "sponsored": [
+      {
+        "id": "s6062-119",
+        "label": "S. 6062",
+        "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062"
+      },
       {
         "id": "s5959-119",
         "label": "S. 5959",
@@ -514,9 +539,9 @@
         "label": "S. 5854",
         "title": "International Water Security Innovation Partnerships Act",
         "introduced": "2026-12-03",
-        "policyArea": null,
+        "policyArea": "International Affairs",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-12-03",
@@ -1473,6 +1498,16 @@
     ],
     "cosponsored": [
       {
+        "id": "s6039-119",
+        "label": "S. 6039",
+        "title": "A bill to increase protections for patients with respect to medical debt.",
+        "introduced": "2026-12-17",
+        "sponsor": "K000384",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6039"
+      },
+      {
         "id": "s5946-119",
         "label": "S. 5946",
         "title": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
@@ -1511,16 +1546,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5837"
-      },
-      {
-        "id": "s4844-119",
-        "label": "S. 4844",
-        "title": "PFAS Alternatives Act",
-        "introduced": "2026-12-01",
-        "sponsor": "H001046",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4844"
       },
       {
         "id": "s4456-119",
@@ -1823,16 +1848,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5031"
       },
       {
-        "id": "s2904-119",
-        "label": "S. 2904",
-        "title": "SHADOW Fleet Sanctions Act of 2026",
-        "introduced": "2026-07-15",
-        "sponsor": "R000584",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
-      },
-      {
         "id": "s4990-119",
         "label": "S. 4990",
         "title": "McCarty and Heideman Air Safety Enhancement Act",
@@ -1961,6 +1976,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4824"
+      },
+      {
+        "id": "s4844-119",
+        "label": "S. 4844",
+        "title": "PFAS Alternatives Act",
+        "introduced": "2026-06-18",
+        "sponsor": "H001046",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4844"
       },
       {
         "id": "s4812-119",
@@ -2813,16 +2838,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3018"
       },
       {
-        "id": "s807-119",
-        "label": "S. 807",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-10-20",
-        "sponsor": "L000577",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
-      },
-      {
         "id": "s3004-119",
         "label": "S. 3004",
         "title": "Upper Price River Watershed Project Act of 2026",
@@ -2911,6 +2926,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2886"
+      },
+      {
+        "id": "s2904-119",
+        "label": "S. 2904",
+        "title": "SHADOW Fleet Sanctions Act of 2026",
+        "introduced": "2025-09-18",
+        "sponsor": "R000584",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
       },
       {
         "id": "sres391-119",
@@ -3011,16 +3036,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2388"
-      },
-      {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "s2265-119",
@@ -3263,16 +3278,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1541"
       },
       {
-        "id": "s317-119",
-        "label": "S. 317",
-        "title": "Charitable Act",
-        "introduced": "2025-04-10",
-        "sponsor": "L000575",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/317"
-      },
-      {
         "id": "s769-119",
         "label": "S. 769",
         "title": "United States Research Protection Act of 2025",
@@ -3483,6 +3488,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/847"
       },
       {
+        "id": "s807-119",
+        "label": "S. 807",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "sponsor": "L000577",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
+      },
+      {
         "id": "s811-119",
         "label": "S. 811",
         "title": "RTP Full Funding Act of 2025",
@@ -3581,16 +3596,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/587"
-      },
-      {
-        "id": "s338-119",
-        "label": "S. 338",
-        "title": "Fred Korematsu Congressional Gold Medal Act of 2025",
-        "introduced": "2025-02-12",
-        "sponsor": "H001042",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/338"
       },
       {
         "id": "s537-119",
@@ -3693,6 +3698,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/472"
       },
       {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
+      },
+      {
         "id": "s406-119",
         "label": "S. 406",
         "title": "Ensuring Naval Readiness Act",
@@ -3743,6 +3758,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/364"
       },
       {
+        "id": "s338-119",
+        "label": "S. 338",
+        "title": "Fred Korematsu Congressional Gold Medal Act of 2025",
+        "introduced": "2025-01-30",
+        "sponsor": "H001042",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/338"
+      },
+      {
         "id": "s345-119",
         "label": "S. 345",
         "title": "SHUSH Act",
@@ -3761,6 +3786,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/289"
+      },
+      {
+        "id": "s317-119",
+        "label": "S. 317",
+        "title": "Charitable Act",
+        "introduced": "2025-01-29",
+        "sponsor": "L000575",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/317"
       },
       {
         "id": "s278-119",
@@ -4018,30 +4053,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 95.6,
+      "score": 95.9,
       "band": "good",
-      "explanation": "Voted in 306 of 320 roll calls (95.6%) held in the last 365 days.",
+      "explanation": "Voted in 303 of 316 roll calls (95.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 306,
-        "votesMissed": 14,
+        "votesHeld": 316,
+        "votesCast": 303,
+        "votesMissed": 13,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 97.8,
       "band": "good",
-      "explanation": "Voted with Republicans on 266 of 272 party-split votes (97.8%).",
+      "explanation": "Voted with Republicans on 261 of 267 party-split votes (97.8%).",
       "inputs": {
-        "votesCounted": 272,
-        "votesWithParty": 266,
+        "votesCounted": 267,
+        "votesWithParty": 261,
         "votesAgainstParty": 6,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4049,14 +4084,14 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 33.5,
+      "score": 32.9,
       "band": "poor",
-      "explanation": "12 of 56 sponsored bills got out of committee; average 0.67 progress points per bill (2 = full score).",
+      "explanation": "12 of 57 sponsored bills got out of committee; average 0.66 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 56,
+        "billsIntroduced": 57,
         "advancedPastCommittee": 12,
         "byStage": {
-          "introduced": 40,
+          "introduced": 41,
           "committee_action": 4,
           "reported": 8,
           "passed_one_chamber": 3,
@@ -4075,23 +4110,23 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 94.1,
+      "score": 94.3,
       "band": "good",
       "explanation": "65% of cosponsors on their bills are from the other party; 44% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 43,
+        "myBillsWithCosponsors": 44,
         "cosponsorsOnMyBills": {
           "same": 37,
-          "other": 69
+          "other": 70
         },
         "billsICosponsored": {
           "same": 113,
-          "other": 89
+          "other": 90
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.651,
-          "i_cosponsor_their_bills": 0.441
+          "others_cosponsor_my_bills": 0.654,
+          "i_cosponsor_their_bills": 0.443
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4130,7 +4165,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

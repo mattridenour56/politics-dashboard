@@ -1,6 +1,6 @@
 {
   "id": "J000289",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Jim Jordan",
   "first": "Jim",
   "last": "Jordan",
@@ -151,13 +151,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 718,
+    "held": 742,
+    "cast": 720,
     "missed": 22,
     "present": 2,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -427,36 +457,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -522,7 +522,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -586,16 +586,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/702"
       },
       {
-        "id": "hr4312-119",
-        "label": "H.R. 4312",
-        "title": "SCORE Act",
-        "introduced": "2025-09-09",
-        "sponsor": "B001257",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4312"
-      },
-      {
         "id": "hr4635-119",
         "label": "H.R. 4635",
         "title": "To designate the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
@@ -604,6 +594,16 @@
         "sponsorParty": "D",
         "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4635"
+      },
+      {
+        "id": "hr4312-119",
+        "label": "H.R. 4312",
+        "title": "SCORE Act",
+        "introduced": "2025-07-10",
+        "sponsor": "B001257",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4312"
       },
       {
         "id": "hres262-119",
@@ -743,28 +743,28 @@
     "attendance": {
       "score": 97.4,
       "band": "good",
-      "explanation": "Voted in 379 of 389 roll calls (97.4%) held in the last 365 days.",
+      "explanation": "Voted in 370 of 380 roll calls (97.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 379,
+        "votesHeld": 380,
+        "votesCast": 370,
         "votesMissed": 10,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 255 of 257 party-split votes (99.2%).",
+      "explanation": "Voted with Republicans on 244 of 246 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 257,
-        "votesWithParty": 255,
+        "votesCounted": 246,
+        "votesWithParty": 244,
         "votesAgainstParty": 2,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 33,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -845,7 +845,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

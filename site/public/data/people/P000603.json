@@ -1,6 +1,6 @@
 {
   "id": "P000603",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Rand Paul",
   "first": "Rand",
   "last": "Paul",
@@ -214,13 +214,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 931,
+    "held": 975,
+    "cast": 933,
     "missed": 42,
     "present": 3,
     "partyLinePct": 88.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -450,28 +480,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -915,24 +923,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2327"
       },
       {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "policyArea": "Government Operations and Politics",
-        "stage": "introduced",
-        "cosponsors": 23,
-        "cosponsorParties": {
-          "R": 22,
-          "?": 1
-        },
-        "latestAction": {
-          "date": "2025-02-06",
-          "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
-      },
-      {
         "id": "s1847-119",
         "label": "S. 1847",
         "title": "Association Health Plans Act",
@@ -1243,9 +1233,9 @@
         "introduced": "2025-02-12",
         "policyArea": "Labor and Employment",
         "stage": "introduced",
-        "cosponsors": 22,
+        "cosponsors": 23,
         "cosponsorParties": {
-          "R": 22
+          "R": 23
         },
         "latestAction": {
           "date": "2025-02-12",
@@ -1267,6 +1257,23 @@
           "text": "Read twice and referred to the Committee on Appropriations."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/499"
+      },
+      {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "policyArea": "Government Operations and Politics",
+        "stage": "introduced",
+        "cosponsors": 23,
+        "cosponsorParties": {
+          "R": 23
+        },
+        "latestAction": {
+          "date": "2025-02-06",
+          "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "s263-119",
@@ -1617,16 +1624,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4013"
       },
       {
-        "id": "sjres104-119",
-        "label": "S.J.Res. 104",
-        "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
-        "introduced": "2026-03-02",
-        "sponsor": "K000384",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/104"
-      },
-      {
         "id": "s3868-119",
         "label": "S. 3868",
         "title": "Count the Crimes to Cut Act",
@@ -1665,6 +1662,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3752"
+      },
+      {
+        "id": "sjres104-119",
+        "label": "S.J.Res. 104",
+        "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
+        "introduced": "2026-01-29",
+        "sponsor": "K000384",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/104"
       },
       {
         "id": "s3713-119",
@@ -1850,7 +1857,7 @@
         "id": "s2557-119",
         "label": "S. 2557",
         "title": "Epstein Files Transparency Act",
-        "introduced": "2025-07-31",
+        "introduced": "2025-07-30",
         "sponsor": "M001176",
         "sponsorParty": "D",
         "stage": "introduced",
@@ -2234,28 +2241,28 @@
     "attendance": {
       "score": 93.4,
       "band": "good",
-      "explanation": "Voted in 299 of 320 roll calls (93.4%) held in the last 365 days.",
+      "explanation": "Voted in 295 of 316 roll calls (93.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 299,
+        "votesHeld": 316,
+        "votesCast": 295,
         "votesMissed": 21,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 88.7,
+      "score": 88.8,
       "band": "good",
-      "explanation": "Voted with Republicans on 235 of 265 party-split votes (88.7%).",
+      "explanation": "Voted with Republicans on 230 of 259 party-split votes (88.8%).",
       "inputs": {
-        "votesCounted": 265,
-        "votesWithParty": 235,
-        "votesAgainstParty": 30,
-        "skippedLopsided": 12,
+        "votesCounted": 259,
+        "votesWithParty": 230,
+        "votesAgainstParty": 29,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2343,7 +2350,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

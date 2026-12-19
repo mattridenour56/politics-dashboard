@@ -1,6 +1,6 @@
 {
   "id": "A000055",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Robert B. Aderholt",
   "first": "Robert",
   "last": "Aderholt",
@@ -165,13 +165,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 720,
+    "held": 742,
+    "cast": 722,
     "missed": 20,
     "present": 2,
     "partyLinePct": 97.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -441,36 +471,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -693,9 +693,9 @@
         "introduced": "2025-01-22",
         "policyArea": "Health",
         "stage": "introduced",
-        "cosponsors": 24,
+        "cosponsors": 25,
         "cosponsorParties": {
-          "R": 24
+          "R": 25
         },
         "latestAction": {
           "date": "2025-01-22",
@@ -892,7 +892,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -929,7 +929,7 @@
         "id": "hres1132-119",
         "label": "H.Res. 1132",
         "title": "Expressing support for the designation of March 24, 2026, as \"National Agriculture Day\" and celebrating the importance of agriculture as one of the most impactful industries in the United States.",
-        "introduced": "2026-03-27",
+        "introduced": "2026-03-24",
         "sponsor": "A000379",
         "sponsorParty": "R",
         "stage": "introduced",
@@ -1014,16 +1014,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7146"
-      },
-      {
-        "id": "hr6219-119",
-        "label": "H.R. 6219",
-        "title": "Conscience Protections for Medical Residents Act",
-        "introduced": "2026-01-07",
-        "sponsor": "M001210",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr6123-119",
@@ -1124,6 +1114,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6191"
+      },
+      {
+        "id": "hr6219-119",
+        "label": "H.R. 6219",
+        "title": "Conscience Protections for Medical Residents Act",
+        "introduced": "2025-11-20",
+        "sponsor": "M001210",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr6130-119",
@@ -1296,16 +1296,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/719"
       },
       {
-        "id": "hr3312-119",
-        "label": "H.R. 3312",
-        "title": "SERVICE Act of 2025",
-        "introduced": "2025-09-15",
-        "sponsor": "S001220",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3312"
-      },
-      {
         "id": "hr5309-119",
         "label": "H.R. 5309",
         "title": "Congressional Tribute to Constance Baker Motley Act of 2025",
@@ -1336,26 +1326,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/702"
       },
       {
-        "id": "hjres118-119",
-        "label": "H.J.Res. 118",
-        "title": "Expressing support for designating September 12, 2025, as \"The Day of the Bible\" in the United States of America.",
-        "introduced": "2025-09-11",
-        "sponsor": "C001115",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/118"
-      },
-      {
-        "id": "hr1623-119",
-        "label": "H.R. 1623",
-        "title": "SCREEN Act",
-        "introduced": "2025-09-10",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1623"
-      },
-      {
         "id": "hr5267-119",
         "label": "H.R. 5267",
         "title": "American Franchise Act",
@@ -1364,6 +1334,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+      },
+      {
+        "id": "hjres118-119",
+        "label": "H.J.Res. 118",
+        "title": "Expressing support for designating September 12, 2025, as \"The Day of the Bible\" in the United States of America.",
+        "introduced": "2025-09-02",
+        "sponsor": "C001115",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/118"
       },
       {
         "id": "hr3063-119",
@@ -1456,16 +1436,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/521"
       },
       {
-        "id": "hr3917-119",
-        "label": "H.R. 3917",
-        "title": "To prohibit the participation of males in athletic programs or activities at the military service academies that are designated for women or girls.",
-        "introduced": "2025-06-12",
-        "sponsor": "J000301",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3917"
-      },
-      {
         "id": "hr3613-119",
         "label": "H.R. 3613",
         "title": "Streamlining Foreign Military Sales Act of 2025",
@@ -1474,6 +1444,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3613"
+      },
+      {
+        "id": "hr3917-119",
+        "label": "H.R. 3917",
+        "title": "To prohibit the participation of males in athletic programs or activities at the military service academies that are designated for women or girls.",
+        "introduced": "2025-06-11",
+        "sponsor": "J000301",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3917"
       },
       {
         "id": "hr2226-119",
@@ -1556,16 +1536,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3396"
       },
       {
-        "id": "hr2005-119",
-        "label": "H.R. 2005",
-        "title": "DMEPOS Relief Act of 2025",
-        "introduced": "2025-05-13",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
-      },
-      {
         "id": "hr3277-119",
         "label": "H.R. 3277",
         "title": "Ensuring Lasting Smiles Act",
@@ -1576,14 +1546,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3277"
       },
       {
-        "id": "hr2202-119",
-        "label": "H.R. 2202",
-        "title": "End Taxpayer Funding of Gender Experimentation Act of 2025",
-        "introduced": "2025-05-07",
-        "sponsor": null,
-        "sponsorParty": null,
+        "id": "hr3312-119",
+        "label": "H.R. 3312",
+        "title": "SERVICE Act of 2025",
+        "introduced": "2025-05-08",
+        "sponsor": "S001220",
+        "sponsorParty": "R",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2202"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3312"
       },
       {
         "id": "hres392-119",
@@ -1686,6 +1656,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2355"
       },
       {
+        "id": "hr2202-119",
+        "label": "H.R. 2202",
+        "title": "End Taxpayer Funding of Gender Experimentation Act of 2025",
+        "introduced": "2025-03-18",
+        "sponsor": "L000578",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2202"
+      },
+      {
         "id": "hres227-119",
         "label": "H.Res. 227",
         "title": "Expressing support for the designation of March 18, 2025, as \"National Agriculture Day\" and celebrating the importance of agriculture as one of the most impactful industries in the United States.",
@@ -1736,6 +1716,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1993"
       },
       {
+        "id": "hr2005-119",
+        "label": "H.R. 2005",
+        "title": "DMEPOS Relief Act of 2025",
+        "introduced": "2025-03-10",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
+      },
+      {
         "id": "hconres16-119",
         "label": "H.Con.Res. 16",
         "title": "Providing for a joint session of the Congress in Philadelphia, Pennsylvania, on Thursday, July 2, 2026, in honor of the semiquincentennial of the Declaration of Independence.",
@@ -1744,6 +1734,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/16"
+      },
+      {
+        "id": "hr1623-119",
+        "label": "H.R. 1623",
+        "title": "SCREEN Act",
+        "introduced": "2025-02-26",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1623"
       },
       {
         "id": "hr1628-119",
@@ -2136,16 +2136,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/28"
       },
       {
-        "id": "hr469-119",
-        "label": "H.R. 469",
-        "title": "Semiquincentennial Congressional Time Capsule Act",
-        "introduced": "2025-01-21",
-        "sponsor": "W000822",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/469"
-      },
-      {
         "id": "hr569-119",
         "label": "H.R. 569",
         "title": "Birthright Citizenship Act of 2025",
@@ -2214,6 +2204,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/465"
+      },
+      {
+        "id": "hr469-119",
+        "label": "H.R. 469",
+        "title": "Semiquincentennial Congressional Time Capsule Act",
+        "introduced": "2025-01-15",
+        "sponsor": "W000822",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/469"
       },
       {
         "id": "hr343-119",
@@ -2331,30 +2331,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.7,
+      "score": 97.6,
       "band": "good",
-      "explanation": "Voted in 380 of 389 roll calls (97.7%) held in the last 365 days.",
+      "explanation": "Voted in 371 of 380 roll calls (97.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 380,
+        "votesHeld": 380,
+        "votesCast": 371,
         "votesMissed": 9,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.7,
+      "score": 97.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 256 of 262 party-split votes (97.7%).",
+      "explanation": "Voted with Republicans on 245 of 251 party-split votes (97.6%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 256,
+        "votesCounted": 251,
+        "votesWithParty": 245,
         "votesAgainstParty": 6,
-        "skippedLopsided": 80,
+        "skippedLopsided": 82,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2387,7 +2387,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 47.9,
+      "score": 47.7,
       "band": "fair",
       "explanation": "33% of cosponsors on their bills are from the other party; 15% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -2397,13 +2397,13 @@
           "other": 48
         },
         "billsICosponsored": {
-          "same": 106,
+          "same": 107,
           "other": 19
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.327,
-          "i_cosponsor_their_bills": 0.152
+          "i_cosponsor_their_bills": 0.151
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -2442,7 +2442,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

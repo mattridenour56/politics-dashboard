@@ -1,6 +1,6 @@
 {
   "id": "S001203",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Tina Smith",
   "first": "Tina",
   "last": "Smith",
@@ -240,13 +240,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 919,
+    "held": 975,
+    "cast": 921,
     "missed": 54,
     "present": 0,
     "partyLinePct": 100.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -476,28 +506,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -505,7 +513,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 52,
-    "cosponsoredCount": 488,
+    "cosponsoredCount": 489,
     "sponsored": [
       {
         "id": "s5838-119",
@@ -529,9 +537,9 @@
         "label": "S. 5788",
         "title": "Native Behavioral Health Access Improvement Act of 2026",
         "introduced": "2026-11-19",
-        "policyArea": null,
+        "policyArea": "Native Americans",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-11-19",
@@ -1342,7 +1350,7 @@
         },
         "latestAction": {
           "date": "2026-12-17",
-          "text": "Passed Senate without amendment by Unanimous Consent."
+          "text": "Held at the desk."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/638"
       },
@@ -1400,6 +1408,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "s6028-119",
+        "label": "S. 6028",
+        "title": "A bill to provide emergency assistance to States, territories, Tribal nations, and local areas affected by substance use disorder, including the use of opioids and stimulants, and to make financial assistance available to States, territories, Tribal nations, local areas, public or private nonprofit entities, and certain health providers, to provide for the development, organization, coordination, and operation of more effective and cost efficient systems for the delivery of essential services to individuals with substance use disorder and their families.",
+        "introduced": "2026-12-17",
+        "sponsor": "W000817",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6028"
+      },
       {
         "id": "s5977-119",
         "label": "S. 5977",
@@ -1611,16 +1629,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/924"
       },
       {
-        "id": "sres852-119",
-        "label": "S.Res. 852",
-        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
-        "introduced": "2026-09-28",
-        "sponsor": "V000128",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
-      },
-      {
         "id": "sres900-119",
         "label": "S.Res. 900",
         "title": "A resolution expressing support for the designation of the second Monday in October 2026 as \"Indigenous Peoples' Day\" to celebrate and honor Indigenous Peoples and their shared history and culture.",
@@ -1701,16 +1709,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/897"
       },
       {
-        "id": "s1454-119",
-        "label": "S. 1454",
-        "title": "FIGHT Act of 2025",
-        "introduced": "2026-09-22",
-        "sponsor": "K000393",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
-      },
-      {
         "id": "s4684-119",
         "label": "S. 4684",
         "title": "Protecting American Consumers Act",
@@ -1761,16 +1759,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/854"
       },
       {
-        "id": "s343-119",
-        "label": "S. 343",
-        "title": "Keep Our PACT Act",
-        "introduced": "2026-09-14",
-        "sponsor": "V000128",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/343"
-      },
-      {
         "id": "s5388-119",
         "label": "S. 5388",
         "title": "Student Loan Forgiveness for Farmers and Ranchers Act",
@@ -1779,6 +1767,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5388"
+      },
+      {
+        "id": "sres852-119",
+        "label": "S.Res. 852",
+        "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+        "introduced": "2026-09-14",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/852"
       },
       {
         "id": "s5283-119",
@@ -2119,16 +2117,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/870"
-      },
-      {
-        "id": "s1782-119",
-        "label": "S. 1782",
-        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-        "introduced": "2026-06-10",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
       },
       {
         "id": "s4701-119",
@@ -3271,16 +3259,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/531"
       },
       {
-        "id": "s2429-119",
-        "label": "S. 2429",
-        "title": "Stop the Scammers Act",
-        "introduced": "2025-12-03",
-        "sponsor": "C001113",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2429"
-      },
-      {
         "id": "s3322-119",
         "label": "S. 3322",
         "title": "Upholding Protections for Unaccompanied Children Act of 2025",
@@ -3499,16 +3477,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3043"
-      },
-      {
-        "id": "s807-119",
-        "label": "S. 807",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-10-20",
-        "sponsor": "L000577",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
       },
       {
         "id": "s2997-119",
@@ -3831,16 +3799,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1420"
       },
       {
-        "id": "s2534-119",
-        "label": "S. 2534",
-        "title": "Veteran Families Health Services Act of 2025",
-        "introduced": "2025-09-08",
-        "sponsor": "M001111",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2534"
-      },
-      {
         "id": "s2718-119",
         "label": "S. 2718",
         "title": "A bill to amend the Community Development Banking and Financial Institutions Act of 1994 to provide for capitalization assistance to enhance liquidity.",
@@ -4031,6 +3989,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2638"
       },
       {
+        "id": "s2534-119",
+        "label": "S. 2534",
+        "title": "Veteran Families Health Services Act of 2025",
+        "introduced": "2025-07-30",
+        "sponsor": "M001111",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2534"
+      },
+      {
         "id": "s2556-119",
         "label": "S. 2556",
         "title": "Protecting Health Care and Lowering Costs Act",
@@ -4109,6 +4077,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2468"
+      },
+      {
+        "id": "s2429-119",
+        "label": "S. 2429",
+        "title": "Stop the Scammers Act",
+        "introduced": "2025-07-24",
+        "sponsor": "C001113",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2429"
       },
       {
         "id": "s2442-119",
@@ -4501,16 +4479,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2096"
       },
       {
-        "id": "s691-119",
-        "label": "S. 691",
-        "title": "Leveling the Playing Field 2.0 Act",
-        "introduced": "2025-06-16",
-        "sponsor": "Y000064",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/691"
-      },
-      {
         "id": "s2050-119",
         "label": "S. 2050",
         "title": "ASSIST Act",
@@ -4641,16 +4609,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1984"
       },
       {
-        "id": "sres240-119",
-        "label": "S.Res. 240",
-        "title": "A resolution affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, pre-K through 12th grade and higher education systems, government programs, the military, and our society.",
-        "introduced": "2025-06-04",
-        "sponsor": "H001042",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/240"
-      },
-      {
         "id": "s1915-119",
         "label": "S. 1915",
         "title": "Remove the Stain Act",
@@ -4681,6 +4639,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1836"
       },
       {
+        "id": "sres240-119",
+        "label": "S.Res. 240",
+        "title": "A resolution affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, pre-K through 12th grade and higher education systems, government programs, the military, and our society.",
+        "introduced": "2025-05-21",
+        "sponsor": "H001042",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/240"
+      },
+      {
         "id": "s1814-119",
         "label": "S. 1814",
         "title": "Supreme Court Ethics, Recusal, and Transparency Act of 2025",
@@ -4709,6 +4677,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1379"
+      },
+      {
+        "id": "s1782-119",
+        "label": "S. 1782",
+        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+        "introduced": "2025-05-15",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
       },
       {
         "id": "s1796-119",
@@ -5059,6 +5037,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1449"
+      },
+      {
+        "id": "s1454-119",
+        "label": "S. 1454",
+        "title": "FIGHT Act of 2025",
+        "introduced": "2025-04-10",
+        "sponsor": "K000393",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1454"
       },
       {
         "id": "s1467-119",
@@ -5771,6 +5759,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/803"
       },
       {
+        "id": "s807-119",
+        "label": "S. 807",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "sponsor": "L000577",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
+      },
+      {
         "id": "s740-119",
         "label": "S. 740",
         "title": "Affordable College Textbook Act",
@@ -5831,6 +5829,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/502"
       },
       {
+        "id": "s691-119",
+        "label": "S. 691",
+        "title": "Leveling the Playing Field 2.0 Act",
+        "introduced": "2025-02-24",
+        "sponsor": "Y000064",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/691"
+      },
+      {
         "id": "s645-119",
         "label": "S. 645",
         "title": "North Platte Canteen Congressional Gold Medal Act",
@@ -5889,16 +5897,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/593"
-      },
-      {
-        "id": "s338-119",
-        "label": "S. 338",
-        "title": "Fred Korematsu Congressional Gold Medal Act of 2025",
-        "introduced": "2025-02-12",
-        "sponsor": "H001042",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/338"
       },
       {
         "id": "s522-119",
@@ -6051,6 +6049,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/335"
       },
       {
+        "id": "s338-119",
+        "label": "S. 338",
+        "title": "Fred Korematsu Congressional Gold Medal Act of 2025",
+        "introduced": "2025-01-30",
+        "sponsor": "H001042",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/338"
+      },
+      {
         "id": "s339-119",
         "label": "S. 339",
         "title": "Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act",
@@ -6069,6 +6077,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/341"
+      },
+      {
+        "id": "s343-119",
+        "label": "S. 343",
+        "title": "Keep Our PACT Act",
+        "introduced": "2025-01-30",
+        "sponsor": "V000128",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/343"
       },
       {
         "id": "sres49-119",
@@ -6286,30 +6304,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 91.6,
+      "score": 93.0,
       "band": "good",
-      "explanation": "Voted in 293 of 320 roll calls (91.6%) held in the last 365 days.",
+      "explanation": "Voted in 294 of 316 roll calls (93.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 293,
-        "votesMissed": 27,
+        "votesHeld": 316,
+        "votesCast": 294,
+        "votesMissed": 22,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted with Democrats on 258 of 258 party-split votes (100.0%).",
+      "explanation": "Voted with Democrats on 257 of 257 party-split votes (100.0%).",
       "inputs": {
-        "votesCounted": 258,
-        "votesWithParty": 258,
+        "votesCounted": 257,
+        "votesWithParty": 257,
         "votesAgainstParty": 0,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -6340,7 +6358,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 31.2,
+      "score": 31.1,
       "band": "poor",
       "explanation": "9% of cosponsors on their bills are from the other party; 22% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -6350,7 +6368,7 @@
           "other": 30
         },
         "billsICosponsored": {
-          "same": 288,
+          "same": 289,
           "other": 80
         },
         "targetShare": 0.5,
@@ -6395,7 +6413,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,9 +1,9 @@
 {
   "sources": {
     "members": {
-      "lastAttempt": "2026-12-17T14:28:00Z",
+      "lastAttempt": "2026-12-18T13:59:22Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T14:28:00Z",
+      "lastSuccess": "2026-12-18T13:59:22Z",
       "items": 562,
       "warnings": [
         "Caucus cpc: C001127 is not a current member; ignored.",
@@ -20,63 +20,63 @@
         "Vacant House seat: TX-23."
       ],
       "error": null,
-      "seconds": 8.4
+      "seconds": 8.3
     },
     "votes_house": {
-      "lastAttempt": "2026-12-18T06:16:02Z",
+      "lastAttempt": "2026-12-19T00:07:59Z",
       "status": "ok",
-      "lastSuccess": "2026-12-18T06:16:02Z",
+      "lastSuccess": "2026-12-19T00:07:59Z",
       "items": 742,
       "warnings": [],
       "error": null,
-      "seconds": 1.2
+      "seconds": 1.1
     },
     "votes_senate": {
-      "lastAttempt": "2026-12-18T06:16:03Z",
+      "lastAttempt": "2026-12-19T00:08:00Z",
       "status": "ok",
-      "lastSuccess": "2026-12-18T06:16:03Z",
-      "items": 975,
+      "lastSuccess": "2026-12-19T00:08:00Z",
+      "items": 981,
       "warnings": [],
       "error": null,
-      "seconds": 1.0
+      "seconds": 1.5
     },
     "bills": {
-      "lastAttempt": "2026-12-17T14:28:10Z",
+      "lastAttempt": "2026-12-18T13:59:32Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T14:28:10Z",
-      "items": 20881,
+      "lastSuccess": "2026-12-18T13:59:32Z",
+      "items": 20968,
       "warnings": [
-        "17981 bills still waiting for full detail (cosponsor lists from current members only); later runs continue (limits in config/pipeline.yaml)."
+        "17148 bills still waiting for full detail (cosponsor lists from current members only); later runs continue (limits in config/pipeline.yaml)."
       ],
       "error": null,
-      "seconds": 3001.9
+      "seconds": 3002.9
     },
     "major_bills": {
-      "lastAttempt": "2026-12-18T13:06:28Z",
+      "lastAttempt": "2026-12-18T16:46:47Z",
       "status": "ok",
-      "lastSuccess": "2026-12-18T13:06:28Z",
+      "lastSuccess": "2026-12-18T16:46:47Z",
       "items": 1239,
       "warnings": [],
       "error": null,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "today": {
-      "lastAttempt": "2026-12-18T06:16:04Z",
+      "lastAttempt": "2026-12-19T00:08:01Z",
       "status": "ok",
-      "lastSuccess": "2026-12-18T06:16:04Z",
+      "lastSuccess": "2026-12-19T00:08:01Z",
       "items": 539,
       "warnings": [],
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     "meters": {
-      "lastAttempt": "2026-12-17T15:18:15Z",
+      "lastAttempt": "2026-12-18T16:46:47Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T15:18:15Z",
+      "lastSuccess": "2026-12-18T16:46:47Z",
       "items": 539,
       "warnings": [],
       "error": null,
-      "seconds": 3.8
+      "seconds": 3.9
     },
     "money": {
       "lastAttempt": "2026-12-15T08:33:40Z",
@@ -90,47 +90,70 @@
       "seconds": 1.2
     },
     "bill_news": {
-      "lastAttempt": "2026-12-17T13:24:52Z",
+      "lastAttempt": "2026-12-18T14:49:35Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T13:24:52Z",
-      "items": 150,
+      "lastSuccess": "2026-12-18T14:49:35Z",
+      "items": 152,
       "warnings": [
-        "GDELT unavailable for 150 of 150 bills, counted with Google News instead (first GDELT error: GET failed after 2 tries: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
-        "3021 candidate bills still waiting for a news count (budget 150 per night)."
+        "178 of 180 bill searches failed on both sources; first error: GET failed after 1 tries: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Epstein+Files+Transparency+Act+II%22+OR+%22H.R.+185%22%29+sourcelang%3Aenglish&mode=ArtList&format=json&t",
+        "1998 candidate bills still waiting for a news count (budget 180 per night)."
       ],
       "error": null,
-      "seconds": 613.0
+      "seconds": 7031.7
     },
     "issues": {
-      "lastAttempt": "2026-12-18T13:06:28Z",
+      "lastAttempt": "2026-12-18T16:46:51Z",
       "status": "ok",
-      "lastSuccess": "2026-12-18T13:06:28Z",
+      "lastSuccess": "2026-12-18T16:46:51Z",
       "items": 9,
       "warnings": [],
       "error": null,
-      "seconds": 2.4
+      "seconds": 2.3
     },
     "executive": {
-      "lastAttempt": "2026-12-17T13:16:58Z",
+      "lastAttempt": "2026-12-18T16:46:53Z",
       "status": "ok",
-      "lastSuccess": "2026-12-17T13:16:58Z",
-      "items": 1287,
-      "warnings": [],
+      "lastSuccess": "2026-12-18T16:46:53Z",
+      "items": 0,
+      "warnings": [
+        "president: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-state: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-the-treasury: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-war: Federal Register request failed ('list' object has no attribute 'items')",
+        "attorney-general: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-the-interior: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-agriculture: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-commerce: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-labor: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-health-and-human-services: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-housing-and-urban-development: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-transportation: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-energy: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-education: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-veterans-affairs: Federal Register request failed ('list' object has no attribute 'items')",
+        "secretary-of-homeland-security: Federal Register request failed ('list' object has no attribute 'items')",
+        "administrator-of-the-environmental-protection-agency: Federal Register request failed ('list' object has no attribute 'items')",
+        "director-of-the-office-of-management-and-budget: Federal Register request failed ('list' object has no attribute 'items')",
+        "director-of-national-intelligence: Federal Register request failed ('list' object has no attribute 'items')",
+        "director-of-the-central-intelligence-agency: Federal Register request failed ('list' object has no attribute 'items')",
+        "united-states-trade-representative: Federal Register request failed ('list' object has no attribute 'items')",
+        "administrator-of-the-small-business-administration: Federal Register request failed ('list' object has no attribute 'items')"
+      ],
       "error": null,
-      "seconds": 42.3
+      "seconds": 0.0
     },
     "news": {
-      "lastAttempt": "2026-12-17T13:55:55Z",
-      "status": "ok",
+      "lastAttempt": "2026-12-18T16:46:53Z",
+      "status": "error",
       "lastSuccess": "2026-12-17T13:55:55Z",
       "items": 342,
       "warnings": [
         "gdelt: 341 searches failed and 0 were skipped after that; first error: GET failed after 1 tries: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22Susan+Collins%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=7d&maxrecords=75&sort=DateDe",
         "google: 2 searches failed and 0 were skipped after that; first error: GET failed after 3 tries: HTTP 429 for https://news.google.com/rss/search?q=%22Gilbert+Cisneros%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
       ],
-      "error": null,
-      "seconds": 1200.2
+      "error": "RuntimeError: Every news search failed. GDELT: GDELT: skipped for the rest of this run after repeated refusals | Google: GET failed after 3 tries: HTTP 503 for https://news.google.com/rss/search?q=%22Donald+Trump%22+President+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "seconds": 193.5
     }
   },
-  "lastRun": "2026-12-18T13:06:31Z"
+  "lastRun": "2026-12-19T00:08:02Z"
 }

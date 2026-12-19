@@ -1,6 +1,6 @@
 {
   "id": "A000379",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Mark Alford",
   "first": "Mark",
   "last": "Alford",
@@ -192,13 +192,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 729,
+    "held": 742,
+    "cast": 731,
     "missed": 11,
     "present": 2,
     "partyLinePct": 97.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -468,36 +498,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -709,13 +709,13 @@
         "id": "hres1132-119",
         "label": "H.Res. 1132",
         "title": "Expressing support for the designation of March 24, 2026, as \"National Agriculture Day\" and celebrating the importance of agriculture as one of the most impactful industries in the United States.",
-        "introduced": "2026-03-27",
+        "introduced": "2026-03-24",
         "policyArea": "Agriculture and Food",
         "stage": "introduced",
         "cosponsors": 24,
         "cosponsorParties": {
-          "R": 21,
-          "D": 3
+          "D": 3,
+          "R": 21
         },
         "latestAction": {
           "date": "2026-03-24",
@@ -859,24 +859,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5387"
       },
       {
-        "id": "hr1648-119",
-        "label": "H.R. 1648",
-        "title": "A–PLUS Act",
-        "introduced": "2025-08-19",
-        "policyArea": "Agriculture and Food",
-        "stage": "introduced",
-        "cosponsors": 23,
-        "cosponsorParties": {
-          "R": 15,
-          "D": 8
-        },
-        "latestAction": {
-          "date": "2025-03-28",
-          "text": "Referred to the Subcommittee on Livestock, Dairy, and Poultry."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1648"
-      },
-      {
         "id": "hres591-119",
         "label": "H.Res. 591",
         "title": "A resolution congratulating the members of the 509th and 131st Bomb Wings for successfully completing Operation Midnight Hammer.",
@@ -976,6 +958,24 @@
           "text": "Placed on the Union Calendar, Calendar No. 80."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2027"
+      },
+      {
+        "id": "hr1648-119",
+        "label": "H.R. 1648",
+        "title": "A–PLUS Act",
+        "introduced": "2025-02-27",
+        "policyArea": "Agriculture and Food",
+        "stage": "introduced",
+        "cosponsors": 23,
+        "cosponsorParties": {
+          "D": 8,
+          "R": 15
+        },
+        "latestAction": {
+          "date": "2025-03-28",
+          "text": "Referred to the Subcommittee on Livestock, Dairy, and Poultry."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1648"
       },
       {
         "id": "hr1590-119",
@@ -1319,7 +1319,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1393,7 +1393,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1415,16 +1415,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1254"
-      },
-      {
-        "id": "hr2675-119",
-        "label": "H.R. 2675",
-        "title": "Protecting Our Courts from Foreign Manipulation Act",
-        "introduced": "2026-04-23",
-        "sponsor": "C001118",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675"
       },
       {
         "id": "hr8493-119",
@@ -1737,16 +1727,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6213"
       },
       {
-        "id": "hr4032-119",
-        "label": "H.R. 4032",
-        "title": "Lowering Broadband Costs for Consumers Act of 2025",
-        "introduced": "2025-11-19",
-        "sponsor": "F000446",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4032"
-      },
-      {
         "id": "hr6130-119",
         "label": "H.R. 6130",
         "title": "ASAP Act",
@@ -1755,16 +1735,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6130"
-      },
-      {
-        "id": "hres858-119",
-        "label": "H.Res. 858",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-11-07",
-        "sponsor": "G000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
       },
       {
         "id": "hres864-119",
@@ -1785,6 +1755,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/866"
+      },
+      {
+        "id": "hres858-119",
+        "label": "H.Res. 858",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-11-04",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
       },
       {
         "id": "hr5874-119",
@@ -1827,16 +1807,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5688"
       },
       {
-        "id": "hr5517-119",
-        "label": "H.R. 5517",
-        "title": "Northern Border Security Enhancement and Review Act",
-        "introduced": "2025-09-26",
-        "sponsor": "L000600",
-        "sponsorParty": "R",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
-      },
-      {
         "id": "hr5518-119",
         "label": "H.R. 5518",
         "title": "Integrated Cross-Border Law Enforcement Operations Expansion Act",
@@ -1855,6 +1825,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5564"
+      },
+      {
+        "id": "hr5517-119",
+        "label": "H.R. 5517",
+        "title": "Northern Border Security Enhancement and Review Act",
+        "introduced": "2025-09-19",
+        "sponsor": "L000600",
+        "sponsorParty": "R",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
       },
       {
         "id": "hr5475-119",
@@ -2167,16 +2147,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4206"
       },
       {
-        "id": "hr1246-119",
-        "label": "H.R. 1246",
-        "title": "Investing in Rural America Act of 2025",
-        "introduced": "2025-06-25",
-        "sponsor": "F000470",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1246"
-      },
-      {
         "id": "hr3108-119",
         "label": "H.R. 3108",
         "title": "RPM Access Act",
@@ -2195,6 +2165,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1893"
+      },
+      {
+        "id": "hr4032-119",
+        "label": "H.R. 4032",
+        "title": "Lowering Broadband Costs for Consumers Act of 2025",
+        "introduced": "2025-06-17",
+        "sponsor": "F000446",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4032"
       },
       {
         "id": "hjres101-119",
@@ -2337,16 +2317,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2248"
       },
       {
-        "id": "hr1896-119",
-        "label": "H.R. 1896",
-        "title": "Renewable Fuel for Ocean-Going Vessels Act",
-        "introduced": "2025-04-08",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1896"
-      },
-      {
         "id": "hr2729-119",
         "label": "H.R. 2729",
         "title": "Carnivals are Real Entertainment Act",
@@ -2355,6 +2325,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2729"
+      },
+      {
+        "id": "hr2675-119",
+        "label": "H.R. 2675",
+        "title": "Protecting Our Courts from Foreign Manipulation Act",
+        "introduced": "2025-04-07",
+        "sponsor": "C001118",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675"
       },
       {
         "id": "hr2687-119",
@@ -2377,16 +2357,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/285"
       },
       {
-        "id": "hr2462-119",
-        "label": "H.R. 2462",
-        "title": "Black Vulture Relief Act",
-        "introduced": "2025-03-31",
-        "sponsor": "R000612",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2462"
-      },
-      {
         "id": "hr2398-119",
         "label": "H.R. 2398",
         "title": "Rural Veterinary Workforce Act",
@@ -2407,6 +2377,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2442"
       },
       {
+        "id": "hr2462-119",
+        "label": "H.R. 2462",
+        "title": "Black Vulture Relief Act",
+        "introduced": "2025-03-27",
+        "sponsor": "R000612",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2462"
+      },
+      {
         "id": "hr1656-119",
         "label": "H.R. 1656",
         "title": "PLUS for Veterans Act of 2025",
@@ -2415,16 +2395,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1656"
-      },
-      {
-        "id": "hres229-119",
-        "label": "H.Res. 229",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-03-21",
-        "sponsor": "G000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/229"
       },
       {
         "id": "hr2199-119",
@@ -2445,6 +2415,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2205"
+      },
+      {
+        "id": "hres229-119",
+        "label": "H.Res. 229",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-03-18",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/229"
       },
       {
         "id": "hr2102-119",
@@ -2505,6 +2485,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1719"
+      },
+      {
+        "id": "hr1896-119",
+        "label": "H.R. 1896",
+        "title": "Renewable Fuel for Ocean-Going Vessels Act",
+        "introduced": "2025-03-06",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1896"
       },
       {
         "id": "hr1949-119",
@@ -2697,6 +2687,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1232"
       },
       {
+        "id": "hr1246-119",
+        "label": "H.R. 1246",
+        "title": "Investing in Rural America Act of 2025",
+        "introduced": "2025-02-12",
+        "sponsor": "F000470",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1246"
+      },
+      {
         "id": "hr1262-119",
         "label": "H.R. 1262",
         "title": "Mikaela Naylon Give Kids a Chance Act",
@@ -2725,16 +2725,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1269"
-      },
-      {
-        "id": "hr478-119",
-        "label": "H.R. 478",
-        "title": "Promoting New Bank Formation Act",
-        "introduced": "2025-02-10",
-        "sponsor": "B001282",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
       },
       {
         "id": "hr1041-119",
@@ -2957,6 +2947,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/431"
       },
       {
+        "id": "hr478-119",
+        "label": "H.R. 478",
+        "title": "Promoting New Bank Formation Act",
+        "introduced": "2025-01-16",
+        "sponsor": "B001282",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
+      },
+      {
         "id": "hr539-119",
         "label": "H.R. 539",
         "title": "Chiropractic Medicare Coverage Modernization Act of 2025",
@@ -3102,30 +3102,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 385 of 389 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 385,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.3,
+      "score": 97.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 254 of 261 party-split votes (97.3%).",
+      "explanation": "Voted with Republicans on 243 of 250 party-split votes (97.2%).",
       "inputs": {
-        "votesCounted": 261,
-        "votesWithParty": 254,
+        "votesCounted": 250,
+        "votesWithParty": 243,
         "votesAgainstParty": 7,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3212,7 +3212,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "O000172",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Alexandria Ocasio-Cortez",
   "first": "Alexandria",
   "last": "Ocasio-Cortez",
@@ -148,13 +148,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 721,
+    "held": 742,
+    "cast": 723,
     "missed": 19,
     "present": 2,
     "partyLinePct": 99.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -424,36 +454,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -461,7 +461,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 16,
-    "cosponsoredCount": 396,
+    "cosponsoredCount": 397,
     "sponsored": [
       {
         "id": "hr11508-119",
@@ -723,8 +723,8 @@
         "stage": "introduced",
         "cosponsors": 3,
         "cosponsorParties": {
-          "D": 1,
-          "R": 2
+          "R": 2,
+          "D": 1
         },
         "latestAction": {
           "date": "2025-01-13",
@@ -734,6 +734,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "hres1708-119",
+        "label": "H.Res. 1708",
+        "title": "Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.",
+        "introduced": "2026-12-17",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1708"
+      },
       {
         "id": "hr11440-119",
         "label": "H.R. 11440",
@@ -803,16 +813,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10986"
-      },
-      {
-        "id": "hr2339-119",
-        "label": "H.R. 2339",
-        "title": "Children’s Health Protection Act of 2025",
-        "introduced": "2026-10-29",
-        "sponsor": "N000002",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2339"
       },
       {
         "id": "hres1641-119",
@@ -1145,16 +1145,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9195"
       },
       {
-        "id": "hconres84-119",
-        "label": "H.Con.Res. 84",
-        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
-        "introduced": "2026-06-03",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
-      },
-      {
         "id": "hconres108-119",
         "label": "H.Con.Res. 108",
         "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from hostilities in Lebanon.",
@@ -1285,6 +1275,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1170"
       },
       {
+        "id": "hconres84-119",
+        "label": "H.Con.Res. 84",
+        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
+        "introduced": "2026-04-13",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
+      },
+      {
         "id": "hr8235-119",
         "label": "H.R. 8235",
         "title": "Books Save Lives Act",
@@ -1363,16 +1363,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7960"
-      },
-      {
-        "id": "hr6951-119",
-        "label": "H.R. 6951",
-        "title": "Stop Unfair Medicaid Recoveries Act",
-        "introduced": "2026-03-16",
-        "sponsor": "S001145",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6951"
       },
       {
         "id": "hr7867-119",
@@ -1575,16 +1565,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/996"
       },
       {
-        "id": "hr6694-119",
-        "label": "H.R. 6694",
-        "title": "To designate the facility of the United States Postal Service located at 130 North Winton Road in Rochester, New York, as the \"Lieutenant James N. Lyons Post Office\".",
-        "introduced": "2026-01-13",
-        "sponsor": "M001206",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6694"
-      },
-      {
         "id": "hconres68-119",
         "label": "H.Con.Res. 68",
         "title": "To direct the removal of United States Armed Forces from Venezuela that have not been authorized by Congress.",
@@ -1603,6 +1583,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5664"
+      },
+      {
+        "id": "hr6951-119",
+        "label": "H.R. 6951",
+        "title": "Stop Unfair Medicaid Recoveries Act",
+        "introduced": "2026-01-06",
+        "sponsor": "S001145",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6951"
       },
       {
         "id": "hr1734-119",
@@ -1655,14 +1645,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6767"
       },
       {
-        "id": "hr6318-119",
-        "label": "H.R. 6318",
-        "title": "No GOUGE Act",
-        "introduced": "2025-12-11",
-        "sponsor": "D000216",
+        "id": "hr6694-119",
+        "label": "H.R. 6694",
+        "title": "To designate the facility of the United States Postal Service located at 130 North Winton Road in Rochester, New York, as the \"Lieutenant James N. Lyons Post Office\".",
+        "introduced": "2025-12-12",
+        "sponsor": "M001206",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6318"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6694"
       },
       {
         "id": "hres946-119",
@@ -1733,6 +1723,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/64"
+      },
+      {
+        "id": "hr6318-119",
+        "label": "H.R. 6318",
+        "title": "No GOUGE Act",
+        "introduced": "2025-11-28",
+        "sponsor": "D000216",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6318"
       },
       {
         "id": "hr6176-119",
@@ -1935,16 +1935,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1054"
       },
       {
-        "id": "hconres51-119",
-        "label": "H.Con.Res. 51",
-        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
-        "introduced": "2025-10-21",
-        "sponsor": "O000173",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
-      },
-      {
         "id": "hr5762-119",
         "label": "H.R. 5762",
         "title": "New York-New Jersey Watershed Protection Act of 2025",
@@ -2035,14 +2025,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5599"
       },
       {
-        "id": "hr5151-119",
-        "label": "H.R. 5151",
-        "title": "Quiet Communities Act of 2025",
-        "introduced": "2025-09-19",
-        "sponsor": "M001188",
+        "id": "hconres51-119",
+        "label": "H.Con.Res. 51",
+        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
+        "introduced": "2025-09-23",
+        "sponsor": "O000173",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5151"
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
       },
       {
         "id": "hr5509-119",
@@ -2225,16 +2215,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5361"
       },
       {
-        "id": "hr1706-119",
-        "label": "H.R. 1706",
-        "title": "To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
-        "introduced": "2025-09-11",
-        "sponsor": "K000402",
-        "sponsorParty": "D",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1706"
-      },
-      {
         "id": "hr5309-119",
         "label": "H.R. 5309",
         "title": "Congressional Tribute to Constance Baker Motley Act of 2025",
@@ -2293,6 +2273,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5206"
+      },
+      {
+        "id": "hr5151-119",
+        "label": "H.R. 5151",
+        "title": "Quiet Communities Act of 2025",
+        "introduced": "2025-09-04",
+        "sponsor": "M001188",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5151"
       },
       {
         "id": "hr5106-119",
@@ -2383,16 +2373,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3828"
-      },
-      {
-        "id": "hr4337-119",
-        "label": "H.R. 4337",
-        "title": "Congressional Oversight Access Act",
-        "introduced": "2025-08-08",
-        "sponsor": "L000602",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4337"
       },
       {
         "id": "hr4890-119",
@@ -2643,6 +2623,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/577"
+      },
+      {
+        "id": "hr4337-119",
+        "label": "H.R. 4337",
+        "title": "Congressional Oversight Access Act",
+        "introduced": "2025-07-10",
+        "sponsor": "L000602",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4337"
       },
       {
         "id": "hres575-119",
@@ -3655,6 +3645,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/17"
       },
       {
+        "id": "hr2339-119",
+        "label": "H.R. 2339",
+        "title": "Children’s Health Protection Act of 2025",
+        "introduced": "2025-03-25",
+        "sponsor": "N000002",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2339"
+      },
+      {
         "id": "hconres21-119",
         "label": "H.Con.Res. 21",
         "title": "Recognizing the significance of equal pay and the disparity between wages paid to men and women.",
@@ -4065,6 +4065,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1700"
       },
       {
+        "id": "hr1706-119",
+        "label": "H.R. 1706",
+        "title": "To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
+        "introduced": "2025-02-27",
+        "sponsor": "K000402",
+        "sponsorParty": "D",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1706"
+      },
+      {
         "id": "hres168-119",
         "label": "H.Res. 168",
         "title": "Reaffirming the United States commitment to respecting the sovereignty of Mexico and condemning calls for military action in Mexico without Mexico's consent and congressional authorization.",
@@ -4385,16 +4395,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/116"
       },
       {
-        "id": "hr323-119",
-        "label": "H.R. 323",
-        "title": "To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
-        "introduced": "2025-02-04",
-        "sponsor": "T000478",
-        "sponsorParty": "R",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/323"
-      },
-      {
         "id": "hr924-119",
         "label": "H.R. 924",
         "title": "NO BAN Act",
@@ -4443,16 +4443,6 @@
         "sponsorParty": "D",
         "stage": "became_law",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/973"
-      },
-      {
-        "id": "hr397-119",
-        "label": "H.R. 397",
-        "title": "To designate the facility of the United States Postal Service located at 216 Cumberland Street in Rochester, New York, as the \"Minister Franklin Florence Memorial Post Office\".",
-        "introduced": "2025-01-31",
-        "sponsor": "M001206",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/397"
       },
       {
         "id": "hr846-119",
@@ -4645,6 +4635,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/381"
       },
       {
+        "id": "hr397-119",
+        "label": "H.R. 397",
+        "title": "To designate the facility of the United States Postal Service located at 216 Cumberland Street in Rochester, New York, as the \"Minister Franklin Florence Memorial Post Office\".",
+        "introduced": "2025-01-14",
+        "sponsor": "M001206",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/397"
+      },
+      {
         "id": "hr247-119",
         "label": "H.R. 247",
         "title": "Health Care Affordability Act of 2025",
@@ -4653,6 +4653,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/247"
+      },
+      {
+        "id": "hr323-119",
+        "label": "H.R. 323",
+        "title": "To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
+        "introduced": "2025-01-09",
+        "sponsor": "T000478",
+        "sponsorParty": "R",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/323"
       },
       {
         "id": "hres23-119",
@@ -4700,30 +4710,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.4,
+      "score": 96.3,
       "band": "good",
-      "explanation": "Voted in 375 of 389 roll calls (96.4%) held in the last 365 days.",
+      "explanation": "Voted in 366 of 380 roll calls (96.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 375,
+        "votesHeld": 380,
+        "votesCast": 366,
         "votesMissed": 14,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Democrats on 252 of 254 party-split votes (99.2%).",
+      "explanation": "Voted with Democrats on 241 of 243 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 254,
-        "votesWithParty": 252,
+        "votesCounted": 243,
+        "votesWithParty": 241,
         "votesAgainstParty": 2,
-        "skippedLopsided": 86,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4810,7 +4820,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

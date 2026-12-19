@@ -1,6 +1,6 @@
 {
   "id": "H001052",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Andy Harris",
   "first": "Andy",
   "last": "Harris",
@@ -158,13 +158,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 721,
+    "held": 742,
+    "cast": 723,
     "missed": 19,
     "present": 3,
     "partyLinePct": 96.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -434,36 +464,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -478,9 +478,9 @@
         "label": "H.R. 11214",
         "title": "Monetary Metals Tax Neutrality Act of 2026",
         "introduced": "2026-12-03",
-        "policyArea": null,
+        "policyArea": "Taxation",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-12-03",
@@ -586,16 +586,6 @@
       }
     ],
     "cosponsored": [
-      {
-        "id": "hr629-119",
-        "label": "H.R. 629",
-        "title": "Ending Chemical Abortions Act of 2025",
-        "introduced": "2026-12-02",
-        "sponsor": "O000175",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/629"
-      },
       {
         "id": "hr8784-119",
         "label": "H.R. 8784",
@@ -947,16 +937,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7186"
       },
       {
-        "id": "hr8403-119",
-        "label": "H.R. 8403",
-        "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
-        "introduced": "2026-04-22",
-        "sponsor": "C001087",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8403"
-      },
-      {
         "id": "hr6400-119",
         "label": "H.R. 6400",
         "title": "Rx ACCESS Act",
@@ -965,6 +945,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6400"
+      },
+      {
+        "id": "hr8403-119",
+        "label": "H.R. 8403",
+        "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
+        "introduced": "2026-04-21",
+        "sponsor": "C001087",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8403"
       },
       {
         "id": "hr8374-119",
@@ -1000,7 +990,7 @@
         "id": "hres1132-119",
         "label": "H.Res. 1132",
         "title": "Expressing support for the designation of March 24, 2026, as \"National Agriculture Day\" and celebrating the importance of agriculture as one of the most impactful industries in the United States.",
-        "introduced": "2026-03-27",
+        "introduced": "2026-03-24",
         "sponsor": "A000379",
         "sponsorParty": "R",
         "stage": "introduced",
@@ -1065,16 +1055,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7611"
-      },
-      {
-        "id": "hr1698-119",
-        "label": "H.R. 1698",
-        "title": "Law Enforcement Protection and Privacy Act of 2025",
-        "introduced": "2026-02-03",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1698"
       },
       {
         "id": "hres1022-119",
@@ -1165,16 +1145,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6972"
-      },
-      {
-        "id": "hr6219-119",
-        "label": "H.R. 6219",
-        "title": "Conscience Protections for Medical Residents Act",
-        "introduced": "2026-01-07",
-        "sponsor": "M001210",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr6930-119",
@@ -1275,6 +1245,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6213"
+      },
+      {
+        "id": "hr6219-119",
+        "label": "H.R. 6219",
+        "title": "Conscience Protections for Medical Residents Act",
+        "introduced": "2025-11-20",
+        "sponsor": "M001210",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6219"
       },
       {
         "id": "hr2337-119",
@@ -1537,16 +1517,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/702"
       },
       {
-        "id": "hr1623-119",
-        "label": "H.R. 1623",
-        "title": "SCREEN Act",
-        "introduced": "2025-09-10",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1623"
-      },
-      {
         "id": "hr5267-119",
         "label": "H.R. 5267",
         "title": "American Franchise Act",
@@ -1797,16 +1767,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4201"
       },
       {
-        "id": "hres220-119",
-        "label": "H.Res. 220",
-        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
-        "introduced": "2025-06-17",
-        "sponsor": "S000522",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
-      },
-      {
         "id": "hr4002-119",
         "label": "H.R. 4002",
         "title": "Patient Access to Higher Quality Health Care Act of 2025",
@@ -1937,16 +1897,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514"
       },
       {
-        "id": "hr513-119",
-        "label": "H.R. 513",
-        "title": "Offshore Lands Authorities Act of 2025",
-        "introduced": "2025-05-19",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/513"
-      },
-      {
         "id": "hr3492-119",
         "label": "H.R. 3492",
         "title": "Protect Children’s Innocence Act",
@@ -1975,16 +1925,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3277"
-      },
-      {
-        "id": "hr2202-119",
-        "label": "H.R. 2202",
-        "title": "End Taxpayer Funding of Gender Experimentation Act of 2025",
-        "introduced": "2025-05-07",
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2202"
       },
       {
         "id": "hr2387-119",
@@ -2177,16 +2117,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/850"
       },
       {
-        "id": "hr34-119",
-        "label": "H.R. 34",
-        "title": "LASSO Act",
-        "introduced": "2025-03-18",
-        "sponsor": "G000565",
-        "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/34"
-      },
-      {
         "id": "hr2191-119",
         "label": "H.R. 2191",
         "title": "Physician Led and Rural Access to Quality Care Act",
@@ -2195,6 +2125,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2191"
+      },
+      {
+        "id": "hr2202-119",
+        "label": "H.R. 2202",
+        "title": "End Taxpayer Funding of Gender Experimentation Act of 2025",
+        "introduced": "2025-03-18",
+        "sponsor": "L000578",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2202"
       },
       {
         "id": "hr2222-119",
@@ -2285,6 +2225,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2081"
+      },
+      {
+        "id": "hres220-119",
+        "label": "H.Res. 220",
+        "title": "Expressing the sense of Congress regarding the need to designate Nigeria a Country of Particular Concern for engaging in and tolerating systematic, ongoing, and egregious violations of religious freedom, and for other purposes.",
+        "introduced": "2025-03-11",
+        "sponsor": "S000522",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/220"
       },
       {
         "id": "hres204-119",
@@ -2387,6 +2337,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1691"
       },
       {
+        "id": "hr1698-119",
+        "label": "H.R. 1698",
+        "title": "Law Enforcement Protection and Privacy Act of 2025",
+        "introduced": "2025-02-27",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1698"
+      },
+      {
         "id": "hr1718-119",
         "label": "H.R. 1718",
         "title": "Justice Thurgood Marshall National Historic Site Establishment Act of 2025",
@@ -2395,6 +2355,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1718"
+      },
+      {
+        "id": "hr1623-119",
+        "label": "H.R. 1623",
+        "title": "SCREEN Act",
+        "introduced": "2025-02-26",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1623"
       },
       {
         "id": "hr1632-119",
@@ -2677,16 +2647,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1028"
       },
       {
-        "id": "hr778-119",
-        "label": "H.R. 778",
-        "title": "Safeguarding American Workers’ Benefits Act",
-        "introduced": "2025-01-31",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
-      },
-      {
         "id": "hr845-119",
         "label": "H.R. 845",
         "title": "Pet and Livestock Protection Act",
@@ -2755,6 +2715,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/750"
+      },
+      {
+        "id": "hr778-119",
+        "label": "H.R. 778",
+        "title": "Safeguarding American Workers’ Benefits Act",
+        "introduced": "2025-01-28",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
       },
       {
         "id": "hr795-119",
@@ -2997,6 +2967,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/627"
       },
       {
+        "id": "hr629-119",
+        "label": "H.R. 629",
+        "title": "Ending Chemical Abortions Act of 2025",
+        "introduced": "2025-01-22",
+        "sponsor": "O000175",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/629"
+      },
+      {
         "id": "hr632-119",
         "label": "H.R. 632",
         "title": "Protecting Life on College Campus Act of 2025",
@@ -3085,6 +3065,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/503"
+      },
+      {
+        "id": "hr513-119",
+        "label": "H.R. 513",
+        "title": "Offshore Lands Authorities Act of 2025",
+        "introduced": "2025-01-16",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/513"
       },
       {
         "id": "hr516-119",
@@ -3347,6 +3337,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/30"
       },
       {
+        "id": "hr34-119",
+        "label": "H.R. 34",
+        "title": "LASSO Act",
+        "introduced": "2025-01-03",
+        "sponsor": "G000565",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/34"
+      },
+      {
         "id": "hr38-119",
         "label": "H.R. 38",
         "title": "Constitutional Concealed Carry Reciprocity Act of 2025",
@@ -3382,30 +3382,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.2,
+      "score": 97.1,
       "band": "good",
-      "explanation": "Voted in 378 of 389 roll calls (97.2%) held in the last 365 days.",
+      "explanation": "Voted in 369 of 380 roll calls (97.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 378,
+        "votesHeld": 380,
+        "votesCast": 369,
         "votesMissed": 11,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 93.8,
+      "score": 93.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 244 of 260 party-split votes (93.8%).",
+      "explanation": "Voted with Republicans on 233 of 249 party-split votes (93.6%).",
       "inputs": {
-        "votesCounted": 260,
-        "votesWithParty": 244,
+        "votesCounted": 249,
+        "votesWithParty": 233,
         "votesAgainstParty": 16,
-        "skippedLopsided": 83,
+        "skippedLopsided": 85,
         "skippedNotPartisan": 34,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3437,7 +3437,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 9.1,
+      "score": 9.0,
       "band": "poor",
       "explanation": "5% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -3447,7 +3447,7 @@
           "other": 0
         },
         "billsICosponsored": {
-          "same": 232,
+          "same": 233,
           "other": 11
         },
         "targetShare": 0.5,
@@ -3490,7 +3490,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

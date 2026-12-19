@@ -1,6 +1,6 @@
 {
   "id": "V000081",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Nydia M. Velázquez",
   "first": "Nydia",
   "last": "Velázquez",
@@ -152,13 +152,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
+    "held": 742,
     "cast": 681,
-    "missed": 59,
+    "missed": 61,
     "present": 2,
     "partyLinePct": 99.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -428,36 +458,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -465,7 +465,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 49,
-    "cosponsoredCount": 522,
+    "cosponsoredCount": 523,
     "sponsored": [
       {
         "id": "hr11528-119",
@@ -698,23 +698,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/106"
       },
       {
-        "id": "hr8563-119",
-        "label": "H.R. 8563",
-        "title": "Investing in the American Dream Act",
-        "introduced": "2026-05-21",
-        "policyArea": "Commerce",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "D": 26
-        },
-        "latestAction": {
-          "date": "2026-04-28",
-          "text": "Referred to the House Committee on Small Business."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8563"
-      },
-      {
         "id": "hr7855-119",
         "label": "H.R. 7855",
         "title": "GAAME Act of 2026",
@@ -778,6 +761,23 @@
           "text": "Referred to the House Committee on Financial Services."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/169"
+      },
+      {
+        "id": "hr8563-119",
+        "label": "H.R. 8563",
+        "title": "Investing in the American Dream Act",
+        "introduced": "2026-04-28",
+        "policyArea": "Commerce",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "D": 26
+        },
+        "latestAction": {
+          "date": "2026-04-28",
+          "text": "Referred to the House Committee on Small Business."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8563"
       },
       {
         "id": "hr8534-119",
@@ -1280,6 +1280,16 @@
     ],
     "cosponsored": [
       {
+        "id": "hr11533-119",
+        "label": "H.R. 11533",
+        "title": "To require the Bureau of Consumer Financial Protection to meets its statutory purpose, to stabilize the funding mechanism of such Bureau, and to secure adequate staffing for such Bureau, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "W000187",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11533"
+      },
+      {
         "id": "hr11428-119",
         "label": "H.R. 11428",
         "title": "To amend the Higher Education Act of 1965, to add a work-study program for off-campus community service at selected after-school activities, and for other purposes.",
@@ -1448,16 +1458,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10807"
-      },
-      {
-        "id": "hr8254-119",
-        "label": "H.R. 8254",
-        "title": "Water Access and Affordability Act",
-        "introduced": "2026-10-06",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8254"
       },
       {
         "id": "hconres123-119",
@@ -1850,16 +1850,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/114"
       },
       {
-        "id": "hr4682-119",
-        "label": "H.R. 4682",
-        "title": "End Solitary Confinement Act",
-        "introduced": "2026-07-16",
-        "sponsor": "K000400",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4682"
-      },
-      {
         "id": "hr9745-119",
         "label": "H.R. 9745",
         "title": "Orlin’s Law",
@@ -2030,16 +2020,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8850"
       },
       {
-        "id": "hconres84-119",
-        "label": "H.Con.Res. 84",
-        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
-        "introduced": "2026-06-03",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
-      },
-      {
         "id": "hconres108-119",
         "label": "H.Con.Res. 108",
         "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from hostilities in Lebanon.",
@@ -2068,16 +2048,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1324"
-      },
-      {
-        "id": "hr7733-119",
-        "label": "H.R. 7733",
-        "title": "Ensuring OB–GYN Care in Prisons Act",
-        "introduced": "2026-05-20",
-        "sponsor": "F000477",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7733"
       },
       {
         "id": "hr8932-119",
@@ -2370,6 +2340,26 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1170"
       },
       {
+        "id": "hr8254-119",
+        "label": "H.R. 8254",
+        "title": "Water Access and Affordability Act",
+        "introduced": "2026-04-13",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8254"
+      },
+      {
+        "id": "hconres84-119",
+        "label": "H.Con.Res. 84",
+        "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon.",
+        "introduced": "2026-04-13",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/84"
+      },
+      {
         "id": "hr8235-119",
         "label": "H.R. 8235",
         "title": "Books Save Lives Act",
@@ -2398,16 +2388,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/155"
-      },
-      {
-        "id": "hres1147-119",
-        "label": "H.Res. 1147",
-        "title": "Recognizing the United States legacy of dismissed pain and denied autonomy in women's health care, and affirming the Federal Government's duty to protect individual dignity and advance patient-centered care in women's health.",
-        "introduced": "2026-04-02",
-        "sponsor": "A000381",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1147"
       },
       {
         "id": "hres1151-119",
@@ -2448,6 +2428,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8160"
+      },
+      {
+        "id": "hres1147-119",
+        "label": "H.Res. 1147",
+        "title": "Recognizing the United States legacy of dismissed pain and denied autonomy in women's health care, and affirming the Federal Government's duty to protect individual dignity and advance patient-centered care in women's health.",
+        "introduced": "2026-03-30",
+        "sponsor": "A000381",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1147"
       },
       {
         "id": "hconres82-119",
@@ -2578,6 +2568,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1106"
+      },
+      {
+        "id": "hr7733-119",
+        "label": "H.R. 7733",
+        "title": "Ensuring OB–GYN Care in Prisons Act",
+        "introduced": "2026-02-26",
+        "sponsor": "F000477",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7733"
       },
       {
         "id": "hr7685-119",
@@ -2780,26 +2780,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/996"
       },
       {
-        "id": "hr6694-119",
-        "label": "H.R. 6694",
-        "title": "To designate the facility of the United States Postal Service located at 130 North Winton Road in Rochester, New York, as the \"Lieutenant James N. Lyons Post Office\".",
-        "introduced": "2026-01-13",
-        "sponsor": "M001206",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6694"
-      },
-      {
-        "id": "hr6591-119",
-        "label": "H.R. 6591",
-        "title": "Computer Science for All Act of 2025",
-        "introduced": "2026-01-12",
-        "sponsor": "R000620",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6591"
-      },
-      {
         "id": "hr6983-119",
         "label": "H.R. 6983",
         "title": "PRICE Act",
@@ -2920,14 +2900,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6706"
       },
       {
-        "id": "hr6318-119",
-        "label": "H.R. 6318",
-        "title": "No GOUGE Act",
-        "introduced": "2025-12-11",
-        "sponsor": "D000216",
+        "id": "hr6694-119",
+        "label": "H.R. 6694",
+        "title": "To designate the facility of the United States Postal Service located at 130 North Winton Road in Rochester, New York, as the \"Lieutenant James N. Lyons Post Office\".",
+        "introduced": "2025-12-12",
+        "sponsor": "M001206",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6318"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6694"
       },
       {
         "id": "hr6644-119",
@@ -2968,6 +2948,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6574"
+      },
+      {
+        "id": "hr6591-119",
+        "label": "H.R. 6591",
+        "title": "Computer Science for All Act of 2025",
+        "introduced": "2025-12-10",
+        "sponsor": "R000620",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6591"
       },
       {
         "id": "hconres65-119",
@@ -3050,14 +3040,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/64"
       },
       {
-        "id": "hr4872-119",
-        "label": "H.R. 4872",
-        "title": "Ending Homelessness Act of 2025",
+        "id": "hr6318-119",
+        "label": "H.R. 6318",
+        "title": "No GOUGE Act",
         "introduced": "2025-11-28",
-        "sponsor": "W000187",
+        "sponsor": "D000216",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6318"
       },
       {
         "id": "hres914-119",
@@ -3270,16 +3260,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5816"
       },
       {
-        "id": "hconres51-119",
-        "label": "H.Con.Res. 51",
-        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
-        "introduced": "2025-10-21",
-        "sponsor": "O000173",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
-      },
-      {
         "id": "hr5774-119",
         "label": "H.R. 5774",
         "title": "Every Child Deserves a Head Start Act of 2025",
@@ -3380,16 +3360,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/56"
       },
       {
-        "id": "hr5319-119",
-        "label": "H.R. 5319",
-        "title": "LINE Act",
-        "introduced": "2025-10-03",
-        "sponsor": "K000400",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5319"
-      },
-      {
         "id": "hr5673-119",
         "label": "H.R. 5673",
         "title": "Stop the Trump Electricity Price Hikes Act",
@@ -3478,6 +3448,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/757"
+      },
+      {
+        "id": "hconres51-119",
+        "label": "H.Con.Res. 51",
+        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
+        "introduced": "2025-09-23",
+        "sponsor": "O000173",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
       },
       {
         "id": "hres748-119",
@@ -3570,16 +3550,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/715"
       },
       {
-        "id": "hr3128-119",
-        "label": "H.R. 3128",
-        "title": "Improving Diaper Affordability Act of 2025",
-        "introduced": "2025-09-16",
-        "sponsor": "W000822",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3128"
-      },
-      {
         "id": "hr5390-119",
         "label": "H.R. 5390",
         "title": "FAMILY Act",
@@ -3620,16 +3590,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5361"
       },
       {
-        "id": "hr1706-119",
-        "label": "H.R. 1706",
-        "title": "To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
-        "introduced": "2025-09-11",
-        "sponsor": "K000402",
-        "sponsorParty": "D",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1706"
-      },
-      {
         "id": "hr5309-119",
         "label": "H.R. 5309",
         "title": "Congressional Tribute to Constance Baker Motley Act of 2025",
@@ -3638,6 +3598,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5309"
+      },
+      {
+        "id": "hr5319-119",
+        "label": "H.R. 5319",
+        "title": "LINE Act",
+        "introduced": "2025-09-11",
+        "sponsor": "K000400",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5319"
       },
       {
         "id": "hr5333-119",
@@ -3780,6 +3750,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/115"
       },
       {
+        "id": "hr4872-119",
+        "label": "H.R. 4872",
+        "title": "Ending Homelessness Act of 2025",
+        "introduced": "2025-08-05",
+        "sponsor": "W000187",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
+      },
+      {
         "id": "hr4888-119",
         "label": "H.R. 4888",
         "title": "Reproductive Rights are Human Rights Act of 2025",
@@ -3798,16 +3778,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4849"
-      },
-      {
-        "id": "hres569-119",
-        "label": "H.Res. 569",
-        "title": "Affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, elementary, secondary, and higher education systems, government programs, the military, and our society.",
-        "introduced": "2025-08-01",
-        "sponsor": "E000297",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/569"
       },
       {
         "id": "hr4796-119",
@@ -3898,6 +3868,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4664"
+      },
+      {
+        "id": "hr4682-119",
+        "label": "H.R. 4682",
+        "title": "End Solitary Confinement Act",
+        "introduced": "2025-07-23",
+        "sponsor": "K000400",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4682"
       },
       {
         "id": "hr4731-119",
@@ -4008,16 +3988,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/592"
-      },
-      {
-        "id": "hr3986-119",
-        "label": "H.R. 3986",
-        "title": "Small Business Liberation Act",
-        "introduced": "2025-07-16",
-        "sponsor": "M001234",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
       },
       {
         "id": "hr4443-119",
@@ -4134,8 +4104,8 @@
         "label": "H.Res. 579",
         "title": "Supporting the designation of July as Uterine Fibroids Awareness Month.",
         "introduced": "2025-07-14",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "S001157",
+        "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/579"
       },
@@ -4148,6 +4118,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4318"
+      },
+      {
+        "id": "hres569-119",
+        "label": "H.Res. 569",
+        "title": "Affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, elementary, secondary, and higher education systems, government programs, the military, and our society.",
+        "introduced": "2025-07-10",
+        "sponsor": "E000297",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/569"
       },
       {
         "id": "hres575-119",
@@ -4348,6 +4328,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3971"
+      },
+      {
+        "id": "hr3986-119",
+        "label": "H.R. 3986",
+        "title": "Small Business Liberation Act",
+        "introduced": "2025-06-12",
+        "sponsor": "M001234",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
       },
       {
         "id": "hconres37-119",
@@ -4590,16 +4580,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3504"
       },
       {
-        "id": "hres369-119",
-        "label": "H.Res. 369",
-        "title": "Expressing the sense of the House of Representatives that the Secretary of Health and Human Services should withdraw a reduction in public notice and comment opportunities.",
-        "introduced": "2025-05-19",
-        "sponsor": "F000468",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/369"
-      },
-      {
         "id": "hr3449-119",
         "label": "H.R. 3449",
         "title": "Stronger Communities through Better Transit Act",
@@ -4780,6 +4760,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/384"
       },
       {
+        "id": "hres369-119",
+        "label": "H.Res. 369",
+        "title": "Expressing the sense of the House of Representatives that the Secretary of Health and Human Services should withdraw a reduction in public notice and comment opportunities.",
+        "introduced": "2025-05-01",
+        "sponsor": "F000468",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/369"
+      },
+      {
         "id": "hres372-119",
         "label": "H.Res. 372",
         "title": "Recognizing the impact the stigmatization of menstruation has on the lives of women, girls, and people who menstruate, and expressing support for the designation of the month of May as \"National Menstrual Health Awareness Month\".",
@@ -4808,6 +4798,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3127"
+      },
+      {
+        "id": "hr3128-119",
+        "label": "H.R. 3128",
+        "title": "Improving Diaper Affordability Act of 2025",
+        "introduced": "2025-04-30",
+        "sponsor": "W000822",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3128"
       },
       {
         "id": "hres362-119",
@@ -4968,16 +4968,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/317"
-      },
-      {
-        "id": "hr2225-119",
-        "label": "H.R. 2225",
-        "title": "Access to Small Business Investor Capital Act",
-        "introduced": "2025-04-08",
-        "sponsor": "S000344",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2225"
       },
       {
         "id": "hr2722-119",
@@ -5290,6 +5280,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2190"
       },
       {
+        "id": "hr2225-119",
+        "label": "H.R. 2225",
+        "title": "Access to Small Business Investor Capital Act",
+        "introduced": "2025-03-18",
+        "sponsor": "S000344",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2225"
+      },
+      {
         "id": "hr2102-119",
         "label": "H.R. 2102",
         "title": "Major Richard Star Act",
@@ -5458,16 +5458,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/18"
-      },
-      {
-        "id": "hr1378-119",
-        "label": "H.R. 1378",
-        "title": "To amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands.",
-        "introduced": "2025-03-06",
-        "sponsor": "E000298",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1378"
       },
       {
         "id": "hr1918-119",
@@ -5650,6 +5640,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1684"
       },
       {
+        "id": "hr1706-119",
+        "label": "H.R. 1706",
+        "title": "To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
+        "introduced": "2025-02-27",
+        "sponsor": "K000402",
+        "sponsorParty": "D",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1706"
+      },
+      {
         "id": "hr1715-119",
         "label": "H.R. 1715",
         "title": "Public Health Funding Restoration Act",
@@ -5720,16 +5720,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/63"
       },
       {
-        "id": "hr1145-119",
-        "label": "H.R. 1145",
-        "title": "Nobody Elected Elon Musk Act",
-        "introduced": "2025-02-26",
-        "sponsor": "S001218",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
-      },
-      {
         "id": "hr1589-119",
         "label": "H.R. 1589",
         "title": "American Dream and Promise Act of 2025",
@@ -5780,16 +5770,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1568"
       },
       {
-        "id": "hr1183-119",
-        "label": "H.R. 1183",
-        "title": "Fair Play for Women Act",
-        "introduced": "2025-02-24",
-        "sponsor": "A000370",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1183"
-      },
-      {
         "id": "hres160-119",
         "label": "H.Res. 160",
         "title": "Recognizing January 2025 as \"National Mentoring Month\".",
@@ -5838,6 +5818,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1410"
+      },
+      {
+        "id": "hr1378-119",
+        "label": "H.R. 1378",
+        "title": "To amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands.",
+        "introduced": "2025-02-14",
+        "sponsor": "E000298",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1378"
       },
       {
         "id": "hres141-119",
@@ -5950,6 +5940,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/54"
       },
       {
+        "id": "hr1183-119",
+        "label": "H.R. 1183",
+        "title": "Fair Play for Women Act",
+        "introduced": "2025-02-11",
+        "sponsor": "A000370",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1183"
+      },
+      {
         "id": "hr1189-119",
         "label": "H.R. 1189",
         "title": "National Plan for Epilepsy Act",
@@ -5978,6 +5978,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1111"
+      },
+      {
+        "id": "hr1145-119",
+        "label": "H.R. 1145",
+        "title": "Nobody Elected Elon Musk Act",
+        "introduced": "2025-02-07",
+        "sponsor": "S001218",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
       },
       {
         "id": "hr1061-119",
@@ -6100,16 +6110,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/116"
       },
       {
-        "id": "hr323-119",
-        "label": "H.R. 323",
-        "title": "To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
-        "introduced": "2025-02-04",
-        "sponsor": "T000478",
-        "sponsorParty": "R",
-        "stage": "passed_both",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/323"
-      },
-      {
         "id": "hr909-119",
         "label": "H.R. 909",
         "title": "Crime Victims Fund Stabilization Act of 2025",
@@ -6188,16 +6188,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/94"
-      },
-      {
-        "id": "hr397-119",
-        "label": "H.R. 397",
-        "title": "To designate the facility of the United States Postal Service located at 216 Cumberland Street in Rochester, New York, as the \"Minister Franklin Florence Memorial Post Office\".",
-        "introduced": "2025-01-31",
-        "sponsor": "M001206",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/397"
       },
       {
         "id": "hr835-119",
@@ -6370,16 +6360,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/630"
       },
       {
-        "id": "hres52-119",
-        "label": "H.Res. 52",
-        "title": "Recognizing and honoring the work of community organizations and individuals who create and maintain services and educational programs for marginalized groups ensuring the resilience and prosperity of members of the LGBTQIA+ community.",
-        "introduced": "2025-01-22",
-        "sponsor": "W000822",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/52"
-      },
-      {
         "id": "hr484-119",
         "label": "H.R. 484",
         "title": "Food Deserts Act",
@@ -6398,6 +6378,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/485"
+      },
+      {
+        "id": "hres52-119",
+        "label": "H.Res. 52",
+        "title": "Recognizing and honoring the work of community organizations and individuals who create and maintain services and educational programs for marginalized groups ensuring the resilience and prosperity of members of the LGBTQIA+ community.",
+        "introduced": "2025-01-16",
+        "sponsor": "W000822",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/52"
       },
       {
         "id": "hr429-119",
@@ -6420,6 +6410,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/433"
       },
       {
+        "id": "hr397-119",
+        "label": "H.R. 397",
+        "title": "To designate the facility of the United States Postal Service located at 216 Cumberland Street in Rochester, New York, as the \"Minister Franklin Florence Memorial Post Office\".",
+        "introduced": "2025-01-14",
+        "sponsor": "M001206",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/397"
+      },
+      {
         "id": "hr247-119",
         "label": "H.R. 247",
         "title": "Health Care Affordability Act of 2025",
@@ -6438,6 +6438,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/307"
+      },
+      {
+        "id": "hr323-119",
+        "label": "H.R. 323",
+        "title": "To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
+        "introduced": "2025-01-09",
+        "sponsor": "T000478",
+        "sponsorParty": "R",
+        "stage": "passed_both",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/323"
       },
       {
         "id": "hres23-119",
@@ -6505,28 +6515,28 @@
   },
   "meters": {
     "attendance": {
-      "score": 86.9,
+      "score": 86.1,
       "band": "good",
-      "explanation": "Voted in 338 of 389 roll calls (86.9%) held in the last 365 days.",
+      "explanation": "Voted in 327 of 380 roll calls (86.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 338,
-        "votesMissed": 51,
+        "votesHeld": 380,
+        "votesCast": 327,
+        "votesMissed": 53,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 99.2,
+      "score": 99.1,
       "band": "good",
-      "explanation": "Voted with Democrats on 234 of 236 party-split votes (99.2%).",
+      "explanation": "Voted with Democrats on 223 of 225 party-split votes (99.1%).",
       "inputs": {
-        "votesCounted": 236,
-        "votesWithParty": 234,
+        "votesCounted": 225,
+        "votesWithParty": 223,
         "votesAgainstParty": 2,
         "skippedLopsided": 69,
         "skippedNotPartisan": 32,
@@ -6570,7 +6580,7 @@
           "other": 11
         },
         "billsICosponsored": {
-          "same": 368,
+          "same": 369,
           "other": 33
         },
         "targetShare": 0.5,
@@ -6615,7 +6625,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

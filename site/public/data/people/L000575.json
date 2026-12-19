@@ -1,6 +1,6 @@
 {
   "id": "L000575",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "James Lankford",
   "first": "James",
   "last": "Lankford",
@@ -208,13 +208,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 967,
+    "held": 975,
+    "cast": 969,
     "missed": 6,
     "present": 0,
     "partyLinePct": 99.8,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -444,28 +474,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -746,10 +754,10 @@
         "introduced": "2026-05-21",
         "policyArea": "Economics and Public Finance",
         "stage": "reported",
-        "cosponsors": 23,
+        "cosponsors": 24,
         "cosponsorParties": {
-          "R": 17,
-          "D": 6
+          "D": 6,
+          "R": 18
         },
         "latestAction": {
           "date": "2026-06-01",
@@ -1179,9 +1187,9 @@
         "introduced": "2025-05-14",
         "policyArea": "Health",
         "stage": "committee_action",
-        "cosponsors": 22,
+        "cosponsors": 23,
         "cosponsorParties": {
-          "R": 22
+          "R": 23
         },
         "latestAction": {
           "date": "2026-03-19",
@@ -1287,24 +1295,6 @@
           "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2741; text: CR S2739-2740)"
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/196"
-      },
-      {
-        "id": "s317-119",
-        "label": "S. 317",
-        "title": "Charitable Act",
-        "introduced": "2025-04-10",
-        "policyArea": "Taxation",
-        "stage": "introduced",
-        "cosponsors": 23,
-        "cosponsorParties": {
-          "R": 12,
-          "D": 11
-        },
-        "latestAction": {
-          "date": "2025-01-29",
-          "text": "Read twice and referred to the Committee on Finance."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/317"
       },
       {
         "id": "s1428-119",
@@ -1641,6 +1631,24 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/378"
       },
       {
+        "id": "s317-119",
+        "label": "S. 317",
+        "title": "Charitable Act",
+        "introduced": "2025-01-29",
+        "policyArea": "Taxation",
+        "stage": "introduced",
+        "cosponsors": 23,
+        "cosponsorParties": {
+          "D": 11,
+          "R": 12
+        },
+        "latestAction": {
+          "date": "2025-01-29",
+          "text": "Read twice and referred to the Committee on Finance."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/317"
+      },
+      {
         "id": "s270-119",
         "label": "S. 270",
         "title": "Natural Disaster Resilience and Recovery Accountability Act",
@@ -1947,16 +1955,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/971"
-      },
-      {
-        "id": "s4576-119",
-        "label": "S. 4576",
-        "title": "Jewish American Security Act",
-        "introduced": "2026-11-19",
-        "sponsor": "R000608",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
       },
       {
         "id": "sres964-119",
@@ -2529,6 +2527,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/823"
       },
       {
+        "id": "s4576-119",
+        "label": "S. 4576",
+        "title": "Jewish American Security Act",
+        "introduced": "2026-05-19",
+        "sponsor": "R000608",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4576"
+      },
+      {
         "id": "sres738-119",
         "label": "S.Res. 738",
         "title": "A resolution recognizing the significance of Jewish American Heritage Month and calling on elected officials and civil society leaders to counter antisemitism.",
@@ -3059,16 +3067,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3709"
       },
       {
-        "id": "s3627-119",
-        "label": "S. 3627",
-        "title": "Pregnant Students’ Rights Act",
-        "introduced": "2026-01-27",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
-      },
-      {
         "id": "s3697-119",
         "label": "S. 3697",
         "title": "SAVE Moms and Babies Act of 2026",
@@ -3137,6 +3135,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2993"
+      },
+      {
+        "id": "s3627-119",
+        "label": "S. 3627",
+        "title": "Pregnant Students’ Rights Act",
+        "introduced": "2026-01-13",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
       },
       {
         "id": "s3584-119",
@@ -3649,16 +3657,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2311"
       },
       {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
-      },
-      {
         "id": "s2277-119",
         "label": "S. 2277",
         "title": "GPS Resiliency Report Act",
@@ -4129,16 +4127,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1547"
       },
       {
-        "id": "s978-119",
-        "label": "S. 978",
-        "title": "HELPER Act of 2025",
-        "introduced": "2025-04-30",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
-      },
-      {
         "id": "s1458-119",
         "label": "S. 1458",
         "title": "Adoption Tax Credit Refundability Act of 2025",
@@ -4457,6 +4445,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1064"
+      },
+      {
+        "id": "s978-119",
+        "label": "S. 978",
+        "title": "HELPER Act of 2025",
+        "introduced": "2025-03-12",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/978"
       },
       {
         "id": "s983-119",
@@ -4937,6 +4935,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/481"
+      },
+      {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "sres66-119",
@@ -5504,30 +5512,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.8,
+      "score": 98.7,
       "band": "good",
-      "explanation": "Voted in 316 of 320 roll calls (98.8%) held in the last 365 days.",
+      "explanation": "Voted in 312 of 316 roll calls (98.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 316,
+        "votesHeld": 316,
+        "votesCast": 312,
         "votesMissed": 4,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 282 of 283 party-split votes (99.6%).",
+      "explanation": "Voted with Republicans on 276 of 277 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 283,
-        "votesWithParty": 282,
+        "votesCounted": 277,
+        "votesWithParty": 276,
         "votesAgainstParty": 1,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -5616,7 +5624,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

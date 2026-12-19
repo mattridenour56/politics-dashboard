@@ -1,6 +1,6 @@
 {
   "id": "M001234",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Kelly Morrison",
   "first": "Kelly",
   "last": "Morrison",
@@ -164,13 +164,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 738,
+    "held": 742,
+    "cast": 740,
     "missed": 2,
     "present": 3,
     "partyLinePct": 98.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -440,36 +470,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -665,24 +665,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6215"
       },
       {
-        "id": "hr3821-119",
-        "label": "H.R. 3821",
-        "title": "ADINA Act",
-        "introduced": "2025-11-04",
-        "policyArea": "Health",
-        "stage": "introduced",
-        "cosponsors": 25,
-        "cosponsorParties": {
-          "R": 8,
-          "D": 17
-        },
-        "latestAction": {
-          "date": "2025-06-06",
-          "text": "Referred to the House Committee on Energy and Commerce."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
-      },
-      {
         "id": "hr5202-119",
         "label": "H.R. 5202",
         "title": "BABIES Act",
@@ -733,23 +715,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4520"
       },
       {
-        "id": "hr3986-119",
-        "label": "H.R. 3986",
-        "title": "Small Business Liberation Act",
-        "introduced": "2025-07-16",
-        "policyArea": "Commerce",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "D": 26
-        },
-        "latestAction": {
-          "date": "2025-06-12",
-          "text": "Referred to the House Committee on Ways and Means."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
-      },
-      {
         "id": "hres519-119",
         "label": "H.Res. 519",
         "title": "Condemning the attacks on Minnesota lawmakers in Brooklyn Park and Champlin, Minnesota, and calling for unity and the rejection of political violence in Minnesota and across the United States.",
@@ -766,6 +731,41 @@
           "text": "Motion to reconsider laid on the table Agreed to without objection."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/519"
+      },
+      {
+        "id": "hr3986-119",
+        "label": "H.R. 3986",
+        "title": "Small Business Liberation Act",
+        "introduced": "2025-06-12",
+        "policyArea": "Commerce",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "D": 26
+        },
+        "latestAction": {
+          "date": "2025-06-12",
+          "text": "Referred to the House Committee on Ways and Means."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
+      },
+      {
+        "id": "hr3821-119",
+        "label": "H.R. 3821",
+        "title": "ADINA Act",
+        "introduced": "2025-06-06",
+        "policyArea": "Health",
+        "stage": "introduced",
+        "cosponsors": 25,
+        "cosponsorParties": {
+          "R": 8,
+          "D": 17
+        },
+        "latestAction": {
+          "date": "2025-06-06",
+          "text": "Referred to the House Committee on Energy and Commerce."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
       },
       {
         "id": "hr3408-119",
@@ -864,16 +864,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10977"
-      },
-      {
-        "id": "hr7014-119",
-        "label": "H.R. 7014",
-        "title": "To provide for the designation of Burma for temporary protected status.",
-        "introduced": "2026-11-09",
-        "sponsor": "H001058",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7014"
       },
       {
         "id": "hres1646-119",
@@ -1016,16 +1006,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9693"
       },
       {
-        "id": "hr5123-119",
-        "label": "H.R. 5123",
-        "title": "Indoor Air Quality and Healthy Schools Act of 2025",
-        "introduced": "2026-07-02",
-        "sponsor": "T000469",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5123"
-      },
-      {
         "id": "hr9420-119",
         "label": "H.R. 9420",
         "title": "Reproductive Health Care Training Act of 2026",
@@ -1058,7 +1038,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1096,16 +1076,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7437"
       },
       {
-        "id": "hr8563-119",
-        "label": "H.R. 8563",
-        "title": "Investing in the American Dream Act",
-        "introduced": "2026-05-21",
-        "sponsor": "V000081",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8563"
-      },
-      {
         "id": "hres1319-119",
         "label": "H.Res. 1319",
         "title": "Ending child poverty.",
@@ -1124,16 +1094,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8914"
-      },
-      {
-        "id": "hr8494-119",
-        "label": "H.R. 8494",
-        "title": "To prohibit the Department of Homeland Security from entering into, modifying, extending, or renewing, any contract or intergovernmental service agreement to establish or operate any new immigration detention model, including the use of warehouses, modular facilities, soft-sided structures, tent systems, and processing centers.",
-        "introduced": "2026-05-19",
-        "sponsor": "T000481",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8494"
       },
       {
         "id": "hr6157-119",
@@ -1184,6 +1144,26 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1087"
+      },
+      {
+        "id": "hr8563-119",
+        "label": "H.R. 8563",
+        "title": "Investing in the American Dream Act",
+        "introduced": "2026-04-28",
+        "sponsor": "V000081",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8563"
+      },
+      {
+        "id": "hr8494-119",
+        "label": "H.R. 8494",
+        "title": "To prohibit the Department of Homeland Security from entering into, modifying, extending, or renewing, any contract or intergovernmental service agreement to establish or operate any new immigration detention model, including the use of warehouses, modular facilities, soft-sided structures, tent systems, and processing centers.",
+        "introduced": "2026-04-23",
+        "sponsor": "T000481",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8494"
       },
       {
         "id": "hr8421-119",
@@ -1436,6 +1416,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7024"
       },
       {
+        "id": "hr7014-119",
+        "label": "H.R. 7014",
+        "title": "To provide for the designation of Burma for temporary protected status.",
+        "introduced": "2026-01-12",
+        "sponsor": "H001058",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7014"
+      },
+      {
         "id": "hconres69-119",
         "label": "H.Con.Res. 69",
         "title": "Recognizing the 15th Anniversary of the January 8, 2011, Tucson, Arizona, shooting and honoring the survivors, victims, and former Congresswoman Gabby Giffords, a gun violence survivor, and one of the Nation's most influential voices of courage in the fight to end gun violence.",
@@ -1464,26 +1454,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/68"
-      },
-      {
-        "id": "hr4721-119",
-        "label": "H.R. 4721",
-        "title": "Healthy H2O Act",
-        "introduced": "2026-01-02",
-        "sponsor": "R000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4721"
-      },
-      {
-        "id": "hr1027-119",
-        "label": "H.R. 1027",
-        "title": "QUIET Act",
-        "introduced": "2025-12-16",
-        "sponsor": "S001225",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1027"
       },
       {
         "id": "hr6731-119",
@@ -1766,16 +1736,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5740"
       },
       {
-        "id": "hr4461-119",
-        "label": "H.R. 4461",
-        "title": "To amend section 2112 of title 44, United States Code, to appropriately limit donations to Presidential Libraries and Centers.",
-        "introduced": "2025-10-08",
-        "sponsor": "M001217",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4461"
-      },
-      {
         "id": "hr5660-119",
         "label": "H.R. 5660",
         "title": "Pay Our Military Act",
@@ -1886,16 +1846,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/121"
       },
       {
-        "id": "hr2940-119",
-        "label": "H.R. 2940",
-        "title": "Advancing Water Reuse Act",
-        "introduced": "2025-09-09",
-        "sponsor": "L000585",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2940"
-      },
-      {
         "id": "hr5221-119",
         "label": "H.R. 5221",
         "title": "PART Act",
@@ -1924,6 +1874,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/677"
+      },
+      {
+        "id": "hr5123-119",
+        "label": "H.R. 5123",
+        "title": "Indoor Air Quality and Healthy Schools Act of 2025",
+        "introduced": "2025-09-03",
+        "sponsor": "T000469",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5123"
       },
       {
         "id": "hres669-119",
@@ -2026,6 +1986,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4628"
       },
       {
+        "id": "hr4721-119",
+        "label": "H.R. 4721",
+        "title": "Healthy H2O Act",
+        "introduced": "2025-07-23",
+        "sponsor": "R000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4721"
+      },
+      {
         "id": "hr4731-119",
         "label": "H.R. 4731",
         "title": "Resident Physician Shortage Reduction Act of 2025",
@@ -2124,6 +2094,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4443"
+      },
+      {
+        "id": "hr4461-119",
+        "label": "H.R. 4461",
+        "title": "To amend section 2112 of title 44, United States Code, to appropriately limit donations to Presidential Libraries and Centers.",
+        "introduced": "2025-07-16",
+        "sponsor": "M001217",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4461"
       },
       {
         "id": "hr4382-119",
@@ -2484,6 +2464,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3013"
+      },
+      {
+        "id": "hr2940-119",
+        "label": "H.R. 2940",
+        "title": "Advancing Water Reuse Act",
+        "introduced": "2025-04-17",
+        "sponsor": "L000585",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2940"
       },
       {
         "id": "hres332-119",
@@ -3306,6 +3296,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1004"
       },
       {
+        "id": "hr1027-119",
+        "label": "H.R. 1027",
+        "title": "QUIET Act",
+        "introduced": "2025-02-05",
+        "sponsor": "S001225",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1027"
+      },
+      {
         "id": "hres116-119",
         "label": "H.Res. 116",
         "title": "Condemning the pardons for individuals who were found guilty of assaulting Capitol Police Officers.",
@@ -3563,28 +3563,28 @@
     "attendance": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted in 389 of 389 roll calls (100.0%) held in the last 365 days.",
+      "explanation": "Voted in 380 of 380 roll calls (100.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 389,
+        "votesHeld": 380,
+        "votesCast": 380,
         "votesMissed": 0,
         "presentAnswers": 2,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.5,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted with Democrats on 258 of 262 party-split votes (98.5%).",
+      "explanation": "Voted with Democrats on 247 of 251 party-split votes (98.4%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 258,
+        "votesCounted": 251,
+        "votesWithParty": 247,
         "votesAgainstParty": 4,
-        "skippedLopsided": 88,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -3671,7 +3671,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

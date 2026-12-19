@@ -1,6 +1,6 @@
 {
   "id": "J000295",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "David P. Joyce",
   "first": "David",
   "last": "Joyce",
@@ -207,13 +207,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 716,
+    "held": 742,
+    "cast": 718,
     "missed": 24,
     "present": 2,
     "partyLinePct": 92.3,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -483,45 +513,32 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 22,
+    "sponsoredCount": 23,
     "cosponsoredCount": 141,
     "sponsored": [
+      {
+        "id": "hr11551-119",
+        "label": "H.R. 11551",
+        "title": "Commission on the American Workforce Act",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on Education and Workforce."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11551"
+      },
       {
         "id": "hr11062-119",
         "label": "H.R. 11062",
@@ -538,24 +555,6 @@
           "text": "Referred to the House Committee on the Judiciary."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/11062"
-      },
-      {
-        "id": "hr3593-119",
-        "label": "H.R. 3593",
-        "title": "Title VIII Nursing Workforce Reauthorization Act of 2025",
-        "introduced": "2026-09-24",
-        "policyArea": "Health",
-        "stage": "committee_action",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "D": 11,
-          "R": 11
-        },
-        "latestAction": {
-          "date": "2025-09-10",
-          "text": "Forwarded by Subcommittee to Full Committee by Voice Vote."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3593"
       },
       {
         "id": "hr9471-119",
@@ -694,6 +693,24 @@
           "text": "Placed on the Union Calendar, Calendar No. 193."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5166"
+      },
+      {
+        "id": "hr3593-119",
+        "label": "H.R. 3593",
+        "title": "Title VIII Nursing Workforce Reauthorization Act of 2025",
+        "introduced": "2025-05-23",
+        "policyArea": "Health",
+        "stage": "committee_action",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "D": 11,
+          "R": 11
+        },
+        "latestAction": {
+          "date": "2025-09-10",
+          "text": "Forwarded by Subcommittee to Full Committee by Voice Vote."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3593"
       },
       {
         "id": "hres389-119",
@@ -1032,16 +1049,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1552"
       },
       {
-        "id": "hr8691-119",
-        "label": "H.R. 8691",
-        "title": "Nursing is a Professional Degree Act",
-        "introduced": "2026-08-20",
-        "sponsor": "K000399",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8691"
-      },
-      {
         "id": "hres1481-119",
         "label": "H.Res. 1481",
         "title": "Honoring the life and legacy of the Honorable Kay Granger, a Representative from the State of Texas.",
@@ -1050,16 +1057,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1481"
-      },
-      {
-        "id": "hr2717-119",
-        "label": "H.R. 2717",
-        "title": "Servicewomen and Veterans Menopause Research Act",
-        "introduced": "2026-08-03",
-        "sponsor": "H001085",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2717"
       },
       {
         "id": "hr9641-119",
@@ -1114,7 +1111,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1182,16 +1179,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1314"
       },
       {
-        "id": "hr392-119",
-        "label": "H.R. 392",
-        "title": "PRECEPT Nurses Act",
-        "introduced": "2026-05-19",
-        "sponsor": "K000399",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/392"
-      },
-      {
         "id": "hres1295-119",
         "label": "H.Res. 1295",
         "title": "Expressing support for the designation of May 17, 2026, as \"DIPG Awareness Day\" to raise awareness and encourage research into cures for diffuse intrinsic pontine glioma (DIPG) and pediatric cancers in general.",
@@ -1218,8 +1205,18 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+      },
+      {
+        "id": "hr8691-119",
+        "label": "H.R. 8691",
+        "title": "Nursing is a Professional Degree Act",
+        "introduced": "2026-05-07",
+        "sponsor": "K000399",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8691"
       },
       {
         "id": "hres1229-119",
@@ -1240,16 +1237,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/222"
-      },
-      {
-        "id": "hr8317-119",
-        "label": "H.R. 8317",
-        "title": "Tech to Save Moms Act",
-        "introduced": "2026-04-23",
-        "sponsor": "W000788",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8317"
       },
       {
         "id": "hr8481-119",
@@ -1282,6 +1269,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8302"
       },
       {
+        "id": "hr8317-119",
+        "label": "H.R. 8317",
+        "title": "Tech to Save Moms Act",
+        "introduced": "2026-04-15",
+        "sponsor": "W000788",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8317"
+      },
+      {
         "id": "hr8205-119",
         "label": "H.R. 8205",
         "title": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026",
@@ -1302,16 +1299,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8193"
       },
       {
-        "id": "hres1137-119",
-        "label": "H.Res. 1137",
-        "title": "Recognizing the 100th anniversary of the creation of the Sporting Arms and Ammunition Manufacturers' Institute, Inc., and commending its work establishing industry standards that ensure the safe interoperability of firearms and ammunition.",
-        "introduced": "2026-04-02",
-        "sponsor": "H001101",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1137"
-      },
-      {
         "id": "hr7970-119",
         "label": "H.R. 7970",
         "title": "STOP Nitazenes Act",
@@ -1320,6 +1307,16 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7970"
+      },
+      {
+        "id": "hres1137-119",
+        "label": "H.Res. 1137",
+        "title": "Recognizing the 100th anniversary of the creation of the Sporting Arms and Ammunition Manufacturers' Institute, Inc., and commending its work establishing industry standards that ensure the safe interoperability of firearms and ammunition.",
+        "introduced": "2026-03-25",
+        "sponsor": "H001101",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1137"
       },
       {
         "id": "hres1129-119",
@@ -1462,16 +1459,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/67"
       },
       {
-        "id": "hr4901-119",
-        "label": "H.R. 4901",
-        "title": "WWII Nurses Congressional Gold Medal Act",
-        "introduced": "2026-01-14",
-        "sponsor": "S001196",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4901"
-      },
-      {
         "id": "hr6960-119",
         "label": "H.R. 6960",
         "title": "Thomas M. Conway Veterans Access to Resources in the Workplace Act",
@@ -1612,16 +1599,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/744"
       },
       {
-        "id": "hres716-119",
-        "label": "H.Res. 716",
-        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
-        "introduced": "2025-09-17",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
-      },
-      {
         "id": "hr4963-119",
         "label": "H.R. 4963",
         "title": "Marijuana 1-to-3 Act of 2025",
@@ -1650,6 +1627,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2642"
+      },
+      {
+        "id": "hres716-119",
+        "label": "H.Res. 716",
+        "title": "Supporting the designation of the week of September 15 through September 19, 2025, as \"National Clean Energy Week\".",
+        "introduced": "2025-09-15",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/716"
       },
       {
         "id": "hr5309-119",
@@ -1690,6 +1677,16 @@
         "sponsorParty": "D",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2234"
+      },
+      {
+        "id": "hr4901-119",
+        "label": "H.R. 4901",
+        "title": "WWII Nurses Congressional Gold Medal Act",
+        "introduced": "2025-08-05",
+        "sponsor": "S001196",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4901"
       },
       {
         "id": "hr4635-119",
@@ -1860,6 +1857,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3028"
+      },
+      {
+        "id": "hr2717-119",
+        "label": "H.R. 2717",
+        "title": "Servicewomen and Veterans Menopause Research Act",
+        "introduced": "2025-04-08",
+        "sponsor": "H001085",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2717"
       },
       {
         "id": "hr2548-119",
@@ -2302,6 +2309,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/452"
       },
       {
+        "id": "hr392-119",
+        "label": "H.R. 392",
+        "title": "PRECEPT Nurses Act",
+        "introduced": "2025-01-14",
+        "sponsor": "K000399",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/392"
+      },
+      {
         "id": "hr21-119",
         "label": "H.R. 21",
         "title": "Born-Alive Abortion Survivors Protection Act",
@@ -2327,30 +2344,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.4,
+      "score": 97.1,
       "band": "good",
-      "explanation": "Voted in 375 of 389 roll calls (96.4%) held in the last 365 days.",
+      "explanation": "Voted in 369 of 380 roll calls (97.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 375,
-        "votesMissed": 14,
+        "votesHeld": 380,
+        "votesCast": 369,
+        "votesMissed": 11,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 91.7,
+      "score": 91.4,
       "band": "good",
-      "explanation": "Voted with Republicans on 231 of 252 party-split votes (91.7%).",
+      "explanation": "Voted with Republicans on 223 of 244 party-split votes (91.4%).",
       "inputs": {
-        "votesCounted": 252,
-        "votesWithParty": 231,
+        "votesCounted": 244,
+        "votesWithParty": 223,
         "votesAgainstParty": 21,
-        "skippedLopsided": 85,
+        "skippedLopsided": 87,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2358,14 +2375,14 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 47.5,
+      "score": 45.2,
       "band": "fair",
-      "explanation": "5 of 20 sponsored bills got out of committee; average 0.95 progress points per bill (2 = full score).",
+      "explanation": "5 of 21 sponsored bills got out of committee; average 0.90 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 20,
+        "billsIntroduced": 21,
         "advancedPastCommittee": 5,
         "byStage": {
-          "introduced": 14,
+          "introduced": 15,
           "passed_one_chamber": 2,
           "committee_action": 1,
           "reported": 2,
@@ -2388,10 +2405,10 @@
       "band": "good",
       "explanation": "55% of cosponsors on their bills are from the other party; 26% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 18,
+        "myBillsWithCosponsors": 19,
         "cosponsorsOnMyBills": {
           "same": 220,
-          "other": 265
+          "other": 266
         },
         "billsICosponsored": {
           "same": 81,
@@ -2399,7 +2416,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.546,
+          "others_cosponsor_my_bills": 0.547,
           "i_cosponsor_their_bills": 0.264
         },
         "weightsUsed": {
@@ -2439,7 +2456,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

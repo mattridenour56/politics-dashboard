@@ -1,6 +1,6 @@
 {
   "id": "B001296",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Brendan F. Boyle",
   "first": "Brendan",
   "last": "Boyle",
@@ -187,13 +187,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 709,
+    "held": 742,
+    "cast": 711,
     "missed": 31,
     "present": 2,
     "partyLinePct": 95.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -463,45 +493,47 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 24,
+    "sponsoredCount": 26,
     "cosponsoredCount": 333,
     "sponsored": [
+      {
+        "id": "hr11538-119",
+        "label": "H.R. 11538",
+        "title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on luxury private jets, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 0,
+        "cosponsorParties": {},
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on Ways and Means."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11538"
+      },
+      {
+        "id": "hr11539-119",
+        "label": "H.R. 11539",
+        "title": "To amend the Internal Revenue Code of 1986 to provide a public safety wellness credit.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "R": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on Ways and Means."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11539"
+      },
       {
         "id": "hr11039-119",
         "label": "H.R. 11039",
@@ -922,16 +954,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10153"
       },
       {
-        "id": "hr9921-119",
-        "label": "H.R. 9921",
-        "title": "American Shipyard Investment Act of 2026",
-        "introduced": "2026-11-17",
-        "sponsor": "M001224",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9921"
-      },
-      {
         "id": "hr2925-119",
         "label": "H.R. 2925",
         "title": "Maritime Fuel Tax Parity Act",
@@ -1012,16 +1034,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10473"
       },
       {
-        "id": "hr7945-119",
-        "label": "H.R. 7945",
-        "title": "Nitrous Oxide Safety Act of 2026",
-        "introduced": "2026-09-15",
-        "sponsor": "M001225",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7945"
-      },
-      {
         "id": "hr10397-119",
         "label": "H.R. 10397",
         "title": "Survivors’ Rights Restitution Act of 2026",
@@ -1072,16 +1084,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10063"
       },
       {
-        "id": "hr6324-119",
-        "label": "H.R. 6324",
-        "title": "Retirement Simplification and Clarity Act",
-        "introduced": "2026-08-03",
-        "sponsor": "P000613",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
-      },
-      {
         "id": "hr8980-119",
         "label": "H.R. 8980",
         "title": "Holiday Pay Act",
@@ -1110,6 +1112,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8471"
+      },
+      {
+        "id": "hr9921-119",
+        "label": "H.R. 9921",
+        "title": "American Shipyard Investment Act of 2026",
+        "introduced": "2026-07-23",
+        "sponsor": "M001224",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9921"
       },
       {
         "id": "hr9874-119",
@@ -1162,16 +1174,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/652"
       },
       {
-        "id": "hr3223-119",
-        "label": "H.R. 3223",
-        "title": "To amend the Internal Revenue Code of 1986 to establish procedures relating to the attribution of errors in the case of third party payors of payroll taxes, and for other purposes.",
-        "introduced": "2026-07-09",
-        "sponsor": "T000460",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3223"
-      },
-      {
         "id": "hr9568-119",
         "label": "H.R. 9568",
         "title": "HUSTLE Act",
@@ -1214,7 +1216,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1318,7 +1320,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1582,6 +1584,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7961"
       },
       {
+        "id": "hr7945-119",
+        "label": "H.R. 7945",
+        "title": "Nitrous Oxide Safety Act of 2026",
+        "introduced": "2026-03-16",
+        "sponsor": "M001225",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7945"
+      },
+      {
         "id": "hr7917-119",
         "label": "H.R. 7917",
         "title": "Fair Wages for Home Care Workers Act",
@@ -1822,16 +1834,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7100"
       },
       {
-        "id": "hr4901-119",
-        "label": "H.R. 4901",
-        "title": "WWII Nurses Congressional Gold Medal Act",
-        "introduced": "2026-01-14",
-        "sponsor": "S001196",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4901"
-      },
-      {
         "id": "hres996-119",
         "label": "H.Res. 996",
         "title": "Impeaching Kristi Lynn Arnold Noem, Secretary of Homeland Security, for high crimes and misdemeanors.",
@@ -2060,6 +2062,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/915"
+      },
+      {
+        "id": "hr6324-119",
+        "label": "H.R. 6324",
+        "title": "Retirement Simplification and Clarity Act",
+        "introduced": "2025-11-28",
+        "sponsor": "P000613",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6324"
       },
       {
         "id": "hr4840-119",
@@ -2502,6 +2514,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4896"
       },
       {
+        "id": "hr4901-119",
+        "label": "H.R. 4901",
+        "title": "WWII Nurses Congressional Gold Medal Act",
+        "introduced": "2025-08-05",
+        "sponsor": "S001196",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4901"
+      },
+      {
         "id": "hr4849-119",
         "label": "H.R. 4849",
         "title": "Protecting Health Care and Lowering Costs Act of 2025",
@@ -2912,14 +2934,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3261"
       },
       {
-        "id": "hres267-119",
-        "label": "H.Res. 267",
-        "title": "Recognizing the 10th Anniversary of Educators Rising.",
+        "id": "hr3223-119",
+        "label": "H.R. 3223",
+        "title": "To amend the Internal Revenue Code of 1986 to establish procedures relating to the attribution of errors in the case of third party payors of payroll taxes, and for other purposes.",
         "introduced": "2025-05-06",
-        "sponsor": "R000617",
+        "sponsor": "T000460",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/267"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3223"
       },
       {
         "id": "hr3184-119",
@@ -3182,16 +3204,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/314"
       },
       {
-        "id": "hr2225-119",
-        "label": "H.R. 2225",
-        "title": "Access to Small Business Investor Capital Act",
-        "introduced": "2025-04-08",
-        "sponsor": "S000344",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2225"
-      },
-      {
         "id": "hr2736-119",
         "label": "H.R. 2736",
         "title": "Public Service Freedom to Negotiate Act of 2025",
@@ -3302,6 +3314,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2410"
       },
       {
+        "id": "hres267-119",
+        "label": "H.Res. 267",
+        "title": "Recognizing the 10th Anniversary of Educators Rising.",
+        "introduced": "2025-03-27",
+        "sponsor": "R000617",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/267"
+      },
+      {
         "id": "hr2368-119",
         "label": "H.R. 2368",
         "title": "Raise the Age Act of 2025",
@@ -3370,6 +3392,16 @@
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2189"
+      },
+      {
+        "id": "hr2225-119",
+        "label": "H.R. 2225",
+        "title": "Access to Small Business Investor Capital Act",
+        "introduced": "2025-03-18",
+        "sponsor": "S000344",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2225"
       },
       {
         "id": "hjres77-119",
@@ -4112,16 +4144,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/609"
       },
       {
-        "id": "hr469-119",
-        "label": "H.R. 469",
-        "title": "Semiquincentennial Congressional Time Capsule Act",
-        "introduced": "2025-01-21",
-        "sponsor": "W000822",
-        "sponsorParty": "D",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/469"
-      },
-      {
         "id": "hr579-119",
         "label": "H.R. 579",
         "title": "Recruiting Families Using Data Act of 2025",
@@ -4182,6 +4204,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/452"
       },
       {
+        "id": "hr469-119",
+        "label": "H.R. 469",
+        "title": "Semiquincentennial Congressional Time Capsule Act",
+        "introduced": "2025-01-15",
+        "sponsor": "W000822",
+        "sponsorParty": "D",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/469"
+      },
+      {
         "id": "hres33-119",
         "label": "H.Res. 33",
         "title": "Supporting the goals and ideals of Korean American Day.",
@@ -4237,30 +4269,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.4,
+      "score": 96.3,
       "band": "good",
-      "explanation": "Voted in 375 of 389 roll calls (96.4%) held in the last 365 days.",
+      "explanation": "Voted in 366 of 380 roll calls (96.3%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 375,
+        "votesHeld": 380,
+        "votesCast": 366,
         "votesMissed": 14,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 95.8,
+      "score": 95.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 248 of 259 party-split votes (95.8%).",
+      "explanation": "Voted with Democrats on 237 of 248 party-split votes (95.6%).",
       "inputs": {
-        "votesCounted": 259,
-        "votesWithParty": 248,
+        "votesCounted": 248,
+        "votesWithParty": 237,
         "votesAgainstParty": 11,
-        "skippedLopsided": 80,
+        "skippedLopsided": 82,
         "skippedNotPartisan": 35,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4268,14 +4300,14 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 10.5,
+      "score": 9.5,
       "band": "poor",
-      "explanation": "1 of 19 sponsored bills got out of committee; average 0.21 progress points per bill (2 = full score).",
+      "explanation": "1 of 21 sponsored bills got out of committee; average 0.19 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 19,
+        "billsIntroduced": 21,
         "advancedPastCommittee": 1,
         "byStage": {
-          "introduced": 18,
+          "introduced": 20,
           "passed_one_chamber": 1
         },
         "commemorative": 0,
@@ -4291,14 +4323,14 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 34.9,
+      "score": 35.2,
       "band": "poor",
-      "explanation": "3% of cosponsors on their bills are from the other party; 32% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "4% of cosponsors on their bills are from the other party; 32% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 12,
+        "myBillsWithCosponsors": 13,
         "cosponsorsOnMyBills": {
           "same": 273,
-          "other": 9
+          "other": 10
         },
         "billsICosponsored": {
           "same": 183,
@@ -4306,7 +4338,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.032,
+          "others_cosponsor_my_bills": 0.035,
           "i_cosponsor_their_bills": 0.317
         },
         "weightsUsed": {
@@ -4346,7 +4378,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

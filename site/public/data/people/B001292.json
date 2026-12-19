@@ -1,6 +1,6 @@
 {
   "id": "B001292",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Donald S. Beyer, Jr.",
   "first": "Donald",
   "last": "Beyer",
@@ -167,13 +167,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 723,
+    "held": 742,
+    "cast": 725,
     "missed": 17,
-    "present": 6,
+    "present": 7,
     "partyLinePct": 99.2,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "P",
+        "positionText": "Present",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -443,45 +473,50 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 65,
+    "sponsoredCount": 67,
     "cosponsoredCount": 381,
     "sponsored": [
+      {
+        "id": "hr11535-119",
+        "label": "H.R. 11535",
+        "title": "To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 2,
+        "cosponsorParties": {
+          "R": 1,
+          "D": 1
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on Armed Services."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11535"
+      },
+      {
+        "id": "hr11536-119",
+        "label": "H.R. 11536",
+        "title": "To amend the Food, Agriculture, Conservation, and Trade Act of 1990 to add food nutrient quality and density as an area of focus for centers of excellence at 1890s Institutions, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 3,
+        "cosponsorParties": {
+          "D": 3
+        },
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on Agriculture."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11536"
+      },
       {
         "id": "hr11471-119",
         "label": "H.R. 11471",
@@ -595,24 +630,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9977"
       },
       {
-        "id": "hr5544-119",
-        "label": "H.R. 5544",
-        "title": "Ejiao Act of 2025",
-        "introduced": "2026-07-20",
-        "policyArea": "Foreign Trade and International Finance",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "R": 8,
-          "D": 14
-        },
-        "latestAction": {
-          "date": "2025-09-23",
-          "text": "Referred to the Committee on Ways and Means, and in addition to the Committees on Natural Resources, Foreign Affairs, Homeland Security, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5544"
-      },
-      {
         "id": "hr9729-119",
         "label": "H.R. 9729",
         "title": "Human Authority over Autonomous Weapons Act of 2026",
@@ -717,23 +734,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9261"
       },
       {
-        "id": "hr9183-119",
-        "label": "H.R. 9183",
-        "title": "Artificial Intelligence Environmental Impacts Act of 2026",
-        "introduced": "2026-06-23",
-        "policyArea": "Environmental Protection",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "D": 22
-        },
-        "latestAction": {
-          "date": "2026-06-08",
-          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9183"
-      },
-      {
         "id": "hr9213-119",
         "label": "H.R. 9213",
         "title": "American Electric Rail Mapping Act of 2026",
@@ -785,6 +785,23 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9182"
       },
       {
+        "id": "hr9183-119",
+        "label": "H.R. 9183",
+        "title": "Artificial Intelligence Environmental Impacts Act of 2026",
+        "introduced": "2026-06-08",
+        "policyArea": "Environmental Protection",
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "D": 22
+        },
+        "latestAction": {
+          "date": "2026-06-08",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9183"
+      },
+      {
         "id": "hr9047-119",
         "label": "H.R. 9047",
         "title": "Arlington National Cemetery Viewshed Protection Act",
@@ -822,7 +839,7 @@
         "id": "hr8919-119",
         "label": "H.R. 8919",
         "title": "To nullify the decision and order of the Endangered Species Committee with respect to certain oil and gas activities, and for other purposes.",
-        "introduced": "2026-05-21",
+        "introduced": "2026-05-20",
         "policyArea": "Environmental Protection",
         "stage": "introduced",
         "cosponsors": 24,
@@ -1220,10 +1237,10 @@
         "introduced": "2025-11-18",
         "policyArea": "Transportation and Public Works",
         "stage": "introduced",
-        "cosponsors": 13,
+        "cosponsors": 31,
         "cosponsorParties": {
           "R": 6,
-          "D": 7
+          "D": 25
         },
         "latestAction": {
           "date": "2025-11-19",
@@ -1282,6 +1299,24 @@
           "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5674"
+      },
+      {
+        "id": "hr5544-119",
+        "label": "H.R. 5544",
+        "title": "Ejiao Act of 2025",
+        "introduced": "2025-09-23",
+        "policyArea": "Foreign Trade and International Finance",
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "R": 8,
+          "D": 14
+        },
+        "latestAction": {
+          "date": "2025-09-23",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committees on Natural Resources, Foreign Affairs, Homeland Security, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5544"
       },
       {
         "id": "hr5353-119",
@@ -1394,8 +1429,8 @@
         "stage": "introduced",
         "cosponsors": 24,
         "cosponsorParties": {
-          "D": 20,
-          "R": 4
+          "R": 4,
+          "D": 20
         },
         "latestAction": {
           "date": "2025-05-15",
@@ -1427,9 +1462,9 @@
         "introduced": "2025-04-30",
         "policyArea": "Government Operations and Politics",
         "stage": "introduced",
-        "cosponsors": 25,
+        "cosponsors": 26,
         "cosponsorParties": {
-          "D": 25
+          "D": 26
         },
         "latestAction": {
           "date": "2025-04-30",
@@ -1581,9 +1616,9 @@
         "introduced": "2025-02-26",
         "policyArea": "Armed Forces and National Security",
         "stage": "introduced",
-        "cosponsors": 21,
+        "cosponsors": 22,
         "cosponsorParties": {
-          "D": 21
+          "D": 22
         },
         "latestAction": {
           "date": "2025-02-26",
@@ -1852,16 +1887,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10218"
-      },
-      {
-        "id": "hr6529-119",
-        "label": "H.R. 6529",
-        "title": "Protecting Families from AI Data Center Energy Costs Act",
-        "introduced": "2026-08-27",
-        "sponsor": "L000601",
-        "sponsorParty": "D",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6529"
       },
       {
         "id": "hr10060-119",
@@ -2152,16 +2177,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7966"
-      },
-      {
-        "id": "hr4702-119",
-        "label": "H.R. 4702",
-        "title": "National Fire Academy Reporting Act",
-        "introduced": "2026-05-04",
-        "sponsor": "M001232",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4702"
       },
       {
         "id": "hres1253-119",
@@ -2774,6 +2789,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6597"
       },
       {
+        "id": "hr6529-119",
+        "label": "H.R. 6529",
+        "title": "Protecting Families from AI Data Center Energy Costs Act",
+        "introduced": "2025-12-09",
+        "sponsor": "L000601",
+        "sponsorParty": "D",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6529"
+      },
+      {
         "id": "hr6465-119",
         "label": "H.R. 6465",
         "title": "HALT Act of 2025",
@@ -2782,16 +2807,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6465"
-      },
-      {
-        "id": "hr3188-119",
-        "label": "H.R. 3188",
-        "title": "Migratory Bird Protection Act of 2025",
-        "introduced": "2025-12-03",
-        "sponsor": "H001068",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3188"
       },
       {
         "id": "hr6397-119",
@@ -3084,26 +3099,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/824"
       },
       {
-        "id": "hconres51-119",
-        "label": "H.Con.Res. 51",
-        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
-        "introduced": "2025-10-21",
-        "sponsor": "O000173",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
-      },
-      {
-        "id": "hr5689-119",
-        "label": "H.R. 5689",
-        "title": "Shutdown Guidance for Financial Institutions Act",
-        "introduced": "2025-10-17",
-        "sponsor": "S001230",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5689"
-      },
-      {
         "id": "hr5058-119",
         "label": "H.R. 5058",
         "title": "To designate the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the \"Firefighter Trevor Brown Post Office Building\".",
@@ -3152,6 +3147,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5677"
+      },
+      {
+        "id": "hr5689-119",
+        "label": "H.R. 5689",
+        "title": "Shutdown Guidance for Financial Institutions Act",
+        "introduced": "2025-10-03",
+        "sponsor": "S001230",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5689"
       },
       {
         "id": "hr5690-119",
@@ -3224,14 +3229,14 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5572"
       },
       {
-        "id": "hr5151-119",
-        "label": "H.R. 5151",
-        "title": "Quiet Communities Act of 2025",
-        "introduced": "2025-09-19",
-        "sponsor": "M001188",
+        "id": "hconres51-119",
+        "label": "H.Con.Res. 51",
+        "title": "To direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.",
+        "introduced": "2025-09-23",
+        "sponsor": "O000173",
         "sponsorParty": "D",
         "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5151"
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/51"
       },
       {
         "id": "hr5509-119",
@@ -3394,6 +3399,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5146"
       },
       {
+        "id": "hr5151-119",
+        "label": "H.R. 5151",
+        "title": "Quiet Communities Act of 2025",
+        "introduced": "2025-09-04",
+        "sponsor": "M001188",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5151"
+      },
+      {
         "id": "hr5068-119",
         "label": "H.R. 5068",
         "title": "MORE Act",
@@ -3472,6 +3487,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4821"
+      },
+      {
+        "id": "hr4702-119",
+        "label": "H.R. 4702",
+        "title": "National Fire Academy Reporting Act",
+        "introduced": "2025-07-23",
+        "sponsor": "M001232",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4702"
       },
       {
         "id": "hr4703-119",
@@ -3844,26 +3869,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/482"
       },
       {
-        "id": "hr3527-119",
-        "label": "H.R. 3527",
-        "title": "Real Education and Access for Healthy Youth Act of 2025",
-        "introduced": "2025-06-05",
-        "sponsor": "A000370",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3527"
-      },
-      {
-        "id": "hr3623-119",
-        "label": "H.R. 3623",
-        "title": "Horse Transportation Safety Act of 2025",
-        "introduced": "2025-06-05",
-        "sponsor": "C001068",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3623"
-      },
-      {
         "id": "hr3711-119",
         "label": "H.R. 3711",
         "title": "POST GRAD Act",
@@ -3894,6 +3899,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/473"
       },
       {
+        "id": "hr3623-119",
+        "label": "H.R. 3623",
+        "title": "Horse Transportation Safety Act of 2025",
+        "introduced": "2025-05-29",
+        "sponsor": "C001068",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3623"
+      },
+      {
         "id": "hres456-119",
         "label": "H.Res. 456",
         "title": "Expressing support for the designation of the month of May 2025 as \"Progressive Supranuclear Palsy Awareness Month\".",
@@ -3912,6 +3927,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3604"
+      },
+      {
+        "id": "hr3527-119",
+        "label": "H.R. 3527",
+        "title": "Real Education and Access for Healthy Youth Act of 2025",
+        "introduced": "2025-05-21",
+        "sponsor": "A000370",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3527"
       },
       {
         "id": "hr3565-119",
@@ -4032,6 +4057,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3243"
+      },
+      {
+        "id": "hr3188-119",
+        "label": "H.R. 3188",
+        "title": "Migratory Bird Protection Act of 2025",
+        "introduced": "2025-05-05",
+        "sponsor": "H001068",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3188"
       },
       {
         "id": "hr3172-119",
@@ -5409,30 +5444,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.5,
+      "score": 98.4,
       "band": "good",
-      "explanation": "Voted in 383 of 389 roll calls (98.5%) held in the last 365 days.",
+      "explanation": "Voted in 374 of 380 roll calls (98.4%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 383,
+        "votesHeld": 380,
+        "votesCast": 374,
         "votesMissed": 6,
-        "presentAnswers": 3,
+        "presentAnswers": 4,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 98.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 254 of 257 party-split votes (98.8%).",
+      "explanation": "Voted with Democrats on 243 of 246 party-split votes (98.8%).",
       "inputs": {
-        "votesCounted": 257,
-        "votesWithParty": 254,
+        "votesCounted": 246,
+        "votesWithParty": 243,
         "votesAgainstParty": 3,
-        "skippedLopsided": 87,
+        "skippedLopsided": 88,
         "skippedNotPartisan": 36,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5442,12 +5477,12 @@
     "effectiveness": {
       "score": 0.8,
       "band": "poor",
-      "explanation": "0 of 60 sponsored bills got out of committee; average 0.02 progress points per bill (2 = full score).",
+      "explanation": "0 of 62 sponsored bills got out of committee; average 0.02 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 60,
+        "billsIntroduced": 62,
         "advancedPastCommittee": 0,
         "byStage": {
-          "introduced": 59,
+          "introduced": 61,
           "committee_action": 1
         },
         "commemorative": 1,
@@ -5463,14 +5498,14 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 27.4,
+      "score": 27.3,
       "band": "poor",
-      "explanation": "12% of cosponsors on their bills are from the other party; 16% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "11% of cosponsors on their bills are from the other party; 16% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 52,
+        "myBillsWithCosponsors": 54,
         "cosponsorsOnMyBills": {
-          "same": 900,
-          "other": 117
+          "same": 922,
+          "other": 118
         },
         "billsICosponsored": {
           "same": 269,
@@ -5478,7 +5513,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.115,
+          "others_cosponsor_my_bills": 0.113,
           "i_cosponsor_their_bills": 0.159
         },
         "weightsUsed": {
@@ -5518,7 +5553,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:18Z",
+    "computed": "2026-12-18T16:46:51Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "D000032",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Byron Donalds",
   "first": "Byron",
   "last": "Donalds",
@@ -171,13 +171,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
+    "held": 742,
     "cast": 613,
-    "missed": 127,
+    "missed": 129,
     "present": 2,
     "partyLinePct": 97.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -447,36 +477,6 @@
         "position": "V",
         "positionText": "Not Voting",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "V",
-        "positionText": "Not Voting",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "V",
-        "positionText": "Not Voting",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -964,16 +964,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5026"
       },
       {
-        "id": "hr10279-119",
-        "label": "H.R. 10279",
-        "title": "To designate the facility of the United States Postal Service located at 9995 Southeast Federal Highway in Hobe Sound, Florida, as the \"Special Operations Chief Petty Officer Aaron Carson Vaughn Post Office Building\".",
-        "introduced": "2026-10-22",
-        "sponsor": "M001199",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10279"
-      },
-      {
         "id": "hr10377-119",
         "label": "H.R. 10377",
         "title": "MAGA Act",
@@ -982,6 +972,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10377"
+      },
+      {
+        "id": "hr10279-119",
+        "label": "H.R. 10279",
+        "title": "To designate the facility of the United States Postal Service located at 9995 Southeast Federal Highway in Hobe Sound, Florida, as the \"Special Operations Chief Petty Officer Aaron Carson Vaughn Post Office Building\".",
+        "introduced": "2026-09-03",
+        "sponsor": "M001199",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10279"
       },
       {
         "id": "hr650-119",
@@ -1096,7 +1096,7 @@
       {
         "id": "hr9250-119",
         "label": "H.R. 9250",
-        "title": "Great American Outdoors Act 250",
+        "title": "America the Beautiful Act",
         "introduced": "2026-06-10",
         "sponsor": "W000821",
         "sponsorParty": "R",
@@ -1250,7 +1250,7 @@
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1554,16 +1554,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6695"
       },
       {
-        "id": "hr5330-119",
-        "label": "H.R. 5330",
-        "title": "SAFE Driving Laws Act",
-        "introduced": "2025-11-25",
-        "sponsor": "M001211",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
-      },
-      {
         "id": "hr5968-119",
         "label": "H.R. 5968",
         "title": "Promoting Classical Learning Act of 2025",
@@ -1684,16 +1674,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5890"
       },
       {
-        "id": "hres858-119",
-        "label": "H.Res. 858",
-        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
-        "introduced": "2025-11-07",
-        "sponsor": "G000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
-      },
-      {
         "id": "hres866-119",
         "label": "H.Res. 866",
         "title": "Condemning the persecution of Christians in Nigeria and standing ready to support President Donald J. Trump in taking decisive action to end the existential threat that persecuted Christians face in Nigeria.",
@@ -1702,6 +1682,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/866"
+      },
+      {
+        "id": "hres858-119",
+        "label": "H.Res. 858",
+        "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+        "introduced": "2025-11-04",
+        "sponsor": "G000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/858"
       },
       {
         "id": "hr5874-119",
@@ -1772,16 +1762,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5748"
-      },
-      {
-        "id": "hr4972-119",
-        "label": "H.R. 4972",
-        "title": "Create Accountable Respectful Environments (CARE) for Children Act",
-        "introduced": "2025-10-08",
-        "sponsor": "S001214",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4972"
       },
       {
         "id": "hr5722-119",
@@ -1914,6 +1894,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5080"
       },
       {
+        "id": "hr5330-119",
+        "label": "H.R. 5330",
+        "title": "SAFE Driving Laws Act",
+        "introduced": "2025-09-11",
+        "sponsor": "M001211",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
+      },
+      {
         "id": "hres702-119",
         "label": "H.Res. 702",
         "title": "Condemning in the strongest possible terms the September 10, 2025, assassination of Charlie Kirk.",
@@ -1992,6 +1982,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5005"
+      },
+      {
+        "id": "hr4972-119",
+        "label": "H.R. 4972",
+        "title": "Create Accountable Respectful Environments (CARE) for Children Act",
+        "introduced": "2025-08-15",
+        "sponsor": "S001214",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4972"
       },
       {
         "id": "hr1192-119",
@@ -2394,16 +2394,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2705"
       },
       {
-        "id": "hr2240-119",
-        "label": "H.R. 2240",
-        "title": "Improving Law Enforcement Officer Safety and Wellness Through Data Act",
-        "introduced": "2025-04-07",
-        "sponsor": "M001236",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2240"
-      },
-      {
         "id": "hr2599-119",
         "label": "H.R. 2599",
         "title": "POWER Act of 2025",
@@ -2442,16 +2432,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-resolution/285"
-      },
-      {
-        "id": "hr1319-119",
-        "label": "H.R. 1319",
-        "title": "Modern Worker Empowerment Act",
-        "introduced": "2025-03-31",
-        "sponsor": "K000401",
-        "sponsorParty": "I",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
       },
       {
         "id": "hr2513-119",
@@ -2514,16 +2494,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2006"
       },
       {
-        "id": "hr2184-119",
-        "label": "H.R. 2184",
-        "title": "Firearm Due Process Protection Act of 2025",
-        "introduced": "2025-03-25",
-        "sponsor": "E000294",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2184"
-      },
-      {
         "id": "hr2315-119",
         "label": "H.R. 2315",
         "title": "Fairness for High-Skilled Americans Act of 2025",
@@ -2544,14 +2514,24 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2308"
       },
       {
-        "id": "hr34-119",
-        "label": "H.R. 34",
-        "title": "LASSO Act",
-        "introduced": "2025-03-18",
-        "sponsor": "G000565",
+        "id": "hr2240-119",
+        "label": "H.R. 2240",
+        "title": "Improving Law Enforcement Officer Safety and Wellness Through Data Act",
+        "introduced": "2025-03-21",
+        "sponsor": "M001236",
         "sponsorParty": "R",
-        "stage": "committee_action",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/34"
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2240"
+      },
+      {
+        "id": "hr2184-119",
+        "label": "H.R. 2184",
+        "title": "Firearm Due Process Protection Act of 2025",
+        "introduced": "2025-03-18",
+        "sponsor": "E000294",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2184"
       },
       {
         "id": "hr2231-119",
@@ -2794,6 +2774,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1313"
       },
       {
+        "id": "hr1319-119",
+        "label": "H.R. 1319",
+        "title": "Modern Worker Empowerment Act",
+        "introduced": "2025-02-13",
+        "sponsor": "K000401",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
+      },
+      {
         "id": "hjres59-119",
         "label": "H.J.Res. 59",
         "title": "Disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
@@ -2862,16 +2852,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1184"
-      },
-      {
-        "id": "hr478-119",
-        "label": "H.R. 478",
-        "title": "Promoting New Bank Formation Act",
-        "introduced": "2025-02-10",
-        "sponsor": "B001282",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
       },
       {
         "id": "hr1165-119",
@@ -3064,16 +3044,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/976"
       },
       {
-        "id": "hr778-119",
-        "label": "H.R. 778",
-        "title": "Safeguarding American Workers’ Benefits Act",
-        "introduced": "2025-01-31",
-        "sponsor": "H001077",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
-      },
-      {
         "id": "hr833-119",
         "label": "H.R. 833",
         "title": "Educational Choice for Children Act of 2025",
@@ -3152,6 +3122,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/745"
+      },
+      {
+        "id": "hr778-119",
+        "label": "H.R. 778",
+        "title": "Safeguarding American Workers’ Benefits Act",
+        "introduced": "2025-01-28",
+        "sponsor": "H001077",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
       },
       {
         "id": "hr814-119",
@@ -3312,6 +3292,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/473"
+      },
+      {
+        "id": "hr478-119",
+        "label": "H.R. 478",
+        "title": "Promoting New Bank Formation Act",
+        "introduced": "2025-01-16",
+        "sponsor": "B001282",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/478"
       },
       {
         "id": "hr482-119",
@@ -3524,6 +3514,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/22"
       },
       {
+        "id": "hr34-119",
+        "label": "H.R. 34",
+        "title": "LASSO Act",
+        "introduced": "2025-01-03",
+        "sponsor": "G000565",
+        "sponsorParty": "R",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/34"
+      },
+      {
         "id": "hr38-119",
         "label": "H.R. 38",
         "title": "Constitutional Concealed Carry Reciprocity Act of 2025",
@@ -3629,28 +3629,28 @@
   },
   "meters": {
     "attendance": {
-      "score": 75.3,
+      "score": 74.2,
       "band": "good",
-      "explanation": "Voted in 293 of 389 roll calls (75.3%) held in the last 365 days.",
+      "explanation": "Voted in 282 of 380 roll calls (74.2%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 293,
-        "votesMissed": 96,
+        "votesHeld": 380,
+        "votesCast": 282,
+        "votesMissed": 98,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 96.8,
+      "score": 96.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 211 of 218 party-split votes (96.8%).",
+      "explanation": "Voted with Republicans on 200 of 207 party-split votes (96.6%).",
       "inputs": {
-        "votesCounted": 218,
-        "votesWithParty": 211,
+        "votesCounted": 207,
+        "votesWithParty": 200,
         "votesAgainstParty": 7,
         "skippedLopsided": 51,
         "skippedNotPartisan": 23,
@@ -3740,7 +3740,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

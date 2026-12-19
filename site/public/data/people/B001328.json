@@ -1,6 +1,6 @@
 {
   "id": "B001328",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Everton Blair Jr.",
   "first": "Everton",
   "last": "Blair",
@@ -99,13 +99,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 93,
-    "cast": 92,
+    "held": 95,
+    "cast": 94,
     "missed": 1,
     "present": 0,
     "partyLinePct": 100.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -375,45 +405,30 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 10,
-    "cosponsoredCount": 66,
+    "sponsoredCount": 11,
+    "cosponsoredCount": 67,
     "sponsored": [
+      {
+        "id": "hr11537-119",
+        "label": "H.R. 11537",
+        "title": "To prohibit heads of Federal law enforcement agencies from acquiring or operating certain autonomous weapons, and for other purposes.",
+        "introduced": "2026-12-17",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 0,
+        "cosponsorParties": {},
+        "latestAction": {
+          "date": "2026-12-17",
+          "text": "Referred to the House Committee on the Judiciary."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11537"
+      },
       {
         "id": "hr11330-119",
         "label": "H.R. 11330",
@@ -571,6 +586,16 @@
     ],
     "cosponsored": [
       {
+        "id": "hr11533-119",
+        "label": "H.R. 11533",
+        "title": "To require the Bureau of Consumer Financial Protection to meets its statutory purpose, to stabilize the funding mechanism of such Bureau, and to secure adequate staffing for such Bureau, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "W000187",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11533"
+      },
+      {
         "id": "hr11500-119",
         "label": "H.R. 11500",
         "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
@@ -583,7 +608,7 @@
       {
         "id": "hr11297-119",
         "label": "H.R. 11297",
-        "title": "To require the Federal Communications Commission to pause certain proposed rulemaking activities with respect to the E-Rate program, and for other purposes.",
+        "title": "E–Rate Program Protection Act",
         "introduced": "2026-12-09",
         "sponsor": "B000490",
         "sponsorParty": "D",
@@ -701,16 +726,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9289"
       },
       {
-        "id": "hr8563-119",
-        "label": "H.R. 8563",
-        "title": "Investing in the American Dream Act",
-        "introduced": "2026-05-21",
-        "sponsor": "V000081",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8563"
-      },
-      {
         "id": "hr8868-119",
         "label": "H.R. 8868",
         "title": "Restoring Overtime Pay Act of 2026",
@@ -739,6 +754,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8555"
+      },
+      {
+        "id": "hr8563-119",
+        "label": "H.R. 8563",
+        "title": "Investing in the American Dream Act",
+        "introduced": "2026-04-28",
+        "sponsor": "V000081",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8563"
       },
       {
         "id": "hr7973-119",
@@ -809,16 +834,6 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397"
-      },
-      {
-        "id": "hr4872-119",
-        "label": "H.R. 4872",
-        "title": "Ending Homelessness Act of 2025",
-        "introduced": "2025-11-28",
-        "sponsor": "W000187",
-        "sponsorParty": "D",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
       },
       {
         "id": "hr6181-119",
@@ -929,6 +944,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5223"
+      },
+      {
+        "id": "hr4872-119",
+        "label": "H.R. 4872",
+        "title": "Ending Homelessness Act of 2025",
+        "introduced": "2025-08-05",
+        "sponsor": "W000187",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4872"
       },
       {
         "id": "hr4611-119",
@@ -1238,16 +1263,16 @@
     "attendance": {
       "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 92 of 93 roll calls (98.9%) held in the last 365 days.",
+      "explanation": "Voted in 94 of 95 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 93,
-        "votesCast": 92,
+        "votesHeld": 95,
+        "votesCast": 94,
         "votesMissed": 1,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-09-01",
-        "lastVote": "2026-12-16"
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
@@ -1259,7 +1284,7 @@
         "votesCounted": 49,
         "votesWithParty": 49,
         "votesAgainstParty": 0,
-        "skippedLopsided": 32,
+        "skippedLopsided": 34,
         "skippedNotPartisan": 11,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -1269,12 +1294,12 @@
     "effectiveness": {
       "score": 0.0,
       "band": "poor",
-      "explanation": "0 of 8 sponsored bills got out of committee; average 0.00 progress points per bill (2 = full score).",
+      "explanation": "0 of 9 sponsored bills got out of committee; average 0.00 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 8,
+        "billsIntroduced": 9,
         "advancedPastCommittee": 0,
         "byStage": {
-          "introduced": 8
+          "introduced": 9
         },
         "commemorative": 0,
         "weightedPoints": 0.0,
@@ -1289,7 +1314,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 9.7,
+      "score": 9.5,
       "band": "poor",
       "explanation": "5% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -1299,7 +1324,7 @@
           "other": 1
         },
         "billsICosponsored": {
-          "same": 59,
+          "same": 60,
           "other": 3
         },
         "targetShare": 0.5,
@@ -1325,7 +1350,7 @@
       },
       "enoughData": false
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

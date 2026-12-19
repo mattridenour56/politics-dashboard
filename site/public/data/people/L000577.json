@@ -1,6 +1,6 @@
 {
   "id": "L000577",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Mike Lee",
   "first": "Mike",
   "last": "Lee",
@@ -263,13 +263,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 943,
+    "held": 975,
+    "cast": 945,
     "missed": 30,
     "present": 0,
     "partyLinePct": 99.3,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -499,28 +529,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -528,7 +536,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 144,
-    "cosponsoredCount": 247,
+    "cosponsoredCount": 248,
     "sponsored": [
       {
         "id": "s5796-119",
@@ -1473,24 +1481,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3049"
       },
       {
-        "id": "s807-119",
-        "label": "S. 807",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-10-20",
-        "policyArea": "Armed Forces and National Security",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "R": 13,
-          "D": 9
-        },
-        "latestAction": {
-          "date": "2025-02-27",
-          "text": "Read twice and referred to the Committee on Armed Services."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
-      },
-      {
         "id": "s3004-119",
         "label": "S. 3004",
         "title": "Upper Price River Watershed Project Act of 2026",
@@ -2294,7 +2284,7 @@
         "introduced": "2025-03-12",
         "policyArea": "Government Operations and Politics",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2025-03-12",
@@ -2393,6 +2383,24 @@
           "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/801"
+      },
+      {
+        "id": "s807-119",
+        "label": "S. 807",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "policyArea": "Armed Forces and National Security",
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "D": 9,
+          "R": 13
+        },
+        "latestAction": {
+          "date": "2025-02-27",
+          "text": "Read twice and referred to the Committee on Armed Services."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/807"
       },
       {
         "id": "s809-119",
@@ -2884,6 +2892,16 @@
       }
     ],
     "cosponsored": [
+      {
+        "id": "s6050-119",
+        "label": "S. 6050",
+        "title": "A bill to expand the authority of the Secretary of Energy to counter threatening unmanned aircraft systems for the protection of critical facilities and assets, and for other purposes.",
+        "introduced": "2026-12-17",
+        "sponsor": "H001046",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6050"
+      },
       {
         "id": "s5946-119",
         "label": "S. 5946",
@@ -3675,16 +3693,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3713"
       },
       {
-        "id": "s3627-119",
-        "label": "S. 3627",
-        "title": "Pregnant Students’ Rights Act",
-        "introduced": "2026-01-27",
-        "sponsor": "M001244",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
-      },
-      {
         "id": "s3697-119",
         "label": "S. 3697",
         "title": "SAVE Moms and Babies Act of 2026",
@@ -3713,6 +3721,16 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/585"
+      },
+      {
+        "id": "s3627-119",
+        "label": "S. 3627",
+        "title": "Pregnant Students’ Rights Act",
+        "introduced": "2026-01-13",
+        "sponsor": "M001244",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
       },
       {
         "id": "s2284-119",
@@ -4205,16 +4223,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2309"
       },
       {
-        "id": "s485-119",
-        "label": "S. 485",
-        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
-        "introduced": "2025-07-15",
-        "sponsor": "P000603",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
-      },
-      {
         "id": "s2265-119",
         "label": "S. 2265",
         "title": "America's Olympic and Paralympic Games Commemorative Coins Act",
@@ -4373,16 +4381,6 @@
         "sponsorParty": "R",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1809"
-      },
-      {
-        "id": "s1162-119",
-        "label": "S. 1162",
-        "title": "SHORT Act",
-        "introduced": "2025-05-19",
-        "sponsor": "M001198",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162"
       },
       {
         "id": "s1801-119",
@@ -4665,6 +4663,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1212"
       },
       {
+        "id": "s1162-119",
+        "label": "S. 1162",
+        "title": "SHORT Act",
+        "introduced": "2025-03-27",
+        "sponsor": "M001198",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162"
+      },
+      {
         "id": "sres148-119",
         "label": "S.Res. 148",
         "title": "A resolution honoring the life of the Honorable Alan K. Simpson, former Senator for the State of Wyoming.",
@@ -4759,8 +4767,8 @@
         "label": "S. 996",
         "title": "Preserving Choice in Vehicle Purchases Act of 2025",
         "introduced": "2025-03-12",
-        "sponsor": null,
-        "sponsorParty": null,
+        "sponsor": "M001190",
+        "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/996"
       },
@@ -5003,6 +5011,16 @@
         "sponsorParty": "R",
         "stage": "committee_action",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/478"
+      },
+      {
+        "id": "s485-119",
+        "label": "S. 485",
+        "title": "Regulations from the Executive in Need of Scrutiny Act of 2025",
+        "introduced": "2025-02-06",
+        "sponsor": "P000603",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/485"
       },
       {
         "id": "sjres16-119",
@@ -5362,28 +5380,28 @@
     "attendance": {
       "score": 97.5,
       "band": "good",
-      "explanation": "Voted in 312 of 320 roll calls (97.5%) held in the last 365 days.",
+      "explanation": "Voted in 308 of 316 roll calls (97.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 312,
+        "votesHeld": 316,
+        "votesCast": 308,
         "votesMissed": 8,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 98.6,
+      "score": 98.5,
       "band": "good",
-      "explanation": "Voted with Republicans on 274 of 278 party-split votes (98.6%).",
+      "explanation": "Voted with Republicans on 268 of 272 party-split votes (98.5%).",
       "inputs": {
-        "votesCounted": 278,
-        "votesWithParty": 274,
+        "votesCounted": 272,
+        "votesWithParty": 268,
         "votesAgainstParty": 4,
-        "skippedLopsided": 13,
+        "skippedLopsided": 15,
         "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -5416,7 +5434,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 23.2,
+      "score": 23.6,
       "band": "poor",
       "explanation": "12% of cosponsors on their bills are from the other party; 11% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -5426,13 +5444,13 @@
           "other": 50
         },
         "billsICosponsored": {
-          "same": 183,
-          "other": 22
+          "same": 184,
+          "other": 23
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.125,
-          "i_cosponsor_their_bills": 0.107
+          "i_cosponsor_their_bills": 0.111
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -5471,7 +5489,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

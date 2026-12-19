@@ -1,6 +1,6 @@
 {
   "id": "J000299",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Mike Johnson",
   "first": "Mike",
   "last": "Johnson",
@@ -138,13 +138,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 576,
-    "cast": 576,
+    "held": 578,
+    "cast": 578,
     "missed": 0,
     "present": 1,
     "partyLinePct": 99.8,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -414,36 +444,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll353.xml"
-      },
-      {
-        "id": "h119-2-352",
-        "date": "2026-12-10",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
-        "bill": {
-          "id": "hres1693-119",
-          "label": "H.Res. 1693",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1693"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll352.xml"
-      },
-      {
-        "id": "h119-2-351",
-        "date": "2026-12-10",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
-        "bill": {
-          "id": "hres1691-119",
-          "label": "H.Res. 1691",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1691"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll351.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -619,12 +619,12 @@
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 234 of 235 party-split votes (99.6%).",
+      "explanation": "Voted with Republicans on 225 of 226 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 235,
-        "votesWithParty": 234,
+        "votesCounted": 226,
+        "votesWithParty": 225,
         "votesAgainstParty": 1,
-        "skippedLopsided": 66,
+        "skippedLopsided": 68,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -702,7 +702,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:50Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

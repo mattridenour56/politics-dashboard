@@ -1,6 +1,6 @@
 {
   "id": "C001095",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Tom Cotton",
   "first": "Tom",
   "last": "Cotton",
@@ -231,13 +231,43 @@
   "votes": {
     "congress": 119,
     "chamber": "senate",
-    "held": 973,
-    "cast": 958,
+    "held": 975,
+    "cast": 960,
     "missed": 15,
     "present": 0,
     "partyLinePct": 99.7,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "s119-2-316",
+        "date": "2026-12-17",
+        "question": "On Overriding the Veto",
+        "description": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Veto Overridden",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+      },
+      {
+        "id": "s119-2-315",
+        "date": "2026-12-17",
+        "question": "On the Cloture Motion",
+        "description": "Motion to Invoke Cloture: H.R. 11270",
+        "bill": {
+          "id": "hr11270-119",
+          "label": "H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        "result": "Cloture Motion Agreed to",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+      },
       {
         "id": "s119-2-314",
         "date": "2026-12-16",
@@ -467,28 +497,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
-      },
-      {
-        "id": "s119-2-296",
-        "date": "2026-12-08",
-        "question": "On the Nomination",
-        "description": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Nomination Confirmed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
-      },
-      {
-        "id": "s119-2-295",
-        "date": "2026-12-08",
-        "question": "On the Cloture Motion",
-        "description": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
-        "bill": null,
-        "result": "Cloture Motion Agreed to",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
       }
     ],
     "source": "data/votes/senate-119.json"
@@ -1700,24 +1708,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1972"
       },
       {
-        "id": "s1705-119",
-        "label": "S. 1705",
-        "title": "Chip Security Act",
-        "introduced": "2025-06-04",
-        "policyArea": "Foreign Trade and International Finance",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "D": 10,
-          "R": 12
-        },
-        "latestAction": {
-          "date": "2025-05-08",
-          "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
-      },
-      {
         "id": "s1934-119",
         "label": "S. 1934",
         "title": "Securing Energy Supply Chains Act",
@@ -1782,6 +1772,24 @@
           "text": "Read twice and referred to the Committee on the Judiciary."
         },
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1770"
+      },
+      {
+        "id": "s1705-119",
+        "label": "S. 1705",
+        "title": "Chip Security Act",
+        "introduced": "2025-05-08",
+        "policyArea": "Foreign Trade and International Finance",
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "D": 10,
+          "R": 12
+        },
+        "latestAction": {
+          "date": "2025-05-08",
+          "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
       },
       {
         "id": "s1552-119",
@@ -2096,7 +2104,7 @@
       {
         "id": "s5914-119",
         "label": "S. 5914",
-        "title": "A bill to amend title XVIII of the Social Security Act to ensure transparency in the national coverage determination process under the Medicare program, and to improve access to items and services under Medicare local coverage determinations.",
+        "title": "Coverage Determination Efficiency Act",
         "introduced": "2026-12-10",
         "sponsor": "L000570",
         "sponsorParty": "D",
@@ -2342,16 +2350,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5025"
-      },
-      {
-        "id": "s2904-119",
-        "label": "S. 2904",
-        "title": "SHADOW Fleet Sanctions Act of 2026",
-        "introduced": "2026-07-15",
-        "sponsor": "R000584",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
       },
       {
         "id": "sres801-119",
@@ -2994,6 +2992,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2893"
       },
       {
+        "id": "s2904-119",
+        "label": "S. 2904",
+        "title": "SHADOW Fleet Sanctions Act of 2026",
+        "introduced": "2025-09-18",
+        "sponsor": "R000584",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
+      },
+      {
         "id": "sjres79-119",
         "label": "S.J.Res. 79",
         "title": "A joint resolution honoring the sacrifice of Marine Corps Lance Corporal David L. Espinoza, Marine Corps Sergeant Nicole L. Gee, Marine Corps Staff Sergeant Darin Taylor Hoover, Army Staff Sergeant Ryan Christian Knauss, Marine Corps Corporal Hunter Lopez, Marine Corps Lance Corporal Rylee J. McCollum, Marine Corps Lance Corporal Dylan R. Merola, Marine Corps Lance Corporal Kareem M. Nikoui, Marine Corps Corporal Daegan W. Page, Marine Corps Sergeant Johanny Rosario, Marine Corps Corporal Humberto A. Sanchez, Marine Corps Lance Corporal Jared M. Schmitz, and Navy Petty Officer Third Class Maxton W. Soviak.",
@@ -3172,16 +3180,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2142"
-      },
-      {
-        "id": "s691-119",
-        "label": "S. 691",
-        "title": "Leveling the Playing Field 2.0 Act",
-        "introduced": "2025-06-16",
-        "sponsor": "Y000064",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/691"
       },
       {
         "id": "s2045-119",
@@ -3694,6 +3692,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/708"
       },
       {
+        "id": "s691-119",
+        "label": "S. 691",
+        "title": "Leveling the Playing Field 2.0 Act",
+        "introduced": "2025-02-24",
+        "sponsor": "Y000064",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/691"
+      },
+      {
         "id": "sres89-119",
         "label": "S.Res. 89",
         "title": "A resolution expressing support for the designation of February 15 through February 22, 2025, as \"National FFA Week\", recognizing the important role of the National FFA Organization in developing the next generation of leaders who will change the world, and celebrating the 90th anniversary of New Farmers of America and the 75th anniversary of the Future Farmers of America Federal charter.",
@@ -4129,30 +4137,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 98.8,
+      "score": 98.7,
       "band": "good",
-      "explanation": "Voted in 316 of 320 roll calls (98.8%) held in the last 365 days.",
+      "explanation": "Voted in 312 of 316 roll calls (98.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 320,
-        "votesCast": 316,
+        "votesHeld": 316,
+        "votesCast": 312,
         "votesMissed": 4,
         "presentAnswers": 0,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-05",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.3,
       "band": "good",
-      "explanation": "Voted with Republicans on 281 of 283 party-split votes (99.3%).",
+      "explanation": "Voted with Republicans on 275 of 277 party-split votes (99.3%).",
       "inputs": {
-        "votesCounted": 283,
-        "votesWithParty": 281,
+        "votesCounted": 277,
+        "votesWithParty": 275,
         "votesAgainstParty": 2,
-        "skippedLopsided": 12,
+        "skippedLopsided": 14,
         "skippedNotPartisan": 21,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -4241,7 +4249,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:16Z",
+    "computed": "2026-12-18T16:46:48Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

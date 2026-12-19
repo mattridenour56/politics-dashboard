@@ -1,6 +1,6 @@
 {
   "id": "F000446",
-  "generated": "2026-12-17T14:28:00Z",
+  "generated": "2026-12-18T13:59:22Z",
   "name": "Randy Feenstra",
   "first": "Randy",
   "last": "Feenstra",
@@ -187,13 +187,43 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 740,
-    "cast": 729,
+    "held": 742,
+    "cast": 731,
     "missed": 11,
     "present": 2,
     "partyLinePct": 97.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-380",
+        "date": "2026-12-17",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Connected Vehicle Security Act",
+        "bill": {
+          "id": "hr8730-119",
+          "label": "H.R. 8730",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll380.xml"
+      },
+      {
+        "id": "h119-2-379",
+        "date": "2026-12-17",
+        "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+        "description": "Epstein Files Transparency Act II",
+        "bill": {
+          "id": "hr185-119",
+          "label": "H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll379.xml"
+      },
       {
         "id": "h119-2-378",
         "date": "2026-12-16",
@@ -463,36 +493,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll361.xml"
-      },
-      {
-        "id": "h119-2-360",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll360.xml"
-      },
-      {
-        "id": "h119-2-359",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll359.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -662,24 +662,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3038"
       },
       {
-        "id": "hr4032-119",
-        "label": "H.R. 4032",
-        "title": "Lowering Broadband Costs for Consumers Act of 2025",
-        "introduced": "2025-11-19",
-        "policyArea": "Science, Technology, Communications",
-        "stage": "introduced",
-        "cosponsors": 26,
-        "cosponsorParties": {
-          "R": 16,
-          "D": 10
-        },
-        "latestAction": {
-          "date": "2025-06-17",
-          "text": "Referred to the House Committee on Energy and Commerce."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4032"
-      },
-      {
         "id": "hr6134-119",
         "label": "H.R. 6134",
         "title": "STUDENT Act",
@@ -712,24 +694,6 @@
           "text": "Referred to the House Committee on Agriculture."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3211"
-      },
-      {
-        "id": "hr2296-119",
-        "label": "H.R. 2296",
-        "title": "National Weather Service Communications Improvement Act",
-        "introduced": "2025-09-09",
-        "policyArea": "Science, Technology, Communications",
-        "stage": "introduced",
-        "cosponsors": 22,
-        "cosponsorParties": {
-          "R": 10,
-          "D": 12
-        },
-        "latestAction": {
-          "date": "2025-03-24",
-          "text": "Referred to the House Committee on Science, Space, and Technology."
-        },
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2296"
       },
       {
         "id": "hr5037-119",
@@ -800,6 +764,24 @@
           "text": "Referred to the House Committee on Agriculture."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4322"
+      },
+      {
+        "id": "hr4032-119",
+        "label": "H.R. 4032",
+        "title": "Lowering Broadband Costs for Consumers Act of 2025",
+        "introduced": "2025-06-17",
+        "policyArea": "Science, Technology, Communications",
+        "stage": "introduced",
+        "cosponsors": 26,
+        "cosponsorParties": {
+          "D": 10,
+          "R": 16
+        },
+        "latestAction": {
+          "date": "2025-06-17",
+          "text": "Referred to the House Committee on Energy and Commerce."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4032"
       },
       {
         "id": "hr3280-119",
@@ -906,6 +888,24 @@
           "text": "Referred to the House Committee on Science, Space, and Technology."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2295"
+      },
+      {
+        "id": "hr2296-119",
+        "label": "H.R. 2296",
+        "title": "National Weather Service Communications Improvement Act",
+        "introduced": "2025-03-24",
+        "policyArea": "Science, Technology, Communications",
+        "stage": "introduced",
+        "cosponsors": 22,
+        "cosponsorParties": {
+          "R": 10,
+          "D": 12
+        },
+        "latestAction": {
+          "date": "2025-03-24",
+          "text": "Referred to the House Committee on Science, Space, and Technology."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2296"
       },
       {
         "id": "hr2188-119",
@@ -1240,16 +1240,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1708"
       },
       {
-        "id": "hr8313-119",
-        "label": "H.R. 8313",
-        "title": "Trump Accounts for All Generations Act",
-        "introduced": "2026-06-24",
-        "sponsor": "S001172",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8313"
-      },
-      {
         "id": "hr9417-119",
         "label": "H.R. 9417",
         "title": "Artemis II Congressional Gold Medal Act",
@@ -1360,23 +1350,13 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1376"
       },
       {
-        "id": "hconres96-119",
-        "label": "H.Con.Res. 96",
-        "title": "Expressing support for law enforcement officers.",
-        "introduced": "2026-05-12",
-        "sponsor": "N000193",
-        "sponsorParty": "R",
-        "stage": "passed_one_chamber",
-        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/96"
-      },
-      {
         "id": "hr8730-119",
         "label": "H.R. 8730",
         "title": "Connected Vehicle Security Act of 2026",
         "introduced": "2026-05-11",
         "sponsor": "M001194",
         "sponsorParty": "R",
-        "stage": "introduced",
+        "stage": "passed_both",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
       },
       {
@@ -1388,6 +1368,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8700"
+      },
+      {
+        "id": "hconres96-119",
+        "label": "H.Con.Res. 96",
+        "title": "Expressing support for law enforcement officers.",
+        "introduced": "2026-05-07",
+        "sponsor": "N000193",
+        "sponsorParty": "R",
+        "stage": "passed_one_chamber",
+        "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/96"
       },
       {
         "id": "hr5268-119",
@@ -1410,10 +1400,20 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8295"
       },
       {
+        "id": "hr8313-119",
+        "label": "H.R. 8313",
+        "title": "Trump Accounts for All Generations Act",
+        "introduced": "2026-04-15",
+        "sponsor": "S001172",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8313"
+      },
+      {
         "id": "hres1156-119",
         "label": "H.Res. 1156",
         "title": "Expressing support for tax policies that support working families.",
-        "introduced": "2026-04-14",
+        "introduced": "2026-04-09",
         "sponsor": "K000376",
         "sponsorParty": "R",
         "stage": "passed_one_chamber",
@@ -1428,16 +1428,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/7747"
-      },
-      {
-        "id": "hres1132-119",
-        "label": "H.Res. 1132",
-        "title": "Expressing support for the designation of March 24, 2026, as \"National Agriculture Day\" and celebrating the importance of agriculture as one of the most impactful industries in the United States.",
-        "introduced": "2026-03-27",
-        "sponsor": "A000379",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1132"
       },
       {
         "id": "hr8101-119",
@@ -1458,6 +1448,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8104"
+      },
+      {
+        "id": "hres1132-119",
+        "label": "H.Res. 1132",
+        "title": "Expressing support for the designation of March 24, 2026, as \"National Agriculture Day\" and celebrating the importance of agriculture as one of the most impactful industries in the United States.",
+        "introduced": "2026-03-24",
+        "sponsor": "A000379",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1132"
       },
       {
         "id": "hr7847-119",
@@ -1690,16 +1690,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6466"
       },
       {
-        "id": "hr1695-119",
-        "label": "H.R. 1695",
-        "title": "Guarding Readiness Resources Act",
-        "introduced": "2025-12-03",
-        "sponsor": "H001101",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1695"
-      },
-      {
         "id": "hr6372-119",
         "label": "H.R. 6372",
         "title": "D.C. Shield Law Repeal Act",
@@ -1890,16 +1880,6 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5031"
       },
       {
-        "id": "hr1648-119",
-        "label": "H.R. 1648",
-        "title": "A–PLUS Act",
-        "introduced": "2025-08-19",
-        "sponsor": "A000379",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1648"
-      },
-      {
         "id": "hr4974-119",
         "label": "H.R. 4974",
         "title": "DETECT Act of 2025",
@@ -1948,16 +1928,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4764"
-      },
-      {
-        "id": "hr4093-119",
-        "label": "H.R. 4093",
-        "title": "Apples to Apples Comparison Act of 2025",
-        "introduced": "2025-07-23",
-        "sponsor": "B001314",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4093"
       },
       {
         "id": "hr4669-119",
@@ -2040,6 +2010,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4242"
       },
       {
+        "id": "hr4093-119",
+        "label": "H.R. 4093",
+        "title": "Apples to Apples Comparison Act of 2025",
+        "introduced": "2025-06-24",
+        "sponsor": "B001314",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4093"
+      },
+      {
         "id": "hres521-119",
         "label": "H.Res. 521",
         "title": "Standing with Israel as it works to dismantle Iran's nuclear enrichment capabilities and defends itself against Iranian attacks on civilians.",
@@ -2118,16 +2098,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/31"
-      },
-      {
-        "id": "hr2005-119",
-        "label": "H.R. 2005",
-        "title": "DMEPOS Relief Act of 2025",
-        "introduced": "2025-05-13",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
       },
       {
         "id": "hr3277-119",
@@ -2288,16 +2258,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2891"
-      },
-      {
-        "id": "hr1896-119",
-        "label": "H.R. 1896",
-        "title": "Renewable Fuel for Ocean-Going Vessels Act",
-        "introduced": "2025-04-08",
-        "sponsor": "M001215",
-        "sponsorParty": "R",
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1896"
       },
       {
         "id": "hr2725-119",
@@ -2550,6 +2510,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1990"
       },
       {
+        "id": "hr2005-119",
+        "label": "H.R. 2005",
+        "title": "DMEPOS Relief Act of 2025",
+        "introduced": "2025-03-10",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2005"
+      },
+      {
         "id": "hres206-119",
         "label": "H.Res. 206",
         "title": "Recognizing the importance of stepped-up basis under section 1014 of the Internal Revenue Code of 1986 in preserving family-owned farms and small businesses.",
@@ -2568,6 +2538,16 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1719"
+      },
+      {
+        "id": "hr1896-119",
+        "label": "H.R. 1896",
+        "title": "Renewable Fuel for Ocean-Going Vessels Act",
+        "introduced": "2025-03-06",
+        "sponsor": "M001215",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1896"
       },
       {
         "id": "hr1919-119",
@@ -2638,6 +2618,26 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1773"
+      },
+      {
+        "id": "hr1648-119",
+        "label": "H.R. 1648",
+        "title": "A–PLUS Act",
+        "introduced": "2025-02-27",
+        "sponsor": "A000379",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1648"
+      },
+      {
+        "id": "hr1695-119",
+        "label": "H.R. 1695",
+        "title": "Guarding Readiness Resources Act",
+        "introduced": "2025-02-27",
+        "sponsor": "H001101",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1695"
       },
       {
         "id": "hr1628-119",
@@ -3555,30 +3555,30 @@
   },
   "meters": {
     "attendance": {
-      "score": 99.0,
+      "score": 98.9,
       "band": "good",
-      "explanation": "Voted in 385 of 389 roll calls (99.0%) held in the last 365 days.",
+      "explanation": "Voted in 376 of 380 roll calls (98.9%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 389,
-        "votesCast": 385,
+        "votesHeld": 380,
+        "votesCast": 376,
         "votesMissed": 4,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
-        "firstVote": "2025-12-18",
-        "lastVote": "2026-12-16"
+        "firstVote": "2026-01-06",
+        "lastVote": "2026-12-17"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.3,
+      "score": 97.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 255 of 262 party-split votes (97.3%).",
+      "explanation": "Voted with Republicans on 244 of 251 party-split votes (97.2%).",
       "inputs": {
-        "votesCounted": 262,
-        "votesWithParty": 255,
+        "votesCounted": 251,
+        "votesWithParty": 244,
         "votesAgainstParty": 7,
-        "skippedLopsided": 85,
+        "skippedLopsided": 87,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -3665,7 +3665,7 @@
       },
       "enoughData": true
     },
-    "computed": "2026-12-17T15:18:17Z",
+    "computed": "2026-12-18T16:46:49Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
