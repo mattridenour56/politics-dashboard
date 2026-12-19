@@ -114,6 +114,13 @@ vision, "where I stand", about. Then get the snapshot of each nearest the electi
 ```bash
 python pipeline/tools/ai_plan.py wayback "https://DOMAIN/issues/" --to 20241105 --limit 3
 ```
+**If the Wayback Machine does not answer** (the tool prints an `error`, or archived pages
+will not open: web.archive.org refuses some cloud machines and has outages), do **not**
+read promises from the live campaign site or any other copy instead: the record must
+show what was promised before the election. Skip every first-time person this run
+(write no file for them, so they stay due), carry on with the monthly updates, and add
+one `--problem` line: "Wayback Machine unreachable; N first-time people skipped".
+
 Put the `query` value of the first call in `campaign.cdxQuery`, and each page you read in
 `campaign.snapshots` as `{ "page": "Issues", "url": "<archived URL>", "date": "YYYY-MM-DD" }`.
 If nothing is archived in that window, widen `--from` to 18 months before; still nothing →

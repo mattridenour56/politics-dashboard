@@ -118,15 +118,23 @@ def promise_plan(day: date) -> dict:
             lr = last_review(pid)
             if lr is None or (day - date.fromisoformat(lr)).days > max_age:
                 picks.append({"id": pid, "reason": f"watchlist, last review {lr or 'never'}"})
+    # Catch-up: people whose rotation day has already come round since `start` but who still
+    # have no file (skipped, e.g. the Wayback Machine was down). Lowest priority.
+    elapsed = (day - date.fromisoformat(str(rot.get("start")))).days
+    chosen = {p["id"] for p in picks}
+    for pid, d in sorted(assigned.items(), key=lambda x: x[1]):
+        if pid in by_id and pid not in chosen and d - 1 < elapsed and last_review(pid) is None and d != today_n:
+            picks.append({"id": pid, "reason": f"catch-up: rotation day {d} passed, never reviewed"})
     for p in picks:
         person = by_id[p["id"]]
         lr = last_review(p["id"])
         p.update(name=person["name"], chamber=person["chamber"], state=person["state"], district=person.get("district"),
                  party=person.get("party"), lastReview=lr, firstTime=lr is None,
                  file=f"site/public/data/ai/promises/{p['id']}.json")
-    # Today's rotation slice first, then overdue watchlist people, oldest review first,
-    # so a cap only pushes watchlist extras to a later day.
-    picks.sort(key=lambda p: (not p["reason"].startswith("rotation"), p["lastReview"] or "0000"))
+    # Today's rotation slice first, then overdue watchlist people, then catch-ups,
+    # oldest review first, so a cap only pushes extras to a later day.
+    rank = lambda r: 0 if r.startswith("rotation") else 1 if r.startswith("watchlist") else 2  # noqa: E731
+    picks.sort(key=lambda p: (rank(p["reason"]), p["lastReview"] or "0000"))
     cap = int(cfg.get("max_people_per_run", 25))
     return {
         "date": day.isoformat(), "cycleDays": n, "rotationDay": today_n,
@@ -369,7 +377,14 @@ def main() -> int:
     elif a.cmd == "activity":
         out(activity(a.id, a.since, a.until, a.match))
     elif a.cmd == "wayback":
-        out(wayback(a.url, a.frm, a.to, a.limit))
+        try:
+            out(wayback(a.url, a.frm, a.to, a.limit))
+        except RuntimeError as e:
+            out({"error": "web.archive.org did not answer (it refuses some cloud machines and has outages). "
+                          "Do not use another source for first-time promises: skip first-time people this run "
+                          "and add a --problem line; they stay due and are tried again next time.",
+                 "detail": str(e)[:300]})
+            return 3
     elif a.cmd == "issues":
         out(issues_plan(a.month))
     elif a.cmd == "today":
