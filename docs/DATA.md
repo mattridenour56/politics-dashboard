@@ -329,12 +329,15 @@ it on the list page (person files carry each member's own list).
     "listUpdatedThrough": "2026-12-11T07:20:00Z",   // next run asks for bills changed since this
     "memberListsFetched": "2026-12-11",
     "detailBacklog": 18000,              // bills not yet fetched in detail
-    "lastRunRequests": 3000
+    "lastRunRequests": 3000,
+    "introducedDatesRepaired": true      // one-time repair of cosponsor sign-on dates stored as "introduced" has run
   },
   "stages": ["introduced", "committee_action", "reported", "passed_one_chamber", "passed_both", "became_law"],
   "bills": [
     { "id": "hr1234-119", "congress": 119, "type": "HR", "number": 1234, "label": "H.R. 1234",
-      "title": "...", "introduced": "2025-03-01", "originChamber": "House", "policyArea": "Health",
+      "title": "...",
+      "introduced": "2025-03-01",       // null = not known yet (never a cosponsor's sign-on date)
+      "originChamber": "House", "policyArea": "Health",
       "latestAction": { "date": "2025-04-02", "text": "Referred to the Subcommittee on Health." },
       "updated": "2026-01-15",          // Congress.gov updateDate
       "sponsor": "A000370", "sponsorParty": "D",

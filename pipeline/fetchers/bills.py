@@ -135,9 +135,16 @@ def _new_record(congress: int, typ: str, number: str | int) -> dict:
     }
 
 
-def _apply_list_item(rec: dict, item: dict) -> None:
+def _apply_list_item(rec: dict, item: dict, *, cosponsored: bool = False) -> None:
+    """Copy a Congress.gov list (or detail) item onto our record.
+
+    `cosponsored`: the item is from a member's cosponsored-legislation list. There,
+    "introducedDate" is the day that member signed on, not the day the bill was
+    introduced, so it must never be used as the introduced date.
+    """
     rec["title"] = item.get("title") or rec["title"]
-    rec["introduced"] = item.get("introducedDate") or rec["introduced"]
+    if not cosponsored:
+        rec["introduced"] = item.get("introducedDate") or rec["introduced"]
     rec["originChamber"] = item.get("originChamber") or rec["originChamber"]
     if item.get("policyArea"):
         rec["policyArea"] = item["policyArea"].get("name")
@@ -147,6 +154,36 @@ def _apply_list_item(rec: dict, item: dict) -> None:
     rec["updated"] = item.get("updateDate") or rec["updated"]
     if item.get("laws"):
         rec["laws"] = [l.get("number") for l in item["laws"] if l.get("number")]
+
+
+def _repair_introduced(bills: dict[str, dict], state: dict) -> int:
+    """One-time repair of introduced dates stored before cosponsor sign-on dates were ignored.
+
+    A wrong date cannot be told from a right one in our own file, so every date that may
+    have come from a cosponsored list is cleared (null = not known) and the member lists
+    are made due again: the sponsor's own list gives the real date in the same run. Bills
+    still without a date after that go to the front of the detail queue.
+    """
+    if state.get("introducedDatesRepaired"):
+        return 0
+    cleared = 0
+    for b in bills.values():
+        if b["detailFetched"] is None and b["cosponsorsFrom"] == "member-lists" and b["introduced"]:
+            b["introduced"] = None
+            cleared += 1
+    if cleared:
+        state["memberListsFetched"] = None
+        state.pop("memberListsDone", None)  # a half-done pass must start over
+    state["introducedDatesRepaired"] = True
+    return cleared
+
+
+def _detail_queue(bills: dict[str, dict]) -> list[dict]:
+    """Bills to fetch in detail: no introduced date first, then changed, then never-detailed (busiest first)."""
+    stale = sorted((b for b in bills.values() if b["stale"]), key=lambda b: b["updated"] or "", reverse=True)
+    fresh = sorted((b for b in bills.values() if not b["stale"] and b["detailFetched"] is None),
+                   key=lambda b: (-(b["cosponsorCount"] or 0), b["introduced"] or ""))
+    return sorted(stale + fresh, key=lambda b: b["introduced"] is not None)  # stable sort keeps the order above
 
 
 def _page(path: str, key: str, params: dict, stop_page=None):
@@ -261,6 +298,10 @@ def run() -> dict:
         if r:
             _apply_list_item(r, it)
 
+    cleared = _repair_introduced(bills, state)
+    if cleared:
+        print(f"    re-checking {cleared} introduced dates that may be cosponsor sign-on dates", flush=True)
+
     # 3. Member lists (first run, then every N days). Resumable: progress is saved every
     #    25 members, so a run that is stopped part-way continues where it left off.
     last = state.get("memberListsFetched")
@@ -293,7 +334,7 @@ def run() -> dict:
                     r = rec_for(it.get("type"), it.get("number"))
                     # Bills already fetched in detail have complete Congress.gov cosponsor lists.
                     if r and r["detailFetched"] is None:
-                        _apply_list_item(r, it)
+                        _apply_list_item(r, it, cosponsored=True)
                         if m["id"] not in r["cosponsors"]:
                             r["cosponsors"] = sorted(r["cosponsors"] + [m["id"]])
                         r["cosponsorsFrom"] = "member-lists"
@@ -307,12 +348,9 @@ def run() -> dict:
         state["memberListsFetched"] = now.date().isoformat()
         save()
 
-    # 4. Detail: changed bills first, then never-detailed ones (busiest first).
-    stale = sorted((b for b in bills.values() if b["stale"]), key=lambda b: b["updated"] or "", reverse=True)
-    fresh = sorted((b for b in bills.values() if not b["stale"] and b["detailFetched"] is None),
-                   key=lambda b: (-(b["cosponsorCount"] or 0), b["introduced"] or ""), reverse=False)
+    # 4. Detail, most needed first.
     done = 0
-    for r in stale + fresh:
+    for r in _detail_queue(bills):
         if used() >= budget or time.time() > deadline:
             break
         try:
