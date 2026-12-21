@@ -1,6 +1,6 @@
 {
   "id": "W000802",
-  "generated": "2026-12-20T13:30:02Z",
+  "generated": "2026-12-21T16:56:30Z",
   "name": "Sheldon Whitehouse",
   "first": "Sheldon",
   "last": "Whitehouse",
@@ -515,7 +515,7 @@
         "introduced": "2026-12-19",
         "policyArea": null,
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-12-19",
@@ -3326,6 +3326,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4551"
       },
       {
+        "id": "s4533-119",
+        "label": "S. 4533",
+        "title": "Coast Guard Personnel Equipment Act",
+        "introduced": "2026-05-14",
+        "sponsor": "G000359",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4533"
+      },
+      {
         "id": "s4540-119",
         "label": "S. 4540",
         "title": "Reproductive Health Care Accessibility Act",
@@ -3954,6 +3964,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3533"
+      },
+      {
+        "id": "s3546-119",
+        "label": "S. 3546",
+        "title": "Sunset Section 230 Act",
+        "introduced": "2025-12-17",
+        "sponsor": "G000359",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3546"
       },
       {
         "id": "s3547-119",
@@ -5326,6 +5346,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2076"
       },
       {
+        "id": "s2082-119",
+        "label": "S. 2082",
+        "title": "Nuclear REFUEL Act of 2025",
+        "introduced": "2025-06-12",
+        "sponsor": "H001104",
+        "sponsorParty": "R",
+        "stage": "reported",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2082"
+      },
+      {
         "id": "s2026-119",
         "label": "S. 2026",
         "title": "Court Legal Access and Student Support Act of 2025",
@@ -6396,6 +6426,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/770"
       },
       {
+        "id": "s775-119",
+        "label": "S. 775",
+        "title": "SAFE Act of 2025",
+        "introduced": "2025-02-27",
+        "sponsor": "G000359",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/775"
+      },
+      {
         "id": "s803-119",
         "label": "S. 803",
         "title": "Keep Americans Safe Act",
@@ -6994,46 +7034,6 @@
         "sponsorParty": "R",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/29"
-      },
-      {
-        "id": "s775-119",
-        "label": "S. 775",
-        "title": "SAFE Act of 2025",
-        "introduced": null,
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/775"
-      },
-      {
-        "id": "s2082-119",
-        "label": "S. 2082",
-        "title": "Nuclear REFUEL Act of 2025",
-        "introduced": null,
-        "sponsor": "H001104",
-        "sponsorParty": "R",
-        "stage": "reported",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2082"
-      },
-      {
-        "id": "s3546-119",
-        "label": "S. 3546",
-        "title": "Sunset Section 230 Act",
-        "introduced": null,
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3546"
-      },
-      {
-        "id": "s4533-119",
-        "label": "S. 4533",
-        "title": "Coast Guard Personnel Equipment Act",
-        "introduced": null,
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4533"
       }
     ],
     "note": "Some cosponsor lists still come from current members' own lists; former members are missing until the nightly run fetches those bills in detail.",
@@ -7096,7 +7096,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 33.7,
+      "score": 34.4,
       "band": "poor",
       "explanation": "12% of cosponsors on their bills are from the other party; 22% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -7107,12 +7107,12 @@
         },
         "billsICosponsored": {
           "same": 278,
-          "other": 77
+          "other": 80
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.12,
-          "i_cosponsor_their_bills": 0.217
+          "i_cosponsor_their_bills": 0.223
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -7158,7 +7158,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-20T16:03:13Z",
+    "computed": "2026-12-21T18:11:25Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

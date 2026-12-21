@@ -1,6 +1,6 @@
 {
   "id": "D000563",
-  "generated": "2026-12-20T13:30:02Z",
+  "generated": "2026-12-21T16:56:30Z",
   "name": "Richard J. Durbin",
   "first": "Richard",
   "last": "Durbin",
@@ -514,8 +514,8 @@
         "stage": "introduced",
         "cosponsors": 3,
         "cosponsorParties": {
-          "R": 2,
-          "D": 1
+          "D": 1,
+          "R": 2
         },
         "latestAction": {
           "date": "2026-12-20",
@@ -4970,6 +4970,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3535"
       },
       {
+        "id": "s3546-119",
+        "label": "S. 3546",
+        "title": "Sunset Section 230 Act",
+        "introduced": "2025-12-17",
+        "sponsor": "G000359",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3546"
+      },
+      {
         "id": "s3548-119",
         "label": "S. 3548",
         "title": "Fair Competition for Small Business Act of 2025",
@@ -8378,16 +8388,6 @@
         "sponsorParty": "D",
         "stage": "passed_one_chamber",
         "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/19"
-      },
-      {
-        "id": "s3546-119",
-        "label": "S. 3546",
-        "title": "Sunset Section 230 Act",
-        "introduced": null,
-        "sponsor": null,
-        "sponsorParty": null,
-        "stage": "introduced",
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3546"
       }
     ],
     "note": "Some cosponsor lists still come from current members' own lists; former members are missing until the nightly run fetches those bills in detail.",
@@ -8451,9 +8451,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 34.4,
+      "score": 34.6,
       "band": "poor",
-      "explanation": "14% of cosponsors on their bills are from the other party; 20% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "14% of cosponsors on their bills are from the other party; 21% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 100,
         "cosponsorsOnMyBills": {
@@ -8462,12 +8462,12 @@
         },
         "billsICosponsored": {
           "same": 298,
-          "other": 76
+          "other": 77
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.141,
-          "i_cosponsor_their_bills": 0.203
+          "i_cosponsor_their_bills": 0.205
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -8513,7 +8513,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-20T16:03:13Z",
+    "computed": "2026-12-21T18:11:25Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
