@@ -1,6 +1,6 @@
 {
   "id": "T000486",
-  "generated": "2026-12-21T16:56:30Z",
+  "generated": "2026-12-22T15:05:08Z",
   "name": "Ritchie Torres",
   "first": "Ritchie",
   "last": "Torres",
@@ -155,13 +155,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 742,
-    "cast": 720,
-    "missed": 22,
+    "held": 745,
+    "cast": 722,
+    "missed": 23,
     "present": 2,
-    "partyLinePct": 96.2,
+    "partyLinePct": 96.0,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-383",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Haiti Economic Lift Program Extension Act",
+        "bill": {
+          "id": "hr6504-119",
+          "label": "H.R. 6504",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        },
+        "result": "Failed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll383.xml"
+      },
+      {
+        "id": "h119-2-382",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act",
+        "bill": {
+          "id": "s6088-119",
+          "label": "S. 6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "id": "h119-2-381",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "bill": {
+          "id": "s2440-119",
+          "label": "S. 2440",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        "result": "Failed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll381.xml"
+      },
       {
         "id": "h119-2-380",
         "date": "2026-12-17",
@@ -416,51 +461,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll364.xml"
-      },
-      {
-        "id": "h119-2-363",
-        "date": "2026-12-15",
-        "question": "On Motion to Commit",
-        "description": "Protect College Sports Act",
-        "bill": {
-          "id": "s4668-119",
-          "label": "S. 4668",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll363.xml"
-      },
-      {
-        "id": "h119-2-362",
-        "date": "2026-12-15",
-        "question": "On Motion to Suspend the Rules and Agree, as Amended",
-        "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
-        "bill": {
-          "id": "hres1696-119",
-          "label": "H.Res. 1696",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll362.xml"
-      },
-      {
-        "id": "h119-2-361",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll361.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -468,14 +468,14 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 55,
-    "cosponsoredCount": 453,
+    "cosponsoredCount": 454,
     "sponsored": [
       {
         "id": "hr11271-119",
         "label": "H.R. 11271",
         "title": "EXIM Regional Export Finance Centers Act",
         "introduced": "2026-12-09",
-        "policyArea": null,
+        "policyArea": "Foreign Trade and International Finance",
         "stage": "introduced",
         "cosponsors": 0,
         "cosponsorParties": {},
@@ -490,7 +490,7 @@
         "label": "H.R. 11272",
         "title": "EXIM China Imports Oversight Act",
         "introduced": "2026-12-09",
-        "policyArea": null,
+        "policyArea": "Foreign Trade and International Finance",
         "stage": "introduced",
         "cosponsors": 0,
         "cosponsorParties": {},
@@ -4651,6 +4651,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/23"
       },
       {
+        "id": "hr2410-119",
+        "label": "H.R. 2410",
+        "title": "Revitalizing Downtowns and Main Streets Act",
+        "introduced": "2025-03-27",
+        "sponsor": "C001126",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2410"
+      },
+      {
         "id": "hres259-119",
         "label": "H.Res. 259",
         "title": "Of inquiry requesting the President to provide certain documents in the President's possession to the House of Representatives relating to the access provided to the staff and advisers of, including any individual working for or in conjunction with, the Department of Government Efficiency to the systems, applications, and accounts, and any information contained therein, of the Bureau of Consumer Financial Protection.",
@@ -5906,29 +5916,29 @@
   },
   "meters": {
     "attendance": {
-      "score": 96.8,
+      "score": 96.6,
       "band": "good",
-      "explanation": "Voted in 368 of 380 roll calls (96.8%) held in the last 365 days.",
+      "explanation": "Voted in 370 of 383 roll calls (96.6%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 380,
-        "votesCast": 368,
-        "votesMissed": 12,
+        "votesHeld": 383,
+        "votesCast": 370,
+        "votesMissed": 13,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-01-06",
-        "lastVote": "2026-12-17"
+        "lastVote": "2026-12-21"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 97.2,
+      "score": 96.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 239 of 246 party-split votes (97.2%).",
+      "explanation": "Voted with Democrats on 240 of 248 party-split votes (96.8%).",
       "inputs": {
-        "votesCounted": 246,
-        "votesWithParty": 239,
-        "votesAgainstParty": 7,
+        "votesCounted": 248,
+        "votesWithParty": 240,
+        "votesAgainstParty": 8,
         "skippedLopsided": 84,
         "skippedNotPartisan": 37,
         "windowDays": 365,
@@ -5961,7 +5971,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 41.0,
+      "score": 41.2,
       "band": "fair",
       "explanation": "14% of cosponsors on their bills are from the other party; 27% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -5972,12 +5982,12 @@
         },
         "billsICosponsored": {
           "same": 271,
-          "other": 100
+          "other": 101
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.141,
-          "i_cosponsor_their_bills": 0.27
+          "i_cosponsor_their_bills": 0.272
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -6023,7 +6033,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-21T18:11:27Z",
+    "computed": "2026-12-22T16:22:24Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

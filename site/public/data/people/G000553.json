@@ -1,6 +1,6 @@
 {
   "id": "G000553",
-  "generated": "2026-12-21T16:56:30Z",
+  "generated": "2026-12-22T15:05:08Z",
   "name": "Al Green",
   "first": "Al",
   "last": "Green",
@@ -171,13 +171,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 742,
-    "cast": 737,
+    "held": 745,
+    "cast": 740,
     "missed": 5,
     "present": 4,
-    "partyLinePct": 100.0,
+    "partyLinePct": 99.8,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-383",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Haiti Economic Lift Program Extension Act",
+        "bill": {
+          "id": "hr6504-119",
+          "label": "H.R. 6504",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        },
+        "result": "Failed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll383.xml"
+      },
+      {
+        "id": "h119-2-382",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act",
+        "bill": {
+          "id": "s6088-119",
+          "label": "S. 6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "id": "h119-2-381",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "bill": {
+          "id": "s2440-119",
+          "label": "S. 2440",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        "result": "Failed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll381.xml"
+      },
       {
         "id": "h119-2-380",
         "date": "2026-12-17",
@@ -432,51 +477,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll364.xml"
-      },
-      {
-        "id": "h119-2-363",
-        "date": "2026-12-15",
-        "question": "On Motion to Commit",
-        "description": "Protect College Sports Act",
-        "bill": {
-          "id": "s4668-119",
-          "label": "S. 4668",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll363.xml"
-      },
-      {
-        "id": "h119-2-362",
-        "date": "2026-12-15",
-        "question": "On Motion to Suspend the Rules and Agree, as Amended",
-        "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
-        "bill": {
-          "id": "hres1696-119",
-          "label": "H.Res. 1696",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll362.xml"
-      },
-      {
-        "id": "h119-2-361",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll361.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -484,14 +484,14 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 56,
-    "cosponsoredCount": 345,
+    "cosponsoredCount": 346,
     "sponsored": [
       {
         "id": "hres1690-119",
         "label": "H.Res. 1690",
         "title": "Impeaching Donald John Trump for high crimes and misdemeanors in the House of Representatives.",
         "introduced": "2026-12-09",
-        "policyArea": null,
+        "policyArea": "Government Operations and Politics",
         "stage": "introduced",
         "cosponsors": 0,
         "cosponsorParties": {},
@@ -3852,6 +3852,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/86"
       },
       {
+        "id": "hr2410-119",
+        "label": "H.R. 2410",
+        "title": "Revitalizing Downtowns and Main Streets Act",
+        "introduced": "2025-03-27",
+        "sponsor": "C001126",
+        "sponsorParty": "R",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2410"
+      },
+      {
         "id": "hr2411-119",
         "label": "H.R. 2411",
         "title": "UNRWA Funding Emergency Restoration Act of 2025",
@@ -4849,28 +4859,28 @@
     "attendance": {
       "score": 100.0,
       "band": "good",
-      "explanation": "Voted in 380 of 380 roll calls (100.0%) held in the last 365 days.",
+      "explanation": "Voted in 383 of 383 roll calls (100.0%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 380,
-        "votesCast": 380,
+        "votesHeld": 383,
+        "votesCast": 383,
         "votesMissed": 0,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-01-06",
-        "lastVote": "2026-12-17"
+        "lastVote": "2026-12-21"
       },
       "enoughData": true
     },
     "partyLine": {
-      "score": 100.0,
+      "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Democrats on 252 of 252 party-split votes (100.0%).",
+      "explanation": "Voted with Democrats on 253 of 254 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 252,
-        "votesWithParty": 252,
-        "votesAgainstParty": 0,
-        "skippedLopsided": 90,
+        "votesCounted": 254,
+        "votesWithParty": 253,
+        "votesAgainstParty": 1,
+        "skippedLopsided": 91,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -4901,9 +4911,9 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 9.3,
+      "score": 9.6,
       "band": "poor",
-      "explanation": "0% of cosponsors on their bills are from the other party; 9% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "0% of cosponsors on their bills are from the other party; 10% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
         "myBillsWithCosponsors": 13,
         "cosponsorsOnMyBills": {
@@ -4912,12 +4922,12 @@
         },
         "billsICosponsored": {
           "same": 245,
-          "other": 25
+          "other": 26
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.0,
-          "i_cosponsor_their_bills": 0.093
+          "i_cosponsor_their_bills": 0.096
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -4963,7 +4973,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-21T18:11:28Z",
+    "computed": "2026-12-22T16:22:25Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

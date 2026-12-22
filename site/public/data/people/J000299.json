@@ -1,6 +1,6 @@
 {
   "id": "J000299",
-  "generated": "2026-12-21T16:56:30Z",
+  "generated": "2026-12-22T15:05:08Z",
   "name": "Mike Johnson",
   "first": "Mike",
   "last": "Johnson",
@@ -138,13 +138,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 578,
-    "cast": 578,
+    "held": 581,
+    "cast": 581,
     "missed": 0,
     "present": 1,
     "partyLinePct": 99.8,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-383",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Haiti Economic Lift Program Extension Act",
+        "bill": {
+          "id": "hr6504-119",
+          "label": "H.R. 6504",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        },
+        "result": "Failed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll383.xml"
+      },
+      {
+        "id": "h119-2-382",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act",
+        "bill": {
+          "id": "s6088-119",
+          "label": "S. 6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "id": "h119-2-381",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "bill": {
+          "id": "s2440-119",
+          "label": "S. 2440",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        "result": "Failed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll381.xml"
+      },
       {
         "id": "h119-2-380",
         "date": "2026-12-17",
@@ -399,51 +444,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll359.xml"
-      },
-      {
-        "id": "h119-2-358",
-        "date": "2026-12-15",
-        "question": "On Ordering the Previous Question",
-        "description": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
-        "bill": {
-          "id": "hres1699-119",
-          "label": "H.Res. 1699",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll358.xml"
-      },
-      {
-        "id": "h119-2-354",
-        "date": "2026-12-10",
-        "question": "On Agreeing to the Resolution",
-        "description": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
-        "bill": {
-          "id": "hconres126-119",
-          "label": "H.Con.Res. 126",
-          "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll354.xml"
-      },
-      {
-        "id": "h119-2-353",
-        "date": "2026-12-10",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
-        "bill": {
-          "id": "hres1693-119",
-          "label": "H.Res. 1693",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1693"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll353.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -619,12 +619,12 @@
     "partyLine": {
       "score": 99.6,
       "band": "good",
-      "explanation": "Voted with Republicans on 225 of 226 party-split votes (99.6%).",
+      "explanation": "Voted with Republicans on 227 of 228 party-split votes (99.6%).",
       "inputs": {
-        "votesCounted": 226,
-        "votesWithParty": 225,
+        "votesCounted": 228,
+        "votesWithParty": 227,
         "votesAgainstParty": 1,
-        "skippedLopsided": 68,
+        "skippedLopsided": 69,
         "skippedNotPartisan": 22,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -709,7 +709,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-21T18:11:27Z",
+    "computed": "2026-12-22T16:22:24Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

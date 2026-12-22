@@ -1,6 +1,6 @@
 {
   "id": "A000369",
-  "generated": "2026-12-21T16:56:30Z",
+  "generated": "2026-12-22T15:05:08Z",
   "name": "Mark E. Amodei",
   "first": "Mark",
   "last": "Amodei",
@@ -185,13 +185,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 742,
+    "held": 745,
     "cast": 723,
-    "missed": 19,
+    "missed": 22,
     "present": 2,
     "partyLinePct": 96.9,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-383",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Haiti Economic Lift Program Extension Act",
+        "bill": {
+          "id": "hr6504-119",
+          "label": "H.R. 6504",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        },
+        "result": "Failed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll383.xml"
+      },
+      {
+        "id": "h119-2-382",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act",
+        "bill": {
+          "id": "s6088-119",
+          "label": "S. 6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        "result": "Passed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "id": "h119-2-381",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "bill": {
+          "id": "s2440-119",
+          "label": "S. 2440",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        "result": "Failed",
+        "position": "V",
+        "positionText": "Not Voting",
+        "source": "https://clerk.house.gov/evs/2026/roll381.xml"
+      },
       {
         "id": "h119-2-380",
         "date": "2026-12-17",
@@ -446,51 +491,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll364.xml"
-      },
-      {
-        "id": "h119-2-363",
-        "date": "2026-12-15",
-        "question": "On Motion to Commit",
-        "description": "Protect College Sports Act",
-        "bill": {
-          "id": "s4668-119",
-          "label": "S. 4668",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll363.xml"
-      },
-      {
-        "id": "h119-2-362",
-        "date": "2026-12-15",
-        "question": "On Motion to Suspend the Rules and Agree, as Amended",
-        "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
-        "bill": {
-          "id": "hres1696-119",
-          "label": "H.Res. 1696",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll362.xml"
-      },
-      {
-        "id": "h119-2-361",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll361.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -505,7 +505,7 @@
         "label": "H.Res. 1703",
         "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment.",
         "introduced": "2026-12-16",
-        "policyArea": null,
+        "policyArea": "Public Lands and Natural Resources",
         "stage": "passed_one_chamber",
         "cosponsors": 0,
         "cosponsorParties": {},
@@ -598,12 +598,12 @@
         "title": "Northern Nevada Economic Development and Conservation Act of 2026",
         "introduced": "2025-03-25",
         "policyArea": "Public Lands and Natural Resources",
-        "stage": "reported",
+        "stage": "passed_both",
         "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
-          "date": "2026-12-18",
-          "text": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent."
+          "date": "2026-12-21",
+          "text": "Message on Senate action sent to the House."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317"
       },
@@ -2164,18 +2164,18 @@
   },
   "meters": {
     "attendance": {
-      "score": 97.9,
+      "score": 97.1,
       "band": "good",
-      "explanation": "Voted in 372 of 380 roll calls (97.9%) held in the last 365 days.",
+      "explanation": "Voted in 372 of 383 roll calls (97.1%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 380,
+        "votesHeld": 383,
         "votesCast": 372,
-        "votesMissed": 8,
+        "votesMissed": 11,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-01-06",
-        "lastVote": "2026-12-17"
+        "lastVote": "2026-12-21"
       },
       "enoughData": true
     },
@@ -2195,19 +2195,20 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 60.0,
-      "band": "fair",
-      "explanation": "5 of 10 sponsored bills got out of committee; average 1.20 progress points per bill (2 = full score).",
+      "score": 80.0,
+      "band": "good",
+      "explanation": "5 of 10 sponsored bills got out of committee; average 1.60 progress points per bill (2 = full score).",
       "inputs": {
         "billsIntroduced": 10,
         "advancedPastCommittee": 5,
         "byStage": {
           "introduced": 5,
           "passed_one_chamber": 1,
-          "reported": 4
+          "passed_both": 1,
+          "reported": 3
         },
         "commemorative": 0,
-        "weightedPoints": 12.0,
+        "weightedPoints": 16.0,
         "fullScorePointsPerBill": 2.0,
         "billTypes": [
           "HJRES",
@@ -2281,7 +2282,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-21T18:11:27Z",
+    "computed": "2026-12-22T16:22:24Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

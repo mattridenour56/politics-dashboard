@@ -1,6 +1,6 @@
 {
   "id": "J000302",
-  "generated": "2026-12-21T16:56:30Z",
+  "generated": "2026-12-22T15:05:08Z",
   "name": "John Joyce",
   "first": "John",
   "last": "Joyce",
@@ -174,13 +174,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 742,
-    "cast": 740,
+    "held": 745,
+    "cast": 743,
     "missed": 2,
     "present": 2,
     "partyLinePct": 99.4,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-383",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Haiti Economic Lift Program Extension Act",
+        "bill": {
+          "id": "hr6504-119",
+          "label": "H.R. 6504",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        },
+        "result": "Failed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll383.xml"
+      },
+      {
+        "id": "h119-2-382",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act",
+        "bill": {
+          "id": "s6088-119",
+          "label": "S. 6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "id": "h119-2-381",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "bill": {
+          "id": "s2440-119",
+          "label": "S. 2440",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        "result": "Failed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll381.xml"
+      },
       {
         "id": "h119-2-380",
         "date": "2026-12-17",
@@ -435,51 +480,6 @@
         "position": "Y",
         "positionText": "Yea / Aye / Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll364.xml"
-      },
-      {
-        "id": "h119-2-363",
-        "date": "2026-12-15",
-        "question": "On Motion to Commit",
-        "description": "Protect College Sports Act",
-        "bill": {
-          "id": "s4668-119",
-          "label": "S. 4668",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll363.xml"
-      },
-      {
-        "id": "h119-2-362",
-        "date": "2026-12-15",
-        "question": "On Motion to Suspend the Rules and Agree, as Amended",
-        "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
-        "bill": {
-          "id": "hres1696-119",
-          "label": "H.Res. 1696",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll362.xml"
-      },
-      {
-        "id": "h119-2-361",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll361.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -652,9 +652,9 @@
         "introduced": "2026-03-12",
         "policyArea": "Health",
         "stage": "introduced",
-        "cosponsors": 76,
+        "cosponsors": 77,
         "cosponsorParties": {
-          "D": 46,
+          "D": 47,
           "R": 30
         },
         "latestAction": {
@@ -930,8 +930,8 @@
         "stage": "introduced",
         "cosponsors": 18,
         "cosponsorParties": {
-          "R": 9,
-          "D": 9
+          "D": 9,
+          "R": 9
         },
         "latestAction": {
           "date": "2025-02-06",
@@ -2534,28 +2534,28 @@
     "attendance": {
       "score": 99.5,
       "band": "good",
-      "explanation": "Voted in 378 of 380 roll calls (99.5%) held in the last 365 days.",
+      "explanation": "Voted in 381 of 383 roll calls (99.5%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 380,
-        "votesCast": 378,
+        "votesHeld": 383,
+        "votesCast": 381,
         "votesMissed": 2,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-01-06",
-        "lastVote": "2026-12-17"
+        "lastVote": "2026-12-21"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 99.2,
       "band": "good",
-      "explanation": "Voted with Republicans on 248 of 250 party-split votes (99.2%).",
+      "explanation": "Voted with Republicans on 250 of 252 party-split votes (99.2%).",
       "inputs": {
-        "votesCounted": 250,
-        "votesWithParty": 248,
+        "votesCounted": 252,
+        "votesWithParty": 250,
         "votesAgainstParty": 2,
-        "skippedLopsided": 90,
+        "skippedLopsided": 91,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Republicans"
@@ -2595,7 +2595,7 @@
         "myBillsWithCosponsors": 24,
         "cosponsorsOnMyBills": {
           "same": 205,
-          "other": 220
+          "other": 221
         },
         "billsICosponsored": {
           "same": 118,
@@ -2603,7 +2603,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.518,
+          "others_cosponsor_my_bills": 0.519,
           "i_cosponsor_their_bills": 0.186
         },
         "weightsUsed": {
@@ -2650,7 +2650,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-21T18:11:28Z",
+    "computed": "2026-12-22T16:22:25Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

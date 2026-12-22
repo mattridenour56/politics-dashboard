@@ -1,6 +1,6 @@
 {
   "id": "A000380",
-  "generated": "2026-12-21T16:56:30Z",
+  "generated": "2026-12-22T15:05:08Z",
   "name": "Gabe Amo",
   "first": "Gabe",
   "last": "Amo",
@@ -154,13 +154,58 @@
   "votes": {
     "congress": 119,
     "chamber": "house",
-    "held": 742,
-    "cast": 741,
+    "held": 745,
+    "cast": 744,
     "missed": 1,
     "present": 2,
     "partyLinePct": 98.6,
     "note": "Counts cover this whole Congress; the meters use the window set in config/scoring.yaml.",
     "recent": [
+      {
+        "id": "h119-2-383",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "description": "Haiti Economic Lift Program Extension Act",
+        "bill": {
+          "id": "hr6504-119",
+          "label": "H.R. 6504",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        },
+        "result": "Failed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll383.xml"
+      },
+      {
+        "id": "h119-2-382",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act",
+        "bill": {
+          "id": "s6088-119",
+          "label": "S. 6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        "result": "Passed",
+        "position": "Y",
+        "positionText": "Yea / Aye / Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "id": "h119-2-381",
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "bill": {
+          "id": "s2440-119",
+          "label": "S. 2440",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        "result": "Failed",
+        "position": "N",
+        "positionText": "Nay / No / Not Guilty",
+        "source": "https://clerk.house.gov/evs/2026/roll381.xml"
+      },
       {
         "id": "h119-2-380",
         "date": "2026-12-17",
@@ -415,51 +460,6 @@
         "position": "N",
         "positionText": "Nay / No / Not Guilty",
         "source": "https://clerk.house.gov/evs/2026/roll364.xml"
-      },
-      {
-        "id": "h119-2-363",
-        "date": "2026-12-15",
-        "question": "On Motion to Commit",
-        "description": "Protect College Sports Act",
-        "bill": {
-          "id": "s4668-119",
-          "label": "S. 4668",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
-        },
-        "result": "Failed",
-        "position": "Y",
-        "positionText": "Yea / Aye / Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll363.xml"
-      },
-      {
-        "id": "h119-2-362",
-        "date": "2026-12-15",
-        "question": "On Motion to Suspend the Rules and Agree, as Amended",
-        "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
-        "bill": {
-          "id": "hres1696-119",
-          "label": "H.Res. 1696",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
-        },
-        "result": "Failed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll362.xml"
-      },
-      {
-        "id": "h119-2-361",
-        "date": "2026-12-15",
-        "question": "On Agreeing to the Resolution",
-        "description": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
-        "bill": {
-          "id": "hres1698-119",
-          "label": "H.Res. 1698",
-          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
-        },
-        "result": "Passed",
-        "position": "N",
-        "positionText": "Nay / No / Not Guilty",
-        "source": "https://clerk.house.gov/evs/2026/roll361.xml"
       }
     ],
     "source": "data/votes/house-119.json"
@@ -467,7 +467,7 @@
   "legislation": {
     "congress": 119,
     "sponsoredCount": 24,
-    "cosponsoredCount": 418,
+    "cosponsoredCount": 423,
     "sponsored": [
       {
         "id": "hr10855-119",
@@ -890,6 +890,16 @@
     ],
     "cosponsored": [
       {
+        "id": "hr11599-119",
+        "label": "H.R. 11599",
+        "title": "Empowering States to Serve Veterans Act",
+        "introduced": "2026-12-21",
+        "sponsor": "H001066",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11599"
+      },
+      {
         "id": "hr11559-119",
         "label": "H.R. 11559",
         "title": "To direct the Secretary of Housing and Urban Development to establish a pilot program for the development of affordable housing near public transit stops or stations, and for other purposes.",
@@ -958,6 +968,16 @@
         "sponsorParty": "D",
         "stage": "introduced",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/10740"
+      },
+      {
+        "id": "hr10642-119",
+        "label": "H.R. 10642",
+        "title": "Stop the Settlements Act",
+        "introduced": "2026-10-01",
+        "sponsor": "C001091",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/10642"
       },
       {
         "id": "hr10704-119",
@@ -2350,6 +2370,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/5509"
       },
       {
+        "id": "hr5536-119",
+        "label": "H.R. 5536",
+        "title": "HEADACHE Act",
+        "introduced": "2025-09-19",
+        "sponsor": "T000482",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/5536"
+      },
+      {
         "id": "hres748-119",
         "label": "H.Res. 748",
         "title": "Condemning attempts to use Federal regulatory power or litigation to suppress lawful speech, particularly speech critical of a political party or the President of the United States, and warning against the rise of authoritarianism.",
@@ -2670,6 +2700,16 @@
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4849"
       },
       {
+        "id": "hr4862-119",
+        "label": "H.R. 4862",
+        "title": "LOAN Act",
+        "introduced": "2025-08-01",
+        "sponsor": "S000185",
+        "sponsorParty": "D",
+        "stage": "introduced",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4862"
+      },
+      {
         "id": "hr4863-119",
         "label": "H.R. 4863",
         "title": "Fairness for Khobar Act of 2025",
@@ -2808,6 +2848,16 @@
         "sponsorParty": "D",
         "stage": "reported",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/4505"
+      },
+      {
+        "id": "hr4509-119",
+        "label": "H.R. 4509",
+        "title": "NOPAIN for Veterans Act",
+        "introduced": "2025-07-17",
+        "sponsor": "L000601",
+        "sponsorParty": "D",
+        "stage": "committee_action",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4509"
       },
       {
         "id": "hr4515-119",
@@ -5077,28 +5127,28 @@
     "attendance": {
       "score": 99.7,
       "band": "good",
-      "explanation": "Voted in 379 of 380 roll calls (99.7%) held in the last 365 days.",
+      "explanation": "Voted in 382 of 383 roll calls (99.7%) held in the last 365 days.",
       "inputs": {
-        "votesHeld": 380,
-        "votesCast": 379,
+        "votesHeld": 383,
+        "votesCast": 382,
         "votesMissed": 1,
         "presentAnswers": 1,
         "windowDays": 365,
         "countPresentAsVoting": true,
         "firstVote": "2026-01-06",
-        "lastVote": "2026-12-17"
+        "lastVote": "2026-12-21"
       },
       "enoughData": true
     },
     "partyLine": {
       "score": 98.8,
       "band": "good",
-      "explanation": "Voted with Democrats on 249 of 252 party-split votes (98.8%).",
+      "explanation": "Voted with Democrats on 251 of 254 party-split votes (98.8%).",
       "inputs": {
-        "votesCounted": 252,
-        "votesWithParty": 249,
+        "votesCounted": 254,
+        "votesWithParty": 251,
         "votesAgainstParty": 3,
-        "skippedLopsided": 89,
+        "skippedLopsided": 90,
         "skippedNotPartisan": 37,
         "windowDays": 365,
         "comparedWith": "Democrats"
@@ -5129,7 +5179,7 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 29.9,
+      "score": 29.6,
       "band": "poor",
       "explanation": "8% of cosponsors on their bills are from the other party; 22% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
@@ -5139,13 +5189,13 @@
           "other": 33
         },
         "billsICosponsored": {
-          "same": 272,
+          "same": 277,
           "other": 76
         },
         "targetShare": 0.5,
         "shares": {
           "others_cosponsor_my_bills": 0.081,
-          "i_cosponsor_their_bills": 0.218
+          "i_cosponsor_their_bills": 0.215
         },
         "weightsUsed": {
           "others_cosponsor_my_bills": 0.5,
@@ -5191,7 +5241,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-21T18:11:28Z",
+    "computed": "2026-12-22T16:22:25Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
