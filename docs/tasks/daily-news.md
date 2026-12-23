@@ -1,7 +1,7 @@
 # Playbook: daily news synopses and "Today in Congress"
 
-Scheduled task: **Politics: daily news**, every day at 11:07 UTC (after the nightly
-data run). Task name for the log and commit: `daily-news`.
+Scheduled task: **Politics: daily news**, every day at 19:07 UTC (after the nightly
+data run, which GitHub often starts hours late). Task name for the log and commit: `daily-news`.
 
 What this does:
 1. For people on the watchlist every day, and a rotating slice of everyone else, read

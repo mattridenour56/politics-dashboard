@@ -1,7 +1,7 @@
 """Make config/promise_rotation.yaml: which day of the cycle each member's promises are reviewed.
 
 Usage (from the repo root):
-    python pipeline/tools/make_promise_rotation.py            # 28-day cycle (about 19 people a day)
+    python pipeline/tools/make_promise_rotation.py            # 108-day cycle (about 5 people a day)
     python pipeline/tools/make_promise_rotation.py --days 54  # about 10 a day (lighter on usage)
 
 Members of Congress only (the President and cabinet are not scored on promises).
@@ -45,7 +45,7 @@ HEADER = """# ==================================================================
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--days", type=int, default=28, help="cycle length in days (default 28)")
+    ap.add_argument("--days", type=int, default=108, help="cycle length in days (default 108)")
     ap.add_argument("--start", default=None, help="date that counts as day 1 (default: keep the file's, or today)")
     args = ap.parse_args()
     if args.days < 1:

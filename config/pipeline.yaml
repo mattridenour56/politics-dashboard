@@ -214,15 +214,15 @@ ai:
   promises:
     # The rotation (who is reviewed on which day of the cycle) lives in
     # config/promise_rotation.yaml; remake it with
-    #   python pipeline/tools/make_promise_rotation.py --days 28
-    # More days = fewer people per day (e.g. --days 54 for about 10 a day).
+    #   python pipeline/tools/make_promise_rotation.py --days 108
+    # More days = fewer people per day (108 = about 5 a day, 54 = about 10, 28 = about 20).
     #
     # People on config/watchlist.yaml are also reviewed whenever their last
     # review is older than this many days, whatever their rotation day.
     watchlist_max_age_days: 30
     # Hard cap on people per run (rotation slice + overdue watchlist). Anyone
     # over the cap waits for the next day (the oldest reviews go first).
-    max_people_per_run: 25
+    max_people_per_run: 6
     # Longest exact quote from a campaign page, in words ("quote sparingly").
     max_quote_words: 60
     # Most promises recorded per person.

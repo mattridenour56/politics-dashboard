@@ -136,8 +136,12 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - Issue matching is by title words + Congress.gov policy area (`config/issues.yaml`), so a few
   off-topic bills can slip in; the monthly Claude task decides which of them really belong (ai/issue_map.json).
 - Claude scheduled tasks (Phase 7) run on the owner's Claude subscription and share its usage
-  allowance. The promise review is spread over a 28-day cycle (~19 members a day); on a smaller plan,
-  remake the rotation with more days (`python pipeline/tools/make_promise_rotation.py --days 54`).
+  allowance. The promise review is spread over a 108-day cycle (~5 members a day), so most members are
+  updated about every 3.5 months and leadership about every 30 days. To go faster, remake the rotation
+  with fewer days (`python pipeline/tools/make_promise_rotation.py --days 54`) and raise
+  `ai.promises.max_people_per_run` in `config/pipeline.yaml`.
+- Promise rotation runs as a scheduled task on the owner's Mac, not in the cloud, because the Wayback
+  Machine refuses cloud machines. It only runs while the Mac is awake with the Claude app open.
 - Campaign promises come from archived campaign sites (Wayback Machine). Sites that were never
   archived, or that make no specific promises, are recorded as such (no promises, no score).
 - Issue alignment needs the issue map: an issue with few mapped votes gives few members a score.

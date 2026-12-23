@@ -110,7 +110,7 @@ function CongressPanels({ p, file }: { p: Person; file: string }) {
         {() => <Committees p={p} />}
       </Panel>
       <Panel title="Campaign promises" id="promises"
-        summary={p.meters?.promiseAdherence?.score != null ? <>adherence {Math.round(p.meters.promiseAdherence.score)}/100 · {p.meters.promiseAdherence.inputs?.promises as number} promises, reviewed monthly</> : 'from their archived campaign site, reviewed monthly'}>
+        summary={p.meters?.promiseAdherence?.score != null ? <>adherence {Math.round(p.meters.promiseAdherence.score)}/100 · {p.meters.promiseAdherence.inputs?.promises as number} promises, reviewed every few months</> : 'from their archived campaign site, reviewed every few months'}>
         {() => <PromisesPanel id={p.id} meter={p.meters?.promiseAdherence} />}
       </Panel>
       <Panel title="Issue allies" id="allies" summary="where they stand on each issue, and who works with them">
