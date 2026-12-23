@@ -17,15 +17,15 @@ const NO_PROMISES: Record<string, string> = {
   no_specific_promises: 'Their campaign site was found, but it made no specific, checkable promises (only general statements).',
 };
 
-/** Campaign promises with archived quotes and monthly progress (ai/promises/{id}.json). */
+/** Campaign promises with archived quotes and dated progress (ai/promises/{id}.json). */
 export function PromisesPanel({ id, meter }: { id: string; meter: MeterDetail | null | undefined }) {
   const f = usePromises(id);
   if (f.state === 'loading') return <p class="muted">Loading promises…</p>;
   if (f.state === 'error') {
     return (
       <p class="muted">
-        Not reviewed yet. A scheduled Claude task reviews a few members every day (everyone about once a month): it finds
-        their campaign promises on an archived copy of their campaign site, then checks their record each month.
+        Not reviewed yet. A scheduled Claude task reviews a few members every day (everyone about once every three to four months): it finds
+        their campaign promises on an archived copy of their campaign site, then checks their record at each review.
       </p>
     );
   }

@@ -682,7 +682,7 @@ made from it are (`meters`, `allies`).
 
 | File | Task (playbook) | Schedule |
 |------|-----------------|----------|
-| `ai/promises/{id}.json` | promise rotation (`docs/tasks/promise-rotation.md`) | daily slice; each member about every 28 days |
+| `ai/promises/{id}.json` | promise rotation (`docs/tasks/promise-rotation.md`) | daily slice; each member about every 108 days (leadership about every 30) |
 | `ai/news/{id}.json`, `ai/today.json` | daily news (`docs/tasks/daily-news.md`) | daily |
 | `ai/issue_map.json`, `ai/polls.json` (+ `config/caucuses.yaml`) | monthly issues (`docs/tasks/monthly-issues.md`) | 1st of the month |
 | `ai/runlog.json` | all three | every run |
@@ -862,7 +862,7 @@ The site also reads the `bands` and `dashboard` sections of `config/scoring.yaml
 - `config/issues.yaml` — tracked issues: keywords and Congress.gov policy areas used to match bills,
   and `pro_means` / `con_means` (the direction "pro" means for alignment scores); issue ids are shared
   with everything under `ai/`.
-- `config/promise_rotation.yaml` — which day of the 28-day cycle each member's promises are reviewed
+- `config/promise_rotation.yaml` — which day of the 108-day cycle each member's promises are reviewed
   (made by `pipeline/tools/make_promise_rotation.py`).
 - `config/pipeline.yaml` → `ai` — how many people each Claude task run takes on.
 
