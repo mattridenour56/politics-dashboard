@@ -1,6 +1,6 @@
 {
   "id": "C001095",
-  "generated": "2026-12-23T14:57:42Z",
+  "generated": "2026-12-24T14:54:20Z",
   "name": "Tom Cotton",
   "first": "Tom",
   "last": "Cotton",
@@ -836,7 +836,7 @@
         "introduced": "2026-03-25",
         "policyArea": "Immigration",
         "stage": "introduced",
-        "cosponsors": null,
+        "cosponsors": 0,
         "cosponsorParties": {},
         "latestAction": {
           "date": "2026-03-25",
@@ -4245,13 +4245,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 42.5,
+      "band": "fair",
+      "explanation": "4 promises tracked: 2 making progress, 2 no visible action. Average 42 of 100 points (2 long-silent promises count for less).",
+      "inputs": {
+        "promises": 4,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 2,
+          "no_visible_action": 2,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 2,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-23",
+        "source": "data/ai/promises/C001095.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-23T16:17:50Z",
+    "computed": "2026-12-24T16:02:40Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

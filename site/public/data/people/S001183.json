@@ -1,6 +1,6 @@
 {
   "id": "S001183",
-  "generated": "2026-12-23T14:57:42Z",
+  "generated": "2026-12-24T14:54:20Z",
   "name": "David Schweikert",
   "first": "David",
   "last": "Schweikert",
@@ -2110,11 +2110,33 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "No campaign promises reviewed yet.",
+      "inputs": {
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-23",
+        "source": "data/ai/promises/S001183.json",
+        "note": "The four issue pages archived on election day 2024 describe past work (for example, support for the 2017 tax cuts and for the border wall) and general values. None names a bill, vote, amount or program he said he would act on next."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-23T16:17:51Z",
+    "computed": "2026-12-24T16:02:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

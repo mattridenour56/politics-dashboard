@@ -1,6 +1,6 @@
 {
   "id": "A000371",
-  "generated": "2026-12-23T14:57:42Z",
+  "generated": "2026-12-24T14:54:20Z",
   "name": "Pete Aguilar",
   "first": "Pete",
   "last": "Aguilar",
@@ -1843,11 +1843,33 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "No campaign promises reviewed yet.",
+      "inputs": {
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-23",
+        "source": "data/ai/promises/A000371.json",
+        "note": "The archived site has no issues page. The home and About pages list broad goals and past work, such as lowering prescription drug costs, making housing more affordable and reducing gun violence, without naming a bill, vote, amount or program that can be checked."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-23T16:17:52Z",
+    "computed": "2026-12-24T16:02:42Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
