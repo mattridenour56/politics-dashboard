@@ -40,10 +40,13 @@ export interface Cohesion {
   minMembers: number;
 }
 
+/** First day the cohesion measure counts. */
+export const cohesionSince = () => daysAgo(SCORING.dashboard.cohesion.window_days);
+
 /** "How often the group votes together": average share siding with the group's own majority. */
 export function cohesion(files: VotesFile[], members: string[]): Cohesion {
   const cfg = SCORING.dashboard.cohesion;
-  const since = daysAgo(cfg.window_days);
+  const since = cohesionSince();
   let sum = 0, used = 0, unanimous = 0;
   for (const f of files) {
     const idx = members.map((m) => memberIndex(f).get(m)).filter((i): i is number => i != null);

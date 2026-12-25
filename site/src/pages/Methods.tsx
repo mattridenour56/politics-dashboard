@@ -79,6 +79,10 @@ export function Methods() {
           The average of the points each promise earns for its latest status, listed in the next section. It needs at least {pr.min_promises} promises.
         </dd>
       </dl>
+      <p>
+        <strong>When a new Congress begins</strong> (January 3 of odd years), bills start from zero. For the first {ef.previous_congress_days} days, effectiveness is scored on the member's bills from the Congress before, and the meter says so.
+        Promises from the campaign a member has just won are not counted as “no visible action” for the first {pr.new_term_grace_days} days. New members show “not enough data” until they have a record.
+      </p>
       <p class="small">Every rule and weight is in <a href={SCORING_URL} target="_blank" rel="noopener">config/scoring.yaml</a>.</p>
 
       <H id="promises">Campaign promises</H>

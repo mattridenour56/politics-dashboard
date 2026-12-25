@@ -2,8 +2,9 @@ import { useEffect, useState } from 'preact/hooks';
 import type {
   ExecFile, ExecSummaryFile, GroupsFile, IndexFile, IndexPerson, IssuesFile, MajorBillsFile, MetaFile, MetersFile,
   NewsFile, NewsSynopsis, Person, PollsFile, TodayFile, VotesFile,
-  AlliesFile, AlliesSummary, FairnessFile, HeldFile, HomeFile, IssueMapFile, PromisesFile, RunLogFile, TodayAi,
+  AlliesFile, AlliesSummary, FairnessFile, HeldFile, HomeFile, IssueMapFile, PromisesFile, RunLogFile, TodayAi, FormerFile,
 } from './types';
+import { congressOn, congressStart } from './format';
 
 /** Every data file is fetched once and kept in memory. */
 const cache = new Map<string, Promise<unknown>>();
@@ -62,21 +63,27 @@ export const useMeta = () => useData<MetaFile>('meta.json');
 export const useMajorBills = (on = true) => useData<MajorBillsFile>(on ? 'major_bills.json' : null);
 export const usePerson = (id: string | null) => useData<Person>(id ? `people/${id}.json` : null);
 
-export const CONGRESS = 119;
-export const votesPath = (chamber: 'house' | 'senate', congress = CONGRESS) => `votes/${chamber}-${congress}.json`;
+/** The Congress the data on screen is for: the one the nightly run worked out, never a fixed number. */
+export const currentCongress = (core: Pick<Core, 'meters'>) => core.meters?.congress ?? congressOn(new Date());
+export const votesPath = (chamber: 'house' | 'senate', congress: number) => `votes/${chamber}-${congress}.json`;
 
-/** Load both chambers' vote files (or only the ones asked for). */
-export function useVotes(chambers: ('house' | 'senate')[] | null): Loaded<Partial<Record<'house' | 'senate', VotesFile>>> {
-  const key = chambers ? [...chambers].sort().join(',') : null;
-  const [s, setS] = useState<Loaded<Partial<Record<'house' | 'senate', VotesFile>>>>({ state: 'loading' });
+/** Congresses whose votes fall in a look-back window that starts on `since` (YYYY-MM-DD), newest first. */
+export function congressesSince(core: Pick<Core, 'meters'>, since: string): number[] {
+  const now = currentCongress(core);
+  return (core.meters?.voteFiles ?? [now]).filter((c) => c === now || congressStart(c + 1) > since);
+}
+
+/** Load vote files for some chambers and Congresses, newest Congress first. Null = load nothing. */
+export function useVotes(chambers: ('house' | 'senate')[] | null, congresses: number[]): Loaded<VotesFile[]> {
+  const key = chambers ? congresses.flatMap((n) => [...chambers].sort().map((c) => votesPath(c, n))).join(',') : null;
+  const [s, setS] = useState<Loaded<VotesFile[]>>({ state: 'loading' });
   useEffect(() => {
     if (key == null) return;
     let live = true;
-    const list = key ? (key.split(',') as ('house' | 'senate')[]) : [];
     setS({ state: 'loading' });
-    Promise.all(list.map((c) => loadJson<VotesFile>(votesPath(c)).then((f) => [c, f] as const))).then(
-      (pairs) => live && setS({ state: 'ready', data: Object.fromEntries(pairs) }),
-      (e) => live && setS({ state: 'error', message: String(e) }),
+    Promise.all((key ? key.split(',') : []).map((p) => loadJson<VotesFile>(p))).then(
+      (files) => live && setS({ state: 'ready', data: files }),
+      (e) => live && setS({ state: 'error', message: e instanceof Error ? e.message : String(e) }),
     );
     return () => { live = false; };
   }, [key]);
@@ -97,6 +104,7 @@ export const useAllies = (id: string | null) => useData<AlliesFile>(id ? `allies
 export const useAlliesSummary = (on = true) => useData<AlliesSummary>(on ? 'allies/summary.json' : null);
 export const useIssueMap = (on = true) => useData<IssueMapFile>(on ? 'ai/issue_map.json' : null);
 export const useTodayAi = () => useData<TodayAi>('ai/today.json');
+export const useFormer = (on = true) => useData<FormerFile>(on ? 'former.json' : null);
 export const useHome = () => useData<HomeFile>('home.json');
 export const useFairness = () => useData<FairnessFile>('fairness.json');
 export const useRunLog = () => useData<RunLogFile>('ai/runlog.json');

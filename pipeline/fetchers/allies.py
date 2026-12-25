@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import allies
 import scoring
-from common import DATA_DIR, congress_for, eastern_now, load_config, now_iso, read_json, write_json
+from common import DATA_DIR, congress_on, eastern_now, load_config, now_iso, read_json, write_json
 
 NAME = "allies"
 REPO = "https://github.com/mattridenour56/politics-dashboard/blob/main/"
@@ -22,7 +22,7 @@ def run() -> dict:
     warnings: list[str] = []
     cfg = scoring.load_scoring_config()
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
+    congress = congress_on(now)
     issue_map = read_json("ai/issue_map.json", default=None)
     head = {"generated": now_iso(), "congress": congress, "config": REPO + "config/scoring.yaml",
             "issueMap": "data/ai/issue_map.json"}
@@ -33,8 +33,11 @@ def run() -> dict:
         warnings.append("ai/issue_map.json not written yet; no alignment or allies computed.")
         return {"items": 0, "warnings": warnings}
     people = [p for p in (read_json("index.json") or {}).get("people", []) if p.get("chamber") in ("house", "senate")]
-    vote_files = {ch: read_json(f"votes/{ch}-{congress}.json", default=None) or {} for ch in ("house", "senate")}
-    bills = {b["id"]: b for b in (read_json(f"bills/{congress}.json", default=None) or {}).get("bills") or []}
+    # The look-back window (config/scoring.yaml -> allies.window_days) reaches into the Congress before this one.
+    vote_files = {f"{ch}-{c}": read_json(f"votes/{ch}-{c}.json", default=None) or {}
+                  for c in (congress - 1, congress) for ch in ("house", "senate")}
+    bills = {b["id"]: b for c in (congress - 1, congress)
+             for b in (read_json(f"bills/{c}.json", default=None) or {}).get("bills") or []}
     if not bills:
         warnings.append(f"bills/{congress}.json missing; cosponsorships not counted.")
     issues_cfg = load_config("issues.yaml").get("issues") or []

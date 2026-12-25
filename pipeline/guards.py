@@ -28,14 +28,14 @@ def _match(root: Path, pattern: str) -> list[Path]:
     return sorted(p for p in root.glob(pattern) if p.is_file())
 
 
-def count(root: Path, check: dict) -> tuple[int, frozenset]:
-    """(records counted, which Congresses the files cover). An unreadable file counts as 0."""
+def count(root: Path, check: dict) -> dict[int | None, int]:
+    """Records counted, per Congress (None = the file names no Congress). An unreadable file counts as 0."""
     files = _match(root, check["files"])
     key = check.get("list")
     if not key:
-        return len(files), frozenset()
+        return {None: len(files)}
     field = check.get("field")
-    total, congresses = 0, set()
+    out: dict[int | None, int] = {}
     for f in files:
         try:
             data = json.loads(f.read_text(encoding="utf-8"))
@@ -43,30 +43,35 @@ def count(root: Path, check: dict) -> tuple[int, frozenset]:
             continue
         if not isinstance(data, dict):
             continue
-        if data.get("congress") is not None:
-            congresses.add(data["congress"])
         rows = data.get(key)
         if not isinstance(rows, (list, dict)):
             continue
         if field:
             rows = [r for r in (rows.values() if isinstance(rows, dict) else rows)
                     if isinstance(r, dict) and r.get(field) is not None]
-        total += len(rows)
-    return total, frozenset(congresses)
+        out[data.get("congress")] = out.get(data.get("congress"), 0) + len(rows)
+    return out
 
 
-def compare(check: dict, before: tuple[int, frozenset], after: tuple[int, frozenset]) -> str | None:
-    """One plain sentence when the new count breaks the rule, else None."""
+def compare(check: dict, before: dict, after: dict) -> str | None:
+    """One plain sentence when the new count breaks the rule, else None.
+
+    Each Congress is compared only with itself, because a new one starts from zero.
+      - one file per Congress (`files` has a *): the older Congress's file must stay whole.
+      - one file that is rewritten every run: when it moves to a new Congress, only `min` applies.
+    """
     what = " with ".join(x for x in (check.get("list") or "files", check.get("field")) if x)
     name = f"{what} in {check['files']}"
-    old, new = before[0], after[0]
-    # A new Congress starts from zero, so its first counts are not compared with the last one's.
-    if before[1] and after[1] - before[1]:
-        return None
+    old, new = sum(before.values()), sum(after.values())
     if new < int(check.get("min", 0)):
         return f"{name}: {new:,} found, but at least {int(check['min']):,} expected (was {old:,})."
-    if new < float(check.get("keep", 0)) * old:
-        return f"{name}: fell from {old:,} to {new:,} in one run."
+    if "*" not in check["files"] and set(after) - set(before):
+        return None
+    for congress, was in before.items():
+        now = after.get(congress, 0)
+        if now < float(check.get("keep", 0)) * was:
+            which = f" ({common.ordinal(congress)} Congress)" if congress and len(before) > 1 else ""
+            return f"{name}{which}: fell from {was:,} to {now:,} in one run."
     return None
 
 

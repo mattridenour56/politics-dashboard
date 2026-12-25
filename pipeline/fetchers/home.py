@@ -5,7 +5,7 @@ Writes: home.json (a few KB; shape in docs/DATA.md). List lengths: `dashboard` i
 """
 from __future__ import annotations
 
-from common import congress_for, eastern_now, load_config, now_iso, read_json, write_json
+from common import congress_on, congress_start, eastern_now, load_config, now_iso, ordinal, read_json, write_json
 
 NAME = "home"
 
@@ -34,9 +34,10 @@ def missed_votes(files: list[dict], since: str, top_n: int) -> list[dict]:
 
 def run() -> dict:
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
+    congress = congress_on(now)
     knobs = load_config("scoring.yaml").get("dashboard") or {}
-    since = now.date().replace(day=1).isoformat()
+    # This month; in the January a Congress begins, from its first day (the vote files start there).
+    since = max(now.date().replace(day=1), congress_start(congress)).isoformat()
     files = [f for f in (read_json(f"votes/{ch}-{congress}.json", default=None) for ch in ("house", "senate")) if f]
     major = read_json("major_bills.json", default=None) or {}
     bills = major.get("bills") or []
@@ -44,10 +45,10 @@ def run() -> dict:
     data = {
         "generated": now_iso(), "congress": congress,
         # null (not an empty list) when there are no vote files to count yet
-        "missed": {"since": since, "members": missed_votes(files, since, int(knobs.get("home_missed_votes_top_n", 10)))} if files else None,
+        "missed": {"since": since, "rollCalls": sum(v["date"] >= since for f in files for v in f["votes"]), "members": missed_votes(files, since, int(knobs.get("home_missed_votes_top_n", 10)))} if files else None,
         "major": {"total": len(bills), "config": major.get("config"),
                   "bills": [{k: b.get(k) for k in keys} for b in bills[:int(knobs.get("home_major_bills_n", 8))]]} if major else None,
     }
     write_json("home.json", data)
-    warnings = [] if files else [f"No vote files for the {congress}th Congress yet."]
+    warnings = [] if files else [f"No vote files for the {ordinal(congress)} Congress yet."]
     return {"items": len(data["major"]["bills"]) if data["major"] else 0, "warnings": warnings}

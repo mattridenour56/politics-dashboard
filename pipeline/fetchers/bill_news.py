@@ -23,7 +23,7 @@ import re
 import time
 from datetime import date, timedelta
 
-from common import congress_api_get, congress_for, eastern_now, load_config, load_pipeline_config, now_iso, read_json, write_json_records
+from common import congress_api_get, congress_on, eastern_now, load_config, load_pipeline_config, now_iso, read_json, write_json_records
 from fetchers.newsutil import (SourceError, gdelt_query_url, gdelt_search, google_search, google_search_url,
                                merge_items)
 
@@ -85,13 +85,15 @@ def run() -> dict:
     mb_cfg = load_config("major_bills.yaml")
     window = int((mb_cfg.get("rules") or {}).get("news_window_days", 30))
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
-    bills = (read_json(f"bills/{congress}.json", default=None) or {}).get("bills") or []
-    if not bills:
-        raise RuntimeError(f"bills/{congress}.json is missing or empty; run the bills step first.")
+    congress = congress_on(now)
+    bills_file = read_json(f"bills/{congress}.json", default=None)
+    if bills_file is None:
+        raise RuntimeError(f"bills/{congress}.json is missing; run the bills step first.")
+    bills = bills_file.get("bills") or []   # empty in the first days of a new Congress
     major_ids = {b["id"] for b in (read_json("major_bills.json", default=None) or {}).get("bills") or []}
     old = read_json("news/bills.json", default=None) or {}
-    store: dict[str, dict] = {r["id"]: r for r in old.get("bills") or []}
+    # Bills of an earlier Congress are dead; their counts go as soon as a new Congress begins.
+    store: dict[str, dict] = {r["id"]: r for r in old.get("bills") or [] if r["id"].endswith(f"-{congress}")}
 
     cands = candidates(bills, major_ids, cfg, window, mb_cfg.get("floor_vote_exclude_title_keywords") or [])
     cand_ids = {b["id"] for b in cands}

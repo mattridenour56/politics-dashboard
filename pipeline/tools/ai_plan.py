@@ -35,7 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from common import (CONFIG_DIR, congress_for, eastern_now, http_get, load_config, load_pipeline_config,  # noqa: E402
+from common import (CONFIG_DIR, congress_on, eastern_now, http_get, load_config, load_pipeline_config,  # noqa: E402
                     now_iso, read_json, write_json)
 
 TASKS = ("daily-news", "promise-rotation", "monthly-issues", "hand-test")
@@ -186,9 +186,13 @@ def news_plan(day: date) -> dict:
 
 # --------------------------------------------------------------------------- activity
 
-def _congress_now() -> int:
-    n = eastern_now()
-    return congress_for(n.year, n.month, n.day)
+def _rolls(chamber: str, since: str, until: str) -> list[tuple[dict, dict]]:
+    """(vote file, vote) pairs from every Congress a period touches, oldest first."""
+    out = []
+    for c in range(congress_on(since), congress_on(until) + 1):
+        f = read_json(f"votes/{chamber}-{c}.json", default=None)
+        out += [(f, v) for v in (f or {}).get("votes") or []]
+    return out
 
 
 def activity(pid: str, since: str, until: str | None, match: str | None = None) -> dict:
@@ -199,9 +203,10 @@ def activity(pid: str, since: str, until: str | None, match: str | None = None) 
     person = read_json(f"people/{pid}.json", default=None)
     if not person:
         raise SystemExit(f"No people/{pid}.json")
-    congress = _congress_now()
     inside = lambda d: bool(d) and since <= d[:10] <= until  # noqa: E731
-    bills = (read_json(f"bills/{congress}.json", default=None) or {}).get("bills") or []
+    # A period can run across January 3 into a new Congress, so read every Congress it touches.
+    bills = [b for c in range(congress_on(since), congress_on(until) + 1)
+             for b in (read_json(f"bills/{c}.json", default=None) or {}).get("bills") or []]
     spons, cospons = [], []
     for b in bills:
         mine = b.get("sponsor") == pid
@@ -219,19 +224,21 @@ def activity(pid: str, since: str, until: str | None, match: str | None = None) 
         (spons if mine else cospons).append(row)
     votes = []
     ch = person.get("chamber")
-    vf = read_json(f"votes/{ch}-{congress}.json", default=None) if ch in ("house", "senate") else None
-    if vf:
-        idx = next((i for i, m in enumerate(vf["members"]) if m["id"] == pid), None)
-        codes = vf.get("codes") or {}
-        for v in vf["votes"]:
-            if not inside(v.get("date")) or idx is None:
+    columns: dict[tuple, int | None] = {}
+    for chamber in ("house", "senate"):  # both: some members moved from one to the other
+        for vf, v in _rolls(chamber, since, until):
+            key = (chamber, vf["congress"])
+            if key not in columns:
+                columns[key] = next((i for i, m in enumerate(vf["members"]) if m["id"] == pid), None)
+            idx = columns[key]
+            if idx is None or not inside(v.get("date")):
                 continue
             pos = v["positions"][idx] if idx < len(v["positions"]) else "."
             if pos == "." or not hit(v.get("question"), v.get("description"), (v.get("bill") or {}).get("label")):
                 continue
             votes.append({"id": v["id"], "date": v["date"], "question": v.get("question"), "description": v.get("description"),
                           "bill": (v.get("bill") or {}).get("label"), "billId": (v.get("bill") or {}).get("id"),
-                          "position": pos, "positionText": codes.get(pos, pos), "result": v.get("result"),
+                          "position": pos, "positionText": (vf.get("codes") or {}).get(pos, pos), "result": v.get("result"),
                           "source": v.get("source")})
     news = [i for i in (read_json(f"news/{pid}.json", default=None) or {}).get("items") or []
             if inside(i.get("date")) and hit(i.get("title"))]
@@ -283,11 +290,7 @@ def issues_plan(month: str) -> dict:
     issues = (read_json("issues.json", default=None) or {}).get("issues") or []
     cfg = {i["id"]: i for i in load_config("issues.yaml").get("issues") or []}
     imap = read_json("ai/issue_map.json", default=None) or {}
-    congress = _congress_now()
-    allvotes = {}
-    for ch in ("house", "senate"):
-        for v in (read_json(f"votes/{ch}-{congress}.json", default=None) or {}).get("votes") or []:
-            allvotes[v["id"]] = v
+    allvotes = {v["id"]: v for ch in ("house", "senate") for _, v in _rolls(ch, lo, hi)}
     res = []
     for i in issues:
         mapped = (imap.get("issues") or {}).get(i["id"]) or {}
@@ -320,12 +323,11 @@ def issues_plan(month: str) -> dict:
 
 def today_inputs() -> dict:
     t = read_json("today.json", default=None) or {}
-    congress = _congress_now()
     d = t.get("date") or today_eastern().isoformat()
     yday = (date.fromisoformat(d) - timedelta(days=1)).isoformat()
     recent = []
     for ch in ("house", "senate"):
-        for v in (read_json(f"votes/{ch}-{congress}.json", default=None) or {}).get("votes") or []:
+        for _, v in _rolls(ch, yday, d):
             if v.get("date") in (d, yday):
                 recent.append({"id": v["id"], "chamber": ch, "date": v["date"], "question": v.get("question"),
                                "description": v.get("description"), "bill": v.get("bill"), "result": v.get("result"),

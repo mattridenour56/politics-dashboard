@@ -180,7 +180,7 @@ def effectiveness(sponsored: list[dict], cfg: dict) -> dict:
               "commemorative": commemorative, "weightedPoints": round(total_pts, 2),
               "fullScorePointsPerBill": full, "billTypes": sorted(types)}
     if len(bills) < int(c.get("min_bills_sponsored", 3)):
-        return _meter(None, cfg, f"Sponsored {len(bills)} bills this Congress; not enough to score.", inputs, enough=False)
+        return _meter(None, cfg, f"Sponsored {len(bills)} bills; not enough to score.", inputs, enough=False)
     avg = total_pts / total_w if total_w else 0.0
     score = _pct(avg, full)
     return _meter(score, cfg, f"{past_committee} of {len(bills)} sponsored bills got out of committee; "
@@ -321,12 +321,27 @@ def _months_between(a: date, b: date) -> float:
     return (b - a).days / 30.44
 
 
-def promise_adherence(promises: list[dict], cfg: dict, today: date) -> dict:
+def _day(text: str | None) -> date | None:
+    try:
+        return date.fromisoformat(str(text)[:10]) if text else None
+    except ValueError:
+        return None
+
+
+def from_previous_congress(meter: dict, name: str, congress: int, note: str) -> dict:
+    """Label a meter that was worked out from the Congress that just ended."""
+    text = meter["explanation"]
+    return {**meter, "explanation": f"In the {name} Congress: {text[0].lower() + text[1:]} {note}".strip(),
+            "inputs": {"congress": congress, **meter["inputs"]}}
+
+
+def promise_adherence(promises: list[dict], cfg: dict, today: date, term_start: str | None = None) -> dict:
     """Average points of each promise's latest status (ai/promises/{id}.json -> promises).
 
     A promise counts when it has at least one progress entry. Its `status` is the latest
     entry's status; `snapshotDate` (when the campaign page was archived) dates it for the
-    stale rule.
+    stale rule. `term_start` (their current term) is needed for the new-term rule: silence
+    on a promise from the campaign just won is not counted until the term is old enough.
     """
     c = cfg.get("promise_adherence", {})
     points = c.get("status_points", {})
@@ -334,13 +349,19 @@ def promise_adherence(promises: list[dict], cfg: dict, today: date) -> dict:
     stale_m = c.get("stale_after_months")
     stale_pts = float(c.get("stale_points", points.get("no_visible_action", 0)))
     counts = {k: 0 for k in points}
-    total, n, stale = 0.0, 0, 0
+    total, n, stale, too_new = 0.0, 0, 0, 0
+    start = _day(term_start)
+    new_term = start is not None and (today - start).days < int(c.get("new_term_grace_days", 0))
+    campaign_from = start - timedelta(days=int(c.get("new_term_campaign_days", 730))) if start else None
     for p in promises:
         st = p.get("status")
         if not p.get("progress") or st not in points:
             continue
         pts = float(points[st])
         made = p.get("snapshotDate")
+        if new_term and st == "no_visible_action" and (_day(made) or date.min) > campaign_from:
+            too_new += 1
+            continue
         if st == "no_visible_action" and stale_m is not None and made:
             try:
                 if _months_between(date.fromisoformat(made[:10]), today) > float(stale_m):
@@ -352,10 +373,15 @@ def promise_adherence(promises: list[dict], cfg: dict, today: date) -> dict:
         n += 1
     inputs = {"promises": n, "byStatus": counts, "stale": stale, "statusPoints": points,
               "staleAfterMonths": stale_m, "stalePoints": stale_pts}
+    if too_new:
+        inputs["tooNewToJudge"] = too_new
     min_n = int(c.get("min_promises", 3))
     if n < min_n:
         msg = ("No campaign promises reviewed yet." if n == 0 else
                f"Only {n} promise{'s' if n != 1 else ''} on record (need {min_n}); not enough data.")
+        if too_new:
+            msg = (f"Their term has just begun: {too_new} campaign promise{'s are' if too_new != 1 else ' is'} on record "
+                   "with no action yet, and it is too early to count that against them.")
         return _meter(None, cfg, msg, inputs, enough=False)
     score = 100.0 * total / n
     parts = ", ".join(f"{counts[k]} {labels.get(k, k).lower()}" for k in points if counts[k])

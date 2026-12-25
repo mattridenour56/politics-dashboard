@@ -15,7 +15,7 @@ from __future__ import annotations
 
 import re
 
-from common import congress_for, eastern_now, load_config, now_iso, read_json, write_json
+from common import congress_on, eastern_now, load_config, now_iso, read_json, write_json
 
 NAME = "issues"
 CONFIG_URL = "https://github.com/mattridenour56/politics-dashboard/blob/main/config/issues.yaml"
@@ -51,10 +51,11 @@ def run() -> dict:
     issues = cfg.get("issues") or []
     max_list = int(cfg.get("max_bills_listed", 40))
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
-    bills = (read_json(f"bills/{congress}.json", default=None) or {}).get("bills") or []
-    if not bills:
-        raise RuntimeError(f"bills/{congress}.json is missing or empty; run the bills step first.")
+    congress = congress_on(now)
+    bills_file = read_json(f"bills/{congress}.json", default=None)
+    if bills_file is None:
+        raise RuntimeError(f"bills/{congress}.json is missing; run the bills step first.")
+    bills = bills_file.get("bills") or []   # empty in the first days of a new Congress
     major = {b["id"]: b for b in (read_json("major_bills.json", default=None) or {}).get("bills") or []}
     popular = {r["id"]: r.get("searchTitle") for r in (read_json("news/bills.json", default=None) or {}).get("bills") or []
                if r.get("searchTitle")}
@@ -103,7 +104,7 @@ def run() -> dict:
                        "byStage": by_stage},
             "bills": listed,
         })
-        if not hits:
+        if bills and not hits:
             warnings.append(f"{issue['id']}: no bills matched; check its keywords in config/issues.yaml.")
 
     write_json("issues.json", {

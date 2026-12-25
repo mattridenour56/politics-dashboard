@@ -11,7 +11,11 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from common import read_json, write_json_records, now_iso
+from common import now_iso, ordinal, read_json, write_json_records
+
+
+class NotThisCongress(ValueError):
+    """The official site answered with another Congress's (or no) vote data."""
 
 POSITION_CODES = {
     "Y": "Yea / Aye / Guilty",
@@ -50,11 +54,6 @@ def code_for(answer: str | None) -> str:
     return "O"
 
 
-def ordinal(n: int) -> str:
-    suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
-    return f"{n}{suffix}"
-
-
 def bill_id(bill_type: str, number: str | int, congress: int) -> str:
     return f"{bill_type.lower()}{number}-{congress}"
 
@@ -88,7 +87,8 @@ class VoteStore:
         self.members: list[dict] = data.get("members") or []
         self.votes: list[dict] = data.get("votes") or []
         self.col = {m["id"]: i for i, m in enumerate(self.members)}
-        self.have = {(v["session"], v["roll"]) for v in self.votes}
+        # A vote with `unmatched` members (a new senator not in the ID list yet) is fetched again.
+        self.have = {(v["session"], v["roll"]) for v in self.votes if not v.get("unmatched")}
 
     def last_roll(self, session: int) -> int:
         return max((v["roll"] for v in self.votes if v["session"] == session), default=0)
@@ -109,7 +109,8 @@ class VoteStore:
         record["positions"] = "".join(cols.get(i, ".") for i in range(width))
         self.votes = [v for v in self.votes if (v["session"], v["roll"]) != (record["session"], record["roll"])]
         self.votes.append(record)
-        self.have.add((record["session"], record["roll"]))
+        if not record.get("unmatched"):
+            self.have.add((record["session"], record["roll"]))
 
     def save(self, sources: dict[str, str]) -> None:
         self.votes.sort(key=lambda v: (v["session"], v["roll"]))

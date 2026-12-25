@@ -1,16 +1,17 @@
 import { useMemo, useState } from 'preact/hooks';
 import { useCore } from '../context';
-import { dataUrl, ready, useMajorBills, usePerson, useVotes, votesPath } from '../data';
-import { fmtDate, money, PARTY_NAME, STAGE_TEXT } from '../format';
+import { currentCongress, dataUrl, ready, useMajorBills, usePerson, useVotes, votesPath } from '../data';
+import { fmtDate, ordinal, money, PARTY_NAME, STAGE_TEXT } from '../format';
 import { MoneyPanel } from '../components/MoneyPanel';
 import { NewsPanel } from '../components/NewsPanel';
 import { PromisesPanel } from '../components/PromisesPanel';
 import { AlliesPanel } from '../components/AlliesPanel';
 import { ExecActions } from '../components/ExecActions';
 import { METERS } from '../meters';
-import { groupHref, memberHref } from '../router';
+import { groupHref } from '../router';
+import { Former } from './Former';
 import { POSITION_TEXT, position, voteKind } from '../votes';
-import { Ext, InDC, PartyTag, Photo, PinButton } from '../components/bits';
+import { Ext, InDC, PartyTag, PersonLink, Photo, PinButton } from '../components/bits';
 import { Meter } from '../components/Meter';
 import { Panel } from '../components/Panel';
 import type { Person, SponsoredBill } from '../types';
@@ -23,8 +24,9 @@ const SOCIAL_LABEL: Record<string, string> = {
 export function Member({ id }: { id?: string }) {
   const { byId, today } = useCore();
   const row = id ? byId.get(id) : undefined;
-  const person = usePerson(id ?? null);
-  if (!id || !row) return <p class="note">No one with id “{id}” is in the current roster. <a href="#/directory">Back to the directory</a>.</p>;
+  const person = usePerson(row ? row.id : null);
+  if (!id) return <p class="note">No person chosen. <a href="#/directory">Back to the directory</a>.</p>;
+  if (!row) return <Former id={id} />;
   // The file is small: wait for it, so the page appears once instead of jumping about.
   if (person.state === 'loading') return <p class="muted">Loading {row.name}…</p>;
   const p = ready(person);
@@ -93,14 +95,16 @@ function Contact({ p }: { p: Person }) {
 function CongressPanels({ p, file }: { p: Person; file: string }) {
   const v = p.votes;
   const l = p.legislation;
+  const now = ordinal(currentCongress(useCore()));
+  const old = p.previousCongress;
   return (
     <div class="panels">
       <Panel title="Voting record" id="votes"
-        summary={v ? <>{v.cast} of {v.held} roll calls cast · {v.missed} missed (this Congress)</> : 'no vote data'}>
+        summary={v ? <>{v.cast} of {v.held} roll calls cast · {v.missed} missed ({ordinal(v.congress)} Congress)</> : `no roll calls yet in the ${now} Congress${old?.votes ? `; ${ordinal(old.congress)} inside` : ''}`}>
         {() => <VotingRecord p={p} file={file} />}
       </Panel>
       <Panel title="Bills" id="bills"
-        summary={l ? <>{l.sponsoredCount} sponsored · {l.cosponsoredCount} cosponsored</> : 'no bill data'}>
+        summary={l ? <>{l.sponsoredCount} sponsored · {l.cosponsoredCount} cosponsored ({ordinal(l.congress)} Congress)</> : 'no bill data'}>
         {() => <Bills p={p} />}
       </Panel>
       <Panel title="Money" id="money"
@@ -136,16 +140,19 @@ function CongressPanels({ p, file }: { p: Person; file: string }) {
 const PAGE = 50;
 
 function VotingRecord({ p, file }: { p: Person; file: string }) {
-  const chamber = p.chamber === 'senate' ? 'senate' : 'house';
-  const [full, setFull] = useState(false);
+  const old = p.previousCongress?.votes ? p.previousCongress : undefined;
+  const [past, setPast] = useState(!p.votes && !!old);
+  const [wantFull, setFull] = useState(false);
+  const full = wantFull || past;   // only the newest Congress keeps a short list in the person's file
+  const v = past && old ? { ...old.votes!, congress: old.congress, note: '', recent: [] } : p.votes;
+  const chamber = v?.chamber === 'senate' ? 'senate' : 'house';
   const [kind, setKind] = useState('');
   const [topic, setTopic] = useState('');
   const [onlyMissed, setOnlyMissed] = useState(false);
   const [q, setQ] = useState('');
   const [limit, setLimit] = useState(PAGE);
-  const votes = useVotes(full ? [chamber] : null);
+  const votes = useVotes(full && v ? [chamber] : null, v ? [v.congress] : []);
   const major = useMajorBills(full);
-  const v = p.votes;
   const topicOf = useMemo(() => {
     const m = new Map<string, string>();
     for (const b of ready(major)?.bills ?? []) if (b.policyArea) m.set(b.id, b.policyArea);
@@ -153,15 +160,16 @@ function VotingRecord({ p, file }: { p: Person; file: string }) {
   }, [major]);
 
   const all = useMemo(() => {
-    const f = ready(votes)?.[chamber];
+    const f = ready(votes)?.find((x) => x.chamber === chamber && x.congress === v?.congress);
     if (!f) return null;
     return f.votes.map((r) => ({
       id: r.id, date: r.date, question: r.question, description: r.description, bill: r.bill, result: r.result,
       position: position(f, r, p.id), source: r.source,
     })).filter((r) => r.position !== '.').reverse();
-  }, [votes, chamber, p.id]);
+  }, [votes, chamber, v?.congress, p.id]);
 
-  if (!v) return <p class="muted">No vote data for this member yet.</p>;
+  const now = currentCongress(useCore());
+  if (!v) return <p class="muted">No roll-call votes by this member yet in the {ordinal(now)} Congress.</p>;
   const list = (all ?? v.recent.map((r) => ({ ...r }))).filter((r) =>
     (!kind || voteKind(r.question) === kind) &&
     (!topic || (r.bill && topicOf.get(r.bill.id) === topic)) &&
@@ -171,8 +179,14 @@ function VotingRecord({ p, file }: { p: Person; file: string }) {
 
   return (
     <>
+      {old && (
+        <fieldset class="seg"><legend class="sr">Congress</legend>
+          <button type="button" aria-pressed={!past} disabled={!p.votes} onClick={() => { setPast(false); setLimit(PAGE); }}>{ordinal(p.votes?.congress ?? now)} Congress{!p.votes && ' (no votes yet)'}</button>
+          <button type="button" aria-pressed={past} onClick={() => { setPast(true); setLimit(PAGE); }}>{ordinal(old.congress)} Congress</button>
+        </fieldset>
+      )}
       <p>
-        This Congress: <a href={dataUrl(votesPath(chamber))} target="_blank" rel="noopener">{v.held} roll calls held</a>, cast {v.cast}, missed {v.missed}
+        {ordinal(v.congress)} Congress: <a href={dataUrl(votesPath(chamber, v.congress))} target="_blank" rel="noopener">{v.held} roll calls held</a>, cast {v.cast}, missed {v.missed}
         {v.present ? `, answered “present” ${v.present}` : ''}.{' '}
         {v.partyLinePct != null && <>Voted with party on {v.partyLinePct}% of party-split votes. </>}
         <span class="muted small">{v.note}</span>
@@ -220,15 +234,24 @@ function VotingRecord({ p, file }: { p: Person; file: string }) {
 
 function Bills({ p }: { p: Person }) {
   const l = p.legislation;
+  const old = p.previousCongress;
+  const [past, setPast] = useState(!p.legislation?.sponsoredCount && !p.legislation?.cosponsoredCount && !!old);
   const [tab, setTab] = useState<'sponsored' | 'cosponsored'>('sponsored');
   const [stage, setStage] = useState('');
   const [limit, setLimit] = useState(PAGE);
-  const { byId } = useCore();
+  const pick = old && (
+    <fieldset class="seg"><legend class="sr">Congress</legend>
+      <button type="button" aria-pressed={!past} disabled={!l} onClick={() => setPast(false)}>{ordinal(l?.congress ?? old.congress + 1)} Congress</button>
+      <button type="button" aria-pressed={past} onClick={() => setPast(true)}>{ordinal(old.congress)} Congress</button>
+    </fieldset>
+  );
+  if (past && old) return <>{pick}<PastBills p={p} /></>;
   if (!l) return <p class="muted">No bill data for this member yet.</p>;
   const list: SponsoredBill[] = (l[tab] ?? []).filter((b) => !stage || b.stage === stage);
   const counts = (l[tab] ?? []).reduce<Record<string, number>>((a, b) => ({ ...a, [b.stage]: (a[b.stage] ?? 0) + 1 }), {});
   return (
     <>
+      {pick}
       <div class="toolbar">
         <fieldset class="seg"><legend class="sr">List</legend>
           <button type="button" aria-pressed={tab === 'sponsored'} onClick={() => { setTab('sponsored'); setLimit(PAGE); }}>Sponsored ({l.sponsoredCount})</button>
@@ -250,13 +273,43 @@ function Bills({ p }: { p: Person }) {
               <td><span class={`stage stage-${b.stage}`}>{STAGE_TEXT[b.stage] ?? b.stage}</span></td>
               <td>{tab === 'sponsored'
                 ? <a href={b.url + '/cosponsors'} target="_blank" rel="noopener">{b.cosponsors ?? '—'}{b.cosponsorParties && Object.keys(b.cosponsorParties).length > 0 && <span class="muted small"> ({Object.entries(b.cosponsorParties).map(([k, n]) => `${n} ${k}`).join(', ')})</span>}</a>
-                : b.sponsor ? (byId.get(b.sponsor) ? <a href={memberHref(b.sponsor)}>{byId.get(b.sponsor)!.name}</a> : <span title="Not a current member">{b.sponsor}</span>) : '—'}{tab === 'cosponsored' && b.sponsorParty && <span class="muted small"> ({b.sponsorParty})</span>}</td>
+                : b.sponsor ? <PersonLink id={b.sponsor} /> : '—'}{tab === 'cosponsored' && b.sponsorParty && <span class="muted small"> ({b.sponsorParty})</span>}</td>
               <td class="nowrap">{fmtDate(b.introduced)}</td>
             </tr>
           ))}
         </tbody>
       </table>
+      {list.length === 0 && <p class="muted">None{stage ? ' at this stage' : ` yet in the ${ordinal(l.congress)} Congress`}.</p>}
       {list.length > limit && <button type="button" class="btn" onClick={() => setLimit(limit + PAGE)}>Show {Math.min(PAGE, list.length - limit)} more</button>}
+      <p class="muted small">Source: Congress.gov, via <a href={dataUrl(`people/${p.id}.json`)} target="_blank" rel="noopener">this person’s data file</a>.</p>
+    </>
+  );
+}
+
+/** Bills they sponsored in the Congress before this one (cosponsored bills are only counted). */
+function PastBills({ p }: { p: Person }) {
+  const [limit, setLimit] = useState(PAGE);
+  const o = p.previousCongress!;
+  return (
+    <>
+      <p>
+        {ordinal(o.congress)} Congress: {o.sponsoredCount} sponsored, <a href={`https://www.congress.gov/member/${p.id}`} target="_blank" rel="noopener">{o.cosponsoredCount} cosponsored</a> (that list is on Congress.gov).
+      </p>
+      <table class="bills-t">
+        <thead><tr><th>Bill</th><th>Stage</th><th>Cosponsors</th><th>Introduced</th></tr></thead>
+        <tbody>
+          {o.sponsored.slice(0, limit).map((b) => (
+            <tr key={b.id}>
+              <td><a href={b.url} target="_blank" rel="noopener"><strong>{b.label}</strong></a> {b.title}
+                {b.latestAction && <div class="muted small">{fmtDate(b.latestAction.date)}: {b.latestAction.text}</div>}</td>
+              <td><span class={`stage stage-${b.stage}`}>{STAGE_TEXT[b.stage] ?? b.stage}</span></td>
+              <td><a href={b.url + '/cosponsors'} target="_blank" rel="noopener">{b.cosponsors ?? '—'}</a></td>
+              <td class="nowrap">{fmtDate(b.introduced)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {o.sponsored.length > limit && <button type="button" class="btn" onClick={() => setLimit(limit + PAGE)}>Show {Math.min(PAGE, o.sponsored.length - limit)} more</button>}
       <p class="muted small">Source: Congress.gov, via <a href={dataUrl(`people/${p.id}.json`)} target="_blank" rel="noopener">this person’s data file</a>.</p>
     </>
   );
@@ -267,7 +320,7 @@ function Committees({ p }: { p: Person }) {
     <div class="grid2">
       <div>
         <h3>Committees</h3>
-        {!p.committees?.length ? <p class="muted">None listed.</p> : (
+        {!p.committees?.length ? <p class="muted">None listed. (Seats are handed out again at the start of each Congress, which takes a few weeks.)</p> : (
           <ul class="plain">
             {p.committees.map((c) => (
               <li key={c.id}>

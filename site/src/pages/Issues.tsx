@@ -1,10 +1,8 @@
 import { useState } from 'preact/hooks';
-import { useCore } from '../context';
 import { dataUrl, ready, useAlliesSummary, useIssueMap, useIssues, usePolls } from '../data';
 import { MeterBar } from '../components/Meter';
-import { PartyTag } from '../components/bits';
-import { fmtDate, STAGE_TEXT } from '../format';
-import { memberHref } from '../router';
+import { PartyTag, PersonLink } from '../components/bits';
+import { fmtDate, ordinal, rollCallName, STAGE_TEXT } from '../format';
 import type { AlliesSummary, Issue, IssueBill, IssueMapFile, IssueVote, Poll, PollsFile } from '../types';
 
 const issueHref = (id: string) => `#/issues/${encodeURIComponent(id)}`;
@@ -22,13 +20,13 @@ export function Issues({ id }: { id?: string }) {
   if (id) {
     const issue = f.issues.find((i) => i.id === id);
     if (!issue) return <p class="note">No issue called “{id}”. <a href="#/issues">All issues</a>.</p>;
-    return <IssueDetail issue={withDirection(issue, summary)} polls={pf} map={imap} summary={summary} />;
+    return <IssueDetail issue={withDirection(issue, summary)} polls={pf} map={imap} summary={summary} congress={f.congress} />;
   }
   return (
     <>
       <h1>Issues: public opinion vs. what Congress does</h1>
       <p class="muted">
-        For each issue, what Americans say in polls next to what Congress has actually done this Congress ({f.congress}th):
+        For each issue, what Americans say in polls next to what Congress has actually done this Congress (the {ordinal(f.congress)}):
         bills introduced, how far they got, and floor votes. The issue list and matching words are in{' '}
         <a href={f.config} target="_blank" rel="noopener">config/issues.yaml</a>.
       </p>
@@ -78,7 +76,7 @@ function StageBar({ counts, total }: { counts: Record<string, number>; total: nu
   );
 }
 
-function IssueDetail({ issue, polls, map, summary }: { issue: Issue; polls: PollsFile | null; map: IssueMapFile | null; summary: AlliesSummary | null }) {
+function IssueDetail({ issue, polls, map, summary, congress }: { issue: Issue; polls: PollsFile | null; map: IssueMapFile | null; summary: AlliesSummary | null; congress: number }) {
   const mine = (polls?.polls ?? []).filter((p) => p.issue === issue.id).sort((a, b) => b.fieldDates.end.localeCompare(a.fieldDates.end));
   const src = dataUrl('issues.json');
   return (
@@ -117,7 +115,7 @@ function IssueDetail({ issue, polls, map, summary }: { issue: Issue; polls: Poll
           </p>
         </section>
       </div>
-      <OpinionVsAction issue={issue} polls={polls} map={map} summary={summary} />
+      <OpinionVsAction issue={issue} polls={polls} map={map} summary={summary} congress={congress} />
       <h2>Bills and votes</h2>
       <BillList bills={issue.bills} total={issue.counts.bills} />
     </article>
@@ -147,7 +145,6 @@ function PollCard({ p }: { p: Poll }) {
 const PAGE = 15;
 
 function BillList({ bills, total }: { bills: IssueBill[]; total: number }) {
-  const { byId } = useCore();
   const [limit, setLimit] = useState(PAGE);
   if (!bills.length) return <p class="muted">No bills matched.</p>;
   return (
@@ -167,7 +164,7 @@ function BillList({ bills, total }: { bills: IssueBill[]; total: number }) {
                   {b.cosponsorParties && Object.keys(b.cosponsorParties).length > 0 && ` (${Object.entries(b.cosponsorParties).map(([k, n]) => `${n} ${k}`).join(', ')})`}</div>}
               </td>
               <td><span class={`stage stage-${b.stage}`}>{STAGE_TEXT[b.stage] ?? b.stage}</span></td>
-              <td>{b.sponsor ? (byId.get(b.sponsor) ? <a href={memberHref(b.sponsor)}>{byId.get(b.sponsor)!.name}</a> : b.sponsor) : '—'}{b.sponsorParty && <span class="muted small"> ({b.sponsorParty})</span>}</td>
+              <td>{b.sponsor ? <PersonLink id={b.sponsor} /> : '—'}{b.sponsorParty && <span class="muted small"> ({b.sponsorParty})</span>}</td>
               <td>
                 {b.votes.length === 0 ? <span class="muted">none</span> : (
                   <ul class="plain small">
@@ -215,7 +212,13 @@ function VoteDirection({ issue, map }: { issue: Issue; map: IssueMapFile }) {
   return <p class="small">Mapped votes: <strong>{proWon}</strong> of {known.length} went toward “{issue.proMeans ?? 'pro'}”</p>;
 }
 
-function OpinionVsAction({ issue, polls, map, summary }: { issue: Issue; polls: PollsFile | null; map: IssueMapFile | null; summary: AlliesSummary | null }) {
+/** "hr1234-119" -> "HR1234", with the Congress named when it is an earlier one (numbers start again each time). */
+function mappedBillName(id: string, congress: number) {
+  const [bill, n] = id.split('-');
+  return bill.toUpperCase() + (Number(n) !== congress ? ` (${ordinal(Number(n))} Congress)` : '');
+}
+
+function OpinionVsAction({ issue, polls, map, summary, congress }: { issue: Issue; polls: PollsFile | null; map: IssueMapFile | null; summary: AlliesSummary | null; congress: number }) {
   const m = map?.issues[issue.id];
   const lookup = voteLookup(issue);
   const latest = (polls?.polls ?? []).filter((p) => p.issue === issue.id).sort((a, b) => b.fieldDates.end.localeCompare(a.fieldDates.end))[0];
@@ -258,7 +261,7 @@ function OpinionVsAction({ issue, polls, map, summary }: { issue: Issue; polls: 
                   const won = v ? PASSED.test(v.result) === (e.proPosition === 'Y') : null;
                   return (
                     <tr key={e.id}>
-                      <td>{v ? <>{v.chamber === 'house' ? 'House' : 'Senate'} {fmtDate(v.date)}: <a href={v.bill.url} target="_blank" rel="noopener">{v.bill.label}</a> {v.question}</> : e.id}
+                      <td>{v ? <>{v.chamber === 'house' ? 'House' : 'Senate'} {fmtDate(v.date)}: <a href={v.bill.url} target="_blank" rel="noopener">{v.bill.label}</a> {v.question}</> : rollCallName(e.id)}
                         <div class="muted">{e.why}</div></td>
                       <td>{e.proPosition === 'Y' ? 'Yea' : 'Nay'}</td>
                       <td><a href={v?.source ?? e.source} target="_blank" rel="noopener">{v ? `${v.result}${v.totals ? ` ${v.totals.yea}–${v.totals.nay}` : ''}` : 'roll call'}</a>
@@ -271,7 +274,7 @@ function OpinionVsAction({ issue, polls, map, summary }: { issue: Issue; polls: 
           )}
           {m && m.bills.length > 0 && (
             <p class="small">Mapped bills: {m.bills.filter((b) => b.stance === 'pro').length} pro, {m.bills.filter((b) => b.stance === 'con').length} con
-              {' '}({m.bills.map((b, i) => <>{i > 0 && ', '}<a href={b.source} target="_blank" rel="noopener">{b.id.replace(/-\d+$/, '').toUpperCase()}</a> <span class="muted">{b.stance}</span></>)}).</p>
+              {' '}({m.bills.map((b, i) => <>{i > 0 && ', '}<a href={b.source} target="_blank" rel="noopener">{mappedBillName(b.id, congress)}</a> <span class="muted">{b.stance}</span></>)}).</p>
           )}
           {m?.caucuses && m.caucuses.length > 0 && <p class="small">Caucuses: {m.caucuses.map((c) => `${c.id} (${c.stance})`).join(', ')}.</p>}
           {m?.note && <p class="muted small">{m.note}</p>}

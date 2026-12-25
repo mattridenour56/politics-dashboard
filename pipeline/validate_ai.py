@@ -91,6 +91,9 @@ class Refs:
     def __init__(self) -> None:
         idx = json.loads((DATA_DIR / "index.json").read_text(encoding="utf-8"))
         self.people = {p["id"]: p for p in idx["people"]}
+        former = DATA_DIR / "former.json"
+        self.former = ({p["id"] for p in json.loads(former.read_text(encoding="utf-8")).get("people") or []}
+                       if former.exists() else set())
         self.issues = {i["id"] for i in load_config("issues.yaml").get("issues") or []}
         self.caucuses = {c["id"] for c in load_config("caucuses.yaml").get("caucuses") or []}
         sc = load_config("scoring.yaml").get("promise_adherence") or {}
@@ -265,7 +268,9 @@ def check_today(rel: str, d: dict, refs: Refs, rep: Report) -> None:
         for v in it.get("votes") or []:
             check_vote(rel, f"items[{i}]", v, refs, rep)
         for p in it.get("people") or []:
-            if p not in refs.people:
+            if p in refs.former:
+                rep.warn(rel, f"items[{i}]: person {p} has left Congress since this was written")
+            elif p not in refs.people:
                 rep.err(rel, f"items[{i}]: person {p} is not in index.json")
 
 

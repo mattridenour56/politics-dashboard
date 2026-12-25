@@ -1,10 +1,11 @@
 import { useState } from 'preact/hooks';
 import { SCORING, SCORING_URL } from '../config';
+import { useCore } from '../context';
 import { dataUrl, useFairness } from '../data';
 import { AboutNav } from '../components/AboutNav';
 import { PartyTag } from '../components/bits';
 import { StatusChip } from '../components/PromisesPanel';
-import { fmtDate, PARTY_PLURAL } from '../format';
+import { fmtDate, ordinal, PARTY_PLURAL } from '../format';
 import { METERS } from '../meters';
 import { memberHref } from '../router';
 import type { FairCall, FairGroup, FairnessFile, MeterKey } from '../types';
@@ -17,13 +18,24 @@ const partyName = (p: string) => PARTY_PLURAL[p] ?? 'No party';
 const CONTEXT: Partial<Record<MeterKey, string>> = {
   attendance: 'Same rule for everyone. Illness and family leave count as missed votes.',
   partyLine: 'A plain fact, neither good nor bad.',
-  effectiveness: 'The party in control decides which bills move. Republicans control both chambers in this Congress, so a gap in their favor is expected.',
   bipartisanship: 'Each half also depends on the other party: a score rises when members of the other party sign on to the bill, which the member does not control.',
   donorSources: 'The rule prefers small and home-state money. Whichever party raises more that way scores higher, so this is a value judgment built into the meter.',
   promiseAdherence: 'Promises that needed a new law are easier to keep for the party in control.',
 };
 
+/** Who controlled the chambers in the Congress whose bills are scored (worked out from the roster and roll calls). */
+function controlText(d: FairnessFile, congress: number | undefined): string {
+  const rule = 'The party in control decides which bills move';
+  const c = d.control?.find((x) => x.congress === congress) ?? (congress == null ? d.control?.[0] : undefined);
+  if (!c?.house || !c.senate) return `${rule}, so a gap in its favor is expected.`;
+  const when = `in the ${ordinal(c.congress)} Congress, whose bills are scored here`;
+  return c.house === c.senate
+    ? `${rule}. ${partyName(c.house)} hold the most seats in both chambers ${when}, so a gap in their favor is expected.`
+    : `${rule}. ${partyName(c.house)} hold the most seats in the House and ${partyName(c.senate)} in the Senate ${when}, so each is expected to do better in its own chamber.`;
+}
+
 export function Fairness() {
+  const { meters } = useCore();
   const f = useFairness();
   const [scope, setScope] = useState<Scope>('all');
   if (f.state === 'loading') return <p class="muted">Loading…</p>;
@@ -59,7 +71,8 @@ export function Fairness() {
         <section class="fair-meter" key={m.key}>
           <h3>{m.label}</h3>
           {groups.map((g) => <ScoreRow key={g.id} g={g} k={m.key} />)}
-          {CONTEXT[m.key] && <p class="muted small">{CONTEXT[m.key]}</p>}
+          {m.key === 'effectiveness' ? <p class="muted small">{controlText(d, meters?.effectivenessCongress)}</p>
+            : CONTEXT[m.key] && <p class="muted small">{CONTEXT[m.key]}</p>}
         </section>
       ))}
 
@@ -162,7 +175,7 @@ function Call({ c }: { c: FairCall }) {
   const min = SCORING.rules.promise_adherence.min_promises;
   return (
     <section class="card call">
-      <h3><PartyTag party={c.party} /> {c.current ? <a href={memberHref(c.person)}>{c.name}</a> : <>{c.name} <span class="muted">(no longer in Congress)</span></>}</h3>
+      <h3><PartyTag party={c.party} /> <a href={memberHref(c.person)}>{c.name}</a>{!c.current && <span class="muted"> (no longer in Congress)</span>}</h3>
       <p><strong>{c.call}</strong></p>
       {c.promises.map((p) => <p class="small" key={p.id}><StatusChip status={p.status} /> <a href={p.source} target="_blank" rel="noopener">{p.text}</a></p>)}
       <p class="small"><strong>Why:</strong> {c.why}</p>

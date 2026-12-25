@@ -16,7 +16,7 @@
 # First draft written in Phase 1; expect to tune after a few weeks of real data.
 # =============================================================================
 
-version: 1
+version: 2
 
 # Color bands used by every meter gauge (score >= value gets that band).
 bands:
@@ -60,6 +60,12 @@ party_line:
 # -----------------------------------------------------------------------------
 effectiveness:
   min_bills_sponsored: 3
+  # Nearly every bill starts at 0 points, so scoring a brand-new Congress would
+  # give everyone a low score. For this many days after a new Congress begins
+  # (January 3 of odd years), the member's bills from the Congress that just
+  # ended are scored instead, and the meter says so. New members show "not
+  # enough data" until then. 0 = score the new Congress from its first day.
+  previous_congress_days: 180
   # Credit given for the furthest stage each sponsored bill reached.
   stage_points:
     introduced: 0
@@ -98,6 +104,10 @@ bipartisanship:
   # cosponsor; part b: bills cosponsored). A part short of data is left out and
   # the other part's weight becomes 1.0; with neither -> "not enough data".
   min_bills: 5
+  # For this many days after a new Congress begins, a member who does not have
+  # min_bills yet keeps the score from the Congress that just ended (the meter
+  # says so). 0 = never look back.
+  previous_congress_days: 180
   # Which kinds of measures count (see effectiveness.bill_types). Empty = all.
   bill_types: [HR, S, HJRES, SJRES]
   weights:
@@ -182,6 +192,13 @@ promise_adherence:
   # instead: a long silence counts for less than a short one.
   stale_after_months: 24
   stale_points: 0.15
+  # Promises from the campaign a member has just won are not counted as "no
+  # visible action" until their term is this many days old: nobody has had time
+  # to act on them. Any other status counts right away. 0 = no waiting time.
+  new_term_grace_days: 180
+  # A promise belongs to that campaign when its page was archived within this
+  # many days before the term began (730 = since the election before).
+  new_term_campaign_days: 730
   # Display labels for the status chips on the site (same keys as above).
   status_labels:
     kept: "Kept"

@@ -12,15 +12,18 @@ Writes (shapes in docs/DATA.md)
   - index.json          one compact row per person
   - people/{id}.json    full detail per person (stale files are removed)
   - groups.json         parties, caucuses, state delegations, committees
+  - former.json         people this site used to list who have left Congress (so old links to
+                        them, and to their promise reviews, still open)
 """
 from __future__ import annotations
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 from typing import Any
 
 import yaml
 
-from common import DATA_DIR, env_key, http_get, load_config, now_iso, read_json, write_json
+from common import (DATA_DIR, congress_on, congress_start, eastern_now, env_key, http_get, load_config, now_iso, ordinal,
+                    read_json, write_json)
 
 NAME = "members"
 
@@ -41,7 +44,7 @@ CONGRESS_API = "https://api.congress.gov/v3/member"
 MIN_EXPECTED_MEMBERS = 500
 
 # Sections of people/{id}.json written by later steps (meters, money).
-LATER_SECTIONS = ("votes", "legislation", "meters", "money")
+LATER_SECTIONS = ("votes", "legislation", "previousCongress", "meters", "money")
 # Fields of index.json rows written by later steps (money, weekly).
 LATER_INDEX_FIELDS = ("money",)
 
@@ -181,18 +184,48 @@ def _cross_check(current_ids: set[str], warnings: list[str]) -> None:
         warnings.append(f"Roster YAML lists {bid} as current, but Congress.gov does not (left office / vacancy?).")
 
 
+def roster_congress(legislators: list[dict]) -> int:
+    """Which Congress the roster is for: the one most House terms in it began in.
+
+    The volunteers who keep the roster may need a few days after January 3 to update it.
+    """
+    began = Counter(congress_on(str(p["terms"][-1]["start"])) for p in legislators if p["terms"][-1]["type"] == "rep")
+    return began.most_common(1)[0][0]
+
+
+def update_former(old: dict | None, previous_rows: list[dict], current_ids: set[str], today: str) -> dict:
+    """former.json: add members who were in the last index but not in this one; drop anyone who came back."""
+    people = {p["id"]: p for p in (old or {}).get("people") or [] if p["id"] not in current_ids}
+    for r in previous_rows:
+        if r.get("chamber") in ("house", "senate") and r["id"] not in current_ids and r["id"] not in people:
+            people[r["id"]] = {k: r.get(k) for k in ("id", "name", "role", "party", "state", "district", "chamber", "photo")} \
+                | {"lastSeen": today}
+    return {
+        "about": "Members of Congress this site used to list who are no longer in the roster. "
+                 "lastSeen = the day the roster first came without them (they left on or before it).",
+        "people": sorted(people.values(), key=lambda p: (p["name"], p["id"])),
+    }
+
+
 def run() -> dict:
     warnings: list[str] = []
     generated = now_iso()
+    now = eastern_now()
 
     legislators = _load_yaml("legislators-current.yaml")
     social = {e["id"]["bioguide"]: e for e in _load_yaml("legislators-social-media.yaml")}
     offices = {e["id"]["bioguide"]: e.get("offices") or [] for e in _load_yaml("legislators-district-offices.yaml")}
-    committees = _load_yaml("committees-current.yaml")
-    membership = _load_yaml("committee-membership-current.yaml")
+    # Committee rosters are empty for some weeks after a new Congress begins.
+    committees = _load_yaml("committees-current.yaml") or []
+    membership = _load_yaml("committee-membership-current.yaml") or {}
 
     if len(legislators) < MIN_EXPECTED_MEMBERS:
         raise RuntimeError(f"Roster has only {len(legislators)} people (expected 500+); refusing to overwrite data.")
+
+    congress = roster_congress(legislators)
+    if congress < congress_on(now):
+        warnings.append(f"The public roster still lists the {ordinal(congress)} Congress; members sworn in on "
+                        f"{congress_start(congress_on(now))} appear when it is updated.")
 
     cidx = _committee_index(committees)
     # bioguide -> list of (committee key, member record)
@@ -211,11 +244,15 @@ def run() -> dict:
     current_ids = {p["id"]["bioguide"] for p in legislators}
     caucus_of: dict[str, list[str]] = defaultdict(list)
     for c in caucus_cfg:
+        gone = []
         for bid in c.get("members") or []:
             if bid in current_ids:
                 caucus_of[bid].append(c["id"])
             else:
-                warnings.append(f"Caucus {c['id']}: {bid} is not a current member; ignored.")
+                gone.append(bid)
+        if gone:
+            warnings.append(f"Caucus {c['id']}: {len(gone)} listed people are not current members; ignored ({', '.join(gone[:5])}"
+                            + (", …)." if len(gone) > 5 else ")."))
 
     _cross_check(current_ids, warnings)
 
@@ -297,6 +334,12 @@ def run() -> dict:
                 {"title": r.get("title"), "chamber": r.get("chamber"), "start": r.get("start"), "end": r.get("end")}
                 for r in (p.get("leadership_roles") or [])
                 if not r.get("end") or r["end"] >= generated[:10]
+            ],
+            # Their votes as Speaker are left out of attendance, also after they stop being Speaker.
+            "speakerTerms": [
+                {"start": str(r["start"]), "end": str(r["end"]) if r.get("end") else None}
+                for r in (p.get("leadership_roles") or [])
+                if (r.get("title") or "").strip().lower() == "speaker of the house" and r.get("start")
             ],
             "contact": {
                 "office": term.get("office"),
@@ -418,12 +461,14 @@ def run() -> dict:
     index_rows.sort(key=lambda r: (order[r["chamber"]], exec_order.get(r["id"], 0)))
 
     # Keep index fields that later steps add (money is weekly, so it must survive nightly runs).
-    prev_rows = {r["id"]: r for r in (read_json("index.json", default={}) or {}).get("people", [])}
+    prev_people = (read_json("index.json", default={}) or {}).get("people", [])
+    prev_rows = {r["id"]: r for r in prev_people}
     for r in index_rows:
         for key in LATER_INDEX_FIELDS:
             if key in prev_rows.get(r["id"], {}):
                 r[key] = prev_rows[r["id"]][key]
-    write_json("index.json", {"generated": generated, "people": index_rows}, compact=True)
+    write_json("index.json", {"generated": generated, "congress": congress, "people": index_rows}, compact=True)
+    write_json("former.json", update_former(read_json("former.json", default=None), prev_people, set(people), now.date().isoformat()))
 
     # people/{id}.json, removing files for people no longer listed.
     people_dir = DATA_DIR / "people"

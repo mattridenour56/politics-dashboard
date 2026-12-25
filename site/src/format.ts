@@ -48,3 +48,22 @@ export const money = (v: number | null | undefined) => {
 };
 export const moneyFull = (v: number | null | undefined) =>
   v == null ? '—' : v.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+export const ordinal = (n: number) => {
+  const teen = n % 100 >= 10 && n % 100 <= 20;
+  return `${n}${teen ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' } as Record<number, string>)[n % 10] ?? 'th'}`;
+};
+
+/** A new Congress starts on January 3 of every odd year. */
+export const congressStart = (congress: number) => `${1789 + (congress - 1) * 2}-01-03`;
+export const congressOn = (d: Date) => {
+  const day = d.toISOString().slice(0, 10);
+  const year = Number(day.slice(0, 4));
+  return Math.floor(((day < `${year}-01-03` ? year - 1 : year) - 1789) / 2) + 1;
+};
+
+/** Plain name for a roll-call id: "h119-1-52" -> "House roll call 52, 2025". */
+export const rollCallName = (id: string) => {
+  const m = /^([hs])(\d+)-([12])-(\d+)$/.exec(id);
+  return m ? `${m[1] === 'h' ? 'House' : 'Senate'} roll call ${m[4]}, ${1788 + (Number(m[2]) - 1) * 2 + Number(m[3])}` : id;
+};

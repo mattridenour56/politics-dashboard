@@ -1,12 +1,12 @@
 import { useMemo, useState } from 'preact/hooks';
 import { useCore } from '../context';
-import { dataUrl, ready, useVotes } from '../data';
-import { fmtDate, seat } from '../format';
+import { congressesSince, currentCongress, dataUrl, ready, useVotes, votesPath } from '../data';
+import { congressStart, fmtDate, ordinal, seat } from '../format';
 import { groupAverage, groupKey, KIND_LABEL, resolveGroup, type GroupKind } from '../groups';
 import { METERS } from '../meters';
 import { go, groupHref, memberHref } from '../router';
 import { setSettings, useSettings } from '../store';
-import { cohesion } from '../votes';
+import { cohesion, cohesionSince } from '../votes';
 import { DotStrip, Ext, PartyTag, Photo, PinButton } from '../components/bits';
 import { Meter, MeterBar } from '../components/Meter';
 import { Popover } from '../components/Popover';
@@ -73,10 +73,10 @@ export function GroupPage({ kind, id }: { kind?: string; id?: string }) {
     const set = new Set(g.members.map((m) => core.byId.get(m)?.chamber).filter((c): c is 'house' | 'senate' => c === 'house' || c === 'senate'));
     return [...set];
   }, [g?.members.join(',')]);
-  const votes = useVotes(chambers);
+  const votes = useVotes(chambers, congressesSince(core, cohesionSince()));
   const coh = useMemo(() => {
     const v = ready(votes);
-    return v && g ? cohesion(Object.values(v), g.members) : null;
+    return v && g ? cohesion(v, g.members) : null;
   }, [votes, g?.members.join(',')]);
 
   if (!core.groups && kind !== 'custom') return <p class="muted">Loading groups…</p>;
@@ -84,6 +84,8 @@ export function GroupPage({ kind, id }: { kind?: string; id?: string }) {
 
   const members = g.members.map((m) => core.byId.get(m)!).sort((a, b) => a.name.split(' ').pop()!.localeCompare(b.name.split(' ').pop()!));
   const partyCounts = members.reduce<Record<string, number>>((a, p) => ({ ...a, [p.party ?? '–']: (a[p.party ?? '–'] ?? 0) + 1 }), {});
+  const congress = currentCongress(core);
+  const early = Date.now() - Date.parse(congressStart(congress)) < 60 * 86400e3;
   const leaderTitle = new Map((g.leaders ?? []).map((l) => [l.id, l.title]));
 
   return (
@@ -99,6 +101,12 @@ export function GroupPage({ kind, id }: { kind?: string; id?: string }) {
         <a class="btn" href={`#/compare/${groupKey(g.kind, g.id)}`}>Compare with…</a>
         {g.kind === 'custom' && <CustomGroupTools id={g.id} name={g.name} />}
       </p>
+      {g.kind === 'committee' && early && (
+        <p class="note small">Committee seats are handed out again in each Congress. The {ordinal(congress)} Congress began on {fmtDate(congressStart(congress))}, so this list may be empty or out of date for a few weeks.</p>
+      )}
+      {g.kind === 'caucus' && g.asOf && g.asOf < congressStart(congress) && (
+        <p class="note small">This roster was recorded before the {ordinal(congress)} Congress began, so new members are missing until it is checked again.</p>
+      )}
 
       {members.length === 0 ? <p class="note">No members recorded for this group yet.</p> : (
         <>
@@ -115,7 +123,7 @@ export function GroupPage({ kind, id }: { kind?: string; id?: string }) {
                     <p class="pop-title">Cohesion{coh?.pct != null && <> — <strong>{coh.pct.toFixed(1)}%</strong></>}</p>
                     <p>On each roll call, the share of the group's members voting Yea or Nay who sided with the group's own majority, averaged over every roll call since {coh ? fmtDate(coh.window) : '—'}. 50% = split down the middle every time; 100% = always unanimous.</p>
                     {coh && <p>{coh.votesUsed} roll calls counted (at least {coh.minMembers} members voting); unanimous on {coh.unanimous}.{coh.pct == null && ` Fewer than ${coh.minVotes} roll calls — not enough data.`}</p>}
-                    <p class="pop-links"><a href="https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml" target="_blank" rel="noopener">Rules (dashboard → cohesion in config/scoring.yaml)</a> · {chambers?.map((c) => <a key={c} href={dataUrl(`votes/${c}-119.json`)} target="_blank" rel="noopener">{c} votes </a>)}</p>
+                    <p class="pop-links"><a href="https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml" target="_blank" rel="noopener">Rules (dashboard → cohesion in config/scoring.yaml)</a> · {(ready(votes) ?? []).map((f) => <a key={`${f.chamber}${f.congress}`} href={dataUrl(votesPath(f.chamber, f.congress))} target="_blank" rel="noopener">{f.chamber} votes, {ordinal(f.congress)} Congress </a>)}</p>
                     <p class="muted small">A plain fact, not good or bad.</p>
                   </Popover>
                 </div>

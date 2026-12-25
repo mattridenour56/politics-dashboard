@@ -1,4 +1,4 @@
-"""House roll-call votes for the current Congress.
+"""House roll-call votes for the current Congress (and, just after a new one begins, the last votes of the old one).
 
 Source: the House Clerk's roll-call XML, https://clerk.house.gov/evs/{year}/roll{NNN}.xml
 (one file per vote, numbered from 1 each calendar year). The Clerk's old year index page
@@ -13,8 +13,9 @@ from __future__ import annotations
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
-from common import congress_api_get, congress_for, congress_years, env_key, eastern_now, http_get, load_pipeline_config
-from fetchers.votestore import VoteStore, code_for, parse_bill_ref, party_breakdown, totals
+from common import (congress_api_get, congress_on, congress_years, env_key, eastern_now, http_get, load_pipeline_config,
+                    ordinal, wrap_up_congress)
+from fetchers.votestore import NotThisCongress, VoteStore, code_for, parse_bill_ref, party_breakdown, totals
 
 NAME = "votes_house"
 XML_URL = "https://clerk.house.gov/evs/{year}/roll{roll:03d}.xml"
@@ -38,6 +39,8 @@ def parse_clerk_xml(body: bytes, congress: int, session: int, roll: int, url: st
     """Returns (record, positions {bioguide: code}, member info {bioguide: {...}})."""
     root = ET.fromstring(body)
     meta = root.find("vote-metadata")
+    if _text(meta, "congress") not in (None, str(congress)):
+        raise NotThisCongress(f"the Clerk's file is for Congress {_text(meta, 'congress')}, not {congress}")
     date = datetime.strptime(_text(meta, "action-date") or "", "%d-%b-%Y").date().isoformat()
     time_el = meta.find("action-time") if meta is not None else None
     legis = _text(meta, "legis-num")
@@ -103,9 +106,16 @@ def _fallback(congress: int, session: int, roll: int) -> tuple[dict, dict, dict]
 
 def run() -> dict:
     warnings: list[str] = []
-    cfg = load_pipeline_config().get("votes", {})
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
+    ended = wrap_up_congress(now)
+    if ended and VoteStore("house", ended).votes:  # only finish a Congress we already follow
+        update(ended, now, warnings)
+    return {"items": update(congress_on(now), now, warnings), "warnings": warnings}
+
+
+def update(congress: int, now: datetime, warnings: list[str]) -> int:
+    """Fetch one Congress's new roll calls; returns how many are stored."""
+    cfg = load_pipeline_config().get("votes", {})
     store = VoteStore("house", congress)
     added = 0
     for session, year in enumerate(congress_years(congress), start=1):
@@ -149,5 +159,5 @@ def run() -> dict:
                 print(f"    {added} House votes added (session {session}, roll {roll - 1})", flush=True)
                 store.save(SOURCES)  # checkpoint so a crash keeps progress
     store.save(SOURCES)
-    print(f"    added {added} new House votes; {len(store.votes)} stored", flush=True)
-    return {"items": len(store.votes), "warnings": warnings}
+    print(f"    {ordinal(congress)} Congress: added {added} new House votes; {len(store.votes)} stored", flush=True)
+    return len(store.votes)
