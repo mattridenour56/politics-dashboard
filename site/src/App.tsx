@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { SCORING } from './config';
+import { REPO, SCORING, SCORING_URL } from './config';
 import { CoreContext } from './context';
 import { ready, useGroups, useIndex, useMeta, useMeters, useToday } from './data';
 import { seat } from './format';
@@ -15,6 +15,9 @@ import { Compare } from './pages/Compare';
 import { Executive } from './pages/Executive';
 import { Issues } from './pages/Issues';
 import { SettingsPage } from './pages/Settings';
+import { StatusPage } from './pages/Status';
+import { Methods } from './pages/Methods';
+import { Fairness } from './pages/Fairness';
 
 // A fresh visit with no route opens the user's chosen landing page.
 if (!location.hash || location.hash === '#') {
@@ -24,29 +27,35 @@ if (!location.hash || location.hash === '#') {
 
 const NAV = [
   ['', 'Today'], ['directory', 'People'], ['groups', 'Groups'], ['compare', 'Compare'],
-  ['issues', 'Issues'], ['executive', 'Executive'], ['settings', 'My settings'],
+  ['issues', 'Issues'], ['executive', 'Executive'], ['methods', 'How it works'], ['settings', 'Settings'],
 ] as const;
+const ABOUT = ['methods', 'fairness', 'status'];
 
 export function App() {
   const route = useRoute();
   const index = useIndex();
-  const meters = ready(useMeters());
-  const today = ready(useToday());
-  const groups = ready(useGroups());
-  const meta = ready(useMeta());
+  const small = [useMeters(), useToday(), useGroups(), useMeta()] as const;
+  const [meters, today, groups, meta] = [ready(small[0]), ready(small[1]), ready(small[2]), ready(small[3])];
+  // Wait for all the small shared files, so the page does not jump as each one arrives.
+  const settled = small.every((l) => l.state !== 'loading');
 
   const core = useMemo(() => {
-    if (index.state !== 'ready') return null;
+    if (index.state !== 'ready' || !settled) return null;
     const people = index.data.people;
     return {
       index: index.data, byId: new Map(people.map((p) => [p.id, p])),
       meters, today, groups, meta, docs: buildDocs(people, groups),
     };
-  }, [index, meters, today, groups, meta]);
+  }, [index, settled, meters, today, groups, meta]);
 
   useEffect(() => { window.scrollTo(0, 0); }, [route.join('/')]);
 
   const page = route[0] ?? '';
+  const who = page === 'member' ? core?.byId.get(route[1])?.name : undefined;
+  useEffect(() => {
+    const name = who ?? (page === 'fairness' ? 'Fairness report' : page === 'status' ? 'Status' : NAV.find(([id]) => id && id === page)?.[1]);
+    document.title = name ? `${name} · Politics Dashboard` : 'Politics Dashboard';
+  }, [page, who]);
   return (
     <>
       <a class="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>Skip to content</a>
@@ -54,14 +63,14 @@ export function App() {
         <a class="brand" href="#/">Politics Dashboard</a>
         <nav aria-label="Main">
           {NAV.map(([id, label]) => (
-            <a key={id} href={`#/${id}`} class={page === id || (id === 'groups' && page === 'group') || (id === 'directory' && page === 'member') ? 'active' : ''}
+            <a key={id} href={`#/${id}`} class={page === id || (id === 'groups' && page === 'group') || (id === 'directory' && page === 'member') || (id === 'methods' && ABOUT.includes(page)) ? 'active' : ''}
               aria-current={page === id ? 'page' : undefined}>{label}</a>
           ))}
         </nav>
         <GlobalSearch docs={core?.docs ?? []} />
       </header>
       <main id="main" class="page" tabIndex={-1}>
-        {index.state === 'loading' && <p class="muted">Loading…</p>}
+        {index.state !== 'error' && !core && <p class="muted">Loading…</p>}
         {index.state === 'error' && <p class="error">Could not load data/index.json ({index.message}).</p>}
         {core && (
           <CoreContext.Provider value={core}>
@@ -74,14 +83,26 @@ export function App() {
               : page === 'compare' ? <Compare items={(route[1] ?? '').split(',').filter(Boolean)} />
               : page === 'executive' ? <Executive />
               : page === 'issues' ? <Issues id={route[1]} />
+              : page === 'methods' ? <Methods />
+              : page === 'fairness' ? <Fairness />
+              : page === 'status' ? <StatusPage />
               : page === 'settings' ? <SettingsPage />
               : <p class="note">No page called “{route.join('/')}”. <a href="#/">Go to Today</a>.</p>}
           </CoreContext.Provider>
         )}
       </main>
       <footer class="site-footer muted small">
-        Free and open: <a href="https://github.com/mattridenour56/politics-dashboard" target="_blank" rel="noopener">source code and data</a>.
-        Meters are judgments; their rules are in <a href="https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml" target="_blank" rel="noopener">config/scoring.yaml</a>.
+        <p>
+          An independent project, not affiliated with or endorsed by the U.S. government, any campaign or any party.
+          Scores are judgments made by <a href={SCORING_URL} target="_blank" rel="noopener">published rules</a>. News summaries and promise reviews are written by Claude, an AI model, and can contain mistakes.
+        </p>
+        <ul class="foot-links">
+          <li><a href="#/methods">How it works</a></li>
+          <li><a href="#/fairness">Fairness report</a></li>
+          <li><a href="#/status">Status</a></li>
+          <li><a href={`${REPO}/issues/new`} target="_blank" rel="noopener">Report a mistake</a></li>
+          <li><a href={REPO} target="_blank" rel="noopener">Source code and data</a></li>
+        </ul>
       </footer>
     </>
   );

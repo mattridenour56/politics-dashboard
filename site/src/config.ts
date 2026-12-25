@@ -11,11 +11,32 @@ declare const __SCORING__: {
     group_average_min_members: number;
   };
   promises: { labels: Record<string, string>; definitions: Record<string, string> };
+  rules: {
+    attendance: { window_days: number; min_votes_held: number };
+    party_line: { window_days: number };
+    effectiveness: { stage_points: Record<string, number>; commemorative_weight: number; full_score_points_per_bill: number };
+    bipartisanship: { target_share: number };
+    donor_sources: { rewards: Record<string, number>; penalties: Record<string, number> };
+    promise_adherence: { min_promises: number; status_points: Record<string, number>; stale_after_months: number; stale_points: number };
+    allies: { alignment: { weights: Record<string, number> } };
+  };
 };
+
+/** Data-quality rules from config/guards.yaml (baked in the same way). */
+export interface SourceRule { label: string; what: string; schedule: string; max_age_hours: number; min_items?: number }
+export interface TaskRule { label: string; what: string; schedule: string; max_age_hours: number; first_due?: string }
+declare const __GUARDS__: {
+  news: { min_articles_read: number };
+  sources: Record<string, SourceRule>;
+  tasks: Record<string, TaskRule>;
+};
+export const GUARDS = __GUARDS__;
 
 export const SCORING = __SCORING__;
 export const REPO = 'https://github.com/mattridenour56/politics-dashboard';
 export const SCORING_URL = `${REPO}/blob/main/config/scoring.yaml`;
+export const GUARDS_URL = `${REPO}/blob/main/config/guards.yaml`;
+export const ISSUES_URL = `${REPO}/blob/main/config/issues.yaml`;
 export const DATA_DOCS = `${REPO}/blob/main/docs/DATA.md`;
 
 export const STATE_NAMES: Record<string, string> = {

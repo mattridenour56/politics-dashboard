@@ -41,7 +41,7 @@ jobs:
       - name: Fetch today's votes and floor status
         env:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
-        run: python pipeline/run_all.py --only votes_house --only votes_senate --only today
+        run: python pipeline/run_all.py --only votes_house --only votes_senate --only today --only home
       - name: Commit changed data
         id: commit
         run: |

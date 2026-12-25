@@ -25,6 +25,8 @@ export function Member({ id }: { id?: string }) {
   const row = id ? byId.get(id) : undefined;
   const person = usePerson(id ?? null);
   if (!id || !row) return <p class="note">No one with id “{id}” is in the current roster. <a href="#/directory">Back to the directory</a>.</p>;
+  // The file is small: wait for it, so the page appears once instead of jumping about.
+  if (person.state === 'loading') return <p class="muted">Loading {row.name}…</p>;
   const p = ready(person);
   const file = dataUrl(`people/${id}.json`);
 
@@ -56,7 +58,6 @@ export function Member({ id }: { id?: string }) {
         </div>
       </header>
 
-      {person.state === 'loading' && <p class="muted">Loading details…</p>}
       {person.state === 'error' && <p class="error">Could not load this person's file ({person.message}).</p>}
 
       {p && row.chamber !== 'executive' && (

@@ -53,7 +53,7 @@ def load_config(name: str) -> dict[str, Any]:
 def http_get(
     url: str,
     *,
-    params: dict[str, Any] | None = None,
+    params: dict[str, Any] | list[tuple[str, Any]] | None = None,
     min_interval: float = 0.5,
     retries: int = 4,
     timeout: float = 60,
@@ -69,7 +69,11 @@ def http_get(
     """
     cache_path = None
     if cache_hours is not None:
-        safe = {k: v for k, v in (params or {}).items() if k.lower() not in ("api_key", "apikey", "key")}
+        secret = ("api_key", "apikey", "key")
+        if isinstance(params, list):  # repeated parameters, e.g. the Federal Register's fields[]
+            safe: Any = [[k, v] for k, v in params if k.lower() not in secret]
+        else:
+            safe = {k: v for k, v in (params or {}).items() if k.lower() not in secret}
         digest = hashlib.sha256((url + json.dumps(safe, sort_keys=True)).encode()).hexdigest()[:24]
         cache_path = CACHE_DIR / "http" / digest
         if cache_path.exists() and time.time() - cache_path.stat().st_mtime < cache_hours * 3600:

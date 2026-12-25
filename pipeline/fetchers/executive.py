@@ -131,6 +131,7 @@ def run() -> dict:
     summary = []
     total = 0
     failed = 0
+    asked = 0
 
     for person in people:
         pid = person["id"]
@@ -138,6 +139,7 @@ def run() -> dict:
         items: list[dict] = []
         notes: list[str] = []
         err = None
+        asked += bool(person.get("federal_register_president") or person.get("federal_register_agency"))
         try:
             if person.get("federal_register_president"):
                 res, human = fr_search({"type": ["PRESDOCU"], "president": person["federal_register_president"],
@@ -177,7 +179,7 @@ def run() -> dict:
                             "department": old.get("department"), "counts": old.get("counts") or {},
                             "total": len(old.get("items") or []), "searches": old.get("searches") or [],
                             "latest": [i for i in old.get("items") or [] if not i.get("routine")][:summary_n],
-                            "routine": old.get("routine"), "stale": True})
+                            "routine": old.get("routine"), "stale": True, "asOf": old.get("generated")})
             continue
         seen = set()
         uniq = []
@@ -213,6 +215,7 @@ def run() -> dict:
         "people": summary,
     })
     print(f"    {total} documents for {len(summary)} people; {failed} failed", flush=True)
-    if failed and failed == len(people):
-        raise RuntimeError("Every Federal Register request failed.")
+    # Some offices (the Vice President) have nothing to look up, so compare with those that do.
+    if failed and failed >= asked:
+        raise RuntimeError(f"Every Federal Register request failed; older data kept. First problem: {warnings[0]}")
     return {"items": total, "warnings": warnings}

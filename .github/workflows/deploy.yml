@@ -35,6 +35,18 @@ jobs:
         run: |
           npm ci
           npm run build
+      # Last check before publishing: any Claude-written file that breaks the rules
+      # (for example a news summary not backed by articles that were read) is left
+      # out of the published site and listed on the Status page.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - name: Hold back Claude-written files that fail their checks
+        run: |
+          pip install -q -r pipeline/requirements.txt
+          python pipeline/validate_ai.py --no-history --hold-back site/dist/data
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist

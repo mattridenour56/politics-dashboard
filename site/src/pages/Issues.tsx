@@ -14,10 +14,10 @@ export function Issues({ id }: { id?: string }) {
   const issues = useIssues();
   const polls = usePolls();
   const pf = ready(polls);
-  const imap = ready(useIssueMap());
-  const summary = ready(useAlliesSummary());
-  if (issues.state === 'loading') return <p class="muted">Loading issues…</p>;
-  if (issues.state === 'error') return <p class="error">Could not load issues.json ({issues.message}).</p>;
+  const map = useIssueMap(), allies = useAlliesSummary();
+  const imap = ready(map), summary = ready(allies);
+  if ([issues, polls, map, allies].some((l) => l.state === 'loading')) return <p class="muted">Loading issues…</p>;
+  if (issues.state !== 'ready') return <p class="error">Could not load issues.json ({issues.state === 'error' ? issues.message : ''}).</p>;
   const f = issues.data;
   if (id) {
     const issue = f.issues.find((i) => i.id === id);

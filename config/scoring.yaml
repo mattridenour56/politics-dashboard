@@ -241,6 +241,16 @@ allies:
     min_items: 2            # fewer counted actions than this -> "not enough data"
 
 # -----------------------------------------------------------------------------
+# FAIRNESS REPORT: compares scores, promise statuses and coverage by party and
+#   chamber (pipeline/fetchers/fairness.py). It only describes what the rules
+#   above produce. Never change a rule above to make the groups come out equal.
+# -----------------------------------------------------------------------------
+fairness:
+  # A group with fewer scored (or reviewed) members than this is marked "too few
+  # to compare": a couple of people could swing its numbers.
+  min_group: 10
+
+# -----------------------------------------------------------------------------
 # DASHBOARD DISPLAY KNOBS (read by the website at build time, site/vite.config.ts)
 #   These change what the site shows, not how meters are scored.
 # -----------------------------------------------------------------------------

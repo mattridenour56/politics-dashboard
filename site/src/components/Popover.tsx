@@ -18,7 +18,7 @@ export function Popover({ label, trigger, children, class: cls = '', align = 'le
   }, [open]);
   return (
     <span class={`pop ${cls}`} ref={box}>
-      <button ref={btn} type="button" class="pop-trigger" aria-expanded={open} aria-label={label} onClick={() => setOpen(!open)}>
+      <button ref={btn} type="button" class="pop-trigger" aria-expanded={open} onClick={() => setOpen(!open)}>
         {trigger}
       </button>
       {open && <div class={`pop-panel pop-${align}`} role="dialog" aria-label={label}>{children}</div>}

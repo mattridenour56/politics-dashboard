@@ -12,7 +12,7 @@ export function MeterBar({ score, neutral, size = 'md' }: { score: number | null
   const h = size === 'sm' ? 6 : 8;
   return (
     <span class={`meter-bar meter-${size}`}>
-      <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true" class="meter-svg">
+      <svg width={w} height={h} preserveAspectRatio="none" viewBox={`0 0 ${w} ${h}`} aria-hidden="true" class="meter-svg">
         <rect width={w} height={h} rx={h / 2} class="meter-track" />
         <rect width={Math.max(h, (w * Math.min(100, Math.max(0, score))) / 100)} height={h} rx={h / 2} class={`meter-fill band-${band}`} />
       </svg>
@@ -41,7 +41,7 @@ export function Meter({ def, detail, score, sources, extra }: {
 }) {
   const s = detail ? detail.score : score ?? null;
   const band = s == null ? null : def.neutral ? null : bandOf(s);
-  const label = `${def.label}: ${s == null ? 'not enough data' : `${Math.round(s)} out of 100`}. Show why.`;
+  const label = `Why ${def.label.toLowerCase()} is ${s == null ? 'not scored' : `${Math.round(s)} out of 100`}`;
   return (
     <div class="meter">
       <Popover

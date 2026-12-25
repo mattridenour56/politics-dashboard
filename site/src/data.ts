@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks';
 import type {
   ExecFile, ExecSummaryFile, GroupsFile, IndexFile, IndexPerson, IssuesFile, MajorBillsFile, MetaFile, MetersFile,
   NewsFile, NewsSynopsis, Person, PollsFile, TodayFile, VotesFile,
-  AlliesFile, AlliesSummary, IssueMapFile, PromisesFile, TodayAi,
+  AlliesFile, AlliesSummary, FairnessFile, HeldFile, HomeFile, IssueMapFile, PromisesFile, RunLogFile, TodayAi,
 } from './types';
 
 /** Every data file is fetched once and kept in memory. */
@@ -97,3 +97,7 @@ export const useAllies = (id: string | null) => useData<AlliesFile>(id ? `allies
 export const useAlliesSummary = (on = true) => useData<AlliesSummary>(on ? 'allies/summary.json' : null);
 export const useIssueMap = (on = true) => useData<IssueMapFile>(on ? 'ai/issue_map.json' : null);
 export const useTodayAi = () => useData<TodayAi>('ai/today.json');
+export const useHome = () => useData<HomeFile>('home.json');
+export const useFairness = () => useData<FairnessFile>('fairness.json');
+export const useRunLog = () => useData<RunLogFile>('ai/runlog.json');
+export const useHeld = (on = true) => useData<HeldFile>(on ? 'held.json' : null);

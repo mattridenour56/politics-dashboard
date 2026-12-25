@@ -101,7 +101,7 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - [x] Phase 5 — Dashboard UI
 - [x] Phase 6 — News, polls, cabinet
 - [x] Phase 7 — Claude scheduled tasks (Part A: playbooks, validators, allies math, UI; Part B: owner creates the three scheduled tasks)
-- [ ] Phase 8 — Polish and public
+- [x] Phase 8 — Polish and public (owner's list before sharing: `docs/GO_PUBLIC.md`)
 
 ## Known limits and assumptions
 
@@ -147,5 +147,16 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - Issue alignment needs the issue map: an issue with few mapped votes gives few members a score.
   "Pro" is a direction label per issue (`pro_means` in config/issues.yaml), not a judgment.
 - The President and cabinet are not reviewed for campaign promises (no votes to check against).
+- **The 120th Congress starts January 3, 2027.** The site still names the 119th Congress in a few places
+  (`CONGRESS` in `site/src/data.ts`, vote file links in `Groups.tsx`), and the promise rotation lists the
+  current members, so both need an update then.
+- News links come almost entirely from the Google News feed, whose terms allow personal, non-commercial use
+  only (see `docs/GO_PUBLIC.md`).
+- Data-quality guards (`config/guards.yaml`) compare each run with the one before it. A slow decline of a few
+  percent a night is not caught; `min` in each check is the floor.
+- The news guard proves that a summary names at least two different article pages and claims to have read them. It
+  cannot prove they were read. Spot checks of the task's run log do that.
+- Fairness report: groups under `fairness.min_group` (10) are marked too small to compare. It describes gaps and
+  never changes a score. Close calls are listed by hand in `config/judgment_calls.yaml`.
 - The Senate has no clean "in session" feed: `today.json` uses "any roll call today" or
   "today's date is on the Senate floor activity page" (which also lists scheduled sessions).

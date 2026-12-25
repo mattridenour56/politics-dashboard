@@ -1,24 +1,18 @@
-import { useMemo } from 'preact/hooks';
-import { SCORING } from '../config';
 import { useCore } from '../context';
-import { dataUrl, ready, useMajorBills, useTodayAi, useVotes } from '../data';
-import { ago, fmtDate, fmtDateTime, seat, STAGE_TEXT } from '../format';
+import { dataUrl, useHome, useRunLog, useTodayAi } from '../data';
+import { ago, fmtDate, seat, STAGE_TEXT } from '../format';
 import { memberHref } from '../router';
 import { useSettings } from '../store';
-import { missedSince } from '../votes';
+import { needsAttention, sourceHealth, taskHealth } from '../status';
 import { InDC, PartyTag } from '../components/bits';
-import type { IndexPerson, TodayChamber } from '../types';
+import type { IndexPerson, TodayAi, TodayChamber } from '../types';
 
 export function Home() {
   const { today, byId, meta, index } = useCore();
   const settings = useSettings();
-  const major = useMajorBills();
-  const votes = useVotes(['house', 'senate']);
-  const monthStart = (today?.date ?? new Date().toISOString().slice(0, 10)).slice(0, 8) + '01';
-  const missed = useMemo(() => {
-    const v = ready(votes);
-    return v ? missedSince(Object.values(v), monthStart) : null;
-  }, [votes, monthStart]);
+  const lists = useHome();
+  const todayAi = useTodayAi();
+  const log = useRunLog();
 
   const votedToday = (chamber: 'house' | 'senate') => {
     if (!today) return null;
@@ -28,11 +22,17 @@ export function Home() {
     return { yes, no };
   };
 
+  // All small files: wait for them, so the page appears once instead of jumping about.
+  if ([lists, todayAi, log].some((l) => l.state === 'loading')) return <p class="muted">Loading…</p>;
+  const major = lists.state === 'ready' ? lists.data.major : null;
+  const missed = lists.state === 'ready' ? lists.data.missed : null;
+  const trouble = [...sourceHealth(meta), ...taskHealth(log.state === 'ready' ? log.data : null)].filter((x) => needsAttention(x.health));
+
   return (
     <>
       <h1>Today{today && <span class="muted h-sub"> · {fmtDate(today.date)}</span>}</h1>
 
-      <TodayInCongress />
+      {todayAi.state === 'ready' && <TodayInCongress t={todayAi.data} />}
 
       {settings.watchlist.length > 0 && (
         <section class="card">
@@ -100,12 +100,10 @@ export function Home() {
       <div class="grid2">
         <section class="card">
           <h2>Latest major bills</h2>
-          {major.state === 'loading' && <p class="muted">Loading…</p>}
-          {major.state === 'error' && <p class="muted">Major-bill list not available ({major.message}).</p>}
-          {major.state === 'ready' && (
+          {!major ? <p class="muted">Major-bill list not available.</p> : (
             <>
               <ul class="plain bills">
-                {major.data.bills.slice(0, SCORING.dashboard.home_major_bills_n).map((b) => (
+                {major.bills.map((b) => (
                   <li key={b.id}>
                     <a href={b.url} target="_blank" rel="noopener"><strong>{b.label}</strong></a> {b.title.length > 120 ? b.title.slice(0, 117) + '…' : b.title}
                     <div class="muted small">
@@ -115,26 +113,24 @@ export function Home() {
                   </li>
                 ))}
               </ul>
-              <p class="small"><a href={major.data.config} target="_blank" rel="noopener">What counts as major</a> · <a href={dataUrl('major_bills.json')} target="_blank" rel="noopener">all {major.data.bills.length}</a></p>
+              <p class="small"><a href={major.config} target="_blank" rel="noopener">What counts as major</a> · <a href={dataUrl('major_bills.json')} target="_blank" rel="noopener">all {major.total}</a></p>
             </>
           )}
         </section>
 
         <section class="card">
           <h2>Most missed votes this month</h2>
-          <p class="muted small">Roll calls since {fmtDate(monthStart)} where the member did not vote.</p>
-          {votes.state === 'loading' && <p class="muted">Counting votes…</p>}
-          {votes.state === 'error' && <p class="muted">Vote files not available ({votes.message}).</p>}
-          {missed && (missed.length === 0 ? <p class="muted">No missed votes this month.</p> : (
+          {!missed ? <p class="muted">Vote counts not available.</p> : <p class="muted small">Roll calls since {fmtDate(missed.since)} where the member did not vote.</p>}
+          {missed && (missed.members.length === 0 ? <p class="muted">No missed votes this month.</p> : (
             <ol class="ranked">
-              {missed.slice(0, SCORING.dashboard.home_missed_votes_top_n).map((m) => {
+              {missed.members.map((m) => {
                 const p = byId.get(m.id);
-                const ch = m.id && p?.chamber === 'senate' ? 'senate' : 'house';
+                const ch = p?.chamber === 'senate' ? 'senate' : 'house';
                 return (
                   <li key={m.id}>
                     <a href={memberHref(m.id)}>{p ? <><PartyTag party={p.party} /> {p.name}</> : m.id}</a>
                     <span class="muted small"> {p ? seat(p) : ''}</span>
-                    <a class="num" href={dataUrl(`votes/${ch}-119.json`)} target="_blank" rel="noopener"
+                    <a class="num" href={dataUrl(`votes/${ch}-${lists.state === 'ready' ? lists.data.congress : ''}.json`)} target="_blank" rel="noopener"
                       title={`Missed ${m.missed} of ${m.held} roll calls. Source: vote file`}>{m.missed} of {m.held}</a>
                   </li>
                 );
@@ -144,24 +140,10 @@ export function Home() {
         </section>
       </div>
 
-      <section class="card">
-        <h2>Last updated</h2>
-        {!meta ? <p class="muted">Status file not available.</p> : (
-          <table class="status">
-            <thead><tr><th>Source</th><th>Status</th><th>Last success</th><th>Items</th></tr></thead>
-            <tbody>
-              {Object.entries(meta.sources).map(([k, s]) => (
-                <tr key={k}>
-                  <td>{k.replace(/_/g, ' ')}</td>
-                  <td>{s.status === 'ok' ? '✓ ok' : <span class="error">✗ {s.status}</span>}{s.warnings.length > 0 && <span class="muted small"> · {s.warnings.length} note{s.warnings.length > 1 ? 's' : ''}</span>}</td>
-                  <td title={s.lastSuccess ?? ''}>{fmtDateTime(s.lastSuccess)} <span class="muted small">({ago(s.lastSuccess)})</span></td>
-                  <td><a href={dataUrl('meta.json')} target="_blank" rel="noopener">{s.items ?? '—'}</a></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
-      </section>
+      <p class="small">
+        {meta ? <>Data last updated {ago(meta.lastRun)}. </> : 'Update times are not available. '}
+        {trouble.length > 0 ? <>{trouble.length === 1 ? '1 source is' : `${trouble.length} sources are`} behind: <a href="#/status">see status</a>.</> : <a href="#/status">Status of every source</a>}
+      </p>
     </>
   );
 }
@@ -184,9 +166,7 @@ function PeopleInline({ people }: { people: IndexPerson[] }) {
 }
 
 /** "Today in Congress" summary written each morning by a Claude scheduled task (ai/today.json). */
-function TodayInCongress() {
-  const t = ready(useTodayAi());
-  if (!t) return null;
+function TodayInCongress({ t }: { t: TodayAi }) {
   return (
     <section class="card today-ai">
       <h2>Today in Congress <span class="muted small">· {t.covers}</span></h2>

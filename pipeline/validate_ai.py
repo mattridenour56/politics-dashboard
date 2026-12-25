@@ -4,6 +4,9 @@ Usage (from the repo root):
     python pipeline/validate_ai.py                 # check everything; compare history with HEAD
     python pipeline/validate_ai.py --base origin/main
     python pipeline/validate_ai.py --no-history    # skip the append-only check
+    python pipeline/validate_ai.py --hold-back site/dist/data
+        # publishing only: remove every file with an ERROR from the BUILT site (never from the
+        # repo), list them in held.json there for the Status page, and exit 0
 
 Checks:
   1. Shape: each file against its JSON Schema in schemas/ (required fields, URL and date
@@ -17,6 +20,12 @@ Checks:
   4. History (append-only): compared with the same file at --base (default HEAD), no promise
      disappears, a promise's text/quote/source never changes, and earlier progress entries
      are kept exactly as they were.
+  5. News summaries are backed by articles that were read (config/guards.yaml -> news): at least
+     `min_articles_read` different article pages in `sources`, none of them a Google News link,
+     and a `storiesRead` that is not lower than the number of sources. The honest fix for a
+     summary that fails is to remove it, never to raise the number.
+
+People who have left Congress (or the cabinet) keep their files as history; that is a WARNING.
 
 Prints ERROR and WARNING lines; exits 1 if there is any ERROR. Never prints secrets.
 """
@@ -33,7 +42,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import DATA_DIR, ROOT, eastern_now, load_config, load_pipeline_config  # noqa: E402
+from common import DATA_DIR, ROOT, eastern_now, load_config, load_pipeline_config, now_iso  # noqa: E402
 
 SCHEMA_DIR = ROOT / "schemas"
 AI = DATA_DIR / "ai"
@@ -42,12 +51,15 @@ DATE_KEYS = {"date", "added", "lastReview", "snapshotDate", "published", "update
 
 
 class Report:
-    def __init__(self) -> None:
+    def __init__(self, base: str = "HEAD") -> None:
+        self.base = base
         self.errors: list[str] = []
         self.warnings: list[str] = []
+        self.by_file: dict[str, list[str]] = {}
 
     def err(self, where: str, msg: str) -> None:
         self.errors.append(f"{where}: {msg}")
+        self.by_file.setdefault(where, []).append(msg)
 
     def warn(self, where: str, msg: str) -> None:
         self.warnings.append(f"{where}: {msg}")
@@ -86,6 +98,9 @@ class Refs:
         pc = (load_pipeline_config().get("ai") or {}).get("promises") or {}
         self.max_quote = int(pc.get("max_quote_words", 60))
         self.max_promises = int(pc.get("max_promises_per_person", 10))
+        ng = load_config("guards.yaml").get("news") or {}
+        self.min_articles = int(ng.get("min_articles_read", 2))
+        self.not_articles = tuple(ng.get("not_articles") or [])
         self._bills: dict[str, set | None] = {}
         self.votes: set[str] = set()
         for f in DATA_DIR.glob("votes/*-*.json"):
@@ -140,13 +155,32 @@ def check_vote(rel: str, where: str, vid: str, refs: Refs, rep: Report) -> None:
 
 # --------------------------------------------------------------------------- per file
 
+def check_person(rel: str, pid: str, known: bool, where: str, rep: Report) -> None:
+    """Someone who left office keeps the file they already had; a new file for an unknown id is a mistake."""
+    if known:
+        return
+    if at_base(rep.base, AI / rel) is not None:
+        rep.warn(rel, f"{pid} is no longer {where}; the file is kept as history")
+    else:
+        rep.err(rel, f"{pid} is not {where}")
+
+
+def article_key(url: str, not_articles: tuple[str, ...]) -> str | None:
+    """A web page's address without the parts that don't change the page; None if it isn't an article page."""
+    u = urlparse(url)
+    host = (u.hostname or "").removeprefix("www.").removeprefix("m.")
+    path = u.path.rstrip("/")
+    if not host or not path or any(host == x or host.endswith("." + x) for x in not_articles):
+        return None
+    return f"{host}{path}?{u.query}" if "id=" in u.query else host + path
+
+
 def check_promises(rel: str, d: dict, refs: Refs, rep: Report) -> None:
     pid = Path(rel).stem
     if d.get("id") != pid:
         rep.err(rel, f"id {d.get('id')} does not match the file name")
-    p = refs.people.get(pid)
-    if not p or p.get("chamber") not in ("house", "senate"):
-        rep.err(rel, f"{pid} is not a current member of Congress in index.json")
+    p = refs.people.get(pid) or {}
+    check_person(rel, pid, p.get("chamber") in ("house", "senate"), "a current member of Congress in index.json", rep)
     promises = d.get("promises") or []
     live = [x for x in promises if not x.get("retired")]
     if d.get("status") == "ok" and not live:
@@ -197,8 +231,19 @@ def check_news(rel: str, d: dict, refs: Refs, rep: Report) -> None:
     pid = Path(rel).stem
     if d.get("id") != pid:
         rep.err(rel, f"id {d.get('id')} does not match the file name")
-    if pid not in refs.people:
-        rep.err(rel, f"{pid} is not in index.json")
+    check_person(rel, pid, pid in refs.people, "in index.json", rep)
+    sources = d.get("sources") or []
+    pages = {k for k in (article_key(s.get("url", ""), refs.not_articles) for s in sources) if k}
+    read = d.get("storiesRead")
+    remove = ("Remove this file (or restore the previous one) and add a --problem line; "
+              "do not change storiesRead to anything but the true number.")
+    if len(pages) < refs.min_articles:
+        rep.err(rel, f"only {len(pages)} different article page(s) in sources; a summary needs at least "
+                     f"{refs.min_articles} that were opened and read (Google News links do not count). {remove}")
+    if isinstance(read, int) and read < refs.min_articles:
+        rep.err(rel, f"storiesRead is {read}; a summary needs at least {refs.min_articles} articles read. {remove}")
+    elif isinstance(read, int) and read < len(sources):
+        rep.err(rel, f"storiesRead is {read} but {len(sources)} sources are listed; list only pages that were read.")
     news_file = DATA_DIR / "news" / f"{pid}.json"
     if news_file.exists():
         items = json.loads(news_file.read_text(encoding="utf-8")).get("items") or []
@@ -283,6 +328,21 @@ def at_base(base: str, path: Path) -> dict | None:
         return None
 
 
+def hold_back(built: Path, rep: Report) -> None:
+    """Take files with errors out of the built site and say so in held.json (shown on the Status page)."""
+    if not (built / "ai").is_dir():
+        raise SystemExit(f"{built}/ai not found: build the site first and pass its data folder.")
+    if built.resolve() == DATA_DIR.resolve():
+        raise SystemExit("--hold-back is for the built site (site/dist/data), not for the repo's own data.")
+    held = []
+    for rel, msgs in sorted(rep.by_file.items()):
+        (built / "ai" / rel).unlink(missing_ok=True)
+        held.append({"file": f"ai/{rel}", "reasons": [m[:300] for m in msgs[:5]]})
+        print(f"HELD BACK ai/{rel}")
+    (built / "held.json").write_text(json.dumps({"generated": now_iso(), "held": held}, ensure_ascii=False, indent=1) + "\n",
+                                     encoding="utf-8")
+
+
 def check_history(rel: str, new: dict, old: dict, rep: Report) -> None:
     now = {p.get("id"): p for p in new.get("promises") or []}
     for p in old.get("promises") or []:
@@ -304,8 +364,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="HEAD", help="git ref to compare history with (default HEAD)")
     ap.add_argument("--no-history", action="store_true", help="skip the append-only check")
+    ap.add_argument("--hold-back", metavar="BUILT_DATA_DIR", type=Path,
+                    help="remove files with errors from the built site instead of failing")
     args = ap.parse_args()
-    rep = Report()
+    rep = Report(args.base)
     if not AI.exists():
         print("No site/public/data/ai/ folder yet; nothing to check.")
         return 0
@@ -343,6 +405,9 @@ def main() -> int:
     for e in rep.errors:
         print(f"ERROR {e}")
     print(f"Checked {n} files under site/public/data/ai/: {len(rep.errors)} errors, {len(rep.warnings)} warnings.")
+    if args.hold_back:
+        hold_back(args.hold_back, rep)
+        return 0
     return 1 if rep.errors else 0
 
 

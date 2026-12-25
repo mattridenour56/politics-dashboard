@@ -1,0 +1,913 @@
+{
+  "generated": "2026-12-25T21:14:17Z",
+  "minGroup": 10,
+  "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
+  "callsConfig": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/judgment_calls.yaml",
+  "sources": {
+    "meters": "data/meters.json",
+    "people": "data/index.json",
+    "promises": "data/ai/promises/",
+    "news": "data/news/",
+    "summaries": "data/ai/news/"
+  },
+  "groups": [
+    {
+      "id": "all-D",
+      "chamber": "all",
+      "party": "D",
+      "members": 262,
+      "meters": {
+        "attendance": {
+          "scored": 262,
+          "small": false,
+          "median": 98.4,
+          "average": 96.6,
+          "low": 96.1,
+          "high": 99.2
+        },
+        "partyLine": {
+          "scored": 261,
+          "small": false,
+          "median": 98.3,
+          "average": 96.6,
+          "low": 95.6,
+          "high": 99.2
+        },
+        "effectiveness": {
+          "scored": 258,
+          "small": false,
+          "median": 9.6,
+          "average": 12.3,
+          "low": 1.7,
+          "high": 17.3
+        },
+        "bipartisanship": {
+          "scored": 261,
+          "small": false,
+          "median": 33.9,
+          "average": 38.3,
+          "low": 20.2,
+          "high": 52.1
+        },
+        "donorSources": {
+          "scored": 259,
+          "small": false,
+          "median": 38.3,
+          "average": 40.4,
+          "low": 27.9,
+          "high": 51.1
+        },
+        "promiseAdherence": {
+          "scored": 3,
+          "small": true,
+          "median": 70.0,
+          "average": 66.3,
+          "low": 64.5,
+          "high": 70.0
+        }
+      },
+      "promises": {
+        "reviewed": 7,
+        "outcomes": {
+          "ok": 5,
+          "no_specific_promises": 2
+        },
+        "promises": 41,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 38,
+          "no_visible_action": 3,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 2,
+        "withStories": 250,
+        "medianStories": 12.0
+      }
+    },
+    {
+      "id": "all-I",
+      "chamber": "all",
+      "party": "I",
+      "members": 3,
+      "meters": {
+        "attendance": {
+          "scored": 3,
+          "small": true,
+          "median": 95.9,
+          "average": 95.1,
+          "low": 94.0,
+          "high": 96.7
+        },
+        "partyLine": {
+          "scored": 3,
+          "small": true,
+          "median": 91.6,
+          "average": 93.1,
+          "low": 89.6,
+          "high": 95.8
+        },
+        "effectiveness": {
+          "scored": 3,
+          "small": true,
+          "median": 15.4,
+          "average": 11.5,
+          "low": 8.6,
+          "high": 16.4
+        },
+        "bipartisanship": {
+          "scored": 3,
+          "small": true,
+          "median": 49.6,
+          "average": 42.5,
+          "low": 27.9,
+          "high": 60.5
+        },
+        "donorSources": {
+          "scored": 3,
+          "small": true,
+          "median": 56.3,
+          "average": 53.2,
+          "low": 40.1,
+          "high": 67.8
+        },
+        "promiseAdherence": {
+          "scored": 0,
+          "small": true,
+          "median": null,
+          "average": null,
+          "low": null,
+          "high": null
+        }
+      },
+      "promises": {
+        "reviewed": 0,
+        "outcomes": {},
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 0,
+        "withStories": 3,
+        "medianStories": 73
+      }
+    },
+    {
+      "id": "all-R",
+      "chamber": "all",
+      "party": "R",
+      "members": 272,
+      "meters": {
+        "attendance": {
+          "scored": 271,
+          "small": false,
+          "median": 97.9,
+          "average": 95.7,
+          "low": 96.1,
+          "high": 99.0
+        },
+        "partyLine": {
+          "scored": 271,
+          "small": false,
+          "median": 98.0,
+          "average": 96.7,
+          "low": 96.2,
+          "high": 98.8
+        },
+        "effectiveness": {
+          "scored": 266,
+          "small": false,
+          "median": 30.7,
+          "average": 38.1,
+          "low": 19.6,
+          "high": 51.0
+        },
+        "bipartisanship": {
+          "scored": 269,
+          "small": false,
+          "median": 40.4,
+          "average": 43.3,
+          "low": 25.4,
+          "high": 60.2
+        },
+        "donorSources": {
+          "scored": 270,
+          "small": false,
+          "median": 30.2,
+          "average": 34.2,
+          "low": 22.1,
+          "high": 45.4
+        },
+        "promiseAdherence": {
+          "scored": 5,
+          "small": true,
+          "median": 59.0,
+          "average": 54.4,
+          "low": 48.0,
+          "high": 59.4
+        }
+      },
+      "promises": {
+        "reviewed": 13,
+        "outcomes": {
+          "ok": 8,
+          "no_specific_promises": 5
+        },
+        "promises": 54,
+        "byStatus": {
+          "kept": 3,
+          "making_progress": 40,
+          "no_visible_action": 9,
+          "moved_against": 2,
+          "broken": 0
+        },
+        "small": false
+      },
+      "news": {
+        "withSummary": 2,
+        "withStories": 256,
+        "medianStories": 13.0
+      }
+    },
+    {
+      "id": "house-D",
+      "chamber": "house",
+      "party": "D",
+      "members": 216,
+      "meters": {
+        "attendance": {
+          "scored": 216,
+          "small": false,
+          "median": 98.4,
+          "average": 96.7,
+          "low": 96.3,
+          "high": 99.5
+        },
+        "partyLine": {
+          "scored": 215,
+          "small": false,
+          "median": 98.4,
+          "average": 96.5,
+          "low": 96.0,
+          "high": 99.2
+        },
+        "effectiveness": {
+          "scored": 213,
+          "small": false,
+          "median": 8.7,
+          "average": 11.0,
+          "low": 0.0,
+          "high": 16.0
+        },
+        "bipartisanship": {
+          "scored": 216,
+          "small": false,
+          "median": 32.5,
+          "average": 36.8,
+          "low": 19.8,
+          "high": 49.3
+        },
+        "donorSources": {
+          "scored": 213,
+          "small": false,
+          "median": 35.7,
+          "average": 37.3,
+          "low": 26.5,
+          "high": 46.5
+        },
+        "promiseAdherence": {
+          "scored": 1,
+          "small": true,
+          "median": 70.0,
+          "average": 70.0,
+          "low": 70.0,
+          "high": 70.0
+        }
+      },
+      "promises": {
+        "reviewed": 4,
+        "outcomes": {
+          "ok": 2,
+          "no_specific_promises": 2
+        },
+        "promises": 19,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 19,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 1,
+        "withStories": 204,
+        "medianStories": 11.0
+      }
+    },
+    {
+      "id": "house-I",
+      "chamber": "house",
+      "party": "I",
+      "members": 1,
+      "meters": {
+        "attendance": {
+          "scored": 1,
+          "small": true,
+          "median": 97.4,
+          "average": 97.4,
+          "low": 97.4,
+          "high": 97.4
+        },
+        "partyLine": {
+          "scored": 1,
+          "small": true,
+          "median": 87.6,
+          "average": 87.6,
+          "low": 87.6,
+          "high": 87.6
+        },
+        "effectiveness": {
+          "scored": 1,
+          "small": true,
+          "median": 17.4,
+          "average": 17.4,
+          "low": 17.4,
+          "high": 17.4
+        },
+        "bipartisanship": {
+          "scored": 1,
+          "small": true,
+          "median": 49.6,
+          "average": 49.6,
+          "low": 49.6,
+          "high": 49.6
+        },
+        "donorSources": {
+          "scored": 1,
+          "small": true,
+          "median": 56.3,
+          "average": 56.3,
+          "low": 56.3,
+          "high": 56.3
+        },
+        "promiseAdherence": {
+          "scored": 0,
+          "small": true,
+          "median": null,
+          "average": null,
+          "low": null,
+          "high": null
+        }
+      },
+      "promises": {
+        "reviewed": 0,
+        "outcomes": {},
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 0,
+        "withStories": 1,
+        "medianStories": 10
+      }
+    },
+    {
+      "id": "house-R",
+      "chamber": "house",
+      "party": "R",
+      "members": 220,
+      "meters": {
+        "attendance": {
+          "scored": 219,
+          "small": false,
+          "median": 97.9,
+          "average": 95.6,
+          "low": 96.1,
+          "high": 99.0
+        },
+        "partyLine": {
+          "scored": 219,
+          "small": false,
+          "median": 97.6,
+          "average": 96.4,
+          "low": 96.0,
+          "high": 98.4
+        },
+        "effectiveness": {
+          "scored": 215,
+          "small": false,
+          "median": 31.2,
+          "average": 39.7,
+          "low": 20.2,
+          "high": 52.5
+        },
+        "bipartisanship": {
+          "scored": 217,
+          "small": false,
+          "median": 37.2,
+          "average": 41.0,
+          "low": 21.9,
+          "high": 58.6
+        },
+        "donorSources": {
+          "scored": 219,
+          "small": false,
+          "median": 29.7,
+          "average": 33.7,
+          "low": 21.9,
+          "high": 43.4
+        },
+        "promiseAdherence": {
+          "scored": 3,
+          "small": true,
+          "median": 59.0,
+          "average": 55.5,
+          "low": 53.5,
+          "high": 59.2
+        }
+      },
+      "promises": {
+        "reviewed": 10,
+        "outcomes": {
+          "no_specific_promises": 4,
+          "ok": 6
+        },
+        "promises": 40,
+        "byStatus": {
+          "kept": 3,
+          "making_progress": 29,
+          "no_visible_action": 7,
+          "moved_against": 1,
+          "broken": 0
+        },
+        "small": false
+      },
+      "news": {
+        "withSummary": 1,
+        "withStories": 205,
+        "medianStories": 11.0
+      }
+    },
+    {
+      "id": "senate-D",
+      "chamber": "senate",
+      "party": "D",
+      "members": 46,
+      "meters": {
+        "attendance": {
+          "scored": 46,
+          "small": false,
+          "median": 97.6,
+          "average": 95.9,
+          "low": 94.2,
+          "high": 98.8
+        },
+        "partyLine": {
+          "scored": 46,
+          "small": false,
+          "median": 97.6,
+          "average": 96.8,
+          "low": 95.3,
+          "high": 99.7
+        },
+        "effectiveness": {
+          "scored": 45,
+          "small": false,
+          "median": 16.6,
+          "average": 18.1,
+          "low": 9.3,
+          "high": 23.2
+        },
+        "bipartisanship": {
+          "scored": 45,
+          "small": false,
+          "median": 38.4,
+          "average": 45.9,
+          "low": 26.0,
+          "high": 66.1
+        },
+        "donorSources": {
+          "scored": 46,
+          "small": false,
+          "median": 53.8,
+          "average": 54.8,
+          "low": 45.3,
+          "high": 68.9
+        },
+        "promiseAdherence": {
+          "scored": 2,
+          "small": true,
+          "median": 64.5,
+          "average": 64.5,
+          "low": 61.8,
+          "high": 67.2
+        }
+      },
+      "promises": {
+        "reviewed": 3,
+        "outcomes": {
+          "ok": 3
+        },
+        "promises": 22,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 19,
+          "no_visible_action": 3,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 1,
+        "withStories": 46,
+        "medianStories": 59.0
+      }
+    },
+    {
+      "id": "senate-I",
+      "chamber": "senate",
+      "party": "I",
+      "members": 2,
+      "meters": {
+        "attendance": {
+          "scored": 2,
+          "small": true,
+          "median": 94.0,
+          "average": 94.0,
+          "low": 93.0,
+          "high": 95.0
+        },
+        "partyLine": {
+          "scored": 2,
+          "small": true,
+          "median": 95.8,
+          "average": 95.8,
+          "low": 93.7,
+          "high": 97.9
+        },
+        "effectiveness": {
+          "scored": 2,
+          "small": true,
+          "median": 8.6,
+          "average": 8.6,
+          "low": 5.2,
+          "high": 12.0
+        },
+        "bipartisanship": {
+          "scored": 2,
+          "small": true,
+          "median": 38.9,
+          "average": 38.9,
+          "low": 22.6,
+          "high": 55.2
+        },
+        "donorSources": {
+          "scored": 2,
+          "small": true,
+          "median": 51.6,
+          "average": 51.6,
+          "low": 37.8,
+          "high": 65.4
+        },
+        "promiseAdherence": {
+          "scored": 0,
+          "small": true,
+          "median": null,
+          "average": null,
+          "low": null,
+          "high": null
+        }
+      },
+      "promises": {
+        "reviewed": 0,
+        "outcomes": {},
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 0,
+        "withStories": 2,
+        "medianStories": 76.5
+      }
+    },
+    {
+      "id": "senate-R",
+      "chamber": "senate",
+      "party": "R",
+      "members": 52,
+      "meters": {
+        "attendance": {
+          "scored": 52,
+          "small": false,
+          "median": 97.8,
+          "average": 96.3,
+          "low": 95.6,
+          "high": 99.1
+        },
+        "partyLine": {
+          "scored": 52,
+          "small": false,
+          "median": 99.3,
+          "average": 97.9,
+          "low": 97.9,
+          "high": 99.7
+        },
+        "effectiveness": {
+          "scored": 51,
+          "small": false,
+          "median": 26.9,
+          "average": 31.0,
+          "low": 17.8,
+          "high": 43.0
+        },
+        "bipartisanship": {
+          "scored": 52,
+          "small": false,
+          "median": 49.8,
+          "average": 52.6,
+          "low": 37.5,
+          "high": 67.3
+        },
+        "donorSources": {
+          "scored": 51,
+          "small": false,
+          "median": 34.8,
+          "average": 36.0,
+          "low": 22.9,
+          "high": 51.2
+        },
+        "promiseAdherence": {
+          "scored": 2,
+          "small": true,
+          "median": 52.8,
+          "average": 52.8,
+          "low": 47.6,
+          "high": 57.9
+        }
+      },
+      "promises": {
+        "reviewed": 3,
+        "outcomes": {
+          "ok": 2,
+          "no_specific_promises": 1
+        },
+        "promises": 14,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 11,
+          "no_visible_action": 2,
+          "moved_against": 1,
+          "broken": 0
+        },
+        "small": true
+      },
+      "news": {
+        "withSummary": 1,
+        "withStories": 51,
+        "medianStories": 62.0
+      }
+    }
+  ],
+  "flagged": [
+    {
+      "person": "B001299",
+      "name": "Jim Banks",
+      "party": "R",
+      "chamber": "senate",
+      "id": "B001299-p10",
+      "text": "Cut federal spending and start paying down the national debt, pointing to a plan to balance the budget in five years.",
+      "status": "moved_against",
+      "summary": "Voted for H.R. 1, which the Congressional Budget Office estimates will add $3.4 trillion to deficits over 2025–2034. He also voted for the Rescissions Act of 2025, which cancels some approved spending, and against an amendment requiring more deficit reduction. Marked as moved against because the estimated deficit increase runs opposite to paying down the debt; the spending cancellation points the other way.",
+      "date": "2026-12-18"
+    },
+    {
+      "person": "J000302",
+      "name": "John Joyce",
+      "party": "R",
+      "chamber": "house",
+      "id": "J000302-p1",
+      "text": "Oppose any bill or change to Social Security or Medicare that would affect people near retirement age.",
+      "status": "moved_against",
+      "summary": "Voted for H.R. 1, now law. Its section 71201 ends Medicare for some immigrants who are in the country lawfully but are not permanent residents, including people already enrolled, 18 months after the law took effect. Citizens and permanent residents stay eligible under that section. Marked as moved against because the promise covered any change affecting people near retirement age. He also introduced H.R. 8375 to speed up care decisions in Medicare Advantage; it is in committee.",
+      "date": "2026-12-23"
+    }
+  ],
+  "calls": [
+    {
+      "person": "J000302",
+      "name": "John Joyce",
+      "party": "R",
+      "chamber": "house",
+      "current": true,
+      "promises": [
+        {
+          "id": "J000302-p1",
+          "text": "Oppose any bill or change to Social Security or Medicare that would affect people near retirement age.",
+          "status": "moved_against",
+          "source": "https://web.archive.org/web/20241105124632/https://www.johnjoyceforcongress.com/issues"
+        }
+      ],
+      "call": "Marked “moved against” on protecting Medicare for people near retirement age.",
+      "why": "The promise was to oppose any change affecting people near retirement age. Joyce voted for H.R. 1, whose section 71201 ends Medicare for some lawfully present noncitizens, including people already enrolled.",
+      "other": "The section does not change Medicare for citizens or permanent residents. A reader who takes the promise to be about them would see nothing for or against it.",
+      "alternative": "no_visible_action",
+      "score": 59.4,
+      "scoreOther": 61.1,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/J000302.json"
+    },
+    {
+      "person": "B001299",
+      "name": "Jim Banks",
+      "party": "R",
+      "chamber": "senate",
+      "current": true,
+      "promises": [
+        {
+          "id": "B001299-p10",
+          "text": "Cut federal spending and start paying down the national debt, pointing to a plan to balance the budget in five years.",
+          "status": "moved_against",
+          "source": "https://web.archive.org/web/20241105113057/https://banksforsenate.com/issues/"
+        }
+      ],
+      "call": "Marked “moved against” on cutting spending and paying down the debt.",
+      "why": "Banks voted for H.R. 1, which the Congressional Budget Office estimates will add $3.4 trillion to deficits over ten years.",
+      "other": "Banks also voted to cancel some approved spending, which points the other way. The budget office's own letter could not be opened during the review, so its figure was confirmed through search results only.",
+      "alternative": "making_progress",
+      "score": 63.0,
+      "scoreOther": 70.0,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/B001299.json"
+    },
+    {
+      "person": "C001095",
+      "name": "Tom Cotton",
+      "party": "R",
+      "chamber": "senate",
+      "current": true,
+      "promises": [
+        {
+          "id": "C001095-p1",
+          "text": "Pass his PACED Act, to stop drug companies from using sovereign immunity claims to protect their patents.",
+          "status": "no_visible_action",
+          "source": "https://web.archive.org/web/20201102025258/https://www.tomcotton.com/accomplishments/"
+        },
+        {
+          "id": "C001095-p4",
+          "text": "Get generic versions of drugs to market faster by speeding up federal approval.",
+          "status": "no_visible_action",
+          "source": "https://web.archive.org/web/20201102025258/https://www.tomcotton.com/accomplishments/"
+        }
+      ],
+      "call": "Two promises marked “no visible action”.",
+      "why": "No matching bill was found in the lists of bills Cotton sponsored or cosponsored since 2021.",
+      "other": "The search was incomplete: the press release page could not be searched, and recorded votes before 2025 were not checked. “Nothing found” may only mean “not found by this review”.",
+      "alternative": "leave_out",
+      "score": 42.5,
+      "scoreOther": null,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/C001095.json"
+    },
+    {
+      "person": "K000377",
+      "name": "Mark Kelly",
+      "party": "D",
+      "chamber": "senate",
+      "current": true,
+      "promises": [
+        {
+          "id": "K000377-p2",
+          "text": "Require all senators to publish their official schedules online.",
+          "status": "making_progress",
+          "source": "https://web.archive.org/web/20221104213919/https://markkelly.com/the-mission/"
+        }
+      ],
+      "call": "Marked “making progress” on requiring senators to publish their schedules.",
+      "why": "Kelly announced in July 2023 that the resolution would be reintroduced, which falls within the current term.",
+      "other": "The only step found is more than three years old, and no version was found in the 2025-2026 bills. A stricter reader would call that no visible action.",
+      "alternative": "no_visible_action",
+      "score": 70.0,
+      "scoreOther": 56.2,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/K000377.json"
+    },
+    {
+      "person": "C001132",
+      "name": "Elijah Crane",
+      "party": "R",
+      "chamber": "house",
+      "current": true,
+      "promises": [
+        {
+          "id": "C001132-p3",
+          "text": "End what the campaign calls \"woke\" initiatives in the military.",
+          "status": "making_progress",
+          "source": "https://web.archive.org/web/20241105143845/https://eliforarizona.com/issues-eli-crane/"
+        }
+      ],
+      "call": "Marked “making progress” on ending what the campaign calls “woke” initiatives in the military.",
+      "why": "Crane voted for the House defense bill in September 2025, which would bar its money from diversity, equity and inclusion programs.",
+      "other": "Crane later voted against two other defense bills, and no bill of Crane's own on this was found this term. The votes point in different directions.",
+      "alternative": "no_visible_action",
+      "score": 59.0,
+      "scoreOther": 48.0,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/C001132.json"
+    },
+    {
+      "person": "G000591",
+      "name": "Michael Guest",
+      "party": "R",
+      "chamber": "house",
+      "current": true,
+      "promises": [],
+      "call": "Recorded as making no specific promises.",
+      "why": "The only specific pledges on Guest's archived site are on a page that says “If elected to Congress” and refers to a 2018 bill, so it appears to be left over from an earlier campaign.",
+      "other": "The page was still online before the 2024 election, so a voter could have read it as current. Counting it would give Guest a list of promises to be checked.",
+      "alternative": null,
+      "score": null,
+      "scoreOther": null,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/G000591.json"
+    },
+    {
+      "person": "R000610",
+      "name": "Guy Reschenthaler",
+      "party": "R",
+      "chamber": "house",
+      "current": true,
+      "promises": [
+        {
+          "id": "R000610-p1",
+          "text": "End sanctuary cities nationwide.",
+          "status": "making_progress",
+          "source": "https://web.archive.org/web/20240301103852/https://www.guyforpa.com/issues/"
+        },
+        {
+          "id": "R000610-p2",
+          "text": "Make the 2017 tax cuts permanent.",
+          "status": "kept",
+          "source": "https://web.archive.org/web/20240301103852/https://www.guyforpa.com/issues/"
+        }
+      ],
+      "call": "Two promises recorded from an issues page that may be from an earlier campaign.",
+      "why": "The page was on the campaign site in March 2024, before the 2024 election.",
+      "other": "Its wording suggests it was written for an earlier race. Guest's older page was left out, while Reschenthaler's was used, so the two reviews were not handled the same way.",
+      "alternative": null,
+      "score": null,
+      "scoreOther": null,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/R000610.json"
+    },
+    {
+      "person": "A000381",
+      "name": "Yassamin Ansari",
+      "party": "D",
+      "chamber": "house",
+      "current": true,
+      "promises": [
+        {
+          "id": "A000381-p4",
+          "text": "Bar members of Congress from trading stocks.",
+          "status": "making_progress",
+          "source": "https://web.archive.org/web/20241105205513/https://yassaminforcongress.com/issues-policy/"
+        }
+      ],
+      "call": "Marked “making progress” on barring members of Congress from trading stocks.",
+      "why": "Ansari cosponsored several bills to restrict it, including H.R. 6731, which would bar members from owning or trading stocks.",
+      "other": "In December 2026 Ansari voted against two narrower bills, one of which (H.R. 11235) passed the House. Ansari called it “watered-down”; another reader could count those votes as moving against the promise.",
+      "alternative": "moved_against",
+      "score": 70.0,
+      "scoreOther": 63.0,
+      "added": "2026-12-25",
+      "file": "data/ai/promises/A000381.json"
+    }
+  ]
+}

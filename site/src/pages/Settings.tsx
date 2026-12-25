@@ -39,7 +39,7 @@ export function SettingsPage() {
 
   return (
     <>
-      <h1>My settings</h1>
+      <h1>Settings</h1>
       <p class="muted">Everything here is stored only in this browser. Use Export / Import to move it to another computer.</p>
 
       <section class="card">
