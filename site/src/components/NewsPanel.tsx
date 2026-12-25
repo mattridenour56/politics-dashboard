@@ -4,6 +4,9 @@ import { dataUrl, ready, useHeld, useNews, useNewsSynopsis } from '../data';
 import { ago, fmtDate } from '../format';
 import type { NewsItem } from '../types';
 
+/** Google News links are not shown: its feed is for personal use only. Some older files still hold a few. */
+const allowed = (x: { url: string }) => !x.url.startsWith('https://news.google.com/');
+
 const PAGE = 20;
 
 /** News links + footage for one person (news/{id}.json), with the Phase 7 synopsis slot. */
@@ -20,8 +23,10 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
   if (news.state === 'loading') return <p class="muted">Loading news…</p>;
   if (news.state === 'error') return <p class="muted">No news file for this person yet ({news.message}).</p>;
   const n = news.data;
-  const list = n.items.filter((i) => !onlyVideo || i.video);
-  const videos = n.items.filter((i) => i.video).length;
+  const items = n.items.filter(allowed);
+  const list = items.filter((i) => !onlyVideo || i.video);
+  const videos = items.filter((i) => i.video).length;
+  const clips = syn?.footage?.filter(allowed) ?? [];
   const f = n.footage;
   return (
     <>
@@ -33,8 +38,8 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
             {syn.sources?.length > 0 && (
               <p class="small">Sources: {syn.sources.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">{x.outlet ?? x.title}</a></>)}</p>
             )}
-            {syn.footage?.length > 0 && (
-              <p class="small">Footage: {syn.footage.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">▶ {x.title}</a></>)}</p>
+            {clips.length > 0 && (
+              <p class="small">Footage: {clips.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">▶ {x.title}</a></>)}</p>
             )}
             <p class="muted small">Written by a scheduled Claude task on {fmtDate(syn.date ?? syn.generated)} from {syn.storiesRead} articles it read
               {syn.window ? ` published ${fmtDate(syn.window.from)} – ${fmtDate(syn.window.to)}` : ''}. Neutral summary; its facts come from the linked articles, but AI can make mistakes.{' '}
@@ -46,11 +51,11 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
       </div>
 
       <div class="toolbar">
-        <span>{n.items.length} stories in the last {n.windowDays} days{videos ? `, ${videos} with video` : ''}</span>
+        <span>{items.length} stories in the last {n.windowDays} days{videos ? `, ${videos} with video` : ''}</span>
         {videos > 0 && <label class="check"><input type="checkbox" checked={onlyVideo} onChange={() => setOnlyVideo(!onlyVideo)} /> Video only</label>}
       </div>
-      {n.items.length === 0 ? (
-        <p class="muted">{n.lastSearched ? 'No stories found in the window.' : 'Not searched yet — each person is searched every few nights.'}</p>
+      {items.length === 0 ? (
+        <p class="muted">No stories found in the last {n.windowDays} days.</p>
       ) : (
         <ul class="news-list">
           {list.slice(0, limit).map((i) => <Story key={i.url} i={i} />)}
@@ -69,10 +74,10 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
       {f.note && <p class="muted small">{f.note}</p>}
 
       <p class="muted small">
-        Found by searching <a href={n.sources.gdelt} target="_blank" rel="noopener">GDELT</a> and{' '}
-        <a href={n.sources.googleNews} target="_blank" rel="noopener">Google News</a> for <span class="mono">{n.query.google}</span>
-        {n.lastStatus?.gdelt && n.lastStatus.gdelt !== 'ok' && <> (GDELT could not be reached on the last search, so these came from Google News)</>}.
-        {' '}Last searched {ago(n.lastSearched?.gdelt ?? n.lastSearched?.google)}; searched {n.nextSearch}.
+        Stories found with data from <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>, which lists the names in news pages worldwide.
+        A story counts when it names {n.query.name} and uses their kind of job title, so a few may be about someone else.
+        {n.sources.gdeltSearch && <> <a href={n.sources.gdeltSearch} target="_blank" rel="noopener">Search GDELT yourself</a>.</>}
+        {' '}Last checked {ago(n.generated)}; checked every night.
         {' '}Links go to the outlets; some may be paywalled. <a href={dataUrl(`news/${id}.json`)} target="_blank" rel="noopener">Data file</a>.
       </p>
     </>

@@ -378,7 +378,7 @@ Written by: `major_bills`, using `config/major_bills.yaml` (any rule makes a bil
                         "result": "Passed", "source": "https://clerk.house.gov/evs/2026/roll301.xml" } ],
       "newsMentions": 34,                // news articles in the last news_window_days; null = not counted yet
       "news": { "count": 34, "capped": false, "checked": "2026-12-17", "title": "Laken Riley Act",
-                "source": "https://news.google.com/search?q=..." } }   // null when not counted; source = the search behind the count
+                "source": "https://api.gdeltproject.org/api/v2/doc/doc?..." } }   // null when not counted; source = a similar search
   ]
 }
 ```
@@ -500,26 +500,30 @@ How it is built (about 12 API requests per member):
 Percentages in `summary`: small-dollar % and PAC % are of `contributions` (money given directly to
 the campaign); home-state % is of itemized individual money with an address.
 
-## `news/{id}.json` — news links and footage per person (nightly, rotating)
+## `news/{id}.json` — news links and footage per person (nightly)
 
-Written by: `news` (`pipeline/fetchers/news.py`, helpers in `newsutil.py`). One file per person in
-`index.json`. Search = quoted name + role word, on the [GDELT DOC 2.0 API](https://api.gdeltproject.org/api/v2/doc/doc)
-and the Google News RSS search. Each night searches a rotating share of people
-(`news.rotation_groups` in `config/pipeline.yaml`) plus everyone on `config/watchlist.yaml`;
-stories are kept `keep_days` (30), so the file always holds the last month. Merged and
-de-duplicated by URL and near-identical headline.
+Written by: `news` (`pipeline/fetchers/news.py`, helpers in `gdelt_files.py` and `newsutil.py`). One file per
+person in `index.json`, all refreshed every night from [GDELT](https://www.gdeltproject.org/)'s downloadable
+files (the 15-minute Global Knowledge Graph files; no key and no search limit). A story belongs to a person when
+GDELT found their name in its text together with their kind of job title. People in `news.strict_state_match`
+(`config/pipeline.yaml`) share a name with someone else and also need their state mentioned. GDELT drops initials such as
+"JD", so people in `news.headline_words` are found by a word in the headline instead.
+
+GDELT allows any use, but **any page showing this data must cite the GDELT Project and link to it**. The member page
+and the methodology page do.
+
+Stories are kept `keep_days` (30), at most `max_items_per_person` (80) after merging near-identical headlines. When
+there are more, headlines with the person's last name come first, spread over the days. Google News links are never
+written, and old ones are dropped on the first run.
 
 ```json
 {
   "id": "S000033", "name": "Bernard Sanders", "generated": "2026-12-17T08:10:00Z",
-  "windowDays": 30, "searchDays": 7,
-  "query": { "name": "Bernie Sanders", "gdelt": "\"Bernie Sanders\" Senator sourcelang:english",
-             "google": "\"Bernie Sanders\" (Senator OR Sen.)" },
-  "lastSearched": { "gdelt": "2026-12-17T08:10:00Z", "google": "2026-12-17T08:10:03Z" },  // per source; null = never
-  "lastStatus": { "gdelt": "ok", "google": "ok" },        // "ok" | "error" | "skipped: failing tonight"
-  "nextSearch": "every 3 nights",                          // or "nightly" (watchlist)
-  "sources": { "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?...&format=html",   // human-readable searches
-               "googleNews": "https://news.google.com/search?q=...", "googleRss": "https://news.google.com/rss/search?q=...",
+  "windowDays": 30,
+  "query": { "name": "Bernie Sanders", "words": "\"Bernie Sanders\" Senator" },   // words = for the search link below
+  "lastSearched": "2026-12-17T08:10:00Z",
+  "sources": { "gdelt": "https://www.gdeltproject.org/",                           // the required citation link
+               "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?...&format=html",  // a similar search, for visitors
                "config": "https://github.com/.../config/pipeline.yaml" },
   "footage": {
     "cspanPerson": "https://www.c-span.org/person/?994",   // null without a C-SPAN id
@@ -533,36 +537,41 @@ de-duplicated by URL and near-identical headline.
     { "url": "https://www.example.com/story", "title": "Sanders ...", "outlet": "The Paper",   // outlet null if only the domain is known
       "domain": "example.com", "date": "2026-12-16T15:00:00Z",
       "video": false,                                      // YouTube, C-SPAN, network video pages, "WATCH:" headlines
-      "found": ["gdelt", "google"] }                       // which searches returned it
+      "found": ["gdelt"] }                                 // the source that listed it
   ]
 }
 ```
 
-Google News links are news.google.com redirect links (they open the story). When the same story
-comes from GDELT too, the direct link is kept.
+`url` is always the outlet's own page. The boiled-down files are kept in `.cache/gdelt/` (not in the repo; GitHub
+Actions saves it between runs), so a normal night downloads one day (about 0.3 GB) and only a lost cache means
+downloading the month again (about 10 GB). If GDELT can't be read, the step fails and the old files stay.
 
 ## `news/bills.json` — news mention counts per candidate bill (nightly)
 
 Written by: `bill_news`, before `major_bills`. Candidates: last night's major bills, bills with at
 least `news.bill_candidate_min_cosponsors` cosponsors, and bills past "introduced" with action in the
-last `news_window_days`. At most `news.bill_max_queries_per_run` searches a night, oldest count first;
-each count is redone after `bill_recount_days`. One bill per line.
+last `news_window_days`. All are counted every night from the same GDELT files as `news/{id}.json`. One bill per line.
 
 ```json
 {
   "generated": "...", "congress": 119, "windowDays": 30, "source": "...", "about": "...",
-  "state": { "candidates": 1800, "dueTonight": 1500, "searched": 150, "googleFallbacks": 0, "titleRequests": 150, "minutes": 14.2 },
+  "state": { "candidates": 2331, "counted": 421, "waitingForTitle": 954, "filesRead": 2880, "filesExpected": 2880 },
   "bills": [
-    { "id": "hr1-119",
-      "searchTitle": "One Big Beautiful Bill Act",   // popular/short title from Congress.gov (null = none; number used)
-      "count": 250, "capped": true,                  // capped = at least this many
-      "checked": "2026-12-17", "via": "gdelt",       // "gdelt" | "google" (fallback when GDELT refuses)
-      "query": "\"One Big Beautiful Bill Act\" sourcelang:english",
-      "source": "https://api.gdeltproject.org/api/v2/doc/doc?...&format=html",   // human-readable search
-      "error": null }
+    { "id": "hr3447-119",
+      "searchTitle": "Chip Security Act",            // popular/short title from Congress.gov (null = it has none)
+      "count": 350,                                  // different headlines of stories that name it; null = NOT COUNTED, not zero
+      "capped": false,                               // true = at least this many
+      "checked": "2026-12-25", "via": "gdelt-files",
+      "source": "https://api.gdeltproject.org/api/v2/doc/doc?...&format=html" },   // a similar search, for visitors
+    { "id": "s5289-119", "searchTitle": "Right to Worship Act", "count": null, "capped": false, "checked": "2026-12-25",
+      "via": "gdelt-files", "source": "...", "note": "GDELT does not record this name whole, so it can't be counted." }
   ]
 }
 ```
+
+GDELT keeps a name whole only when it is made of ordinary capitalized words. Names with abbreviations, small words
+("of", "and", "to"), numbers or commas are cut, and bill numbers are not listed at all. Those bills are `null` with a
+`note`. A story must also mention members of Congress or a U.S. place, so most foreign laws with the same name are left out.
 
 ## `home.json` — the short lists on the home page (nightly, and with `today`)
 

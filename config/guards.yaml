@@ -81,7 +81,7 @@ sources:
   bill_news:
     label: "News counts for bills"
     what: "How many news stories mention each bill"
-    schedule: "Every night, a share of the bills"
+    schedule: "Every night"
     max_age_hours: 72
     owns: ["news/bills.json"]
     checks:
@@ -157,7 +157,7 @@ sources:
   news:
     label: "News links"
     what: "Links to recent stories about each person"
-    schedule: "Every night, about a third of the people"
+    schedule: "Every night"
     max_age_hours: 48
     min_items: 1
     owns: ["news/*.json"]

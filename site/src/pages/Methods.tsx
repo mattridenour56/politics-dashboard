@@ -113,7 +113,7 @@ export function Methods() {
 
       <H id="news">News summaries</H>
       <p>
-        News links are collected automatically each night by searching each person's name. Once a day Claude opens articles about a few people and writes two to four neutral sentences from what it read.
+        News links are collected automatically each night from <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>, which reads news sites worldwide and lists the names in each story. A story is linked when it has a person's name and their kind of job title, such as “senator”, so a few links may be about someone else, and some stories are missed. Once a day Claude opens articles about a few people and writes two to four neutral sentences from what it read.
         A summary needs at least {GUARDS.news.min_articles_read} articles that were opened and read, and it links to each of them. One that falls short is kept off the site automatically.
       </p>
       <p>“Today in Congress” is written the same way from official floor records and roll calls.</p>
@@ -149,7 +149,7 @@ export function Methods() {
         <li><strong>Bills:</strong> <a href="https://www.congress.gov/" target="_blank" rel="noopener">Congress.gov</a></li>
         <li><strong>Money:</strong> the <a href="https://www.fec.gov/data/" target="_blank" rel="noopener">Federal Election Commission</a>, updated weekly</li>
         <li><strong>Executive orders and rules:</strong> the <a href="https://www.federalregister.gov/" target="_blank" rel="noopener">Federal Register</a></li>
-        <li><strong>News links:</strong> GDELT and Google News</li>
+        <li><strong>News links and bill news counts:</strong> <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>. Many bills have names it can't recognize, such as ones with abbreviations. Those are marked “not counted”, not zero</li>
         <li><strong>Old campaign sites:</strong> the <a href="https://web.archive.org/" target="_blank" rel="noopener">Wayback Machine</a></li>
       </ul>
       <p>The <a href="#/status">status page</a> shows when each one last updated. All the code and data are <a href={REPO} target="_blank" rel="noopener">public</a>.</p>

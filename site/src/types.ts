@@ -353,7 +353,7 @@ export interface NewsItem {
   domain: string;
   date: string | null;
   video: boolean;
-  found: ('gdelt' | 'google')[];
+  found: string[];
 }
 
 export interface NewsFile {
@@ -361,12 +361,9 @@ export interface NewsFile {
   name: string;
   generated: string;
   windowDays: number;
-  searchDays: number;
-  query: { name: string; gdelt: string; google: string };
-  lastSearched: Partial<Record<'gdelt' | 'google', string>> | null;
-  lastStatus: Partial<Record<'gdelt' | 'google', string>> | null;
-  nextSearch: string;
-  sources: { gdelt: string; googleNews: string; googleRss: string; config: string };
+  query: { name: string; words: string };
+  lastSearched: string | null;
+  sources: { gdelt: string; gdeltSearch: string; config: string };
   footage: {
     cspanPerson: string | null;
     cspanSearch: string;

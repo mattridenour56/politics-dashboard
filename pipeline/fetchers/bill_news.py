@@ -1,16 +1,17 @@
 """News mention counts for major and candidate bills (feeds the "heavy coverage" rule).
 
-For each candidate bill, search GDELT (or Google News RSS when GDELT refuses; `via` says which)
-(English articles, last `news_window_days` from
-config/major_bills.yaml) for the bill's popular or short title, e.g. "One Big Beautiful
-Bill Act", or its number when it has no short title. The count is how many distinct
-articles came back (GDELT returns at most `bill_max_records`; a count at the cap means
-"at least that many").
+Counted from the same GDELT files as the `news` step (fetchers/gdelt_files.py): a story counts when GDELT
+found the bill's popular or short title in it (e.g. "Chip Security Act") and it also mentions members of
+Congress or a U.S. place. The count is how many different headlines there were in the last `news_window_days`
+(config/major_bills.yaml).
 
-Candidates: last night's major bills, bills with many cosponsors, and bills past
-"introduced" with recent action (knobs in config/pipeline.yaml -> news). A count is
-re-done after `bill_recount_days`; each night does at most `bill_max_queries_per_run`
-searches, oldest first, so every candidate is refreshed within a few nights.
+GDELT only keeps plain capitalized names whole. It cuts names with abbreviations (SAVE America Act), small
+words (Right to Worship Act), numbers or commas, and it does not list bill numbers. Such bills get
+`count: null` with a `note`, never a zero. If GDELT did record one whole now and then, the count is shown
+as "at least" (`capped: true`).
+
+Candidates: last night's major bills, bills with many cosponsors, and bills past "introduced" with recent
+action (knobs in config/pipeline.yaml -> news). Every candidate is counted every night.
 
 Popular / short titles come from the Congress.gov "titles" endpoint (one request per
 bill, kept in this file so it is asked only once).
@@ -20,12 +21,11 @@ Writes: news/bills.json (shape in docs/DATA.md). major_bills reads it.
 from __future__ import annotations
 
 import re
-import time
 from datetime import date, timedelta
 
 from common import congress_api_get, congress_for, eastern_now, load_config, load_pipeline_config, now_iso, read_json, write_json_records
-from fetchers.newsutil import (SourceError, gdelt_query_url, gdelt_search, google_search, google_search_url,
-                               merge_items)
+from fetchers import gdelt_files
+from fetchers.newsutil import gdelt_search_page, title_words
 
 NAME = "bill_news"
 
@@ -58,11 +58,27 @@ def clean_title(title: str) -> str:
     return re.sub(r"\s+", " ", t)
 
 
-def bill_query(label: str, title: str | None) -> str:
-    """Search phrase (without source-specific operators): popular/short title OR the bill number."""
-    if title and len(title.split()) >= 2:
-        return f'("{title}" OR "{label}")'
-    return f'"{label}"'
+# A name GDELT keeps whole: capitalized words only, ending in "Act".
+_WHOLE_NAME = re.compile(r"(?:[A-Z][a-z]+(?:-[A-Za-z][a-z]+)*\s+)+Act")
+
+
+def countable(title: str | None) -> bool:
+    return bool(title and _WHOLE_NAME.fullmatch(title))
+
+
+def count_mentions(stories: list[dict], names: set[str]) -> dict[str, int]:
+    """{bill name: how many different headlines}. The longest known name wins: a story about the
+    "Sam Graves Water Resources Development Act" is not also one about another "... Development Act"."""
+    heads: dict[str, set] = {}
+    for s in stories:
+        for found in s["bills"]:
+            words = found.split()
+            for i in range(len(words) - 1):                # GDELT may put words before a name
+                name = " ".join(words[i:])
+                if name in names:
+                    heads.setdefault(name, set()).add(tuple(title_words(s["title"])))
+                    break
+    return {n: len(h) for n, h in heads.items()}
 
 
 def candidates(bills: list[dict], major_ids: set[str], cfg: dict, window_days: int, exclude: list[str]) -> list[dict]:
@@ -94,94 +110,64 @@ def run() -> dict:
     store: dict[str, dict] = {r["id"]: r for r in old.get("bills") or []}
 
     cands = candidates(bills, major_ids, cfg, window, mb_cfg.get("floor_vote_exclude_title_keywords") or [])
-    cand_ids = {b["id"] for b in cands}
-    recount = (date.today() - timedelta(days=int(cfg.get("bill_recount_days", 7)))).isoformat()
-    due = [b for b in cands if (store.get(b["id"]) or {}).get("checked", "") < recount]
-    # Never-counted first, then oldest count, then most recent action.
-    due.sort(key=lambda b: ((store.get(b["id"]) or {}).get("checked") or "",
-                            -int(((b.get("latestAction") or {}).get("date") or "0000-00-00").replace("-", ""))))
-    max_q = int(cfg.get("bill_max_queries_per_run", 150))
+    got = gdelt_files.load(gdelt_files.roster(), cfg, window)     # raises when GDELT is down: old counts stay
+    warnings += got["warnings"]
+    partial = got["files"] < 0.95 * got["expected"]
+
+    # Learn the titles of new candidates, most recent action first.
     max_t = int(cfg.get("bill_max_title_requests_per_run", 300))
-    cap = int(cfg.get("bill_max_records", 250))
-    gap = float(cfg.get("gdelt_min_interval_seconds", 5.5))
-    gap_n = float(cfg.get("google_min_interval_seconds", 3.0))
-    google_cap = int(cfg.get("google_max_records", 100))
-    fallbacks = 0
-    sim = float(cfg.get("duplicate_title_similarity", 0.8))
-    title_reqs = queries = fails = 0
-    first_error = None
-    started = time.time()
-
-    for b in due:
-        if queries >= max_q:
-            break
-        rec = dict(store.get(b["id"]) or {})
-        if "searchTitle" not in rec:
-            if title_reqs >= max_t:
-                continue
-            api_type = _API_TYPE.get(b.get("type") or "")
-            if api_type:
-                try:
-                    data = congress_api_get(f"bill/{b['congress']}/{api_type}/{b['number']}/titles", {"limit": 250},
-                                            cache_hours=24 * 30)
-                    rec["searchTitle"] = pick_title(data.get("titles") or [])
-                except Exception as e:  # titles are a nice-to-have; fall back to the number
-                    warnings.append(f"{b['label']}: could not read titles ({str(e)[:120]})")
-                    rec["searchTitle"] = None
-                title_reqs += 1
-            else:
-                rec["searchTitle"] = None
-        q = bill_query(b["label"], rec.get("searchTitle"))
-        queries += 1
-        today_s = date.today().isoformat()
+    titles = {i: r["searchTitle"] for i, r in store.items() if "searchTitle" in r}
+    ask = [b for b in cands if b["id"] not in titles]
+    ask.sort(key=lambda b: (b.get("latestAction") or {}).get("date") or "", reverse=True)
+    for b in ask[:max_t]:
+        api_type = _API_TYPE.get(b.get("type") or "")
+        if not api_type:
+            titles[b["id"]] = None
+            continue
         try:
-            try:
-                gq = q + " sourcelang:english"
-                arts = merge_items(gdelt_search(gq, window, cap, gap), sim)
-                rec.update(count=len(arts), capped=len(arts) >= cap, checked=today_s, via="gdelt",
-                           query=gq, source=gdelt_query_url(gq, window, cap, fmt="html"), error=None)
-            except (SourceError, RuntimeError) as e:
-                # Fallback: Google News RSS (returns at most ~100 stories, so 100 = "100+").
-                first_error = first_error or str(e)[:200]
-                arts = merge_items(google_search(q, window, gap_n), sim)
-                rec.update(count=len(arts), capped=len(arts) >= google_cap, checked=today_s, via="google",
-                           query=q, source=google_search_url(f"{q} when:{window}d"), error=None)
-                fallbacks += 1
-        except (SourceError, RuntimeError) as e:
-            fails += 1
-            first_error = first_error or str(e)[:200]
-            rec.update(error=str(e)[:200], query=q)
-            if fails >= 5 and fails == queries:
-                warnings.append("Both news sources failed for the first 5 bills; stopped for tonight.")
-                store[b["id"]] = rec
-                break
-        store[b["id"]] = rec
+            data = congress_api_get(f"bill/{b['congress']}/{api_type}/{b['number']}/titles", {"limit": 250},
+                                    cache_hours=24 * 30)
+            titles[b["id"]] = pick_title(data.get("titles") or [])
+        except Exception as e:  # asked again tomorrow
+            warnings.append(f"{b['label']}: could not read titles ({str(e)[:120]})")
 
-    # Drop bills that are no longer candidates and whose count is older than the window.
-    too_old = (date.today() - timedelta(days=window)).isoformat()
-    store = {k: v for k, v in store.items() if k in cand_ids or (v.get("checked") or "") >= too_old}
+    counts = count_mentions(got["stories"], {gdelt_files.plain(t) for t in titles.values() if t})
+    records = [record(b["id"], titles, counts, partial, window) for b in sorted(cands, key=lambda b: b["id"])]
+    counted = sum(r["count"] is not None for r in records)
+    waiting = sum("searchTitle" not in r for r in records)
     write_json_records("news/bills.json", {
         "generated": now_iso(),
         "congress": congress,
         "windowDays": window,
-        "source": "GDELT DOC 2.0 API (English articles), Google News RSS when GDELT is unavailable (via = which); "
-                  "popular/short titles from Congress.gov",
-        "about": "count = distinct articles mentioning the bill's popular/short title (or number) in the last windowDays; "
-                 "capped = true means at least that many (GDELT returns up to bill_max_records, Google News about 100). "
-                 "null/absent = not counted yet.",
-        "state": {"candidates": len(cands), "dueTonight": len(due), "searched": queries, "googleFallbacks": fallbacks,
-                  "titleRequests": title_reqs,
-                  "minutes": round((time.time() - started) / 60, 1)},
-    }, "bills", [{"id": k, **{kk: vv for kk, vv in v.items() if kk != "id"}} for k, v in sorted(store.items())])
-    if fallbacks:
-        warnings.append(f"GDELT unavailable for {fallbacks} of {queries} bills, counted with Google News instead "
-                        f"(first GDELT error: {first_error})")
-    if fails:
-        warnings.append(f"{fails} of {queries} bill searches failed on both sources; first error: {first_error}")
-    left = max(0, len(due) - queries)
-    if left:
-        warnings.append(f"{left} candidate bills still waiting for a news count (budget {max_q} per night).")
-    print(f"    {len(cands)} candidates, {queries} searched, {fails} failed, {title_reqs} title requests", flush=True)
-    if queries and fails == queries:
-        raise RuntimeError(f"Every bill news search failed: {first_error}")
-    return {"items": sum(1 for v in store.values() if v.get("count") is not None), "warnings": warnings}
+        "source": "GDELT Global Knowledge Graph files (https://www.gdeltproject.org/); popular/short titles from Congress.gov",
+        "about": "count = different headlines of stories that name the bill in the last windowDays; capped = true means at "
+                 "least that many. null = not counted, with the reason in note (it does not mean zero).",
+        "state": {"candidates": len(cands), "counted": counted, "waitingForTitle": waiting,
+                  "filesRead": got["files"], "filesExpected": got["expected"]},
+    }, "bills", records)
+    if waiting:
+        warnings.append(f"{waiting} candidate bills still waiting for their news name (budget {max_t} lookups per night).")
+    print(f"    {len(cands)} candidates, {counted} counted, {waiting} waiting for a title", flush=True)
+    return {"items": counted, "warnings": warnings}
+
+
+def record(bill_id: str, titles: dict[str, str | None], counts: dict[str, int], partial: bool, window: int) -> dict:
+    """One row of news/bills.json. partial = some of the window's files could not be read."""
+    if bill_id not in titles:
+        return {"id": bill_id, "count": None, "note": "Its news name has not been looked up yet."}
+    title = titles[bill_id]
+    n = counts.get(gdelt_files.plain(title), 0) if title else 0
+    whole = countable(title)
+    note = None
+    if not title:
+        note = "This bill has no short name to look for."
+    elif not n and not whole:
+        note = "GDELT does not record this name whole, so it can't be counted."
+    elif not n and partial:
+        note = "Not all of GDELT's files could be read, so zero is not certain."
+    rec = {"id": bill_id, "searchTitle": title, "count": None if note else n,
+           "capped": bool(n and (partial or not whole)), "checked": date.today().isoformat(), "via": "gdelt-files",
+           "source": gdelt_search_page(f'"{title}"', window) if title else None}
+    if note:
+        rec["note"] = note
+    return rec

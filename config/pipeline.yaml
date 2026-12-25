@@ -98,25 +98,20 @@ money:
     - "ENTREPRENEUR"
 
 news:
+  # ---- Reading GDELT's files (fetchers/gdelt_files.py; used by "news" and "bill_news") ----
+  # GDELT publishes a file every 15 minutes (about 3.5 MB each, 96 a day).
+  # A normal night downloads one day; the first run downloads a whole month.
+  # How many files to download at the same time.
+  parallel_downloads: 4
+  # Stop downloading after this many minutes; what is left waits for the next run.
+  max_minutes_per_run: 40
+
   # ---- People news (fetcher "news"; writes news/{id}.json) ----
-  # Every person is searched once every `rotation_groups` nights (a rotating
-  # share each night); people on config/watchlist.yaml are searched every night.
-  rotation_groups: 3
-  # How far back each search looks (days). With 3 groups, 7 days leaves overlap.
-  search_days: 7
   # How many days of stories to keep in each person's file.
   keep_days: 30
-  # Most stories kept per person (newest first) after merging.
+  # Most stories kept per person after merging. When there are more, stories with
+  # the person's name in the headline come first, spread over the days.
   max_items_per_person: 80
-  # Most results asked for per search (GDELT allows up to 250).
-  gdelt_max_records: 75
-  # Seconds between requests to each news host. GDELT asks for about one
-  # request every 5 seconds; Google News has no published limit, so be polite.
-  gdelt_min_interval_seconds: 5.5
-  google_min_interval_seconds: 3.0
-  # Stop the people search after this many minutes (the nightly workflow has
-  # other steps); people not reached tonight keep their older stories.
-  max_minutes_per_run: 50
   # Two headlines count as the same story when this share of their words match
   # (0-1). 0.8 = 80% of words shared.
   duplicate_title_similarity: 0.8
@@ -126,26 +121,28 @@ news:
     president: "Donald Trump"
     secretary-of-health-and-human-services: "Robert F. Kennedy Jr."
     vice-president: "JD Vance"
+    C001110: "Lou Correa"
+    S001214: "Greg Steube"
+    O000177: "Bob Onder"
+    H001103: "Pablo Hernandez"
+  # GDELT drops initials like "JD" from names. For these people it looks for this
+  # word in the headline instead (together with their job title in the story).
+  headline_words:
+    vice-president: "Vance"
+  # People who share a name with someone else in the news. A story only counts
+  # for them if it also mentions their state.
+  strict_state_match:
+    - W000806    # Daniel Webster (FL): the 19th-century senator
+    - S000510    # Adam Smith (WA): the economist
+    - K000393    # John Kennedy (LA): President Kennedy
 
   # ---- Bill news counts (fetcher "bill_news"; writes news/bills.json) ----
   # Which bills get counted: last night's major bills, plus any bill with at
   # least this many cosponsors, plus any bill past "introduced" that had an
   # action in the last `news_window_days` (that window is in major_bills.yaml).
-  # (About 2,300 candidates with 30; each night counts the oldest share.)
   bill_candidate_min_cosponsors: 30
-  # Re-count a bill's news after this many days (must stay below
-  # news_window_days in major_bills.yaml, or counts expire before renewal).
-  bill_recount_days: 14
-  # Most bill searches per night (GDELT 5.5 s each: 180 = ~17 minutes).
-  # 2,300 candidates / 14 days = ~165 a night needed.
-  bill_max_queries_per_run: 180
   # Most Congress.gov "titles" requests per night (to learn popular/short titles).
   bill_max_title_requests_per_run: 300
-  # GDELT returns at most this many articles per search; a count at the cap
-  # is shown as "250+".
-  bill_max_records: 250
-  # Google News RSS (used when GDELT refuses us) returns at most about this many.
-  google_max_records: 100
 
 executive:
   # ---- Federal Register actions (fetcher "executive"; writes executive/*.json) ----

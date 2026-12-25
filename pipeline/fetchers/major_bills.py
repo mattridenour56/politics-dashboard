@@ -92,7 +92,7 @@ def run() -> dict:
         "config": CONFIG_URL,
         "counts": counts,
         "notes": [f"newsMentions = news articles in the last {window} days (GDELT), counted for {len(news_counts)} bills; "
-                  "null = not counted yet, so a bill with null cannot be major from news."],
+                  "null = not counted (many bill names can't be recognized; see news/bills.json), so a bill with null cannot be major from news."],
         "bills": out,
     }, compact=True)
     print(f"    {len(out)} major bills: {counts}", flush=True)

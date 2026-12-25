@@ -6,18 +6,17 @@ practical list, not legal advice.
 
 ## Decide these first
 
-### 1. The news links come from Google News, whose feed is for personal use only
+### 1. The news links no longer come from Google News
 
-Almost every story link on the site (12,787 of 12,790) comes from Google's news feed. The feed itself says it is
-only for showing results "within a personal feed reader for personal, non-commercial use" and that any
-other use is "expressly prohibited". A public website does not clearly fit that.
+Google's news feed is for personal use only, so the site stopped using it. Story links and bill news counts
+now come from [The GDELT Project](https://www.gdeltproject.org/), which allows any use as long as the site names it
+and links to it. The member pages and "How it works" do. Please keep those links.
 
-- **Safest:** ask Claude to replace Google News before you share widely. The other source, GDELT, allows
-  any use, but it often refuses GitHub's computers, so expect fewer stories until a better way is found.
-- **Middle:** share with a few friends now and replace it before posting the link publicly.
-- **Leave it:** Google could block the feed or object. News would then stop updating; nothing else would.
-
-The news summaries are less affected: they cite the news outlets' own pages, not Google.
+- [ ] Once, right after this change is merged: open the
+      [nightly job](https://github.com/mattridenour56/politics-dashboard/actions/workflows/nightly.yml), click
+      **Run workflow**, then the green **Run workflow** button. Old Google links are already hidden, so the news lists
+      stay empty until this run finishes.
+- [ ] Afterwards, open two or three members and check that their News section has stories.
 
 ### 2. How people reach you about mistakes
 

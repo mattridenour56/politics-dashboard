@@ -125,10 +125,11 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - A bill's `stage` is judged from its latest action text, public law number, committee
   reports and our roll calls, not its full action history (that would cost one more
   request per bill). Good enough for the effectiveness meter; may be refined later.
-- News: GDELT asks for one request every 5 seconds, so each person is searched every 3rd night
-  (plus everyone on `config/watchlist.yaml` nightly); stories are kept 30 days. GDELT refuses some
-  shared cloud machines outright (HTTP 429 every time); both news steps then fall back to Google
-  News RSS, which returns at most ~100 stories, so a bill count of 100 there means "100+".
+- News: links and bill counts come from GDELT's downloadable 15-minute files, not its search API (which refuses
+  GitHub's machines with HTTP 429) and not Google News (its feed is for personal use only). GDELT allows any use
+  with a citation and a link, so **keep the GDELT link on every page that shows this data**.
+- GDELT misses some stories, and its name matching can pick up a namesake. Many bill names (abbreviations, small
+  words, numbers) can't be counted at all; those are `null`, so such a bill can't become "major" from news alone.
 - Footage: there is no free machine-readable list of the days a member spoke on the floor, so the
   member page links to C-SPAN (person page and video search) and the chamber's floor video archive.
 - Federal Register "routine" documents (single-aircraft airworthiness directives, safety zones, one
@@ -150,8 +151,6 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - **The 120th Congress starts January 3, 2027.** The site still names the 119th Congress in a few places
   (`CONGRESS` in `site/src/data.ts`, vote file links in `Groups.tsx`), and the promise rotation lists the
   current members, so both need an update then.
-- News links come almost entirely from the Google News feed, whose terms allow personal, non-commercial use
-  only (see `docs/GO_PUBLIC.md`).
 - Data-quality guards (`config/guards.yaml`) compare each run with the one before it. A slow decline of a few
   percent a night is not caught; `min` in each check is the floor.
 - The news guard proves that a summary names at least two different article pages and claims to have read them. It
