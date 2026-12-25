@@ -1,5 +1,5 @@
 import { SCORING, SCORING_URL } from '../config';
-import { dataUrl, usePromises } from '../data';
+import { dataUrl, ready, useHeld, usePromises } from '../data';
 import { fmtDate } from '../format';
 import { MeterBar } from './Meter';
 import type { CampaignPromise, MeterDetail, PromiseProgress, PromiseStatus } from '../types';
@@ -20,7 +20,9 @@ const NO_PROMISES: Record<string, string> = {
 /** Campaign promises with archived quotes and dated progress (ai/promises/{id}.json). */
 export function PromisesPanel({ id, meter }: { id: string; meter: MeterDetail | null | undefined }) {
   const f = usePromises(id);
+  const held = ready(useHeld(f.state === 'error'))?.held.some((h) => h.file === `ai/promises/${id}.json`);
   if (f.state === 'loading') return <p class="muted">Loading promises…</p>;
+  if (held) return <p class="muted">The latest review was held back because it did not pass its checks. See <a href="#/status">status</a>.</p>;
   if (f.state === 'error') {
     return (
       <p class="muted">
@@ -67,7 +69,7 @@ export function PromisesPanel({ id, meter }: { id: string; meter: MeterDetail | 
         {c.snapshots.length > 0 && <>, read from {c.snapshots.length} archived page{c.snapshots.length > 1 ? 's' : ''} on the Wayback Machine
           {' '}({c.snapshots.map((s, i) => <>{i > 0 && ', '}<a href={s.url} target="_blank" rel="noopener">{s.page}, {fmtDate(s.date)}</a></>)})</>}
         {c.cdxQuery && <> · <a href={c.cdxQuery} target="_blank" rel="noopener">archive search</a></>}.
-        {' '}Researched and reviewed by a scheduled Claude task; last review {fmtDate(d.lastReview)}.
+        {' '}Researched and reviewed by Claude, an AI model, which can make mistakes; last review {fmtDate(d.lastReview)}. <a href="#/methods">How reviews work</a>.
         {' '}Each progress entry links to its evidence. <a href={src} target="_blank" rel="noopener">Data file</a>.
       </p>
     </>

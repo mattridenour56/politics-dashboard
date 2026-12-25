@@ -1,0 +1,193 @@
+# =============================================================================
+# DATA-QUALITY GUARDS
+# =============================================================================
+# Two kinds of rule, both checked automatically:
+#   1. Before new data is saved, pipeline/run_all.py compares it with what was
+#      there before (pipeline/guards.py). If a file has suddenly shrunk or is
+#      missing, the old data is put back and the Status page says so.
+#   2. The website's Status page uses `max_age_hours` to say when a source or a
+#      Claude task is late. It checks the clock in the visitor's browser, so it
+#      still warns if everything has stopped running.
+#
+# When a drop is real (for example, a source removed records on purpose), run
+# Actions -> nightly -> Run workflow and type the source's name in the
+# "accept_shrink" box. That run accepts the smaller data once.
+#
+# These are not scores; scoring rules live in config/scoring.yaml.
+# =============================================================================
+
+version: 1
+
+# News summaries (ai/news/*.json). One that breaks these rules is an ERROR in
+# pipeline/validate_ai.py and is held back from the published site.
+news:
+  # Fewest article pages that must have been opened and read. The number in the
+  # file must be the true one: a low number is not fixed by raising it, but by
+  # not publishing the summary.
+  min_articles_read: 2
+  # Links on these sites only point to an article; they are not the article
+  # itself, so they do not count as something that was read.
+  not_articles: [news.google.com, google.com, bing.com, duckduckgo.com]
+
+# ---- Automatic data sources (names match pipeline/fetchers/) ----
+#   label, what    : plain words for the Status page
+#   schedule       : when it runs, in plain words
+#   max_age_hours  : older than this since the last success = "late"
+#   min_items      : fewer records than this reported by the step = a failure
+#   owns           : files this step writes (these are put back if a check fails)
+#   checks         : what is counted. `files` = path (may contain *), `list` = the
+#                    list or table counted in each file (leave out to count files),
+#                    `field` = count only rows where this field has a value,
+#                    `min` = never fewer than this, `keep` = at least this share of
+#                    the previous count (0.9 = a drop of more than 10% is refused).
+#   Counts are not compared across two different Congresses (a new one starts
+#   from zero every other January).
+sources:
+  members:
+    label: "Who is in office"
+    what: "Names, photos, contact details, committees and caucuses"
+    schedule: "Every night"
+    max_age_hours: 48
+    min_items: 500
+    owns: ["index.json", "groups.json", "people/*.json"]
+    checks:
+      - { files: "index.json", list: people, min: 500, keep: 0.95 }
+      - { files: "people/*.json", min: 500, keep: 0.95 }
+      - { files: "groups.json", list: committees, min: 1, keep: 0.7 }
+  votes_house:
+    label: "House votes"
+    what: "Every House roll call and how each member voted"
+    schedule: "Every night, and three times on weekdays"
+    max_age_hours: 48
+    owns: ["votes/house-*.json"]
+    checks:
+      - { files: "votes/house-*.json", list: votes, min: 1, keep: 0.99 }
+  votes_senate:
+    label: "Senate votes"
+    what: "Every Senate roll call and how each senator voted"
+    schedule: "Every night, and three times on weekdays"
+    max_age_hours: 48
+    owns: ["votes/senate-*.json"]
+    checks:
+      - { files: "votes/senate-*.json", list: votes, min: 1, keep: 0.99 }
+  bills:
+    label: "Bills"
+    what: "Every bill and resolution, from Congress.gov"
+    schedule: "Every night"
+    max_age_hours: 48
+    owns: ["bills/*.json"]
+    checks:
+      - { files: "bills/*.json", list: bills, min: 1, keep: 0.98 }
+  bill_news:
+    label: "News counts for bills"
+    what: "How many news stories mention each bill"
+    schedule: "Every night, a share of the bills"
+    max_age_hours: 72
+    owns: ["news/bills.json"]
+    checks:
+      - { files: "news/bills.json", list: bills, keep: 0.5 }
+  major_bills:
+    label: "Major bills"
+    what: "Bills with a floor vote, wide support or heavy news coverage"
+    schedule: "Every night"
+    max_age_hours: 48
+    owns: ["major_bills.json"]
+    checks:
+      - { files: "major_bills.json", list: bills, keep: 0.7 }
+  today:
+    label: "In DC today"
+    what: "Whether each chamber is meeting, and who voted today"
+    schedule: "Every night, and three times on weekdays"
+    max_age_hours: 48
+    owns: ["today.json"]
+    checks:
+      - { files: "today.json", list: members, min: 500, keep: 0.9 }
+  home:
+    label: "Home page lists"
+    what: "Missed votes this month and the latest major bills"
+    schedule: "Every night, and three times on weekdays"
+    max_age_hours: 48
+    owns: ["home.json"]
+    checks:
+      - { files: "home.json", min: 1 }
+  money:
+    label: "Campaign money"
+    what: "Money raised and where it came from, from the FEC"
+    schedule: "Every Sunday"
+    max_age_hours: 216          # 9 days: a weekly run may slip a little
+    owns: ["money/*.json", "index.json", "people/*.json"]
+    checks:
+      - { files: "money/*.json", min: 1, keep: 0.9 }
+      - { files: "index.json", list: people, field: money, min: 1, keep: 0.8 }
+  meters:
+    label: "Meters"
+    what: "The 0-100 scores, worked out from the data above"
+    schedule: "Every night"
+    max_age_hours: 48
+    owns: ["meters.json", "people/*.json"]
+    checks:
+      - { files: "meters.json", list: members, min: 500, keep: 0.95 }
+      - { files: "meters.json", list: members, field: attendance, keep: 0.8 }
+      - { files: "meters.json", list: members, field: donorSources, keep: 0.8 }
+  issues:
+    label: "Issues"
+    what: "Bills and votes on each tracked issue"
+    schedule: "Every night"
+    max_age_hours: 48
+    owns: ["issues.json"]
+    checks:
+      - { files: "issues.json", list: issues, min: 1, keep: 0.7 }
+  allies:
+    label: "Issue allies"
+    what: "Who votes and works together on each issue"
+    schedule: "Every night"
+    max_age_hours: 48
+    owns: ["allies/*.json"]
+    checks:
+      - { files: "allies/summary.json", list: members, keep: 0.9 }
+  executive:
+    label: "President and cabinet actions"
+    what: "Executive orders and rules, from the Federal Register"
+    schedule: "Every night"
+    max_age_hours: 48
+    min_items: 1
+    owns: ["executive/*.json"]
+    checks:
+      - { files: "executive/*.json", list: items, min: 1, keep: 0.3 }
+  news:
+    label: "News links"
+    what: "Links to recent stories about each person"
+    schedule: "Every night, about a third of the people"
+    max_age_hours: 48
+    min_items: 1
+    owns: ["news/*.json"]
+    checks:
+      - { files: "news/*.json", list: items, min: 1, keep: 0.6 }
+  fairness:
+    label: "Fairness report"
+    what: "Scores and reviews compared by party and chamber"
+    schedule: "Every night"
+    max_age_hours: 48
+    owns: ["fairness.json"]
+    checks:
+      - { files: "fairness.json", list: groups, min: 1, keep: 0.5 }
+
+# ---- Claude scheduled tasks (names match `task` in ai/runlog.json) ----
+#   first_due : no run is expected before this date
+tasks:
+  daily-news:
+    label: "Daily news"
+    what: "Reads articles, then writes news summaries and Today in Congress"
+    schedule: "Every day at about 2 PM Eastern, in the cloud"
+    max_age_hours: 48
+  promise-rotation:
+    label: "Promise reviews"
+    what: "Finds campaign promises and checks them against the record"
+    schedule: "Every day at about 3:35 PM Eastern, only while the owner's Mac is on"
+    max_age_hours: 96           # the Mac may be off for a long weekend
+  monthly-issues:
+    label: "Monthly issues and polls"
+    what: "Sorts bills and votes into issues, and records published polls"
+    schedule: "The 1st of each month, in the cloud"
+    max_age_hours: 792          # 33 days
+    first_due: "2027-01-01"

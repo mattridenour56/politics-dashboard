@@ -72,6 +72,44 @@ export interface MetaSource {
   items: number | null;
   warnings: string[];
   error: string | null;
+  /** true = the last run's data was refused by config/guards.yaml and the older files were kept. */
+  held?: boolean;
+}
+
+/** ai/runlog.json — one entry per finished Claude task run. */
+export interface TaskRun {
+  task: string; date: string; started: string; finished: string;
+  people: string[]; counts: Record<string, number | string>; problems: string[];
+}
+export interface RunLogFile { generated: string; runs: TaskRun[] }
+
+/** held.json — written when the site is published: Claude-written files that failed their checks. */
+export interface HeldFile { generated: string; held: { file: string; reasons: string[] }[] }
+
+/** home.json — the few rows the home page shows. */
+export interface HomeFile {
+  generated: string; congress: number;
+  missed: { since: string; members: { id: string; missed: number; held: number }[] } | null;
+  major: { total: number; config: string; bills: Pick<MajorBill, 'id' | 'label' | 'title' | 'url' | 'stage' | 'latestAction'>[] } | null;
+}
+
+/** fairness.json — scores, promise statuses and coverage by party and chamber. */
+export interface FairSpread { scored: number; small: boolean; median: number | null; average: number | null; low: number | null; high: number | null }
+export interface FairGroup {
+  id: string; chamber: 'all' | 'house' | 'senate'; party: string; members: number;
+  meters: Record<MeterKey, FairSpread>;
+  promises: { reviewed: number; small: boolean; outcomes: Record<string, number>; promises: number; byStatus: Record<string, number> };
+  news: { withSummary: number; withStories: number; medianStories: number };
+}
+export interface FairCall {
+  person: string; name: string; party: string | null; chamber: string | null; current: boolean;
+  promises: { id: string; text: string; status: string; source: string }[];
+  call: string; why: string; other: string; alternative: string | null; score: number | null; scoreOther: number | null; added: string; file: string;
+}
+export interface FairnessFile {
+  generated: string; minGroup: number; config: string; callsConfig: string; groups: FairGroup[];
+  flagged: { person: string; name: string; party: string | null; chamber: string; id: string; text: string; status: string; summary: string; date: string }[];
+  calls: FairCall[];
 }
 
 export interface MetaFile {

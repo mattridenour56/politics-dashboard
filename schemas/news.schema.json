@@ -17,7 +17,7 @@
     "synopsis": { "type": "string", "minLength": 40, "maxLength": 900 },
     "sources": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "$ref": "defs.schema.json#/$defs/link" } },
     "footage": { "type": "array", "maxItems": 6, "items": { "$ref": "defs.schema.json#/$defs/link" } },
-    "storiesRead": { "type": "integer", "minimum": 1 },
+    "storiesRead": { "type": "integer", "minimum": 0, "description": "True number of article pages opened and read. 0 and 1 are valid numbers to write down, but such a summary is not published: pipeline/validate_ai.py asks for it to be removed (minimum in config/guards.yaml)" },
     "newestStory": { "type": "string", "description": "date of the newest story covered (copied from news/{id}.json); the next run only writes again when newer stories exist" }
   }
 }

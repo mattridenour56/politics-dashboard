@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks';
-import { dataUrl, ready, useNews, useNewsSynopsis } from '../data';
+import { GUARDS } from '../config';
+import { dataUrl, ready, useHeld, useNews, useNewsSynopsis } from '../data';
 import { ago, fmtDate } from '../format';
 import type { NewsItem } from '../types';
 
@@ -8,7 +9,12 @@ const PAGE = 20;
 /** News links + footage for one person (news/{id}.json), with the Phase 7 synopsis slot. */
 export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
   const news = useNews(id);
-  const syn = ready(useNewsSynopsis(id));
+  const found = useNewsSynopsis(id);
+  const raw = ready(found);
+  // Same rule as pipeline/validate_ai.py: no summary without enough articles that were really read.
+  const min = GUARDS.news.min_articles_read;
+  const syn = raw && raw.storiesRead >= min && raw.sources.length >= min ? raw : null;
+  const held = ready(useHeld(found.state === 'error'))?.held.some((h) => h.file === `ai/news/${id}.json`);
   const [onlyVideo, setOnlyVideo] = useState(false);
   const [limit, setLimit] = useState(PAGE);
   if (news.state === 'loading') return <p class="muted">Loading news…</p>;
@@ -30,11 +36,13 @@ export function NewsPanel({ id, rss }: { id: string; rss?: string | null }) {
             {syn.footage?.length > 0 && (
               <p class="small">Footage: {syn.footage.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">▶ {x.title}</a></>)}</p>
             )}
-            <p class="muted small">Written by a scheduled Claude task on {fmtDate(syn.date ?? syn.generated)} from {syn.storiesRead ?? 'the'} stories
-              {syn.window ? ` published ${fmtDate(syn.window.from)} – ${fmtDate(syn.window.to)}` : ''}. Neutral summary; every fact comes from the linked stories.{' '}
+            <p class="muted small">Written by a scheduled Claude task on {fmtDate(syn.date ?? syn.generated)} from {syn.storiesRead} articles it read
+              {syn.window ? ` published ${fmtDate(syn.window.from)} – ${fmtDate(syn.window.to)}` : ''}. Neutral summary; its facts come from the linked articles, but AI can make mistakes.{' '}
               <a href={dataUrl(`ai/news/${id}.json`)} target="_blank" rel="noopener">Source file</a>.</p>
           </>
-        ) : <p class="muted small">No summary yet. A scheduled Claude task writes one when new stories arrive (daily for watchlist people, about weekly for everyone else).</p>}
+        ) : held || raw ? (
+          <p class="muted small">The latest summary was held back because it did not pass its checks. See <a href="#/status">status</a>.</p>
+        ) : <p class="muted small">No summary yet. A scheduled Claude task writes a few each day, starting with the President, cabinet and congressional leaders.</p>}
       </div>
 
       <div class="toolbar">

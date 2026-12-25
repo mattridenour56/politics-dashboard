@@ -59,6 +59,8 @@ Written by: `pipeline/run_all.py` after every run.
       "items": 541,                   // count of records produced, or null
       "warnings": ["..."],            // up to 50 plain-text warnings
       "error": null,                  // error text when status is "error"
+      "held": false,                  // true = the new data was missing or suddenly much smaller
+                                      // (config/guards.yaml), so the previous files were put back
       "seconds": 12.4
     }
   }
@@ -562,6 +564,53 @@ each count is redone after `bill_recount_days`. One bill per line.
 }
 ```
 
+## `home.json` — the short lists on the home page (nightly, and with `today`)
+
+Written by: `home` (`pipeline/fetchers/home.py`) from the vote files and `major_bills.json`, so visitors
+don't download those. List lengths: `dashboard` in `config/scoring.yaml`.
+
+```json
+{ "generated": "...", "congress": 119,
+  "missed": { "since": "2026-12-01",                       // first day of this month; null = no vote files yet
+              "members": [ { "id": "M001169", "missed": 60, "held": 60 } ] },   // only members in office for the vote
+  "major": { "total": 1258, "config": "https://github.com/...major_bills.yaml",  // null = no major-bill file
+             "bills": [ { "id": "hr3164-119", "label": "H.R. 3164", "title": "...", "url": "https://...",
+                          "stage": "reported", "latestAction": { "date": "2026-12-24", "text": "..." } } ] } }
+```
+
+## `fairness.json` — scores, promise statuses and coverage by party and chamber (nightly)
+
+Written by: `fairness` (`pipeline/fetchers/fairness.py`), last in the run. It only counts; nothing here feeds a score.
+
+```json
+{ "generated": "...", "minGroup": 10,                      // fairness.min_group in config/scoring.yaml
+  "config": "https://...", "callsConfig": "https://...", "sources": { "meters": "data/meters.json" },
+  "groups": [ {                                            // chamber "all" | "house" | "senate", by party
+    "id": "house-R", "chamber": "house", "party": "R", "members": 219,
+    "meters": { "attendance": { "scored": 218, "small": false,   // small = fewer than minGroup scored
+                                "median": 97.9, "average": 95.1, "low": 95.0, "high": 99.2 } },  // low/high = middle half
+    "promises": { "reviewed": 8, "small": true, "outcomes": { "ok": 5, "no_specific_promises": 3 },
+                  "promises": 38, "byStatus": { "kept": 3, "making_progress": 28 } },
+    "news": { "withSummary": 1, "withStories": 205, "medianStories": 11 } } ],
+  "flagged": [ { "person": "J000302", "name": "...", "party": "R", "chamber": "house", "id": "J000302-p1",
+                 "text": "...", "status": "moved_against", "summary": "...", "date": "2026-12-23" } ],   // moved_against, broken
+  "calls": [ { "person": "J000302", "name": "...", "party": "R", "chamber": "house", "current": true,
+               "promises": [ { "id": "J000302-p1", "text": "...", "status": "moved_against", "source": "https://..." } ],
+               "call": "...", "why": "...", "other": "...",      // from config/judgment_calls.yaml
+               "alternative": "no_visible_action",               // a status, "leave_out", or null
+               "score": 59.4, "scoreOther": 61.1,                // score now / with the alternative; null = not enough data
+               "added": "2026-12-25", "file": "data/ai/promises/J000302.json" } ] }
+```
+
+## `held.json` — Claude-written files kept off the site (published site only)
+
+Not in the repo: `python pipeline/validate_ai.py --hold-back site/dist/data` writes it while the site is being
+published, after removing every `ai/` file that has an ERROR.
+
+```json
+{ "generated": "...", "held": [ { "file": "ai/news/X000001.json", "reasons": ["storiesRead is 1; ..."] } ] }
+```
+
 ## `executive/{id}.json` — Federal Register actions per executive official (nightly)
 
 Written by: `executive` (`pipeline/fetchers/executive.py`), from the
@@ -602,7 +651,7 @@ significant or match `executive.notice_keywords`. Press releases from `press_rss
 
 Written by: `executive`. Per person: `counts`, `total`, `routine`, `searches`, and `latest` (the
 newest `executive.summary_items` non-routine items, same shape as above); `stale: true` when tonight's
-request failed and the previous file was used. Also `since`, `days`, `source`, and `kinds`
+request failed and the previous file was used (`asOf` = when that file was made). Also `since`, `days`, `source`, and `kinds`
 (kind → display text).
 
 ## `issues.json` — congressional action per tracked issue (nightly)
@@ -734,7 +783,10 @@ or deletion of an earlier promise or progress entry (compared with the last comm
 
 ### `ai/news/{id}.json` — news synopsis per person
 
-From the stories in `news/{id}.json`. Watchlist people daily; everyone else in a rotating slice
+From articles the task opened and read. The validator refuses a synopsis with fewer than
+`news.min_articles_read` (2, `config/guards.yaml`) different article pages in `sources`, with Google News links
+standing in for articles, or with `storiesRead` below that minimum or below the number of sources. `storiesRead` is always
+the true number; a synopsis that falls short is removed, never "fixed" by raising it. Watchlist people daily; everyone else in a rotating slice
 (`ai.news.rotation_days` in `config/pipeline.yaml`), and only when newer stories exist than
 `newestStory`. Shown above the story list on the member page.
 
@@ -744,7 +796,8 @@ From the stories in `news/{id}.json`. Watchlist people daily; everyone else in a
   "synopsis": "2-4 neutral sentences.",
   "sources": [ { "title": "...", "url": "https://...", "outlet": "The Paper", "date": "2026-12-16T17:09:57Z" } ],   // 1-12
   "footage": [ { "title": "C-SPAN person page", "url": "https://www.c-span.org/person/?994", "video": true } ],      // 0-6
-  "storiesRead": 5, "newestStory": "2026-12-16T17:09:57Z" }
+  "storiesRead": 3,                       // articles really opened and read (0 allowed, but then there is no synopsis to publish)
+  "newestStory": "2026-12-16T17:09:57Z" }
 ```
 
 ### `ai/today.json` — home page "Today in Congress"
@@ -820,7 +873,7 @@ Appended by `python pipeline/tools/ai_plan.py log ...`; keeps the last `ai.runlo
 ## Browser settings (not a data file)
 
 The site keeps the user's own choices in `localStorage` under the key
-`politics-dashboard:settings` (code: `site/src/store.ts`). **My settings → Export** downloads the
+`politics-dashboard:settings` (code: `site/src/store.ts`). **Settings → Export** downloads the
 same shape as a file, and **Import** reads it back (older or partial files are filled in with
 defaults).
 
@@ -854,6 +907,10 @@ The site also reads the `bands` and `dashboard` sections of `config/scoring.yaml
 - `config/executive.yaml` — President, Vice President and cabinet; `verify: true`
   marks entries with fields not yet confirmed from an official page.
 - `config/scoring.yaml` — every meter rule and weight (read by `pipeline/scoring.py`).
+- `config/guards.yaml` — data-quality rules: how old each source may get, how far its record counts may
+  drop in one run, the minimum number of articles behind a news summary, and the names shown on the Status page.
+- `config/judgment_calls.yaml` — close calls in promise reviews, listed in the fairness report. Adding one never
+  changes the review or the score.
 - `config/major_bills.yaml` — what counts as major legislation.
 - `config/pipeline.yaml` — request budgets and rates (e.g. Congress.gov requests per run), news
   rotation and limits (`news`), Federal Register settings (`executive`).

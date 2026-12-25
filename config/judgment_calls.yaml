@@ -1,0 +1,119 @@
+# =============================================================================
+# JUDGMENT CALLS SHOWN ON THE FAIRNESS REPORT
+# =============================================================================
+# Promise reviews sometimes turn on a choice a reasonable person could make
+# differently. This list names the ones worth knowing about, gives the other
+# reading, and lets the report work out how much the member's score depends on it
+# (pipeline/fetchers/fairness.py).
+#
+# Listing a call here changes NOTHING about the member's score or history: promise
+# entries are append-only. If a later review decides differently, it adds a new
+# entry to the member's timeline. Add a call for any party on the same test: would
+# a fair-minded reader be surprised by the status, or by what was not checked?
+#
+#   person      : member id
+#   promises    : the promise ids the call is about ([] = about what was not recorded)
+#   call        : what was decided
+#   why         : why
+#   other       : the other reasonable reading
+#   alternative : status used for the "score with the other reading" sum, or
+#                 "leave_out" to leave those promises out; null = no sum to do
+#   added       : date listed here
+# =============================================================================
+
+calls:
+  - person: J000302
+    promises: [J000302-p1]
+    call: "Marked “moved against” on protecting Medicare for people near retirement age."
+    why: >-
+      The promise was to oppose any change affecting people near retirement age. Joyce voted
+      for H.R. 1, whose section 71201 ends Medicare for some lawfully present noncitizens,
+      including people already enrolled.
+    other: >-
+      The section does not change Medicare for citizens or permanent residents. A reader who
+      takes the promise to be about them would see nothing for or against it.
+    alternative: no_visible_action
+    added: "2026-12-25"
+
+  - person: B001299
+    promises: [B001299-p10]
+    call: "Marked “moved against” on cutting spending and paying down the debt."
+    why: >-
+      Banks voted for H.R. 1, which the Congressional Budget Office estimates will add $3.4 trillion
+      to deficits over ten years.
+    other: >-
+      Banks also voted to cancel some approved spending, which points the other way. The budget
+      office's own letter could not be opened during the review, so its figure was confirmed through
+      search results only.
+    alternative: making_progress
+    added: "2026-12-25"
+
+  - person: C001095
+    promises: [C001095-p1, C001095-p4]
+    call: "Two promises marked “no visible action”."
+    why: >-
+      No matching bill was found in the lists of bills Cotton sponsored or cosponsored since 2021.
+    other: >-
+      The search was incomplete: the press release page could not be searched, and recorded votes
+      before 2025 were not checked. “Nothing found” may only mean “not found by this review”.
+    alternative: leave_out
+    added: "2026-12-25"
+
+  - person: K000377
+    promises: [K000377-p2]
+    call: "Marked “making progress” on requiring senators to publish their schedules."
+    why: >-
+      Kelly announced in July 2023 that the resolution would be reintroduced, which falls within
+      the current term.
+    other: >-
+      The only step found is more than three years old, and no version was found in the
+      2025-2026 bills. A stricter reader would call that no visible action.
+    alternative: no_visible_action
+    added: "2026-12-25"
+
+  - person: C001132
+    promises: [C001132-p3]
+    call: "Marked “making progress” on ending what the campaign calls “woke” initiatives in the military."
+    why: >-
+      Crane voted for the House defense bill in September 2025, which would bar its money from
+      diversity, equity and inclusion programs.
+    other: >-
+      Crane later voted against two other defense bills, and no bill of Crane's own on this was
+      found this term. The votes point in different directions.
+    alternative: no_visible_action
+    added: "2026-12-25"
+
+  - person: G000591
+    promises: []
+    call: "Recorded as making no specific promises."
+    why: >-
+      The only specific pledges on Guest's archived site are on a page that says “If elected to
+      Congress” and refers to a 2018 bill, so it appears to be left over from an earlier campaign.
+    other: >-
+      The page was still online before the 2024 election, so a voter could have read it as current.
+      Counting it would give Guest a list of promises to be checked.
+    alternative: null
+    added: "2026-12-25"
+
+  - person: R000610
+    promises: [R000610-p1, R000610-p2]
+    call: "Two promises recorded from an issues page that may be from an earlier campaign."
+    why: "The page was on the campaign site in March 2024, before the 2024 election."
+    other: >-
+      Its wording suggests it was written for an earlier race. Guest's older page was left out,
+      while Reschenthaler's was used, so the two reviews were not handled the same way.
+    alternative: null
+    added: "2026-12-25"
+
+  - person: A000381
+    promises: [A000381-p4]
+    call: "Marked “making progress” on barring members of Congress from trading stocks."
+    why: >-
+      Ansari cosponsored several bills to restrict it, including H.R. 6731, which would bar members
+      from owning or trading stocks.
+    other: >-
+      In December 2026 Ansari voted against two narrower bills, one of which (H.R. 11235) passed the
+      House. Ansari called it “watered-down”; another reader could count those votes as moving
+      against the promise.
+    alternative: moved_against
+    added: "2026-12-25"

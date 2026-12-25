@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: "17 7 * * *"
   workflow_dispatch:
+    inputs:
+      accept_shrink:
+        description: "Only if the Status page says new data was held back and the drop is real: the source name (e.g. members)"
+        required: false
+        default: ""
 
 concurrency:
   group: data-pipeline
@@ -42,7 +47,13 @@ jobs:
         env:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
           FEC_API_KEY: ${{ secrets.FEC_API_KEY }}
-        run: python pipeline/run_all.py
+          ACCEPT_SHRINK: ${{ inputs.accept_shrink }}
+        run: |
+          if [ -n "$ACCEPT_SHRINK" ]; then
+            python pipeline/run_all.py --accept-shrink "$ACCEPT_SHRINK"
+          else
+            python pipeline/run_all.py
+          fi
       - name: Commit changed data
         id: commit
         run: |

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { STATE_NAMES } from '../config';
 import { useCore } from '../context';
 import { dataUrl } from '../data';
@@ -33,6 +33,9 @@ const CHAMBER_LABEL: Record<string, string> = { senate: 'Senate', house: 'House'
 
 /** Every House seat (and delegate seat) is on the ballot every two years. Senators need their
  *  class, which index.json does not carry yet, so they can't be placed in a cycle here. */
+/** Rows drawn at first and added each time the end of the list comes near: 560 rows with photos at once is slow on phones. */
+const ROWS = 60;
+
 const upNext = (p: IndexPerson) => p.chamber === 'house';
 
 export function Directory({ viewId }: { viewId?: string }) {
@@ -94,6 +97,16 @@ export function Directory({ viewId }: { viewId?: string }) {
     });
   }, [v, index, docs, meters, today, committeeOf, settings.watchlist]);
 
+  const [limit, setLimit] = useState(ROWS);
+  const end = useRef<HTMLDivElement>(null);
+  useEffect(() => setLimit(ROWS), [v]);
+  useEffect(() => {
+    if (!end.current || limit >= rows.length) return;
+    const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) setLimit((n) => n + ROWS); }, { rootMargin: '600px' });
+    io.observe(end.current);
+    return () => io.disconnect();
+  }, [limit, rows.length]);
+
   const sortBy = (key: string) => set({ sort: { key, dir: v.sort.key === key ? (v.sort.dir === 1 ? -1 : 1) : COL[key]?.num ? -1 : 1 } });
   const toggle = (list: string[], x: string) => (list.includes(x) ? list.filter((y) => y !== x) : [...list, x]);
   const activeFilters = v.chamber.length + v.party.length + (v.state ? 1 : 0) + (v.caucus ? 1 : 0) + (v.committee ? 1 : 0) + (v.inDC ? 1 : 0) + (v.upNext ? 1 : 0) + (v.watchlist ? 1 : 0) + (v.q ? 1 : 0);
@@ -153,7 +166,7 @@ export function Directory({ viewId }: { viewId?: string }) {
             {COLUMNS.map((c) => <option key={c.key} value={c.key}>{c.label}</option>)}
           </select>
         </label>
-        <button type="button" class="btn" onClick={() => set({ sort: { ...v.sort, dir: v.sort.dir === 1 ? -1 : 1 } })} aria-label={`Sort ${v.sort.dir === 1 ? 'ascending' : 'descending'}; switch`}>
+        <button type="button" class="btn" onClick={() => set({ sort: { ...v.sort, dir: v.sort.dir === 1 ? -1 : 1 } })} title="Switch the sort direction">
           {v.sort.dir === 1 ? '↑ A→Z / low→high' : '↓ Z→A / high→low'}
         </button>
         <SavedViews />
@@ -174,7 +187,7 @@ export function Directory({ viewId }: { viewId?: string }) {
             </tr>
           </thead>
           <tbody>
-            {rows.map((p) => (
+            {rows.slice(0, limit).map((p) => (
               <tr key={p.id}>
                 <td class="c-sel"><input type="checkbox" aria-label={`Select ${p.name}`} checked={selected.includes(p.id)} onChange={() => setSelected(toggle(selected, p.id))} /></td>
                 <td class="c-pin"><PinButton id={p.id} name={p.name} /></td>
@@ -187,6 +200,9 @@ export function Directory({ viewId }: { viewId?: string }) {
           </tbody>
         </table>
         {rows.length === 0 && <p class="muted pad">No one matches these filters.</p>}
+      </div>
+      <div ref={end}>
+        {limit < rows.length && <button type="button" class="btn" onClick={() => setLimit(rows.length)}>Show all {rows.length}</button>}
       </div>
       <p class="muted small">Scores: <a href={dataUrl('meters.json')} target="_blank" rel="noopener">meters.json</a> · People and money summaries: <a href={dataUrl('index.json')} target="_blank" rel="noopener">index.json</a> (money from the <a href="https://www.fec.gov/data/" target="_blank" rel="noopener">FEC</a>, current two-year cycle; percentages are of money given directly to the campaign). Open a person to see why each score is what it is.</p>
     </>

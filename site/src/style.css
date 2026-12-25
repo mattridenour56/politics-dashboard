@@ -47,11 +47,11 @@ h3 { font-size: 14px; font-weight: 600; margin: 14px 0 6px; }
   display: flex; align-items: center; gap: 28px; padding: 12px 32px; border-bottom: 1px solid var(--line);
 }
 .brand { font-weight: 700; font-size: 17px; color: var(--text); white-space: nowrap; }
-.site-header nav { display: flex; gap: 4px; flex-wrap: wrap; }
-.site-header nav a { color: var(--muted); padding: 6px 10px; border-radius: 6px; }
+.site-header nav { display: flex; gap: 2px; flex-wrap: wrap; }
+.site-header nav a { color: var(--muted); padding: 6px 9px; border-radius: 6px; }
 .site-header nav a:hover { background: var(--soft); text-decoration: none; color: var(--text); }
 .site-header nav a.active { color: var(--accent); background: var(--accent-soft); font-weight: 550; }
-.gsearch { position: relative; margin-left: auto; flex: 0 1 380px; }
+.gsearch { position: relative; margin-left: auto; flex: 0 1 330px; min-width: 220px; }
 .search, input[type='search'], input:not([type]), select {
   font: inherit; padding: 7px 10px; border: 1px solid #cfd3da; border-radius: 6px; background: #fff; color: var(--text);
 }
@@ -361,3 +361,93 @@ tbody tr:hover { background: #fafbfc; }
 .allies-t td, .allies-t th { padding: 4px 8px 4px 0; vertical-align: top; }
 .today-ai ul { margin: 6px 0; }
 .today-ai li { margin: 0 0 6px; }
+
+/* ---------- Phase 8: steadier loading, links, phones, about pages ---------- */
+.page { min-height: 100vh; }          /* keeps the footer from jumping while a page loads */
+/* Links inside running text are underlined, so they don't depend on color alone. */
+p a:not(.btn), .muted a, .site-footer a, .limit a, .doc li a, .kv a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.site-footer p { margin: 0 0 10px; max-width: 820px; }
+.foot-links { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 0; margin: 0; }
+.foot-links a { display: inline-block; padding: 4px 0; }
+
+.doc { max-width: 760px; }
+.doc.wide { max-width: 980px; }
+.doc h2 { font-size: 20px; margin: 34px 0 8px; scroll-margin-top: 80px; }
+.doc h2:focus { outline: none; }
+.doc h3 { font-size: 16px; margin: 18px 0 4px; }
+.doc p, .doc li, .doc dd { line-height: 1.55; }
+.lead { font-size: 17px; }
+.about-nav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 18px; border-bottom: 1px solid var(--line); }
+.about-nav a { padding: 6px 0 8px; color: var(--muted); }
+.about-nav a[aria-current='page'] { color: var(--text); font-weight: 600; box-shadow: inset 0 -2px 0 var(--accent); }
+.toc { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0; margin: 14px 0; }
+.toc .link { padding: 4px 0; }
+.defs dt { font-weight: 650; margin-top: 16px; }
+.defs dd { margin: 2px 0 0; }
+.limit { color: var(--muted); margin: 6px 0 0; }
+.banner { padding: 12px 16px; border-radius: 8px; }
+.banner-ok { background: #e6f5ec; color: #145c34; }
+.banner-warn { background: #fdf0e1; color: #6b3d00; }
+.health { font-weight: 600; white-space: nowrap; }
+.health-ok { color: var(--good); } .health-late { color: var(--fair); } .health-problem { color: var(--poor); } .health-waiting { color: var(--muted); }
+.stack-table td { vertical-align: top; }
+.notes { padding-left: 18px; margin: 4px 0; overflow-wrap: anywhere; }
+.run { border-top: 1px solid var(--line); padding: 2px 0 8px; }
+.run p { margin: 4px 0; }
+.run ul { margin: 4px 0; padding-left: 20px; }
+
+.fair-meter { border-top: 1px solid var(--line); padding: 4px 0 10px; }
+.fair-row { display: grid; grid-template-columns: 130px 36px minmax(80px, 1fr) 130px; gap: 12px; align-items: center; padding: 4px 0; }
+.fair-num { font-size: 18px; font-weight: 650; color: var(--text); font-variant-numeric: tabular-nums; }
+.fair-bar { width: 100%; height: 14px; display: block; }
+.fair-fill.party-d { fill: var(--dem); } .fair-fill.party-r { fill: var(--rep); } .fair-fill.party-i { fill: var(--ind); }
+.fair-fill { fill-opacity: .55; }
+.fair-mid { fill: var(--text); }
+.fair-n { text-align: right; }
+.fair-none:nth-child(2) { grid-column: 2 / 4; }
+.fair-t th[scope='row'] { font-weight: 400; }
+.fair-t td { font-variant-numeric: tabular-nums; }
+.scope { margin-top: 8px; }
+.call h3 { margin-top: 0; }
+.flagged { border-top: 1px solid var(--line); padding: 10px 0 !important; }
+
+@media (max-width: 640px) {
+  .page { padding: 16px; }
+  .site-header { position: static; padding: 10px 16px; }
+  .site-header nav a { padding: 8px 9px; }
+  .site-footer { padding: 16px 16px 40px; }
+  .card { padding: 14px; }
+  .doc h2 { scroll-margin-top: 10px; }
+  .m-head { flex-wrap: wrap; gap: 14px; }
+  .m-id { flex: 1 1 200px; }
+  .meters { grid-template-columns: 1fr; padding: 10px 12px; }
+  .meter-label { width: 128px; }
+  .meter-band { display: none; }
+  .meters .meter-bar { flex: 1; min-width: 0; }
+  .meters .meter-svg { flex: 1 1 40px; width: 40px; min-width: 40px; }
+  .cols4 { columns: 1; }
+  .issue-sides { grid-template-columns: 1fr; }
+  .tl-item { grid-template-columns: 1fr; gap: 2px; }
+  .hbars th { white-space: normal; width: auto; }
+  .panel > summary { flex-wrap: wrap; gap: 2px 10px; }
+  .panel-body { padding: 0 12px 14px; overflow-x: auto; }
+  .compare-wrap { overflow-x: auto; }
+  .kv { min-width: 170px; }
+  .bills-t { display: block; overflow-x: auto; }
+  .fair-row { grid-template-columns: 1fr 40px auto; gap: 2px 10px; }
+  .fair-bar { grid-column: 1 / -1; grid-row: 2; }
+  .fair-none:nth-child(2) { grid-column: 2 / 4; }
+  .fair-none:nth-child(3) { grid-column: 1 / -1; grid-row: 2; }
+  .fair-none:nth-child(2) + .fair-n { grid-column: 1 / -1; text-align: left; }
+  /* All party columns must fit without scrolling: a hidden one would mislead. */
+  .fair-t { width: 100%; table-layout: fixed; }
+  .fair-t th, .fair-t td { padding: 7px 5px; font-size: 12px; text-transform: none; letter-spacing: 0; white-space: normal; overflow-wrap: anywhere; }
+  .fair-t th:first-child { width: 25%; } .fair-t thead th { font-size: 11px; padding: 7px 3px; }
+  .fair-t th span { white-space: normal; }
+  /* Tables marked stack-table become one block per row. */
+  .stack-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .stack-table, .stack-table tbody, .stack-table tr, .stack-table td { display: block; }
+  .stack-table tr { padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  .stack-table td { border: 0; padding: 2px 0; }
+  .stack-table td[data-label]::before { content: attr(data-label) ': '; color: var(--muted); font-size: 13px; }
+}

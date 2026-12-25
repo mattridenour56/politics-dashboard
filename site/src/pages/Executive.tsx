@@ -30,6 +30,8 @@ export function Executive() {
     return rows.sort((a, b) => (b.it.date ?? '').localeCompare(a.it.date ?? ''));
   }, [sum]);
 
+  if (summary.state === 'loading') return <p class="muted">Loading…</p>;
+
   return (
     <>
       <h1>President and cabinet</h1>
@@ -72,7 +74,7 @@ export function Executive() {
                   <div>
                     <div class="exec-role muted small">{p.role}</div>
                     <div class="exec-name">{p.party && <PartyTag party={p.party} />} {p.name}</div>
-                    {d?.department && <div class="small">{d.department}</div>}
+                    {(s?.department ?? d?.department) && <div class="small">{s?.department ?? d?.department}</div>}
                     {d?.verify && <div class="muted small" title={d.verifyNote ?? ''}>details being checked</div>}
                   </div>
                 </a>
