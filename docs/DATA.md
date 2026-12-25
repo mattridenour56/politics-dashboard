@@ -21,6 +21,7 @@ and district.
 ```json
 {
   "generated": "2026-12-10T07:17:00Z",
+  "congress": 119,              // the Congress the roster is for; can lag for some days after January 3
   "sample": true,               // present and true only for made-up sample data (none since Phase 2)
   "people": [
     {
@@ -42,6 +43,18 @@ and district.
     }
   ]
 }
+```
+
+## `former.json` — members this site used to list who have left Congress
+
+Written by: `members`, each night. Someone who comes back is taken out again. Their promise and news files stay
+in `ai/`; the site shows them on the old page address (`#/member/{id}`).
+
+```json
+{ "about": "...",
+  "people": [ { "id": "S001189", "name": "...", "role": "Representative", "party": "R", "state": "GA", "district": 8,
+                "chamber": "house", "photo": "https://...",
+                "lastSeen": "2027-01-09" } ] }            // the day the roster first came without them
 ```
 
 ## `meta.json` — pipeline status
@@ -154,7 +167,7 @@ Sources: [unitedstates/congress-legislators](https://github.com/unitedstates/con
 
 Written by `pipeline/fetchers/meters.py` from the vote and bill files below. The `members`
 step keeps these sections when it rewrites a person file. Each is `null` when its source
-file is missing.
+file is missing, and `votes` is `null` until the member's first roll call in the current Congress.
 
 ```json
 {
@@ -182,6 +195,14 @@ file is missing.
     "note": null,                      // text when some cosponsor lists are still partial
     "source": "data/bills/119.json"
   },
+  "previousCongress": {                // the Congress before; missing when they have no record in it
+    "congress": 118,
+    "votes": { "chamber": "house", "held": 1200, "cast": 1180, "missed": 20, "present": 0, "partyLinePct": 95.0,
+               "source": "data/votes/house-118.json" },     // null if none
+    "sponsoredCount": 20, "cosponsoredCount": 300,
+    "sponsored": [ { "...": "same fields as legislation.sponsored" } ],
+    "source": "data/bills/118.json"
+  },
   "meters": {
     "attendance":     { "score": 97.8, "band": "good", "explanation": "Voted in 489 of 500 roll calls (97.8%) held in the last 365 days.",
                         "inputs": { "votesHeld": 500, "votesCast": 489, "votesMissed": 11, "...": "..." }, "enoughData": true },
@@ -199,7 +220,10 @@ file is missing.
 Meter rules: every meter is `score` 0-100 (or `null` = not enough data / not applicable),
 `band` (`good` / `fair` / `poor` from `bands` in `config/scoring.yaml`), a one-line
 `explanation` and the `inputs` used. Party line is a neutral fact, not "good" or "bad", even
-though it carries a band. The Speaker's attendance is `null` by default (`exclude_speaker`).
+though it carries a band. Early in a new Congress, `effectiveness` and `bipartisanship` can come from the one before
+(`previous_congress_days` in `config/scoring.yaml`); the explanation then says so and `inputs.congress` names it.
+`promiseAdherence.inputs.tooNewToJudge` = new-campaign promises not counted yet (`new_term_grace_days`).
+`speakerTerms` (from the `members` step) lists the dates someone was Speaker; those votes are left out of attendance. The Speaker's attendance is `null` by default (`exclude_speaker`).
 
 ### Section added by the weekly `money` step (members of Congress only)
 
@@ -316,6 +340,11 @@ small. About 0.9 MB for the House and 0.4 MB for the Senate per Congress.
 }
 ```
 
+A new Congress gets its own file, with an empty `votes` list until its first roll call. For
+`congress_change.finish_previous_days` (`config/pipeline.yaml`) after January 3 the old file is still completed;
+after that it stays as history. A Senate vote has `"unmatched": ["S429"]` while a new senator's Senate ID is not in the
+public ID list yet: that senator's position is missing, and the vote is read again each night until it is complete.
+
 To find how member X voted on vote V: `i = members.findIndex(m => m.id === X)`, then
 `V.positions[i]` (or `"."` if the string is shorter).
 
@@ -415,7 +444,9 @@ person file's `meters` section.
 
 ```json
 {
-  "generated": "...", "congress": 119, "configVersion": 1,
+  "generated": "...", "congress": 119, "configVersion": 2,
+  "voteFiles": [119],                  // Congresses with vote files the site can load, newest first
+  "effectivenessCongress": 119,        // whose bills the effectiveness score counts (the last one, early in a new one)
   "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
   "detail": "data/people/{id}.json -> meters (explanation and inputs)",
   "members": { "A000370": { "attendance": 97.8, "partyLine": 94.1, "effectiveness": 25.0, "bipartisanship": null, "donorSources": 61.2 } }
@@ -571,7 +602,8 @@ don't download those. List lengths: `dashboard` in `config/scoring.yaml`.
 
 ```json
 { "generated": "...", "congress": 119,
-  "missed": { "since": "2026-12-01",                       // first day of this month; null = no vote files yet
+  "missed": { "since": "2026-12-01",                       // first day of this month (or of the Congress); null = no vote files yet
+              "rollCalls": 60,                             // held since then, both chambers; 0 = nothing to miss yet
               "members": [ { "id": "M001169", "missed": 60, "held": 60 } ] },   // only members in office for the vote
   "major": { "total": 1258, "config": "https://github.com/...major_bills.yaml",  // null = no major-bill file
              "bills": [ { "id": "hr3164-119", "label": "H.R. 3164", "title": "...", "url": "https://...",
@@ -584,6 +616,8 @@ Written by: `fairness` (`pipeline/fetchers/fairness.py`), last in the run. It on
 
 ```json
 { "generated": "...", "minGroup": 10,                      // fairness.min_group in config/scoring.yaml
+  "control": [ { "congress": 119, "house": "R", "senate": "R" } ],   // party with most seats, newest Congress first;
+                                                           // null = neither or not known. The previous one is from its last roll call
   "config": "https://...", "callsConfig": "https://...", "sources": { "meters": "data/meters.json" },
   "groups": [ {                                            // chamber "all" | "house" | "senate", by party
     "id": "house-R", "chamber": "house", "party": "R", "members": 219,

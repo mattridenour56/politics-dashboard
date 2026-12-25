@@ -14,10 +14,10 @@ declare const __SCORING__: {
   rules: {
     attendance: { window_days: number; min_votes_held: number };
     party_line: { window_days: number };
-    effectiveness: { stage_points: Record<string, number>; commemorative_weight: number; full_score_points_per_bill: number };
+    effectiveness: { stage_points: Record<string, number>; commemorative_weight: number; full_score_points_per_bill: number; previous_congress_days: number };
     bipartisanship: { target_share: number };
     donor_sources: { rewards: Record<string, number>; penalties: Record<string, number> };
-    promise_adherence: { min_promises: number; status_points: Record<string, number>; stale_after_months: number; stale_points: number };
+    promise_adherence: { min_promises: number; status_points: Record<string, number>; stale_after_months: number; stale_points: number; new_term_grace_days: number };
     allies: { alignment: { weights: Record<string, number> } };
   };
 };

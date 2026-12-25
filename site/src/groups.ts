@@ -13,6 +13,7 @@ export interface ResolvedGroup {
   members: string[];       // only people in the current index
   source: string | null;
   note?: string;
+  asOf?: string | null;    // caucuses: when the roster was last checked
   leaders?: { id: string; title: string }[];
 }
 
@@ -32,7 +33,7 @@ export function resolveGroup(core: Core, settings: Settings, kind: string, id: s
     case 'caucus': {
       const c = g?.caucuses.find((x) => x.id === id);
       if (!c) return null;
-      return { kind, id, name: c.name, members: keep(c.members), source: c.source,
+      return { kind, id, name: c.name, members: keep(c.members), source: c.source, asOf: c.asOf,
         note: c.members.length ? (c.asOf ? `Roster as of ${c.asOf}.` : undefined) : 'No roster recorded for this caucus yet.' };
     }
     case 'state': {

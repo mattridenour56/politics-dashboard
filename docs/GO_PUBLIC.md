@@ -62,8 +62,9 @@ others to use it, ask Claude to add the MIT license. If not, do nothing.
 
 ## Good timing
 
-A new Congress starts on January 3, 2027. Members, votes and scores all start over, and the site needs
-an update for that. Sharing after that update avoids showing people a site that is about to change.
+A new Congress starts on January 3, 2027. The site moves to it by itself, but in the first weeks there are few votes
+and bills, and the public lists of new members and committees can be late. Late January or February is a better
+time to share it.
 
 ## Already taken care of
 

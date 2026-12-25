@@ -19,6 +19,8 @@ export interface IndexPerson {
 export interface IndexFile {
   generated: string;
   sample?: boolean;
+  /** The Congress the roster is for. Can lag for a few days after a new one begins. */
+  congress?: number;
   people: IndexPerson[];
 }
 
@@ -28,8 +30,15 @@ export interface MetersFile {
   generated: string;
   congress: number;
   config: string;
+  /** Congresses whose vote files can be loaded, newest first. */
+  voteFiles?: number[];
+  effectivenessCongress?: number;
   members: Record<string, Partial<Record<MeterKey, number | null>>>;
 }
+
+/** former.json — members this site used to list who have left Congress. */
+export interface FormerPerson extends Omit<IndexPerson, 'caucuses'> { lastSeen: string }
+export interface FormerFile { about: string; people: FormerPerson[] }
 
 export interface MeterDetail {
   score: number | null;
@@ -89,7 +98,7 @@ export interface HeldFile { generated: string; held: { file: string; reasons: st
 /** home.json — the few rows the home page shows. */
 export interface HomeFile {
   generated: string; congress: number;
-  missed: { since: string; members: { id: string; missed: number; held: number }[] } | null;
+  missed: { since: string; rollCalls?: number; members: { id: string; missed: number; held: number }[] } | null;
   major: { total: number; config: string; bills: Pick<MajorBill, 'id' | 'label' | 'title' | 'url' | 'stage' | 'latestAction'>[] } | null;
 }
 
@@ -108,6 +117,8 @@ export interface FairCall {
 }
 export interface FairnessFile {
   generated: string; minGroup: number; config: string; callsConfig: string; groups: FairGroup[];
+  /** Party holding each chamber, per Congress, newest first (null = neither, or not known). */
+  control?: { congress: number; house: string | null; senate: string | null }[];
   flagged: { person: string; name: string; party: string | null; chamber: string; id: string; text: string; status: string; summary: string; date: string }[];
   calls: FairCall[];
 }
@@ -294,6 +305,12 @@ export interface Person {
     congress: number; sponsoredCount: number; cosponsoredCount: number;
     sponsored: SponsoredBill[]; cosponsored: SponsoredBill[]; note: string | null; source: string;
   } | null;
+  /** The Congress before this one, in short. */
+  previousCongress?: {
+    congress: number;
+    votes: { chamber: 'house' | 'senate'; held: number; cast: number; missed: number; present: number; partyLinePct: number | null; source: string } | null;
+    sponsoredCount: number; cosponsoredCount: number; sponsored: SponsoredBill[]; source: string;
+  };
   money?: {
     cycle: number | null; raised?: number | null; contributions?: number | null; smallDollarPct?: number | null;
     pacPct?: number | null; homeStatePct?: number | null; cashOnHand?: number | null; coverageEnd?: string | null;

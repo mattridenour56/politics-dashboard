@@ -147,9 +147,17 @@ One Claude Code session per phase, in order. Each phase ends with a pull request
 - Issue alignment needs the issue map: an issue with few mapped votes gives few members a score.
   "Pro" is a direction label per issue (`pro_means` in config/issues.yaml), not a judgment.
 - The President and cabinet are not reviewed for campaign promises (no votes to check against).
-- **The 120th Congress starts January 3, 2027.** The site still names the 119th Congress in a few places
-  (`CONGRESS` in `site/src/data.ts`, vote file links in `Groups.tsx`), and the promise rotation lists the
-  current members, so both need an update then.
+- **A new Congress starts on January 3 of every odd year** (the 120th in 2027). The pipeline and the site work out the
+  number from the date, so nothing has to be edited that day. What to expect:
+  - Votes and bills start empty. Attendance, party line and allies look back over their usual number of days, so they
+    carry on; effectiveness uses the old Congress for 180 days (`config/scoring.yaml`). The old votes and bills stay.
+  - The public roster (unitedstates/congress-legislators) is kept by volunteers and may be some days late. The site says
+    so at the top of each page until it is updated. Committee seats can be empty for weeks.
+  - Caucus lists (`config/caucuses.yaml`) are checked by hand; until then new members are missing and the page says so.
+  - Once the roster has the new members, run `python pipeline/tools/make_promise_rotation.py`. Everyone keeps their day and
+    new members fill the shortest days. Until then `ai_plan.py` gives each new member a day by itself.
+  - senate.gov answers a request for a session with no votes yet with the *previous* session's list, and a request
+    for a missing vote with a web page, both as "200 OK". `votes_senate.py` checks the Congress and session of every answer.
 - News links come almost entirely from the Google News feed, whose terms allow personal, non-commercial use
   only (see `docs/GO_PUBLIC.md`).
 - Data-quality guards (`config/guards.yaml`) compare each run with the one before it. A slow decline of a few

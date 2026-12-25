@@ -1,10 +1,10 @@
 import { useCore } from '../context';
 import { dataUrl, useHome, useRunLog, useTodayAi } from '../data';
-import { ago, fmtDate, seat, STAGE_TEXT } from '../format';
+import { ago, congressStart, fmtDate, ordinal, seat, STAGE_TEXT } from '../format';
 import { memberHref } from '../router';
 import { useSettings } from '../store';
 import { needsAttention, sourceHealth, taskHealth } from '../status';
-import { InDC, PartyTag } from '../components/bits';
+import { InDC, PartyTag, PersonLink } from '../components/bits';
 import type { IndexPerson, TodayAi, TodayChamber } from '../types';
 
 export function Home() {
@@ -102,6 +102,9 @@ export function Home() {
           <h2>Latest major bills</h2>
           {!major ? <p class="muted">Major-bill list not available.</p> : (
             <>
+              {major.bills.length === 0 && lists.state === 'ready' && (
+                <p class="muted">None yet. The {ordinal(lists.data.congress)} Congress began on {fmtDate(congressStart(lists.data.congress))}; a bill is listed here after a floor vote, wide support or heavy news coverage.</p>
+              )}
               <ul class="plain bills">
                 {major.bills.map((b) => (
                   <li key={b.id}>
@@ -121,14 +124,14 @@ export function Home() {
         <section class="card">
           <h2>Most missed votes this month</h2>
           {!missed ? <p class="muted">Vote counts not available.</p> : <p class="muted small">Roll calls since {fmtDate(missed.since)} where the member did not vote.</p>}
-          {missed && (missed.members.length === 0 ? <p class="muted">No missed votes this month.</p> : (
+          {missed && (missed.members.length === 0 ? <p class="muted">{missed.rollCalls === 0 ? 'No roll calls yet.' : 'No missed votes this month.'}</p> : (
             <ol class="ranked">
               {missed.members.map((m) => {
                 const p = byId.get(m.id);
                 const ch = p?.chamber === 'senate' ? 'senate' : 'house';
                 return (
                   <li key={m.id}>
-                    <a href={memberHref(m.id)}>{p ? <><PartyTag party={p.party} /> {p.name}</> : m.id}</a>
+                    {p ? <a href={memberHref(m.id)}><PartyTag party={p.party} /> {p.name}</a> : <PersonLink id={m.id} tag />}
                     <span class="muted small"> {p ? seat(p) : ''}</span>
                     <a class="num" href={dataUrl(`votes/${ch}-${lists.state === 'ready' ? lists.data.congress : ''}.json`)} target="_blank" rel="noopener"
                       title={`Missed ${m.missed} of ${m.held} roll calls. Source: vote file`}>{m.missed} of {m.held}</a>

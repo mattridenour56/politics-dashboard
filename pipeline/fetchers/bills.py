@@ -25,8 +25,8 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 
-from common import (api_requests_made, congress_api_get, congress_for, eastern_now, load_pipeline_config, now_iso,
-                    read_json, write_json_records)
+from common import (api_requests_made, congress_api_get, congress_on, eastern_now, load_pipeline_config, now_iso, ordinal,
+                    read_json, wrap_up_congress, write_json_records)
 from fetchers.votestore import BILL_LABELS, BILL_TYPES, bill_id, bill_url
 
 NAME = "bills"
@@ -186,11 +186,17 @@ def _detail_queue(bills: dict[str, dict]) -> list[dict]:
     return sorted(stale + fresh, key=lambda b: b["introduced"] is not None)  # stable sort keeps the order above
 
 
-def _page(path: str, key: str, params: dict, stop_page=None):
-    """Yield items of a paged Congress.gov list. `stop_page(items)` true -> no more pages."""
+def _page(path: str, key: str, params: dict, stop_page=None, *, may_be_missing: bool = False):
+    """Yield items of a paged Congress.gov list. `stop_page(items)` true -> no more pages.
+
+    `may_be_missing`: a 404 means an empty list (a Congress that has only just begun).
+    """
     offset = 0
     while True:
-        data = congress_api_get(path, {**params, "limit": 250, "offset": offset})
+        data = congress_api_get(path, {**params, "limit": 250, "offset": offset},
+                                allow_status=(404,) if may_be_missing else ())
+        if not isinstance(data, dict):
+            return
         items = data.get(key) or []
         yield from items
         if stop_page and stop_page(items):
@@ -237,13 +243,27 @@ def _fetch_detail(rec: dict, warnings: list[str]) -> None:
 def run() -> dict:
     warnings: list[str] = []
     cfg = load_pipeline_config().get("bills", {})
-    budget = int(cfg.get("max_requests_per_run", 3000))
     deadline = time.time() + 60 * float(cfg.get("max_minutes_per_run", 50))
-    start_requests = api_requests_made()
-    used = lambda: api_requests_made() - start_requests  # noqa: E731
-
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
+    items = update(congress_on(now), now, cfg, deadline, warnings)
+    # Just after a new Congress begins, finish the old one with what is left of tonight's
+    # budget: bills signed in January, and bills still waiting for their full detail.
+    ended = wrap_up_congress(now)
+    if ended and (read_json(f"bills/{ended}.json", default=None) or {}).get("bills"):
+        try:
+            update(ended, now, cfg, deadline, warnings, member_lists=False)
+        except Exception as e:  # must not spoil the current Congress's bills
+            warnings.append(f"{ordinal(ended)} Congress: could not finish its bills tonight ({e}).")
+    return {"items": items, "warnings": warnings}
+
+
+def update(congress: int, now: datetime, cfg: dict, deadline: float, warnings: list[str], *,
+           member_lists: bool = True) -> int:
+    """Bring one Congress's bills file up to date; returns how many bills it holds."""
+    budget = int(cfg.get("max_requests_per_run", 3000))   # shared by every Congress updated in this run
+    used = api_requests_made
+    first_request = used()
+    name = f"{ordinal(congress)} Congress"
     path = f"bills/{congress}.json"
     old = read_json(path, default=None) or {}
     state = old.get("state") or {}
@@ -268,10 +288,14 @@ def run() -> dict:
     # 1/2. Full list on the first run, otherwise just what changed.
     if not state.get("listUpdatedThrough"):
         print("    first run: reading the full bill list", flush=True)
-        for it in _page(f"bill/{congress}", "bills", {"sort": "updateDate asc"}):
+        for it in _page(f"bill/{congress}", "bills", {"sort": "updateDate asc"}, may_be_missing=True):
             r = rec_for(it.get("type"), it.get("number"))
             if r:
                 _apply_list_item(r, it)
+        if not bills:  # a Congress that has only just begun; ask for the full list again next time
+            save()
+            print(f"    {name}: no bills yet", flush=True)
+            return 0
         state["listUpdatedThrough"] = run_started.isoformat().replace("+00:00", "Z")
         save()
     else:
@@ -293,7 +317,7 @@ def run() -> dict:
         print(f"    {changed} bills changed since {since.isoformat()}", flush=True)
 
     # Laws (one request): anything enacted.
-    for it in _page(f"law/{congress}", "bills", {}):
+    for it in _page(f"law/{congress}", "bills", {}, may_be_missing=True):
         r = rec_for(it.get("type"), it.get("number"))
         if r:
             _apply_list_item(r, it)
@@ -308,7 +332,7 @@ def run() -> dict:
     in_progress = state.get("memberListsDone")
     due = in_progress is not None or not last or \
         (now.date() - datetime.fromisoformat(last).date()).days >= int(cfg.get("refresh_member_lists_days", 30))
-    if due:
+    if due and member_lists:
         index = read_json("index.json", default={}) or {}
         members = [p for p in index.get("people", []) if p["chamber"] in ("house", "senate")]
         done_ids = set(in_progress or [])
@@ -363,29 +387,31 @@ def run() -> dict:
             save()
     remaining = sum(1 for b in bills.values() if b["stale"] or b["detailFetched"] is None)
     state["detailBacklog"] = remaining
-    state["lastRunRequests"] = used()
+    state["lastRunRequests"] = used() - first_request
     if remaining:
-        warnings.append(f"{remaining} bills still waiting for full detail (cosponsor lists from current members only); "
+        warnings.append(f"{name}: {remaining} bills still waiting for full detail (cosponsor lists from current members only); "
                         f"later runs continue (limits in config/pipeline.yaml).")
     save()
-    print(f"    {len(bills)} bills; {done} detailed this run; backlog {remaining}; {used()} API requests", flush=True)
-    return {"items": len(bills), "warnings": warnings}
+    print(f"    {name}: {len(bills)} bills; {done} detailed this run; backlog {remaining}; {used() - first_request} API requests", flush=True)
+    return len(bills)
 
 
 def _finish(bills: dict[str, dict], congress: int) -> None:
     """Attach our own floor votes, recompute stages and member-list cosponsor counts."""
     roster = (read_json("index.json", default={}) or {}).get("people", [])
-    party_of = {p["id"]: p["party"] for p in roster}
+    party_of: dict[str, str] = {}
     passed: dict[str, set] = {}
     floor: dict[str, list] = {}
     for chamber in ("house", "senate"):
         data = read_json(f"votes/{chamber}-{congress}.json", default=None) or {}
         votes = data.get("votes") or []
+        party_of.update({m["id"]: m["party"] for m in data.get("members") or [] if m.get("party")})  # includes people who left
         for bid, s in chambers_passed_by_votes(votes, chamber).items():
             passed.setdefault(bid, set()).update(s)
         for v in votes:
             if v.get("bill"):
                 floor.setdefault(v["bill"]["id"], []).append(v["id"])
+    party_of.update({p["id"]: p["party"] for p in roster})
     for bid, r in bills.items():
         r["floorVotes"] = floor.get(bid, [])
         if r.get("cosponsorsFrom") == "member-lists":

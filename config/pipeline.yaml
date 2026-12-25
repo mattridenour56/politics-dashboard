@@ -26,6 +26,13 @@ bills:
   # updated while the last run was in progress is not missed.
   change_feed_overlap_hours: 6
 
+congress_change:
+  # A new Congress begins every other January 3. For this many days after that,
+  # the votes and bills steps also finish the Congress that just ended: its last
+  # roll calls, bills the President signs in January, and bills still waiting for
+  # their full detail. The new Congress always goes first. 0 = stop on January 3.
+  finish_previous_days: 60
+
 votes:
   # Senate vote XML files are kept in .cache/ this long (hours). (House files
   # are not cached: a roll number not posted yet must be asked again.)

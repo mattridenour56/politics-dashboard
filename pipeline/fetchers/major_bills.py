@@ -16,7 +16,7 @@ from __future__ import annotations
 
 from datetime import date, timedelta
 
-from common import congress_for, eastern_now, load_config, now_iso, read_json, write_json
+from common import congress_on, eastern_now, load_config, now_iso, read_json, write_json
 
 NAME = "major_bills"
 CONFIG_URL = "https://github.com/mattridenour56/politics-dashboard/blob/main/config/major_bills.yaml"
@@ -48,10 +48,11 @@ def run() -> dict:
     warnings: list[str] = []
     cfg = load_config("major_bills.yaml")
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
-    bills = (read_json(f"bills/{congress}.json", default=None) or {}).get("bills") or []
-    if not bills:
-        raise RuntimeError(f"bills/{congress}.json is missing or empty; run the bills step first.")
+    congress = congress_on(now)
+    bills_file = read_json(f"bills/{congress}.json", default=None)
+    if bills_file is None:
+        raise RuntimeError(f"bills/{congress}.json is missing; run the bills step first.")
+    bills = bills_file.get("bills") or []   # empty in the first days of a new Congress
     votes = {}
     for ch in ("house", "senate"):
         for v in (read_json(f"votes/{ch}-{congress}.json", default=None) or {}).get("votes") or []:

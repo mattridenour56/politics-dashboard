@@ -1,7 +1,7 @@
 import { SCORING_URL } from '../config';
 import { useCore } from '../context';
 import { dataUrl, ready, useAllies, useIssueMap } from '../data';
-import { fmtDate } from '../format';
+import { fmtDate, rollCallName } from '../format';
 import { groupHref, memberHref } from '../router';
 import { PartyTag } from './bits';
 import { MeterBar } from './Meter';
@@ -56,7 +56,7 @@ function IssueAllies({ i, map, file }: { i: AllyIssue; map: IssueMapFile | null;
         <ul class="plain">
           {i.activity.votes.map((v) => {
             const e = vSrc.get(v.id);
-            return <li key={v.id}><a href={e?.source} target="_blank" rel="noopener">{v.id}</a>: voted {v.position === 'Y' ? 'Yea' : 'Nay'} → <strong>{v.pro ? 'pro' : 'con'}</strong>{e && <span class="muted"> — {e.why}</span>}</li>;
+            return <li key={v.id}><a href={e?.source} target="_blank" rel="noopener">{rollCallName(v.id)}</a>: voted {v.position === 'Y' ? 'Yea' : 'Nay'} → <strong>{v.pro ? 'pro' : 'con'}</strong>{e && <span class="muted"> — {e.why}</span>}</li>;
           })}
           {i.activity.bills.map((b) => {
             const e = bSrc.get(b.id);

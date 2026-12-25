@@ -40,8 +40,12 @@ news:
 #                    `field` = count only rows where this field has a value,
 #                    `min` = never fewer than this, `keep` = at least this share of
 #                    the previous count (0.9 = a drop of more than 10% is refused).
-#   Counts are not compared across two different Congresses (a new one starts
-#   from zero every other January).
+#   A new Congress starts from zero every other January, so each Congress is
+#   compared only with itself:
+#     - votes/ and bills/ keep one file per Congress: the new one may start
+#       empty, but the old one must stay whole.
+#     - files that are rewritten every night (meters.json, major_bills.json, ...)
+#       are held only to `min` on the night they move to the new Congress.
 sources:
   members:
     label: "Who is in office"
@@ -49,7 +53,7 @@ sources:
     schedule: "Every night"
     max_age_hours: 48
     min_items: 500
-    owns: ["index.json", "groups.json", "people/*.json"]
+    owns: ["index.json", "groups.json", "former.json", "people/*.json"]
     checks:
       - { files: "index.json", list: people, min: 500, keep: 0.95 }
       - { files: "people/*.json", min: 500, keep: 0.95 }
@@ -127,8 +131,10 @@ sources:
     owns: ["meters.json", "people/*.json"]
     checks:
       - { files: "meters.json", list: members, min: 500, keep: 0.95 }
-      - { files: "meters.json", list: members, field: attendance, keep: 0.8 }
-      - { files: "meters.json", list: members, field: donorSources, keep: 0.8 }
+      # 0.7, because 100 or more new members can arrive on one night every other January,
+      # and they have no votes and no campaign-money file yet.
+      - { files: "meters.json", list: members, field: attendance, keep: 0.7 }
+      - { files: "meters.json", list: members, field: donorSources, keep: 0.7 }
   issues:
     label: "Issues"
     what: "Bills and votes on each tracked issue"

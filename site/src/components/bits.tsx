@@ -1,4 +1,7 @@
+import { useCore } from '../context';
+import { ready, useFormer } from '../data';
 import { PARTY_NAME } from '../format';
+import { memberHref } from '../router';
 import { getSettings, toggleWatch, useSettings } from '../store';
 
 const PLACEHOLDER = 'placeholder-person.svg';
@@ -44,6 +47,15 @@ export function InDC({ voted, date }: { voted: boolean | null | undefined; date?
 
 export const Ext = ({ href, children, title }: { href: string | null | undefined; children: preact.ComponentChildren; title?: string }) =>
   href ? <a href={href} target="_blank" rel="noopener" title={title}>{children}</a> : <>{children}</>;
+
+/** A member's name as a link, also for people who have left Congress (former.json). Falls back to the bare id. */
+export function PersonLink({ id, tag }: { id: string; tag?: boolean }) {
+  const now = useCore().byId.get(id);
+  const former = ready(useFormer(!now))?.people.find((p) => p.id === id);
+  const p = now ?? former;
+  if (!p) return <span title="Not a current member">{id}</span>;
+  return <>{tag && <><PartyTag party={p.party} /> </>}<a href={memberHref(id)}>{p.name}</a>{!now && <span class="muted small"> (left Congress)</span>}</>;
+}
 
 /** Dot strip: one dot per member score along a 0-100 line, with the average marked. */
 export function DotStrip({ values, avg, label }: { values: number[]; avg: number | null; label: string }) {

@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'preact/hooks';
 import { SCORING } from '../config';
 import { useCore } from '../context';
-import { dataUrl, ready, useMajorBills, useVotes } from '../data';
-import { fmtDate, seat } from '../format';
+import { currentCongress, dataUrl, ready, useMajorBills, useVotes } from '../data';
+import { fmtDate, ordinal, seat } from '../format';
 import { groupAverage, KIND_LABEL, resolveGroup, type GroupKind } from '../groups';
 import { METERS } from '../meters';
 import { go, groupHref, memberHref } from '../router';
@@ -39,14 +39,14 @@ export function Compare({ items }: { items: string[] }) {
     }
     return [...s];
   }, [resolved.map((r) => r.key).join(',')]);
-  const votes = useVotes(resolved.length ? chambers : null);
+  const votes = useVotes(resolved.length ? chambers : null, [currentCongress(core)]);
   const major = useMajorBills(resolved.length > 0);
 
   const keyVotes = useMemo(() => {
     const v = ready(votes), mb = ready(major);
     if (!v || !mb) return null;
     const byId = new Map<string, { roll: RollCall; file: VotesFile }>();
-    for (const f of Object.values(v)) for (const r of f.votes) byId.set(r.id, { roll: r, file: f });
+    for (const f of v) for (const r of f.votes) byId.set(r.id, { roll: r, file: f });
     const out: { label: string; title: string; url: string; roll: RollCall; file: VotesFile }[] = [];
     for (const b of mb.bills) {
       const fv = b.floorVotes.filter((x) => byId.has(x.id));
@@ -104,6 +104,7 @@ export function Compare({ items }: { items: string[] }) {
               ))}
               <tr class="section-row"><th colSpan={resolved.length + 1}>Key votes <span class="muted small">— latest passage votes on major bills</span></th></tr>
               {(votes.state === 'loading' || major.state === 'loading') && <tr><td colSpan={resolved.length + 1} class="muted">Loading votes…</td></tr>}
+              {keyVotes?.length === 0 && <tr><td colSpan={resolved.length + 1} class="muted">No passage votes on major bills yet in the {ordinal(currentCongress(core))} Congress.</td></tr>}
               {keyVotes?.map((kv) => (
                 <tr key={kv.roll.id}>
                   <th scope="row" class="kv">

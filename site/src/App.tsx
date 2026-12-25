@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { REPO, SCORING, SCORING_URL } from './config';
 import { CoreContext } from './context';
-import { ready, useGroups, useIndex, useMeta, useMeters, useToday } from './data';
-import { seat } from './format';
+import { currentCongress, ready, useGroups, useIndex, useMeta, useMeters, useToday } from './data';
+import { congressStart, fmtDate, ordinal, seat } from './format';
 import { go, memberHref, useRoute } from './router';
 import { buildDocs, search, type SearchDoc } from './search';
 import { getSettings, setSettings } from './store';
@@ -75,6 +75,9 @@ export function App() {
         {core && (
           <CoreContext.Provider value={core}>
             {core.index.sample && <p class="note">Sample data — not real.</p>}
+            {core.index.congress != null && core.index.congress < currentCongress(core) && (
+              <p class="note small">The {ordinal(currentCongress(core))} Congress began on {fmtDate(congressStart(currentCongress(core)))}, but the public roster this site reads still lists the {ordinal(core.index.congress)}. New members will appear when it is updated.</p>
+            )}
             {page === '' || page === 'home' ? <Home />
               : page === 'directory' ? <Directory viewId={route[1] === 'view' ? route[2] : undefined} />
               : page === 'member' ? <Member id={route[1]} />

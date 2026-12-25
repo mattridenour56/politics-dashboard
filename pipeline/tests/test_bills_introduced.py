@@ -58,7 +58,8 @@ def test_nightly_run_corrects_a_stored_wrong_date(monkeypatch):
             return {"bill": {"introducedDate": "2025-01-03"}}
         return {}
 
-    monkeypatch.setattr(B, "congress_for", lambda *a: 119)
+    monkeypatch.setattr(B, "congress_on", lambda *a: 119)
+    monkeypatch.setattr(B, "wrap_up_congress", lambda *a: None)
     monkeypatch.setattr(B, "congress_api_get", api)
     monkeypatch.setattr(B, "read_json", lambda p, default=None: files.get(p, default))
     monkeypatch.setattr(B, "write_json_records", lambda p, head, key, recs: written.update({b["id"]: b["introduced"] for b in recs}))

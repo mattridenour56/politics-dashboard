@@ -21,7 +21,7 @@ import html
 import re
 import xml.etree.ElementTree as ET
 
-from common import congress_for, eastern_now, http_get, now_iso, read_json, write_json
+from common import congress_on, eastern_now, http_get, now_iso, read_json, write_json
 
 NAME = "today"
 HOUSE_FLOOR = "https://clerk.house.gov/floor/{ymd}.xml"
@@ -59,7 +59,7 @@ def run() -> dict:
     warnings: list[str] = []
     now = eastern_now()
     day = now.date().isoformat()
-    congress = congress_for(now.year, now.month, now.day)
+    congress = congress_on(now)
     chambers: dict[str, dict] = {}
 
     try:

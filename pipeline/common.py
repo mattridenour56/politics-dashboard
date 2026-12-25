@@ -9,9 +9,9 @@ import json
 import os
 import re
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 import requests
 import yaml
@@ -60,12 +60,15 @@ def http_get(
     cache_hours: float | None = None,
     headers: dict[str, str] | None = None,
     allow_status: tuple[int, ...] = (),
+    usable: Callable[[bytes], bool] | None = None,
 ) -> requests.Response | bytes:
     """GET with per-host rate limiting, retries with backoff and an optional disk cache.
 
     With cache_hours set, returns the cached body (bytes) when fresh enough; otherwise a Response.
     Status codes in allow_status (e.g. 404 when probing for a file) are returned as-is,
     without retrying and without caching.
+    `usable` guards the cache against sites that answer 200 with a "not available" page: a body
+    it rejects is never saved, and a saved one it rejects is asked for again.
     """
     cache_path = None
     if cache_hours is not None:
@@ -77,7 +80,9 @@ def http_get(
         digest = hashlib.sha256((url + json.dumps(safe, sort_keys=True)).encode()).hexdigest()[:24]
         cache_path = CACHE_DIR / "http" / digest
         if cache_path.exists() and time.time() - cache_path.stat().st_mtime < cache_hours * 3600:
-            return cache_path.read_bytes()
+            saved = cache_path.read_bytes()
+            if usable is None or usable(saved):
+                return saved
 
     host = requests.utils.urlparse(url).netloc
     last_err: Exception | None = None
@@ -93,7 +98,7 @@ def http_get(
             if resp.status_code in (429, 500, 502, 503, 504):
                 raise requests.HTTPError(f"HTTP {resp.status_code} for {redact(resp.url)}")
             resp.raise_for_status()
-            if cache_path is not None:
+            if cache_path is not None and (usable is None or usable(resp.content)):
                 cache_path.parent.mkdir(parents=True, exist_ok=True)
                 cache_path.write_bytes(resp.content)
             return resp
@@ -163,6 +168,33 @@ def congress_years(congress: int) -> list[int]:
     """The two calendar years (= sessions 1 and 2) of a Congress."""
     first = 1789 + (congress - 1) * 2
     return [first, first + 1]
+
+
+def ordinal(n: int) -> str:
+    suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{suffix}"
+
+
+def congress_start(congress: int) -> date:
+    """The day a Congress begins (January 3; set by the 20th Amendment)."""
+    return date(congress_years(congress)[0], 1, 3)
+
+
+def congress_on(day: date | datetime | str) -> int:
+    """congress_for() for a date, a datetime or a YYYY-MM-DD string."""
+    if isinstance(day, str):
+        day = date.fromisoformat(day[:10])
+    return congress_for(day.year, day.month, day.day)
+
+
+def wrap_up_congress(now: datetime) -> int | None:
+    """The Congress that just ended, while its last votes, laws and bill details are still coming in.
+
+    None once `congress_change.finish_previous_days` (config/pipeline.yaml) have passed.
+    """
+    days = int((load_pipeline_config().get("congress_change") or {}).get("finish_previous_days", 60))
+    current = congress_on(now)
+    return current - 1 if (now.date() - congress_start(current)).days < days else None
 
 
 def congress_api_get(path: str, params: dict[str, Any] | None = None, *, cache_hours: float | None = None,

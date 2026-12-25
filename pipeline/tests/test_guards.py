@@ -66,14 +66,27 @@ def test_missing_or_unreadable_file_is_caught(root, break_it):
 
 def test_new_congress_may_start_small(root):
     s = snap(root)
-    (root / "bills/119.json").unlink()
-    put(root, "bills/120.json", bills(1, congress=120))
+    put(root, "bills/120.json", bills(0, congress=120))
     assert s.problems() == []
+
+
+def test_old_congress_must_stay_whole_when_a_new_one_begins(root):
+    s = snap(root)
+    (root / "bills/119.json").unlink()
+    put(root, "bills/120.json", bills(500, congress=120))
+    assert "119th" in s.problems()[0] or "fell from 100 to 0" in s.problems()[0]
+
+
+def test_single_file_that_moves_to_a_new_congress_is_held_only_to_min(tmp_path):
+    check = {"files": "major_bills.json", "list": "bills", "keep": 0.7}
+    assert guards.compare(check, {119: 600}, {120: 0}) is None
+    assert "fell from 600 to 10" in guards.compare(check, {119: 600}, {119: 10})
+    assert guards.compare({**check, "min": 5}, {119: 600}, {120: 0})
 
 
 def test_field_counts_only_filled_rows(tmp_path):
     put(tmp_path, "m.json", {"members": {"a": {"s": 1}, "b": {"s": None}, "c": {}}})
-    assert guards.count(tmp_path, {"files": "m.json", "list": "members", "field": "s"})[0] == 1
+    assert guards.count(tmp_path, {"files": "m.json", "list": "members", "field": "s"}) == {None: 1}
 
 
 def _fetcher(fn):

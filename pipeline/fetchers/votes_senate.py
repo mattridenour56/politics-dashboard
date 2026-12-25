@@ -1,4 +1,4 @@
-"""Senate roll-call votes for the current Congress.
+"""Senate roll-call votes for the current Congress (and, just after a new one begins, the last votes of the old one).
 
 Sources
   - Vote list: https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_{congress}_{session}.xml
@@ -7,19 +7,25 @@ Sources
     unitedstates/congress-legislators (current file, plus the historical file for anyone
     who has left). senate.gov sometimes rejects bare scripts, so common.http_get sends a
     normal browser User-Agent.
+  - Before a session's first vote, senate.gov answers a request for its list with the PREVIOUS
+    session's list, and a request for a vote that isn't there with a web page (both HTTP 200).
+    So every answer is checked for the right Congress and session before it is used or cached.
+  - A new senator can vote before their ID reaches congress-legislators. Such a vote is stored
+    with the IDs it could not match (`unmatched`) and read again until all are known.
 
 Writes: votes/senate-{congress}.json (shape in docs/DATA.md).
 """
 from __future__ import annotations
 
 import json
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
 import yaml
 
-from common import congress_for, congress_years, eastern_now, http_get, load_pipeline_config
-from fetchers.votestore import VoteStore, code_for, parse_bill_ref, party_breakdown, totals
+from common import congress_on, congress_years, eastern_now, http_get, load_pipeline_config, ordinal, wrap_up_congress
+from fetchers.votestore import NotThisCongress, VoteStore, code_for, parse_bill_ref, party_breakdown, totals
 
 NAME = "votes_senate"
 MENU_URL = "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_{c}_{s}.xml"
@@ -41,6 +47,29 @@ def _t(el: ET.Element | None, path: str) -> str | None:
     if f is None or f.text is None:
         return None
     return " ".join(f.text.split()) or None
+
+
+def check_session(root: ET.Element, congress: int, session: int) -> None:
+    """Raise NotThisCongress unless the file says it is for this Congress and session."""
+    got = (_t(root, "congress"), _t(root, "session"))
+    if got != (str(congress), str(session)):
+        raise NotThisCongress(f"senate.gov's file is for Congress {got[0]}, session {got[1]}")
+
+
+def is_vote_file(body: bytes) -> bool:
+    return b"<roll_call_vote" in body[:500]
+
+
+def menu_numbers(body: bytes, congress: int, session: int) -> list[int]:
+    """Vote numbers in a session's list; empty when senate.gov has no list for that session yet."""
+    if not re.search(rb"<vote_summary", body[:500]):
+        return []
+    menu = ET.fromstring(body)
+    try:
+        check_session(menu, congress, session)
+    except NotThisCongress:
+        return []
+    return sorted(int(n.text) for n in menu.iter("vote_number") if n.text and n.text.strip().isdigit())
 
 
 class LisMap:
@@ -66,6 +95,7 @@ class LisMap:
 def parse_senate_xml(body: bytes, congress: int, session: int, num: int, url: str, lis: LisMap,
                      warnings: list[str]) -> tuple[dict, dict, dict]:
     root = ET.fromstring(body)
+    check_session(root, congress, session)
     raw_date = _t(root, "vote_date") or ""
     dt = datetime.strptime(raw_date.replace(",  ", ", "), "%B %d, %Y, %I:%M %p")
     doc = root.find("document")
@@ -80,13 +110,18 @@ def parse_senate_xml(body: bytes, congress: int, session: int, num: int, url: st
     positions: dict[str, str] = {}
     info: dict[str, dict] = {}
     parties: dict[str, str] = {}
+    unmatched: list[str] = []
     for m in root.iter("member"):
         lid = _t(m, "lis_member_id")
         if not lid:
             continue
         pid = lis.get(lid)
         if not pid:
-            warnings.append(f"Senate vote {session}-{num}: no bioguide ID for lis_member_id {lid} ({_t(m, 'member_full')}); skipped that senator.")
+            unmatched.append(lid)
+            note = (f"No bioguide ID yet for senator {_t(m, 'member_full')} ({lid}); their votes are missing until the "
+                    "public ID list has them.")
+            if note not in warnings:
+                warnings.append(note)
             continue
         positions[pid] = code_for(_t(m, "vote_cast"))
         parties[pid] = _t(m, "party") or "?"
@@ -107,16 +142,25 @@ def parse_senate_xml(body: bytes, congress: int, session: int, num: int, url: st
         "byParty": party_breakdown(positions, parties),
         "source": url,
     }
+    if unmatched:
+        record["unmatched"] = unmatched
     return record, positions, info
 
 
 def run() -> dict:
     warnings: list[str] = []
-    cfg = load_pipeline_config().get("votes", {})
     now = eastern_now()
-    congress = congress_for(now.year, now.month, now.day)
-    store = VoteStore("senate", congress)
     lis = LisMap()
+    ended = wrap_up_congress(now)
+    if ended and VoteStore("senate", ended).votes:  # only finish a Congress we already follow
+        update(ended, now, lis, warnings)
+    return {"items": update(congress_on(now), now, lis, warnings), "warnings": warnings}
+
+
+def update(congress: int, now: datetime, lis: LisMap, warnings: list[str]) -> int:
+    """Fetch one Congress's new roll calls; returns how many are stored."""
+    cfg = load_pipeline_config().get("votes", {})
+    store = VoteStore("senate", congress)
     added = 0
     for session, year in enumerate(congress_years(congress), start=1):
         if year > now.year:
@@ -125,14 +169,13 @@ def run() -> dict:
         resp = http_get(menu_url, allow_status=(404,))
         if resp.status_code == 404:  # type: ignore[union-attr]
             continue  # session has no votes yet
-        menu = ET.fromstring(resp.content)  # type: ignore[union-attr]
-        numbers = sorted(int(n.text) for n in menu.iter("vote_number") if n.text and n.text.strip().isdigit())
-        for num in numbers:
+        for num in menu_numbers(resp.content, congress, session):  # type: ignore[union-attr]
             if (session, num) in store.have:
                 continue
             url = VOTE_URL.format(c=congress, s=session, n=num)
             try:
-                body = http_get(url, min_interval=0.3, cache_hours=float(cfg.get("xml_cache_hours", 8760)))
+                body = http_get(url, min_interval=0.3, cache_hours=float(cfg.get("xml_cache_hours", 8760)),
+                                usable=is_vote_file)
                 body = body if isinstance(body, bytes) else body.content
                 record, positions, info = parse_senate_xml(body, congress, session, num, url, lis, warnings)
             except Exception as e:
@@ -146,5 +189,5 @@ def run() -> dict:
                 print(f"    {added} Senate votes added", flush=True)
                 store.save(SOURCES)
     store.save(SOURCES)
-    print(f"    added {added} new Senate votes; {len(store.votes)} stored", flush=True)
-    return {"items": len(store.votes), "warnings": warnings}
+    print(f"    {ordinal(congress)} Congress: added {added} new Senate votes; {len(store.votes)} stored", flush=True)
+    return len(store.votes)
