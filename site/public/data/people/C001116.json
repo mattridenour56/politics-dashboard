@@ -1,6 +1,6 @@
 {
   "id": "C001116",
-  "generated": "2026-12-24T14:54:20Z",
+  "generated": "2026-12-25T14:52:15Z",
   "name": "Andrew S. Clyde",
   "first": "Andrew",
   "last": "Clyde",
@@ -988,8 +988,7 @@
         "stage": "introduced",
         "cosponsors": 14,
         "cosponsorParties": {
-          "R": 13,
-          "?": 1
+          "R": 14
         },
         "latestAction": {
           "date": "2025-01-22",
@@ -2896,13 +2895,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 48.0,
+      "band": "fair",
+      "explanation": "10 promises tracked: 6 making progress, 4 no visible action. Average 48 of 100 points (4 long-silent promises count for less).",
+      "inputs": {
+        "promises": 10,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 6,
+          "no_visible_action": 4,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 4,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-24",
+        "source": "data/ai/promises/C001116.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-24T16:02:42Z",
+    "computed": "2026-12-25T15:57:37Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "K000377",
-  "generated": "2026-12-24T14:54:20Z",
+  "generated": "2026-12-25T14:52:15Z",
   "name": "Mark Kelly",
   "first": "Mark",
   "last": "Kelly",
@@ -6001,13 +6001,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 70.0,
+      "band": "good",
+      "explanation": "4 promises tracked: 4 making progress. Average 70 of 100 points.",
+      "inputs": {
+        "promises": 4,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 4,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-24",
+        "source": "data/ai/promises/K000377.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-24T16:02:40Z",
+    "computed": "2026-12-25T15:57:35Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

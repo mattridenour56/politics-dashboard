@@ -1,6 +1,6 @@
 {
   "id": "S001221",
-  "generated": "2026-12-24T14:54:20Z",
+  "generated": "2026-12-25T14:52:15Z",
   "name": "Hillary J. Scholten",
   "first": "Hillary",
   "last": "Scholten",
@@ -635,8 +635,10 @@
         "introduced": "2026-11-02",
         "policyArea": "Government Operations and Politics",
         "stage": "introduced",
-        "cosponsors": null,
-        "cosponsorParties": {},
+        "cosponsors": 1,
+        "cosponsorParties": {
+          "R": 1
+        },
         "latestAction": {
           "date": "2026-11-02",
           "text": "Referred to the House Committee on the Judiciary."
@@ -1371,8 +1373,8 @@
         "stage": "introduced",
         "cosponsors": 15,
         "cosponsorParties": {
-          "D": 12,
-          "R": 3
+          "R": 3,
+          "D": 12
         },
         "latestAction": {
           "date": "2025-06-12",
@@ -5794,14 +5796,14 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 57.1,
+      "score": 57.4,
       "band": "fair",
       "explanation": "22% of cosponsors on their bills are from the other party; 35% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 32,
+        "myBillsWithCosponsors": 33,
         "cosponsorsOnMyBills": {
           "same": 198,
-          "other": 55
+          "other": 56
         },
         "billsICosponsored": {
           "same": 234,
@@ -5809,7 +5811,7 @@
         },
         "targetShare": 0.5,
         "shares": {
-          "others_cosponsor_my_bills": 0.217,
+          "others_cosponsor_my_bills": 0.22,
           "i_cosponsor_their_bills": 0.354
         },
         "weightsUsed": {
@@ -5856,7 +5858,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-24T16:02:43Z",
+    "computed": "2026-12-25T15:57:37Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "M001246",
-  "generated": "2026-12-24T14:54:20Z",
+  "generated": "2026-12-25T14:52:15Z",
   "name": "Analilia Mejia",
   "first": "Analilia",
   "last": "Mejia",
@@ -440,9 +440,26 @@
   },
   "legislation": {
     "congress": 119,
-    "sponsoredCount": 6,
+    "sponsoredCount": 7,
     "cosponsoredCount": 180,
     "sponsored": [
+      {
+        "id": "hr11621-119",
+        "label": "H.R. 11621",
+        "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.",
+        "introduced": "2026-12-24",
+        "policyArea": null,
+        "stage": "introduced",
+        "cosponsors": 3,
+        "cosponsorParties": {
+          "D": 3
+        },
+        "latestAction": {
+          "date": "2026-12-24",
+          "text": "Referred to the House Committee on Natural Resources."
+        },
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11621"
+      },
       {
         "id": "hr11605-119",
         "label": "H.R. 11605",
@@ -2383,14 +2400,14 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 40.0,
-      "band": "fair",
-      "explanation": "1 of 5 sponsored bills got out of committee; average 0.80 progress points per bill (2 = full score).",
+      "score": 33.3,
+      "band": "poor",
+      "explanation": "1 of 6 sponsored bills got out of committee; average 0.67 progress points per bill (2 = full score).",
       "inputs": {
-        "billsIntroduced": 5,
+        "billsIntroduced": 6,
         "advancedPastCommittee": 1,
         "byStage": {
-          "introduced": 4,
+          "introduced": 5,
           "passed_one_chamber": 1
         },
         "commemorative": 0,
@@ -2406,13 +2423,13 @@
       "enoughData": true
     },
     "bipartisanship": {
-      "score": 25.6,
+      "score": 22.8,
       "band": "poor",
-      "explanation": "13% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
+      "explanation": "10% of cosponsors on their bills are from the other party; 13% of bills they cosponsor were written by the other party (50% counts as fully bipartisan).",
       "inputs": {
-        "myBillsWithCosponsors": 4,
+        "myBillsWithCosponsors": 5,
         "cosponsorsOnMyBills": {
-          "same": 6,
+          "same": 9,
           "other": 1
         },
         "billsICosponsored": {
@@ -2421,10 +2438,12 @@
         },
         "targetShare": 0.5,
         "shares": {
+          "others_cosponsor_my_bills": 0.1,
           "i_cosponsor_their_bills": 0.128
         },
         "weightsUsed": {
-          "i_cosponsor_their_bills": 1.0
+          "others_cosponsor_my_bills": 0.5,
+          "i_cosponsor_their_bills": 0.5
         }
       },
       "enoughData": true
@@ -2466,7 +2485,7 @@
       "inputs": {},
       "enoughData": false
     },
-    "computed": "2026-12-24T16:02:43Z",
+    "computed": "2026-12-25T15:57:38Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

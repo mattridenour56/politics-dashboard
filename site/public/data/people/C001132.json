@@ -1,6 +1,6 @@
 {
   "id": "C001132",
-  "generated": "2026-12-24T14:54:20Z",
+  "generated": "2026-12-25T14:52:15Z",
   "name": "Elijah Crane",
   "first": "Eli",
   "last": "Crane",
@@ -3521,13 +3521,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 59.0,
+      "band": "fair",
+      "explanation": "5 promises tracked: 4 making progress, 1 no visible action. Average 59 of 100 points (1 long-silent promise count for less).",
+      "inputs": {
+        "promises": 5,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 4,
+          "no_visible_action": 1,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 1,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-24",
+        "source": "data/ai/promises/C001132.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-24T16:02:42Z",
+    "computed": "2026-12-25T15:57:36Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },

@@ -1,6 +1,6 @@
 {
   "id": "R000610",
-  "generated": "2026-12-24T14:54:20Z",
+  "generated": "2026-12-25T14:52:15Z",
   "name": "Guy Reschenthaler",
   "first": "Guy",
   "last": "Reschenthaler",
@@ -1492,11 +1492,33 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "Only 2 promises on record (need 3); not enough data.",
+      "inputs": {
+        "promises": 2,
+        "byStatus": {
+          "kept": 1,
+          "making_progress": 1,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-24",
+        "source": "data/ai/promises/R000610.json",
+        "note": "Only two specific promises were found. The Issues page was on the site in March 2024, but its wording (for example on the December 2017 tax law) suggests it was written for an earlier campaign."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-24T16:02:44Z",
+    "computed": "2026-12-25T15:57:38Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 1
   },
