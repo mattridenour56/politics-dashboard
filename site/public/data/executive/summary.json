@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T15:57:43Z",
-  "since": "2026-09-26",
+  "generated": "2026-12-26T15:25:45Z",
+  "since": "2026-09-27",
   "days": 90,
   "source": "https://www.federalregister.gov/developers/documentation/api/v1",
   "kinds": {
@@ -21,15 +21,16 @@
       "title": "President of the United States",
       "department": "Executive Office of the President",
       "counts": {
-        "executive_order": 17,
-        "memorandum": 5,
-        "proclamation": 19
+        "executive_order": 13,
+        "memorandum": 4,
+        "proclamation": 16
       },
-      "total": 41,
+      "total": 33,
+      "routine": 0,
       "searches": [
         {
           "label": "Presidential documents",
-          "url": "https://www.federalregister.gov/documents/search?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&conditions[presidential_document_type][]=executive_order&conditions[presidential_document_type][]=memorandum&conditions[presidential_document_type][]=proclamation&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&conditions[presidential_document_type][]=executive_order&conditions[presidential_document_type][]=memorandum&conditions[presidential_document_type][]=proclamation&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -159,9 +160,7 @@
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "vice-president",
@@ -180,151 +179,150 @@
       "title": "Secretary of State",
       "department": "Department of State",
       "counts": {
-        "notice": 28,
-        "final_rule": 5,
+        "final_rule": 3,
+        "notice": 34,
         "proposed_rule": 1
       },
-      "total": 34,
+      "total": 38,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=state-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=state-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (28 of 65 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=state-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (34 of 71 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=state-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25703",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-17",
+          "id": "2026-26072",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-22",
           "signed": null,
           "number": null,
-          "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Freedom and Futures: Emancipatory Art in Africa, 1956-1982” Exhibition",
-          "action": null,
-          "abstract": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary display in the exhibition \"Freedom and Futures: Emancipatory Art in Africa, 1956-1982\" at The Museum of Modern Art, New York, New York, and at possible additional exhibitions or venues yet to be…",
+          "title": "Reexport Retransfer Exemption and General Licenses",
+          "action": "Interim final rule; request for comments.",
+          "abstract": "This rule implements changes to the International Traffic in Arms Regulations (ITAR) in support of the President's Executive Order 14268 of April 9, 2025, \"Reforming Foreign Defense Sales to Improve Speed and Accountability\", and Executive Order 14383 of February 6, 2026, \"Establishing an America First Arms Transfer Strategy\". This rule reduces the regulatory burden on U.S. exporters and their…",
           "significant": null,
           "agencies": [
             "State Department"
           ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25703/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25703.pdf",
+          "effective": "2027-02-22",
+          "commentsClose": "2027-02-05",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26072.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25386",
+          "id": "2026-25979",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-14",
+          "date": "2026-12-22",
           "signed": null,
           "number": null,
-          "title": "Notice of Determinations; Culturally Significant Object Being Imported for Exhibition-Determinations: “Tullio Lombardo's Double Portrait From the Ca' d'Oro” Exhibition",
+          "title": "Notice of Determinations; Additional Culturally Significant Objects Being Imported for Exhibition-Determinations: “Jordan: Dawn of Christianity” Exhibition",
           "action": null,
-          "abstract": "Notice is hereby given of the following determinations: I hereby determine that a certain object being imported from abroad pursuant to an agreement with its foreign owner or custodian for temporary display in the exhibition \"Tullio Lombardo's Double Portrait from the Ca' d'Oro\" at The Morgan Library & Museum, New York, New York, and at possible additional exhibitions or venues yet to be…",
+          "abstract": "On September 28, 2026, notice was published in the Federal Register of determinations pertaining to a certain object to be included in two exhibitions entitled \"Dawn of Christianity: A Preview\" and \"Jordan: Dawn of Christianity,\" respectively. Notice is hereby given of the following determinations: I hereby determine that certain additional objects being imported from abroad pursuant to an…",
           "significant": null,
           "agencies": [
             "State Department"
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25386/notice-of-determinations-culturally-significant-object-being-imported-for-exhibition-determinations",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25386.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25979/notice-of-determinations-additional-culturally-significant-objects-being-imported-for",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25979.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25383",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-14",
+          "id": "2026-25902",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-21",
           "signed": null,
           "number": null,
-          "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “James McNeill Whistler” Exhibition",
-          "action": null,
-          "abstract": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary display in the exhibition \"James McNeill Whistler\" at the Arthur M. Sackler Gallery, National Museum of Asian Art, Smithsonian Institution, Washington, District of Columbia, and at possible…",
-          "significant": null,
+          "title": "International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
+          "action": "Interim final rule; request for comments.",
+          "abstract": "In support of the President's Executive Order on Reforming Foreign Defense Sales To Improve Speed and Accountability, of April 9, 2025, the Department of State (the Department) issues this interim final rule (IFR) removing those items that no longer warrant designation on the U.S. Munitions List (USML), adding new license exemptions for certain space-related activities, clarifying and…",
+          "significant": true,
           "agencies": [
             "State Department"
           ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25383/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25383.pdf",
+          "effective": "2027-06-01",
+          "commentsClose": "2027-02-19",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25902.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25382",
+          "id": "2026-25882",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "signed": null,
           "number": null,
-          "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Do Ho Suh” Exhibition",
+          "title": "Specially Designated Global Terrorist Designations of Sa'ad bin Atef al-Awlaki and Ibrahim Ahmed Mahmoud al-Qosi",
           "action": null,
-          "abstract": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary display in the exhibition \"Do Ho Suh\" at the Solomon R. Guggenheim Museum, New York, New York, and at possible additional exhibitions or venues yet to be determined, are of cultural significance,…",
+          "abstract": null,
           "significant": null,
           "agencies": [
             "State Department"
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25382/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25382.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25882/specially-designated-global-terrorist-designations-of-saad-bin-atef-al-awlaki-and-ibrahim-ahmed",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25882.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25381",
+          "id": "2026-25881",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "signed": null,
           "number": null,
-          "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Ancient Queenship: Art, Power, and Presence” Exhibition",
+          "title": "Specially Designated Global Terrorist Designation of Maniac Murder Cult",
           "action": null,
-          "abstract": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary display in the exhibition \"Ancient Queenship: Art, Power, and Presence\" at The J. Paul Getty Museum at the Getty Villa, Pacific Palisades, California; the Cincinnati Art Museum, Cincinnati, Ohio;…",
+          "abstract": null,
           "significant": null,
           "agencies": [
             "State Department"
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25381/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25381.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25881/specially-designated-global-terrorist-designation-of-maniac-murder-cult",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25881.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25057",
+          "id": "2026-25880",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-10",
+          "date": "2026-12-21",
           "signed": null,
           "number": null,
-          "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Ancient Anatolia and the Classical World” Exhibition",
+          "title": "Foreign Terrorist Organization Designation of Maniac Murder Cult",
           "action": null,
-          "abstract": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary display in the exhibition \"Ancient Anatolia and the Classical World\" at The J. Paul Getty Museum at the Getty Villa, Pacific Palisades, California, and at possible additional exhibitions or venues…",
+          "abstract": null,
           "significant": null,
           "agencies": [
             "State Department"
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25057/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25057.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25880/foreign-terrorist-organization-designation-of-maniac-murder-cult",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25880.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-the-treasury",
@@ -332,157 +330,155 @@
       "title": "Secretary of the Treasury",
       "department": "Department of the Treasury",
       "counts": {
-        "proposed_rule": 28,
-        "notice": 7,
-        "final_rule": 47
+        "final_rule": 43,
+        "proposed_rule": 30,
+        "notice": 8
       },
-      "total": 82,
+      "total": 81,
+      "routine": 6,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=treasury-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=treasury-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (7 of 148 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=treasury-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (8 of 149 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=treasury-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25563",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-16",
-          "signed": null,
-          "number": null,
-          "title": "Proposed Establishment of the Pocket Peak Viticultural Area",
-          "action": "Notice of proposed rulemaking.",
-          "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the 30,755-acre \"Pocket Peak\" American viticultural area (AVA) in Sonoma County, California. The proposed AVA is located entirely within the existing Alexander Valley, Northern Sonoma, and North Coast AVAs. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow…",
-          "significant": false,
-          "agencies": [
-            "Treasury Department",
-            "Alcohol and Tobacco Tax and Trade Bureau"
-          ],
-          "effective": null,
-          "commentsClose": "2027-02-16",
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25563/proposed-establishment-of-the-pocket-peak-viticultural-area",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25563.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25562",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-16",
-          "signed": null,
-          "number": null,
-          "title": "Request for Information Related to Recordkeeping for Tax Return and Operational Report Requirements",
-          "action": "Request for Information.",
-          "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) is issuing this Request for Information (RFI) to solicit input on opportunities to reduce operational and tax-related recordkeeping burdens on alcohol industry members, while still obtaining information necessary to comply with Federal law and ensure appropriate tax payment. Specifically, TTB is seeking input on how the bureau may streamline…",
-          "significant": false,
-          "agencies": [
-            "Treasury Department",
-            "Alcohol and Tobacco Tax and Trade Bureau"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25562/request-for-information-related-to-recordkeeping-for-tax-return-and-operational-report-requirements",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25562.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25146",
+          "id": "2026-26208",
           "kind": "final_rule",
           "kindText": "Final rule",
-          "date": "2026-12-10",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Automatic Enrollment Requirements Under Section 414A; Correction",
-          "action": "Final regulations; correction.",
-          "abstract": "This document contains corrections to the final regulations (TD 10061), published in the Federal Register on November 18, 2026. The final regulations are regarding the automatic enrollment requirements that apply to certain retirement plans.",
-          "significant": false,
+          "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+          "action": "Final regulations.",
+          "abstract": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). As a result, aliens who are not \"qualified aliens\" under PRWORA are ineligible to receive the refunded portion of these…",
+          "significant": null,
           "agencies": [
             "Treasury Department",
             "Internal Revenue Service"
           ],
-          "effective": "2027-01-19",
+          "effective": "2027-02-22",
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25146.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26208.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25097",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-10",
+          "id": "2026-26205",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Proposed Modification of the Sonoma Coast and Dry Creek Valley Viticultural Area Boundaries",
-          "action": "Notice of proposed rulemaking.",
-          "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to expand the established \"Sonoma Coast\" American viticultural area (AVA) by removing approximately 187 acres from the adjacent Dry Creek Valley AVA and placing the removed acreage entirely within the Sonoma Coast AVA. The Sonoma Coast AVA and the Dry Creek Valley AVA are both located in Sonoma County, California, and are also within…",
+          "title": "Whistleblower Incentives and Protections",
+          "action": "Final rule.",
+          "abstract": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin Designation Act to voluntarily report such information in support of the U.S.…",
           "significant": false,
           "agencies": [
             "Treasury Department",
-            "Alcohol and Tobacco Tax and Trade Bureau"
+            "Financial Crimes Enforcement Network"
           ],
-          "effective": null,
-          "commentsClose": "2027-02-08",
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25097/proposed-modification-of-the-sonoma-coast-and-dry-creek-valley-viticultural-area-boundaries",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25097.pdf",
+          "effective": "2027-01-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26205.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25096",
+          "id": "2026-26176",
           "kind": "proposed_rule",
           "kindText": "Proposed rule",
-          "date": "2026-12-10",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Proposed Establishment of the Highland Valley Viticultural Area",
-          "action": "Notice of proposed rulemaking.",
-          "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the 3,821-acre \"Highland Valley\" American viticultural area (AVA) in San Diego County, California. The proposed AVA is located entirely within the existing South Coast AVA. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they…",
-          "significant": false,
+          "title": "Premium Tax Credit; Correction",
+          "action": "Notice of proposed rulemaking; correction; reopening of comment period.",
+          "abstract": "This document corrects a notice of proposed rulemaking (REG- 101576-26) published in the Federal Register on October 15, 2026, modifying regulations applicable to the premium tax credit (PTC) in order to reflect statutory changes.",
+          "significant": null,
           "agencies": [
             "Treasury Department",
-            "Alcohol and Tobacco Tax and Trade Bureau"
+            "Internal Revenue Service"
           ],
           "effective": null,
-          "commentsClose": "2027-02-08",
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25096/proposed-establishment-of-the-highland-valley-viticultural-area",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25096.pdf",
+          "commentsClose": "2027-01-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26176.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25095",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-10",
+          "id": "2026-26033",
+          "kind": "notice",
+          "kindText": "Notice",
+          "date": "2026-12-22",
           "signed": null,
           "number": null,
-          "title": "Proposed Expansion of the Arroyo Seco Viticultural Area",
-          "action": "Notice of proposed rulemaking.",
-          "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to expand the established \"Arroyo Seco\" American viticultural area (AVA) by 1,387 acres and to make two correcting amendments to the boundary description. The Arroyo Seco AVA and the proposed expansion area are both located in Monterey County, California, and are located within the established Central Coast and Monterey viticultural…",
-          "significant": false,
+          "title": "Designation of Sayari Dataset Into Do Not Pay Working System",
+          "action": "Notice of proposed designation.",
+          "abstract": "Pursuant to the Payment Integrity Information Act of 2019 (PIIA) (31 U.S.C. 3351, et seq.), the U.S. Department of the Treasury (Treasury) operates the Do Not Pay Working System, a centralized platform that assists federal agencies in preventing improper payments and verifying recipient eligibility through multiple data sources. The Director of the Office of Management and Budget delegated to…",
+          "significant": null,
           "agencies": [
-            "Treasury Department",
-            "Alcohol and Tobacco Tax and Trade Bureau"
+            "Treasury Department"
           ],
           "effective": null,
-          "commentsClose": "2027-02-08",
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25095/proposed-expansion-of-the-arroyo-seco-viticultural-area",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25095.pdf",
+          "commentsClose": "2027-01-06",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26033/designation-of-sayari-dataset-into-do-not-pay-working-system",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26033.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25927",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-18",
+          "signed": null,
+          "number": null,
+          "title": "Trump Accounts",
+          "action": "Notice of proposed rulemaking; reopening of comment period.",
+          "abstract": "This document reopens the period to submit comments for a notice of proposed rulemaking (CC-00226466-26), which was published in the Federal Register on Wednesday, September 30, 2026. The proposed regulations are regarding general requirements for Trump accounts, the establishment of an initial Trump account (including automatic enrollment by the Secretary of the Treasury) and qualified…",
+          "significant": null,
+          "agencies": [
+            "Treasury Department",
+            "Internal Revenue Service"
+          ],
+          "effective": null,
+          "commentsClose": "2027-01-19",
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25927.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25926",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-18",
+          "signed": null,
+          "number": null,
+          "title": "Trump Accounts; Correction",
+          "action": "Temporary regulations; correcting amendments.",
+          "abstract": "This document contains corrections to Treasury Decision 10056 published in the Federal Register on Wednesday, September 30, 2026. Treasury Decision 10056 contains temporary regulations regarding general requirements for Trump accounts, the establishment of an initial Trump account (including automatic enrollment by the Secretary of the Treasury), and qualified general contributions (including…",
+          "significant": null,
+          "agencies": [
+            "Treasury Department",
+            "Internal Revenue Service"
+          ],
+          "effective": "2026-12-18",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25926.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 6,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-war",
@@ -492,17 +488,18 @@
       "counts": {
         "final_rule": 2,
         "notice": 3,
-        "proposed_rule": 5
+        "proposed_rule": 1
       },
-      "total": 10,
+      "total": 6,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=defense-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=defense-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (3 of 175 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=defense-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (3 of 154 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=defense-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -635,9 +632,7 @@
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "attorney-general",
@@ -645,22 +640,45 @@
       "title": "Attorney General",
       "department": "Department of Justice",
       "counts": {
-        "final_rule": 21,
-        "proposed_rule": 13,
+        "final_rule": 19,
+        "proposed_rule": 9,
         "notice": 3
       },
-      "total": 37,
+      "total": 31,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=justice-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=justice-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (3 of 183 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=justice-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (3 of 172 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=justice-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
+        {
+          "id": "2026-26298",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-28",
+          "signed": null,
+          "number": null,
+          "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction",
+          "action": "Final rule; correction",
+          "abstract": "The Drug Enforcement Administration (DEA) is correcting a Final rule that appeared in the Federal Register on December 2, 2026. The DEA published a Final rule titled \"Special Registrations for Telemedicine and Limited State Telemedicine Registrations.\" The Final rule amends the DEA rules by establishing the Special Registration framework authorizing two sub-types of Special Registration: the…",
+          "significant": true,
+          "agencies": [
+            "Justice Department",
+            "Drug Enforcement Administration"
+          ],
+          "effective": "2027-01-01",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26298.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
         {
           "id": "2026-25349",
           "kind": "final_rule",
@@ -769,31 +787,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24913.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-24581",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-03",
-          "signed": null,
-          "number": null,
-          "title": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
-          "action": "Proposed rule.",
-          "abstract": "The Department of Justice (\"Department\") proposes to amend regulations setting forth national standards for adult prisons and jails, lockups, community confinement facilities, and juvenile facilities that were issued by the Department in 2012 pursuant to the Prison Rape Elimination Act of 2003. The proposed rule would amend the national standards to eliminate gender ideology; ensure the…",
-          "significant": true,
-          "agencies": [
-            "Justice Department"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-04",
-          "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24581.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-the-interior",
@@ -801,22 +796,111 @@
       "title": "Secretary of the Interior",
       "department": "Department of the Interior",
       "counts": {
-        "proposed_rule": 20,
-        "final_rule": 13,
+        "proposed_rule": 22,
+        "final_rule": 14,
         "notice": 2
       },
-      "total": 35,
+      "total": 38,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=interior-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=interior-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (2 of 343 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=interior-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (2 of 350 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=interior-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
+        {
+          "id": "2026-26242",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-28",
+          "signed": null,
+          "number": null,
+          "title": "Off-Highway Vehicles",
+          "action": "Proposed rule.",
+          "abstract": "The Bureau of Land Management (BLM) proposes to revise and rename its Off-Road Vehicle regulations and make conforming updates to align with an Executive order entitled--Removing Unnecessary and Counterproductive Restrictions on Access to Federal Lands. The BLM invites public comment on all aspects of this proposed rule.",
+          "significant": null,
+          "agencies": [
+            "Interior Department",
+            "Land Management Bureau"
+          ],
+          "effective": null,
+          "commentsClose": "2027-02-26",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26242/off-highway-vehicles",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26242.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26136",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
+          "action": "Final rule.",
+          "abstract": "The Department of the Interior (the Department or DOI), acting through the Bureau of Ocean Energy Management (BOEM), is amending its existing risk management and financial assurance regulations. DOI has reunified the Bureau of Ocean Energy Management and the Bureau of Safety and Environmental Enforcement into the Marine Minerals Administration. The major amendments in this rule include:…",
+          "significant": true,
+          "agencies": [
+            "Interior Department",
+            "Ocean Energy Management Bureau"
+          ],
+          "effective": "2027-02-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26136.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26076",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Revisions to the Safety and Environmental Management Systems Regulations",
+          "action": "Proposed rule.",
+          "abstract": "The Department of the Interior (DOI), through the Marine Minerals Administration (MMA), is proposing to update the Safety and Environmental Management Systems (SEMS) regulations. This includes updating four documents previously incorporated by reference (IBR) and adding two new IBR documents, along with modifications to the regulatory text to reinforce risk awareness and controls, which are…",
+          "significant": false,
+          "agencies": [
+            "Interior Department",
+            "Safety and Environmental Enforcement Bureau"
+          ],
+          "effective": null,
+          "commentsClose": "2027-02-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26076.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25904",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-21",
+          "signed": null,
+          "number": null,
+          "title": "Regulations for Grazing Administration, Exclusive of Alaska",
+          "action": "Final rule.",
+          "abstract": "The Bureau of Land Management (BLM) and Office of Hearings and Appeals (OHA) have issued a final rule, Grazing Administration-- Exclusive of Alaska, to revise the regulations that administer the BLM's grazing program; establish a new part addressing land health management, with certain provisions relocated from existing regulations; and make conforming updates to the regulations that govern…",
+          "significant": true,
+          "agencies": [
+            "Interior Department",
+            "Land Management Bureau"
+          ],
+          "effective": "2027-01-20",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25904.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
         {
           "id": "2026-24825",
           "kind": "proposed_rule",
@@ -859,98 +943,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24642.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-24304",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-11-30",
-          "signed": null,
-          "number": null,
-          "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
-          "action": "Proposed rule.",
-          "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the streaked horned lark (Eremophila alpestris strigata), a subspecies of grassland songbird from Oregon and Washington, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). After a review of the best scientific and commercial data available, we find that…",
-          "significant": null,
-          "agencies": [
-            "Interior Department",
-            "Fish and Wildlife Service"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-29",
-          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24304.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-24292",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-11-30",
-          "signed": null,
-          "number": null,
-          "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Piebald Madtom",
-          "action": "Proposed rule.",
-          "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the piebald madtom (Noturus gladiator), a fish species from Mississippi and Tennessee, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the piebald madtom. After a review of…",
-          "significant": false,
-          "agencies": [
-            "Interior Department",
-            "Fish and Wildlife Service"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-29",
-          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24292/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24292.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-24221",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-11-30",
-          "signed": null,
-          "number": null,
-          "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With a Section 4(d) Rule for Blanding's Turtle",
-          "action": "Proposed rule.",
-          "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Blanding's turtle (Emydoidea blandingii), a reptile species from 14 States in the midwestern and eastern regions of the United States and 3 Provinces in eastern Canada, as a threatened species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to…",
-          "significant": false,
-          "agencies": [
-            "Interior Department",
-            "Fish and Wildlife Service"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-29",
-          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24221/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-a-section-4d-rule-for",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24221.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-24220",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-11-30",
-          "signed": null,
-          "number": null,
-          "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
-          "action": "Proposed rule.",
-          "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Cascade torrent salamander (Rhyacotriton cascadae), a species endemic to the western slope of the Cascade Range in Washington and Oregon, and the Columbia torrent salamander (Rhyacotriton kezeri), a species endemic to the Coast Range in Washington and Oregon, as threatened species under the Endangered Species Act of 1973, as…",
-          "significant": false,
-          "agencies": [
-            "Interior Department",
-            "Fish and Wildlife Service"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-29",
-          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24220/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24220.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-agriculture",
@@ -958,157 +952,156 @@
       "title": "Secretary of Agriculture",
       "department": "Department of Agriculture",
       "counts": {
-        "notice": 9,
-        "proposed_rule": 18,
-        "final_rule": 21
+        "proposed_rule": 19,
+        "final_rule": 21,
+        "notice": 7
       },
-      "total": 48,
+      "total": 47,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=agriculture-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=agriculture-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (9 of 139 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=agriculture-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (7 of 136 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=agriculture-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25483",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-15",
-          "signed": null,
-          "number": null,
-          "title": "Notice of Request for Information (RFI): Public Input on Proposed Adjustments to the Release Schedules and Daily Release Times for Selected Agricultural Statistics Reports",
-          "action": "Request for comments.",
-          "abstract": "The National Agricultural Statistics Service (NASS) and the Office of the Chief Economist (OCE) are soliciting public input on two potential operational modifications to its principal statistical reporting program realigning the publication dates of the March, June, and September quarterly Grain Stocks reports from the final business day of the reference month to coincide with the subsequent…",
-          "significant": null,
-          "agencies": [
-            "Agriculture Department",
-            "National Agricultural Statistics Service"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-14",
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25483/notice-of-request-for-information-rfi-public-input-on-proposed-adjustments-to-the-release-schedules",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25483.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25153",
+          "id": "2026-26181",
           "kind": "proposed_rule",
           "kindText": "Proposed rule",
-          "date": "2026-12-11",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Olives Grown in California; Decreased Assessment Rate",
+          "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
           "action": "Proposed rule.",
-          "abstract": "This proposed rule would implement a recommendation from the California Olive Committee (Committee) to decrease the assessment rate established for the 2026 fiscal year and subsequent fiscal years from $24 to $19 per ton of assessable olives grown in California. The proposed assessment rate would remain in effect indefinitely until modified, suspended, or terminated.",
+          "abstract": "The Secretary of Agriculture is authorized by section 1614(c)(5) of the Agricultural Act of 2014 as amended (Act) to conduct mandatory surveys of dairy product manufacturing costs and dairy product yield information and publish the results biennially. This proposed rule offers procedures for the U.S. Department of Agriculture (USDA) Agricultural Marketing Service (AMS) to implement a Mandatory…",
           "significant": null,
           "agencies": [
             "Agriculture Department",
             "Agricultural Marketing Service"
           ],
           "effective": null,
-          "commentsClose": "2027-01-11",
-          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25153/olives-grown-in-california-decreased-assessment-rate",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25153.pdf",
+          "commentsClose": "2027-02-08",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26181.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-24946",
+          "id": "2026-26010",
           "kind": "proposed_rule",
           "kindText": "Proposed rule",
-          "date": "2026-12-09",
+          "date": "2026-12-22",
           "signed": null,
           "number": null,
-          "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
+          "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
           "action": "Proposed rule.",
-          "abstract": "The Agricultural Marketing Service (AMS), Federal Grain Inspection Service (FGIS or Service) invites comments on a proposal to amend its pulse and other commodity inspection user fee regulations to adopt standardized AMS user-fee calculations beginning in FY 2028. This proposed rulemaking would also make specified conforming changes and a technical change to the regulations. Currently, AMS…",
+          "abstract": "This rule proposes to improve SNAP integrity by updating regulations for SNAP retailer eligibility, participation, and compliance through new eligibility criteria for nonfood stores and greater retailer eligibility verification measures at application as well as increased disqualification periods and civil money penalty amounts for SNAP retailer violations to ensure all SNAP retailers…",
+          "significant": true,
+          "agencies": [
+            "Agriculture Department",
+            "Food and Nutrition Administration"
+          ],
+          "effective": null,
+          "commentsClose": "2027-02-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26010.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25937",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-21",
+          "signed": null,
+          "number": null,
+          "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
+          "action": "2027 sunset review and substance renewals.",
+          "abstract": "This document announces the renewal of 50 substances listed on the National List of Allowed and Prohibited Substances within the U.S. Department of Agriculture's organic regulations. This document reflects the outcome of the 2027 sunset review process and addresses recommendations submitted to the Secretary of Agriculture, through the Agricultural Marketing Service's National Organic Program,…",
           "significant": null,
           "agencies": [
             "Agriculture Department",
             "Agricultural Marketing Service"
           ],
           "effective": null,
-          "commentsClose": "2027-01-08",
-          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24946/process-for-establishing-commodity-inspection-service-rates-other-than-rice-and-grain-and-removal-of",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24946.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-24833",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-08",
-          "signed": null,
-          "number": null,
-          "title": "Rescission of the Western Order Regulation",
-          "action": "Direct final rule.",
-          "abstract": "This action removes the implementing regulation for the Federal milk marketing order, \"Milk in the Western Marketing Area.\" This milk marketing order was terminated on April 1, 2004, and its implementing regulation is obsolete. Removing the regulation will provide transparency and may reduce confusion for dairy producers, handlers, and other stakeholders.",
-          "significant": null,
-          "agencies": [
-            "Agriculture Department",
-            "Agricultural Marketing Service"
-          ],
-          "effective": "2027-02-08",
-          "commentsClose": "2027-01-07",
-          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24833/rescission-of-the-western-order-regulation",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24833.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-24827",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-08",
-          "signed": null,
-          "number": null,
-          "title": "Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate",
-          "action": "Final rule.",
-          "abstract": "This final rule implements a recommendation from the Texas Valley Citrus Committee to increase the assessment rate established for the 2025-2026 fiscal period and subsequent fiscal periods from $0.04 to $0.07 per 7/10-bushel carton or equivalent of oranges and grapefruit grown in Texas. The assessment rate will remain in effect indefinitely unless modified, suspended, or terminated.",
-          "significant": null,
-          "agencies": [
-            "Agriculture Department",
-            "Agricultural Marketing Service"
-          ],
-          "effective": "2027-01-07",
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24827/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24827.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25937.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-24771",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-07",
+          "id": "2026-25913",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-21",
           "signed": null,
           "number": null,
-          "title": "Horse Protection",
-          "action": "Proposed rule; extension of comment period.",
-          "abstract": "We are extending the comment period for a proposed rule to revise the regulations promulgated under the Horse Protection Act (the November 2026 proposed rule). On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the Horse Protection Act regulations (the May 2024 Horse…",
+          "title": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
+          "action": "Final rule.",
+          "abstract": "The rule extends the deadline for eligible producers and handlers to apply for OCCSP for the 2025 and 2026 program years until March 31, 2027.",
           "significant": null,
           "agencies": [
             "Agriculture Department",
-            "Animal and Plant Health Inspection Service"
+            "Commodity Credit Corporation"
           ],
-          "effective": "2026-11-13",
-          "commentsClose": "2026-12-31",
-          "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+          "effective": "2026-12-21",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25913.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25892",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-21",
+          "signed": null,
+          "number": null,
+          "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+          "action": "Proposed rule; Extension of comment period.",
+          "abstract": "The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 91 FR 79788. This action extends the public comment period by 30 days from January 4, 2027, to February 2, 2027,…",
+          "significant": true,
+          "agencies": [
+            "Agriculture Department",
+            "Food and Nutrition Administration"
+          ],
+          "effective": "2026-12-04",
+          "commentsClose": "2027-02-02",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25892.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25780",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-18",
+          "signed": null,
+          "number": null,
+          "title": "National Institute of Food and Agriculture Student Trainee Grants",
+          "action": "Final rule; request for comments.",
+          "abstract": "This final rule establishes eligibility requirements for federally funded trainee support under programs administered by National Institute of Food and Agriculture (NIFA). Under this rule, student stipends and related trainee expenses funded throughout competitive NIFA grant programs and cooperative agreements may be awarded only to U.S. citizens, U.S. nationals, and lawful permanent…",
+          "significant": null,
+          "agencies": [
+            "Agriculture Department",
+            "National Institute of Food and Agriculture"
+          ],
+          "effective": "2027-01-19",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25780/national-institute-of-food-and-agriculture-student-trainee-grants",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25780.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-commerce",
@@ -1116,54 +1109,33 @@
       "title": "Secretary of Commerce",
       "department": "Department of Commerce",
       "counts": {
-        "notice": 105,
-        "final_rule": 67,
-        "proposed_rule": 21
+        "final_rule": 80,
+        "notice": 95,
+        "proposed_rule": 20
       },
-      "total": 193,
+      "total": 195,
+      "routine": 61,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=commerce-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=commerce-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (105 of 702 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=commerce-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (95 of 696 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=commerce-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25733",
+          "id": "2026-26339",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-17",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Forensic Practices in Deepfake Detection",
-          "action": "Notice; Request for Information (RFI).",
-          "abstract": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including real-world experience with deepfakes, the limitations of current detection…",
-          "significant": null,
-          "agencies": [
-            "Commerce Department",
-            "National Institute of Standards and Technology"
-          ],
-          "effective": null,
-          "commentsClose": "2027-02-16",
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25733.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25728",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-17",
-          "signed": null,
-          "number": null,
-          "title": "Welded Stainless Line and Pressure Pipe From the Republic of Türkiye: Preliminary Affirmative Countervailing Duty Determination and Alignment of Final Determination With Final Antidumping Duty Determination",
+          "title": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
           "action": null,
-          "abstract": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters welded stainless line and pressure pipe (welded stainless pipe) from the Republic of T[uuml]rkiye (T[uuml]rkiye). The period of investigation is January 1, 2025, through December 31, 2025. Interested parties are invited to comment on this preliminary…",
+          "abstract": "On December 11, 2026, the U.S. Court of International Trade (CIT) issued its final judgment in Ellwood City Forge Co., et al. v. United States, Consol. Court No. 21-00077, sustaining the Department of Commerce's (Commerce) third remand redetermination pertaining to the antidumping duty (AD) investigation of forged steel fluid end blocks from Germany covering the period of investigation (POI)…",
           "significant": null,
           "agencies": [
             "Commerce Department",
@@ -1171,21 +1143,87 @@
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25728/welded-stainless-line-and-pressure-pipe-from-the-republic-of-trkiye-preliminary-affirmative",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25728.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26339/forged-steel-fluid-end-blocks-from-germany-notice-of-court-decision-not-in-harmony-with-the-final",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26339.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25727",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-17",
+          "id": "2026-26338",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Welded Stainless Line and Pressure Pipe From India: Preliminary Affirmative Countervailing Duty Determination and Alignment of Final Determination With Final Antidumping Duty Determination",
+          "title": "Reef Fish Fishery of the Gulf of America; Removing Outdated Regulatory Requirements Regarding Descending Devices and Venting Tools",
+          "action": "Final rule.",
+          "abstract": "By this final rule, NMFS removes an outdated regulatory requirement that commercial and recreational fishermen have a descending device or a venting tool on the vessel and ready for use when fishing for federally managed reef fish species in the Gulf of America (Gulf) exclusive economic zone. That regulatory requirement expired January 14, 2026, and thus is no longer in effect. This final rule…",
+          "significant": null,
+          "agencies": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ],
+          "effective": "2026-12-28",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26338/reef-fish-fishery-of-the-gulf-of-america-removing-outdated-regulatory-requirements-regarding",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26338.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26312",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-28",
+          "signed": null,
+          "number": null,
+          "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement; Correction",
+          "action": "Proposed rule; request for comments; correction.",
+          "abstract": "This document corrects the contact information to a proposed rule published in the Federal Register of December 1, 2026, regarding Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement.",
+          "significant": null,
+          "agencies": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ],
+          "effective": null,
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26312/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26312.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26220",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
+          "action": "Final rule.",
+          "abstract": "NMFS issues regulations to implement management measures described in Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). For the deep-water grouper (DWG) complex, this final rule revises the catch limits, sets a recreational annual catch limit (ACL), and revises the recreational accountability measure (AM). Amendment 58B also revises the status…",
+          "significant": false,
+          "agencies": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ],
+          "effective": "2027-01-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26220.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26097",
+          "kind": "notice",
+          "kindText": "Notice",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Van-Type Trailers and Subassemblies Thereof From Mexico: Final Affirmative Determination of Sales at Less Than Fair Value",
           "action": null,
-          "abstract": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters of welded stainless line and pressure pipe (welded stainless pipe) from India. The period of investigation is January 1, 2025, through December 31, 2025. Interested parties are invited to comment on this preliminary determination.",
+          "abstract": "The U.S. Department of Commerce (Commerce) determines that van-type trailers and subassemblies thereof (van-type trailers) from Mexico are being, or are likely to be, sold in the United States at less than fair value (LTFV). The period of investigation (POI) is October 1, 2024, through September 30, 2025.",
           "significant": null,
           "agencies": [
             "Commerce Department",
@@ -1193,63 +1231,19 @@
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25727/welded-stainless-line-and-pressure-pipe-from-india-preliminary-affirmative-countervailing-duty",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25727.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26097/van-type-trailers-and-subassemblies-thereof-from-mexico-final-affirmative-determination-of-sales-at",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26097.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25715",
+          "id": "2026-26093",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-17",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Tin Mill Products From the Republic of Türkiye: Postponement of Final Determination of Sales at Less Than Fair Value Investigation and Extension of Provisional Measures",
-          "action": null,
-          "abstract": "The U.S. Department of Commerce (Commerce) is postponing the deadline for issuing the final determination in the less-than-fair- value (LTFV) investigation of tin mill products from the Republic of T[uuml]rkiye (T[uuml]rkiye) until March 25, 2027, and is extending the provisional measures from a four-month period to a period of not more than six months.",
-          "significant": null,
-          "agencies": [
-            "Commerce Department",
-            "International Trade Administration"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25715/tin-mill-products-from-the-republic-of-trkiye-postponement-of-final-determination-of-sales-at-less",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25715.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25623",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-16",
-          "signed": null,
-          "number": null,
-          "title": "Certain Softwood Lumber Products From Canada: Notice of Panel Decision Not in Harmony With Final Affirmative Antidumping Duty Determination Decision; Notice of Amended Final Determination; Notice of Amended Order",
-          "action": null,
-          "abstract": "On November 17, 2026, the North American Free Trade Agreement (NAFTA) Secretariat issued a Notice of Final Panel Action regarding its November 6, 2026, final decision in Certain Softwood Lumber Products from Canada, NAFTA File No. USA-CDA-2017-1904-03, sustaining in full the U.S. Department of Commerce's (Commerce) second remand redetermination in the antidumping duty (AD) investigation on…",
-          "significant": null,
-          "agencies": [
-            "Commerce Department",
-            "International Trade Administration"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25623/certain-softwood-lumber-products-from-canada-notice-of-panel-decision-not-in-harmony-with-final",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25623.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25528",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-15",
-          "signed": null,
-          "number": null,
-          "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From India: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
+          "title": "Certain Railway Tank Cars and Subassemblies Thereof from Mexico: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
           "action": null,
           "abstract": null,
           "significant": null,
@@ -1259,14 +1253,12 @@
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25528/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-india-postponement-of",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25528.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26093/certain-railway-tank-cars-and-subassemblies-thereof-from-mexico-postponement-of-preliminary",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26093.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 58,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-labor",
@@ -1274,22 +1266,89 @@
       "title": "Secretary of Labor",
       "department": "Department of Labor",
       "counts": {
+        "proposed_rule": 11,
         "final_rule": 13,
-        "proposed_rule": 8,
         "notice": 2
       },
-      "total": 23,
+      "total": 26,
+      "routine": 2,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=labor-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=labor-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (2 of 121 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=labor-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (2 of 117 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=labor-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
+        {
+          "id": "2026-26294",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-28",
+          "signed": null,
+          "number": null,
+          "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+          "action": "Proposed rule; request for comments.",
+          "abstract": "OSHA is proposing to add an additional controlled negative pressure (CNP) REDON quantitative fit testing protocol to its Respiratory Protection standard (29 CFR 1910.134). Employers in the general industry, maritime industry, and construction industry would be able to use this new protocol. The proposed protocol is a variation of the existing OSHA-accepted CNP REDON protocol. The proposed…",
+          "significant": false,
+          "agencies": [
+            "Labor Department",
+            "Occupational Safety and Health Administration"
+          ],
+          "effective": null,
+          "commentsClose": "2027-02-26",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26294.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26192",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Proposed Exemption for Relationship Banking and Brokerage",
+          "action": "Notice of proposed class exemption.",
+          "abstract": "This document gives notice of a proposed prohibited transaction class exemption. The exemption would allow an individual (and certain family members) to receive benefits from a bank or broker- dealer through a program that takes into account the individual's IRA or similar account to determine the amount or type of such benefits. These transactions otherwise would violate the prohibited…",
+          "significant": null,
+          "agencies": [
+            "Labor Department",
+            "Employee Benefits Security Administration"
+          ],
+          "effective": null,
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26192.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26032",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Association Health Plans Under ERISA",
+          "action": "Proposed rule.",
+          "abstract": "This document contains a proposed regulation under Title I of the Employee Retirement Income Security Act (ERISA) that would clarify the criteria under ERISA section 3(5) for determining when employers who have joined together constitute a \"group or association of employers\" that is treated as the sole \"employer\" sponsor of a single multiple employer \"employee welfare benefit plan\" and \"group…",
+          "significant": null,
+          "agencies": [
+            "Labor Department",
+            "Employee Benefits Security Administration"
+          ],
+          "effective": null,
+          "commentsClose": "2027-02-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26032.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
         {
           "id": "2026-25257",
           "kind": "final_rule",
@@ -1356,76 +1415,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25049.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-23936",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-11-24",
-          "signed": null,
-          "number": null,
-          "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
-          "action": "Proposed rule.",
-          "abstract": "In this proposed rule, the Department of Labor (Department) clarifies the fiduciary duty of loyalty under the Employee Retirement Income Security Act of 1974 (ERISA). The proposed rule affirms that ERISA's duty of loyalty requires fiduciaries to act with the exclusive purpose of ensuring retirement security and providing promised benefits to plan participants and their beneficiaries. The…",
-          "significant": true,
-          "agencies": [
-            "Labor Department",
-            "Employee Benefits Security Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-25",
-          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23936.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-23777",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-11-23",
-          "signed": null,
-          "number": null,
-          "title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
-          "action": "Final rule.",
-          "abstract": "This final rule rescinds the analysis for determining employee or independent contractor status under the Fair Labor Standards Act (FLSA or Act) set forth in the Department of Labor's (Department) regulations and replaces it with an analysis similar to what it published in a final rule promulgated in 2021, with several modifications and enhancements. In addition, this final rule amends…",
-          "significant": true,
-          "agencies": [
-            "Labor Department",
-            "Wage and Hour Division"
-          ],
-          "effective": "2027-01-22",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23777.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-23465",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-11-18",
-          "signed": null,
-          "number": null,
-          "title": "Proposed QPAM Re-Eligibility Options After Disqualification (QROAD) Class Prohibited Transaction Exemption",
-          "action": "Notice of proposed class prohibited transaction exemption.",
-          "abstract": "This document gives notice of a proposed class prohibited transaction exemption (PTE). This proposed QROAD class PTE (Proposed QROAD Class Exemption) would allow certain qualified professional asset managers (QPAMs) to continue relying on PTE 84-14, known as the QPAM Class Exemption, even after an event that would otherwise make them ineligible under Section I(g) of that exemption. To use this…",
-          "significant": null,
-          "agencies": [
-            "Labor Department",
-            "Employee Benefits Security Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-19",
-          "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23465/proposed-qpam-re-eligibility-options-after-disqualification-qroad-class-prohibited-transaction",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23465.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 2,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-health-and-human-services",
@@ -1433,98 +1424,33 @@
       "title": "Secretary of Health and Human Services",
       "department": "Department of Health and Human Services",
       "counts": {
-        "notice": 64,
-        "final_rule": 67,
-        "proposed_rule": 30
+        "notice": 65,
+        "final_rule": 70,
+        "proposed_rule": 31
       },
-      "total": 161,
+      "total": 166,
+      "routine": 32,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=health-and-human-services-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=health-and-human-services-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (64 of 483 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=health-and-human-services-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (65 of 479 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=health-and-human-services-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25678",
+          "id": "2026-26324",
           "kind": "notice",
           "kindText": "Notice",
-          "date": "2026-12-17",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Determination That Fluosol (20% Intravascular Perfluorochemical Emulsion) Was Withdrawn From Sale for Reasons of Safety or Effectiveness",
-          "action": "Notice.",
-          "abstract": "The Food and Drug Administration (FDA, Agency, or we) has determined that Fluosol (20% Intravascular Perfluorochemical Emulsion) was withdrawn from sale for reasons of safety or effectiveness. The Agency will not accept or approve abbreviated new drug applications (ANDAs) for Fluosol (20% Intravascular Perfluorochemical Emulsion).",
-          "significant": null,
-          "agencies": [
-            "Health and Human Services Department",
-            "Food and Drug Administration"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25678/determination-that-fluosol-20-intravascular-perfluorochemical-emulsion-was-withdrawn-from-sale-for",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25678.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25629",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-17",
-          "signed": null,
-          "number": null,
-          "title": "Authorization of Emergency Use of an In Vitro Diagnostic Device in Response to an Outbreak of Mpox; Availability",
-          "action": "Notice.",
-          "abstract": "The Food and Drug Administration (FDA or Agency) is announcing the issuance of an Emergency Use Authorization (EUA) (the Authorization) under the Federal Food, Drug, and Cosmetic Act (FD&C Act) in response to an outbreak of mpox. FDA has issued an Authorization for an in vitro diagnostic device, cobas liat Lesion panel nucleic acid test, for the simultaneous qualitative detection and…",
-          "significant": null,
-          "agencies": [
-            "Health and Human Services Department",
-            "Food and Drug Administration"
-          ],
-          "effective": "2026-11-20",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25629/authorization-of-emergency-use-of-an-in-vitro-diagnostic-device-in-response-to-an-outbreak-of-mpox",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25629.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25598",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-16",
-          "signed": null,
-          "number": null,
-          "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
+          "title": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
           "action": "Notice of availability.",
-          "abstract": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.\" This draft guidance discusses stability considerations for drugs, addresses data to support the shelf life of a drug product and retest period or shelf life of its associated…",
-          "significant": null,
-          "agencies": [
-            "Health and Human Services Department",
-            "Food and Drug Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2027-02-16",
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25598.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25589",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-16",
-          "signed": null,
-          "number": null,
-          "title": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
-          "action": "Notice of availability.",
-          "abstract": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This guidance document provides a compliance policy for and information about certain devices regulated under the Federal Food, Drug, and Cosmetic Act (FD&C Act),…",
+          "abstract": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria.\" The guidance document provides blood establishments that collect blood and blood components with FDA's revised recommendations to reduce the risk of transfusion- transmitted malaria (TTM). Specifically, the guidance…",
           "significant": null,
           "agencies": [
             "Health and Human Services Department",
@@ -1532,57 +1458,121 @@
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25589.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26324.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25439",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-15",
-          "signed": null,
-          "number": null,
-          "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
-          "action": "Proposed rule.",
-          "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the list of bulk drug substances that can be used in compounding under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (the 503A Bulks List). Based on the results of FDA's scientific evaluations of information available at this time, and consultation with the Pharmacy Compounding Advisory…",
-          "significant": false,
-          "agencies": [
-            "Health and Human Services Department",
-            "Food and Drug Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2027-02-16",
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25439.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25282",
+          "id": "2026-26199",
           "kind": "final_rule",
           "kindText": "Final rule",
-          "date": "2026-12-11",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
+          "title": "Further Reducing Bureaucracy and Burden From the Administration for Native Americans",
+          "action": "Final rule.",
+          "abstract": "The Department of Health and Human Services, Administration for Children and Families further amends the Native American Programs Act regulations to streamline the part.",
+          "significant": null,
+          "agencies": [
+            "Health and Human Services Department",
+            "Children and Families Administration"
+          ],
+          "effective": "2027-02-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26199/further-reducing-bureaucracy-and-burden-from-the-administration-for-native-americans",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26199.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26196",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+          "action": "Final rule.",
+          "abstract": "This rule, Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals, removes the Care and Treatment of Mentally Ill Nationals of the United States, Returned from Foreign Countries regulations to streamline regulations and to renumber the regulations under a different Part.",
+          "significant": null,
+          "agencies": [
+            "Health and Human Services Department",
+            "Children and Families Administration"
+          ],
+          "effective": "2027-02-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26196/reducing-bureaucracy-and-burden-for-the-repatriation-of-mentally-ill-nationals",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26196.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26195",
+          "kind": "notice",
+          "kindText": "Notice",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Determination That VELTASSA (Patiromer) Powder for Oral Suspension, Equivalent to 25.2 Grams, Was Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
+          "action": "Notice.",
+          "abstract": "The Food and Drug Administration (FDA, Agency, or we) has determined that VELTASSA (patiromer) powder for oral suspension, equivalent to (EQ) 25.2 grams (g), was not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for patiromer powder for oral suspension, EQ 25.2 g, if all other legal and…",
+          "significant": null,
+          "agencies": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ],
+          "effective": null,
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26195/determination-that-veltassa-patiromer-powder-for-oral-suspension-equivalent-to-252-grams-was-not",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26195.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26168",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction",
           "action": "Final rule; correction.",
-          "abstract": "This document corrects a technical error in the regulation text of the final rule entitled, \"Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity\" that was published in the Federal Register on October 28, 2026, and has a stated effective date of December 28, 2026.",
-          "significant": true,
+          "abstract": "This document corrects a typographical error in the final rule that appeared in the November 9, 2026 Federal Register titled \"Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics,…",
+          "significant": null,
+          "agencies": [
+            "Health and Human Services Department",
+            "Centers for Medicare & Medicaid Services"
+          ],
+          "effective": "2026-12-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26168.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26079",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Alerts",
+          "action": "Notification of intent to develop regulations.",
+          "abstract": "In accordance with section 205 of the Health Insurance Portability and Accountability Act of 1996 (HIPAA), this annual notification solicits proposals and recommendations for developing new, or modifying existing, safe harbor provisions under section 1128B(b) of the Social Security Act (the Act), the Federal anti-kickback statute, as well as developing new OIG Special Fraud Alerts.",
+          "significant": null,
           "agencies": [
             "Health and Human Services Department"
           ],
-          "effective": "2026-12-28",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25282.pdf",
+          "effective": null,
+          "commentsClose": "2027-02-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26079/solicitation-of-proposals-for-new-and-modified-safe-harbors-and-special-fraud-alerts",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26079.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 30,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-housing-and-urban-development",
@@ -1591,17 +1581,18 @@
       "department": "Department of Housing and Urban Development",
       "counts": {
         "final_rule": 4,
-        "notice": 4
+        "notice": 3
       },
-      "total": 8,
+      "total": 7,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=housing-and-urban-development-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=housing-and-urban-development-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (4 of 72 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=housing-and-urban-development-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (3 of 63 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=housing-and-urban-development-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -1731,9 +1722,7 @@
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-transportation",
@@ -1741,156 +1730,156 @@
       "title": "Secretary of Transportation",
       "department": "Department of Transportation",
       "counts": {
-        "notice": 9,
-        "proposed_rule": 133,
-        "final_rule": 147
+        "proposed_rule": 138,
+        "final_rule": 147,
+        "notice": 11
       },
-      "total": 289,
+      "total": 296,
+      "routine": 216,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=transportation-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=transportation-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (9 of 275 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=transportation-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (11 of 295 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=transportation-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25729",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-17",
+          "id": "2026-26356",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Transportation Management Systems Data Translation Tool; Request for Information",
-          "action": "Request for Information (RFI).",
-          "abstract": "The U.S. Department of Transportation's Office of the Assistant Secretary for Research and Technology (OST-R) seeks industry feedback on creating an open-source data translation tool. This toolset would allow different operators such as State Transportation Management Centers (TMC) and State Transportation Data Systems and authorized third parties to share near real time transportation data…",
-          "significant": null,
+          "title": "Procurement, Management, and Administration of Engineering and Design Related Services; Withdrawal",
+          "action": "Notice of proposed rulemaking; withdrawal.",
+          "abstract": "FHWA withdraws its January 30, 2024 notice of proposed rulemaking (NPRM), which proposed to revise FHWA's regulations governing the procurement, management, and administration of engineering- and design-related services on FHWA-funded projects. FHWA will reflect this withdrawal in the next Unified Agenda of Regulatory and Deregulatory Actions (Unified Agenda).",
+          "significant": false,
           "agencies": [
-            "Transportation Department"
+            "Transportation Department",
+            "Federal Highway Administration"
           ],
           "effective": null,
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25729/transportation-management-systems-data-translation-tool-request-for-information",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25729.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26356/procurement-management-and-administration-of-engineering-and-design-related-services-withdrawal",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26356.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25561",
+          "id": "2026-26340",
           "kind": "final_rule",
           "kindText": "Final rule",
-          "date": "2026-12-16",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA",
+          "title": "Hazardous Materials: Harmonization With International Standards",
           "action": "Final rule.",
-          "abstract": "This action amends restricted area R-5801 at United States (U.S.) Army, Letterkenny Army Depot (LEAD), Chambersburg, PA by expanding the time of designation for R-5801 to include Saturdays from 0800-1600 local time. This action also adds a controlling agency description to both R-5801 and R-5803. This action does not revoke restricted area R-5803 as proposed in the notice of proposed…",
+          "abstract": "PHMSA is amending the Hazardous Materials Regulations (HMR) to maintain alignment with the latest international standards. These amendments update certain proper shipping names, hazard classes, packing groups, special provisions, packaging authorizations, air transport quantity limitations, and vessel stowage requirements. PHMSA is also withdrawing the related Notice of Enforcement Policy…",
           "significant": false,
+          "agencies": [
+            "Transportation Department",
+            "Pipeline and Hazardous Materials Safety Administration"
+          ],
+          "effective": "2027-01-27",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26340.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26178",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines; Correction",
+          "action": "Notice of advisory committee meetings; correction.",
+          "abstract": "This document corrects a notice extending to January 4, 2027, the public comment period following the public advisory committee meetings on the \"Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines\" proposed rule.",
+          "significant": true,
+          "agencies": [
+            "Transportation Department",
+            "Pipeline and Hazardous Materials Safety Administration"
+          ],
+          "effective": "2026-12-23",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26178/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines-correction",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26178.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26135",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
+          "action": "Final rule.",
+          "abstract": "This final rule completes the establishment of safety standards for Tier III (high-speed) passenger equipment and modernizes and updates safety requirements generally applicable to all passenger equipment. The rule implements safety requirements mandated by the Infrastructure Investment and Jobs Act (IIJA), including regulations that are necessary for the implementation of high-speed rail…",
+          "significant": false,
+          "agencies": [
+            "Transportation Department",
+            "Federal Railroad Administration"
+          ],
+          "effective": "2027-02-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26135.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26084",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA",
+          "action": "Notice of availability and request for comments.",
+          "abstract": "The FAA proposes to designate certain Safety Management System (SMS) reports, data, and information as protected from public disclosure when an aviation organization voluntarily provides the information to the agency. Specifically, the FAA proposes to expand information protections under the United States Code (U.S.C.) of voluntarily-provided SMS-related data and designate it as protected…",
+          "significant": null,
           "agencies": [
             "Transportation Department",
             "Federal Aviation Administration"
           ],
-          "effective": "2027-02-18",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25561.pdf",
+          "effective": null,
+          "commentsClose": "2027-01-29",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26084.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25470",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-15",
+          "id": "2026-26037",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-22",
           "signed": null,
           "number": null,
-          "title": "New York City Idling Rules; Petition for Determination of Preemption",
-          "action": "Notice of petition for determination of preemption; request for comments.",
-          "abstract": "FMCSA requests comments on a petition submitted by the American Bus Association, Inc. (ABA) and the United Motorcoach Association (UMA) requesting a determination that the City of New York's engine idling regulations (NYC Idling Rules), as applied to passenger-carrying commercial motor vehicles (CMVs), are preempted by Federal law. FMCSA has placed the petition in the docket and requests…",
+          "title": "Updating Docket Clerk Address and Other Miscellaneous Revisions",
+          "action": "Notice of proposed rulemaking (NPRM).",
+          "abstract": "FRA proposes to revise sections throughout its regulations to update the address of the DOT Docket Clerk, make non-substantive, conforming edits in sections to reference correctly \"Class I\" and \"Class IA\" brake tests and ensure regulatory uniformity, and make other miscellaneous revisions.",
           "significant": null,
           "agencies": [
             "Transportation Department",
-            "Federal Motor Carrier Safety Administration"
+            "Federal Railroad Administration"
           ],
           "effective": null,
-          "commentsClose": "2027-01-14",
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25470/new-york-city-idling-rules-petition-for-determination-of-preemption",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25470.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25469",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-15",
-          "signed": null,
-          "number": null,
-          "title": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment",
-          "action": "Final rule; technical amendment.",
-          "abstract": "In a final rule published in the Federal Register on June 22, 2026, FMCSA amended the Federal Motor Carrier Safety Regulations to rescind the requirement that a copy of the electronic logging device (ELD) operator's manual be kept in each commercial motor vehicle (CMV). FMCSA reinstates the prior paragraph numbering for administrative reasons.",
-          "significant": false,
-          "agencies": [
-            "Transportation Department",
-            "Federal Motor Carrier Safety Administration"
-          ],
-          "effective": "2026-12-15",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25469.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25468",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-15",
-          "signed": null,
-          "number": null,
-          "title": "Fees for Commercial Driver's License Information System",
-          "action": "Final rule.",
-          "abstract": "FMCSA amends its commercial driver's license State compliance regulations to implement a user fee, as authorized by Congress in the \"Strengthening the Commercial Driver's License Information System Act,\" for a State driver licensing agency (SDLA) to access the Commercial Driver's License Information System (CDLIS). The fees will be collected by the American Association of Motor Vehicle…",
-          "significant": false,
-          "agencies": [
-            "Transportation Department",
-            "Federal Motor Carrier Safety Administration"
-          ],
-          "effective": "2027-02-16",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25468/fees-for-commercial-drivers-license-information-system",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25468.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25467",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-12-15",
-          "signed": null,
-          "number": null,
-          "title": "Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2026)",
-          "action": "Supplemental notice of proposed rulemaking (SNPRM).",
-          "abstract": "This document supplements FMCSA's November 2025 notice of proposed rulemaking (NPRM) to incorporate by reference the April 1, 2025 edition of the Commercial Vehicle Safety Alliance (CVSA) Out-of- Service Criteria (OOSC) for inspections of shipments of transuranic waste and highway route-controlled quantities (HRCQs) of radioactive material (RAM). This action is being taken to incorporate by…",
-          "significant": false,
-          "agencies": [
-            "Transportation Department",
-            "Federal Motor Carrier Safety Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2027-01-14",
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25467/incorporation-by-reference-north-american-standard-out-of-service-criteria-hazardous-materials",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25467.pdf",
+          "commentsClose": "2027-01-21",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26037/updating-docket-clerk-address-and-other-miscellaneous-revisions",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26037.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 220,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-energy",
@@ -1898,22 +1887,128 @@
       "title": "Secretary of Energy",
       "department": "Department of Energy",
       "counts": {
-        "final_rule": 5,
+        "final_rule": 8,
         "proposed_rule": 2,
         "notice": 7
       },
-      "total": 14,
+      "total": 17,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=energy-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=energy-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (7 of 413 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=energy-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (7 of 404 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=energy-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
+        {
+          "id": "2026-26018",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activities",
+          "action": "Direct final rule; further delay of effective date.",
+          "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activities,\" published on May 16, 2025.",
+          "significant": false,
+          "agencies": [
+            "Energy Department"
+          ],
+          "effective": "2027-06-21",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26018/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26018.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26017",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+          "action": "Direct final rule; further delay of effective date.",
+          "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
+          "significant": true,
+          "agencies": [
+            "Energy Department"
+          ],
+          "effective": "2027-06-21",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26017.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26016",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance",
+          "action": "Direct final rule; further delay of effective date.",
+          "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance,\" published on May 16, 2025.",
+          "significant": false,
+          "agencies": [
+            "Energy Department"
+          ],
+          "effective": "2027-06-21",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26016/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26016.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26015",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Rescinding Regulations Related to Nondiscrimination in Federally Assisted Programs or Activities (General Provisions)",
+          "action": "Direct final rule; further delay of effective date.",
+          "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations Related to Nondiscrimination in Federally Assisted Programs or Activities (General Provisions),\" published on May 16, 2025.",
+          "significant": false,
+          "agencies": [
+            "Energy Department"
+          ],
+          "effective": "2027-06-21",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26015/rescinding-regulations-related-to-nondiscrimination-in-federally-assisted-programs-or-activities",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26015.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-25906",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-21",
+          "signed": null,
+          "number": null,
+          "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+          "action": "Notice of proposed rulemaking; request for comment.",
+          "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while…",
+          "significant": null,
+          "agencies": [
+            "Energy Department"
+          ],
+          "effective": null,
+          "commentsClose": "2027-01-20",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25906.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
         {
           "id": "2026-25535",
           "kind": "final_rule",
@@ -1935,119 +2030,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25535.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-25249",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-14",
-          "signed": null,
-          "number": null,
-          "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
-          "action": "Final rule.",
-          "abstract": "The U.S. Department of Energy (\"DOE\") is removing standards for consumer conventional cooking products issued in a direct final rule published on February 14, 2024, in compliance with a decision of the United States Court of Appeals for the Fifth Circuit.",
-          "significant": null,
-          "agencies": [
-            "Energy Department"
-          ],
-          "effective": "2026-12-14",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25249.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-23884",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-11-24",
-          "signed": null,
-          "number": null,
-          "title": "Denial of Rehearing Requests by Operation of Law Under the Commission's Rules of Practice and Procedure",
-          "action": "Final rule.",
-          "abstract": "The Federal Energy Regulatory Commission (Commission) is revising its regulations addressing the circumstances under which a request for rehearing is denied absent Commission action within a particular time frame. Currently, the Commission's regulations provide that unless the Commission acts upon a request for rehearing within 30 days after the request is filed, the request is denied. As…",
-          "significant": null,
-          "agencies": [
-            "Energy Department",
-            "Federal Energy Regulatory Commission"
-          ],
-          "effective": "2026-12-24",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23884/denial-of-rehearing-requests-by-operation-of-law-under-the-commissions-rules-of-practice-and",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23884.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-21443",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-10-20",
-          "signed": null,
-          "number": null,
-          "title": "Authorizations for Certain Activities at Liquefied Natural Gas Plants",
-          "action": "Notice of proposed rulemaking.",
-          "abstract": "The Federal Energy Regulatory Commission proposes to revise its regulations to establish procedures for authorizing activities at liquefied natural gas plants without case-specific authorization orders under sections 3 or 7 of the Natural Gas Act.",
-          "significant": null,
-          "agencies": [
-            "Energy Department",
-            "Federal Energy Regulatory Commission"
-          ],
-          "effective": null,
-          "commentsClose": "2026-12-21",
-          "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21443/authorizations-for-certain-activities-at-liquefied-natural-gas-plants",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21443.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-21442",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-10-20",
-          "signed": null,
-          "number": null,
-          "title": "Environmental Review of Natural Gas Act Applications; Notice of Availability of Draft Policy Statement on Efficient Environmental Reviews of Natural Gas Project Applications",
-          "action": null,
-          "abstract": null,
-          "significant": null,
-          "agencies": [
-            "Energy Department",
-            "Federal Energy Regulatory Commission"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21442/environmental-review-of-natural-gas-act-applications-notice-of-availability-of-draft-policy",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21442.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-21437",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-10-20",
-          "signed": null,
-          "number": null,
-          "title": "Zushi Renewables, LLC; Notice of Preliminary Determination of a Qualifying Conduit Hydropower Facility and Soliciting Comments and Motions To Intervene",
-          "action": null,
-          "abstract": null,
-          "significant": null,
-          "agencies": [
-            "Energy Department",
-            "Federal Energy Regulatory Commission"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21437/zushi-renewables-llc-notice-of-preliminary-determination-of-a-qualifying-conduit-hydropower-facility",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21437.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-education",
@@ -2060,14 +2044,15 @@
         "notice": 5
       },
       "total": 12,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=education-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=education-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (5 of 54 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=education-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (5 of 55 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=education-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -2197,9 +2182,7 @@
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-veterans-affairs",
@@ -2211,14 +2194,15 @@
         "notice": 1
       },
       "total": 5,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=veterans-affairs-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=veterans-affairs-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (1 of 52 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=veterans-affairs-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (1 of 51 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=veterans-affairs-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -2327,9 +2311,7 @@
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "secretary-of-homeland-security",
@@ -2337,22 +2319,87 @@
       "title": "Secretary of Homeland Security",
       "department": "Department of Homeland Security",
       "counts": {
-        "final_rule": 89,
-        "notice": 38,
-        "proposed_rule": 23
+        "final_rule": 91,
+        "notice": 39,
+        "proposed_rule": 20
       },
       "total": 150,
+      "routine": 112,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=homeland-security-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=homeland-security-department&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (38 of 158 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=homeland-security-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (39 of 156 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=homeland-security-department&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
+        {
+          "id": "2026-26190",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Southern California Annual Firework Events for the Los Angeles Long Beach Captain of the Port Zone",
+          "action": "Notification of enforcement of regulation.",
+          "abstract": "The Coast Guard will enforce safety zones for annually reoccurring firework events taking place from December 31, 2026 through January 1, 2027 in the Los Angeles--Long Beach Captain of the Port Zone. This action is necessary and intended to provide for the safety of life and property on the navigable waterways during these events. During the enforcement periods, the operator of any vessel in…",
+          "significant": false,
+          "agencies": [
+            "Homeland Security Department",
+            "Coast Guard"
+          ],
+          "effective": null,
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26190/southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the-port-zone",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26190.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26175",
+          "kind": "notice",
+          "kindText": "Notice",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "action": "Notice of determination.",
+          "abstract": "The Secretary of Homeland Security has determined, pursuant to law, that it is necessary to waive certain laws, regulations, and other legal requirements in order to ensure the expeditious construction of barriers and roads in the vicinity of the international land border in the state of Arizona.",
+          "significant": null,
+          "agencies": [
+            "Homeland Security Department"
+          ],
+          "effective": "2026-12-23",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26175/determination-pursuant-to-section-102-of-the-illegal-immigration-reform-and-immigrant-responsibility",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26175.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26100",
+          "kind": "final_rule",
+          "kindText": "Final rule",
+          "date": "2026-12-22",
+          "signed": null,
+          "number": null,
+          "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
+          "action": "Final rule.",
+          "abstract": "The Department of Homeland Security (DHS) is removing regulations related to the Irish Peace Process and Cultural Training Program, which was established on October 30, 1998 and expired on September 30, 2008.",
+          "significant": null,
+          "agencies": [
+            "Homeland Security Department"
+          ],
+          "effective": "2026-12-22",
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26100.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
         {
           "id": "2026-25758",
           "kind": "notice",
@@ -2417,77 +2464,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25482.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-25352",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-14",
-          "signed": null,
-          "number": null,
-          "title": "Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL",
-          "action": "Temporary final rule.",
-          "abstract": "The Coast Guard is temporarily modifying the enforcement of the West Zone of the established security zone for navigable waters that encompass all waters of Lake Worth Lagoon and certain waters of the Intracoastal Waterway and the Atlantic Ocean surrounding the Mar-A- Lago Club and the Southern Boulevard Bridge in Palm Beach, Florida (FL). This temporary modification is needed to protect the…",
-          "significant": false,
-          "agencies": [
-            "Homeland Security Department",
-            "Coast Guard"
-          ],
-          "effective": "2026-12-14",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25352.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25329",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-14",
-          "signed": null,
-          "number": null,
-          "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
-          "action": "Notice.",
-          "abstract": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Lebanon for Temporary Protected Status (TPS). The designation of Lebanon is set to expire on November 27, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that…",
-          "significant": null,
-          "agencies": [
-            "Homeland Security Department",
-            "U.S. Citizenship and Immigration Services"
-          ],
-          "effective": "2027-02-12",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25329.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-25257",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-11",
-          "signed": null,
-          "number": null,
-          "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-          "action": "Temporary rule.",
-          "abstract": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial…",
-          "significant": null,
-          "agencies": [
-            "Homeland Security Department",
-            "Labor Department",
-            "Employment and Training Administration"
-          ],
-          "effective": "2026-12-10",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25257.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 112,
-      "stale": true
+      ]
     },
     {
       "id": "administrator-of-the-environmental-protection-agency",
@@ -2495,151 +2473,150 @@
       "title": "Administrator of the Environmental Protection Agency",
       "department": "Environmental Protection Agency",
       "counts": {
-        "final_rule": 59,
-        "proposed_rule": 52,
-        "notice": 6
+        "final_rule": 66,
+        "notice": 7,
+        "proposed_rule": 54
       },
-      "total": 117,
+      "total": 127,
+      "routine": 59,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=environmental-protection-agency&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=environmental-protection-agency&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (6 of 84 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=environmental-protection-agency&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (7 of 83 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=environmental-protection-agency&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
         {
-          "id": "2026-25691",
+          "id": "2026-26323",
           "kind": "final_rule",
           "kindText": "Final rule",
-          "date": "2026-12-17",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program; Withdrawal",
-          "action": "Withdrawal of direct final rule.",
-          "abstract": "Because the EPA received adverse comment, we are withdrawing the direct final rule titled, \"Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program,\" published on October 22, 2026.",
+          "title": "Alabama: Approval of State Coal Combustion Residuals Permit Program",
+          "action": "Availability of final decision.",
+          "abstract": "The Environmental Protection Agency (EPA or the Agency) is approving the Alabama coal combustion residuals (CCR) permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Alabama Department of Environmental Management (ADEM), EPA has determined that Alabama's partial CCR permit program meets the standard for…",
           "significant": null,
           "agencies": [
             "Environmental Protection Agency"
           ],
-          "effective": "2026-12-17",
+          "effective": "2027-01-27",
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25691/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25691.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26323/alabama-approval-of-state-coal-combustion-residuals-permit-program",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26323.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25688",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-17",
+          "id": "2026-26243",
+          "kind": "notice",
+          "kindText": "Notice",
+          "date": "2026-12-28",
           "signed": null,
           "number": null,
-          "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
-          "action": "Final rule.",
-          "abstract": "The U.S. Environmental Protection Agency (EPA) is taking final action to partially approve and partially disapprove a revision to the Arizona State Implementation Plan (SIP) as meeting the requirements of the Clean Air Act (CAA) for the implementation, maintenance, and enforcement of the 2012 fine particulate matter (PM<INF>2.5</INF>) national ambient air quality standard (NAAQS or…",
+          "title": "Idaho: Notice of Determination of Adequacy of Idaho's Research, Development and Demonstration Permit Provisions for Municipal Solid Waste Landfills",
+          "action": "Notice of final determination of adequacy.",
+          "abstract": "The Environmental Protection Agency (EPA) is approving Idaho's modification to its municipal solid waste landfill (MSWLF) permit program. The modification allows Idaho to issue research, development, and demonstration (RD&D) permits to owners and operators of MSWLF units in accordance with its State law.",
           "significant": null,
           "agencies": [
             "Environmental Protection Agency"
           ],
-          "effective": "2027-01-19",
+          "effective": "2026-12-28",
           "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25688.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26243/idaho-notice-of-determination-of-adequacy-of-idahos-research-development-and-demonstration-permit",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26243.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25636",
+          "id": "2026-26227",
           "kind": "proposed_rule",
           "kindText": "Proposed rule",
-          "date": "2026-12-17",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Arizona: Approval of State Coal Combustion Residuals Permit Program",
-          "action": "Notice of availability; request for comment.",
-          "abstract": "The Environmental Protection Agency (EPA or the Agency) is proposing to approve Arizona Coal Combustion Residuals (CCR) partial permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Arizona Department of Environmental Quality (ADEQ) EPA has preliminarily determined that Arizona's partial CCR permit program…",
+          "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
+          "action": "Proposed rule.",
+          "abstract": "The U.S. Environmental Protection Agency (EPA) is seeking comment on a determination that the Allegan County, Michigan (MI); Berrien County, MI; Chicago, Illinois-Indiana-Wisconsin (IL-IN-WI); Milwaukee, WI; Muskegon County, MI; Sheboygan County, WI; and the Illinois portion of the St. Louis, Missouri (MO)-IL areas did not attain the 2015 ozone National Ambient Air Quality Standards (NAAQS) by…",
           "significant": null,
           "agencies": [
             "Environmental Protection Agency"
           ],
           "effective": null,
-          "commentsClose": "2027-02-16",
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25636/arizona-approval-of-state-coal-combustion-residuals-permit-program",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25636.pdf",
+          "commentsClose": "2027-01-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26227/reconsideration-of-reclassification-of-areas-in-illinois-indiana-michigan-and-wisconsin-to-serious",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26227.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25328",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-14",
+          "id": "2026-26221",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
-          "action": "Final rule; correction.",
-          "abstract": "The Environmental Protection Agency (EPA or Agency) published a final rule in the Federal Register on November 16, 2026, titled \"Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements.\" The document approved revisions to the South Carolina State Implementation Plan (SIP)…",
+          "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+          "action": "Proposed rule.",
+          "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA or \"the Agency\") is proposing to approve the portion of the State Implementation Plan (SIP) submittal from the State of Arizona demonstrating that the State satisfies the interstate transport requirements of CAA section 110(a)(2)(D)(i)(I), also known as the \"good neighbor\" provision, for the…",
           "significant": null,
           "agencies": [
             "Environmental Protection Agency"
           ],
-          "effective": "2026-12-16",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25328.pdf",
+          "effective": null,
+          "commentsClose": "2027-01-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26221/air-quality-state-implementation-plan-approval-arizona-infrastructure-requirements-for-the-2010",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26221.pdf",
           "routine": false,
           "source": "federal_register"
         },
         {
-          "id": "2026-25033",
+          "id": "2026-26218",
           "kind": "proposed_rule",
           "kindText": "Proposed rule",
-          "date": "2026-12-10",
+          "date": "2026-12-23",
           "signed": null,
           "number": null,
-          "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
-          "action": "Notice of availability; request for comments.",
-          "abstract": "The Environmental Protection Agency (EPA or the Agency) is proposing to approve the Nebraska partial Coal Combustion Residuals (CCR) permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Nebraska Department of Water, Energy, and Environment (NDWEE), EPA has preliminarily determined that Nebraska's CCR permit…",
+          "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+          "action": "Proposed rule.",
+          "abstract": "Under the Clean Air Act (CAA or \"Act\"), the U.S. Environmental Protection Agency (EPA or \"Agency\") is proposing to approve a request from the State of California to reclassify the Sacramento Metro, California ozone nonattainment area from \"Serious\" to \"Severe\" for the 2015 ozone national ambient air quality standards (NAAQS or \"standards\"). We are also proposing to reclassify, in the same…",
+          "significant": null,
+          "agencies": [
+            "Environmental Protection Agency"
+          ],
+          "effective": null,
+          "commentsClose": "2027-01-22",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26218.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
+        {
+          "id": "2026-26200",
+          "kind": "proposed_rule",
+          "kindText": "Proposed rule",
+          "date": "2026-12-23",
+          "signed": null,
+          "number": null,
+          "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
+          "action": "Proposed rule; request for public comment; notice of public hearing.",
+          "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to rescind the May 2, 2024, regulation entitled Water Quality Standards Regulatory Revisions to Protect Tribal Reserved Rights (2024 Final Rule). The 2024 Final Rule revised the EPA's Clean Water Act (CWA) water quality standards (WQS) regulations to add requirements for States establishing WQS in waters where Tribes hold and assert…",
           "significant": null,
           "agencies": [
             "Environmental Protection Agency"
           ],
           "effective": null,
           "commentsClose": "2027-02-08",
-          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25033.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-24939",
-          "kind": "final_rule",
-          "kindText": "Final rule",
-          "date": "2026-12-09",
-          "signed": null,
-          "number": null,
-          "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-          "action": "Final rule.",
-          "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and…",
-          "significant": null,
-          "agencies": [
-            "Environmental Protection Agency"
-          ],
-          "effective": "2027-01-08",
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24939.pdf",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26200.pdf",
           "routine": false,
           "source": "federal_register"
         }
-      ],
-      "routine": 57,
-      "stale": true
+      ]
     },
     {
       "id": "director-of-the-office-of-management-and-budget",
@@ -2647,19 +2624,19 @@
       "title": "Director of the Office of Management and Budget",
       "department": "Office of Management and Budget",
       "counts": {
-        "notice": 2,
-        "final_rule": 1,
-        "proposed_rule": 4
+        "notice": 1,
+        "final_rule": 1
       },
-      "total": 7,
+      "total": 2,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=management-and-budget-office&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=management-and-budget-office&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (2 of 18 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=management-and-budget-office&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (1 of 14 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=management-and-budget-office&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -2705,106 +2682,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-10-19/pdf/2026-21316.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-19646",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-09-25",
-          "signed": null,
-          "number": null,
-          "title": "Request for Information; Domestic and Near Shore Manufacturing of Essential Medicines on the ASPR 86 List",
-          "action": "Request for information.",
-          "abstract": "The Office of Management and Budget (OMB) is conducting market research to identify new and unused (idle) domestic, U.S.-based, and near shore production capabilities for Finished Dose Forms (FDF), Active Pharmaceutical Ingredients (API), and Key Starting Materials (KSM) associated with the Administration for Strategic Preparedness and Response (ASPR) 86 list of essential medicines. Responses…",
-          "significant": null,
-          "agencies": [
-            "Management and Budget Office"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19646/request-for-information-domestic-and-near-shore-manufacturing-of-essential-medicines-on-the-aspr-86",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19646.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-19162",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-09-18",
-          "signed": null,
-          "number": null,
-          "title": "Federal Acquisition Regulation: Revolutionary FAR Overhaul Parts 8, 12, 13, 15, 38, 44, and 51",
-          "action": "Proposed rule.",
-          "abstract": "OFPP, DoD, GSA, and NASA (collectively referred to as the Federal Acquisition Regulatory Council or FAR Council) are proposing to amend the Federal Acquisition Regulation (FAR) to implement Executive Order (E.O.) 14275, Restoring Common Sense to Federal Procurement. The E.O. directs the elimination of excessive acquisition regulations to stop the inefficient use of American taxpayer dollars.…",
-          "significant": null,
-          "agencies": [
-            "Management and Budget Office",
-            "Federal Procurement Policy Office",
-            "Defense Department",
-            "General Services Administration",
-            "National Aeronautics and Space Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2026-10-19",
-          "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19162/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19162.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-19160",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-09-18",
-          "signed": null,
-          "number": null,
-          "title": "Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 16, 17, and 35",
-          "action": "Proposed rule.",
-          "abstract": "OFPP, DoD, GSA, and NASA (collectively referred to as the Federal Acquisition Regulatory Council or FAR Council) are proposing to amend the Federal Acquisition Regulation (FAR) to implement Executive Order (E.O.) 14275, Restoring Common Sense to Federal Procurement. The E.O. directs the elimination of excessive acquisition regulations to stop the inefficient use of American taxpayer dollars.…",
-          "significant": null,
-          "agencies": [
-            "Management and Budget Office",
-            "Federal Procurement Policy Office",
-            "Defense Department",
-            "General Services Administration",
-            "National Aeronautics and Space Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2026-10-19",
-          "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19160/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-16-17-and",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19160.pdf",
-          "routine": false,
-          "source": "federal_register"
-        },
-        {
-          "id": "2026-19159",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-09-18",
-          "signed": null,
-          "number": null,
-          "title": "Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 9, 27, and 47",
-          "action": "Proposed rule.",
-          "abstract": "OFPP, DoD, GSA, and NASA (collectively referred to as the Federal Acquisition Regulatory Council or FAR Council) are proposing to amend the Federal Acquisition Regulation (FAR) to implement Executive Order (E.O.) 14275, Restoring Common Sense to Federal Procurement. The E.O. directs the elimination of excessive acquisition regulations to stop the inefficient use of American taxpayer dollars.…",
-          "significant": null,
-          "agencies": [
-            "Management and Budget Office",
-            "Federal Procurement Policy Office",
-            "Defense Department",
-            "General Services Administration",
-            "National Aeronautics and Space Administration"
-          ],
-          "effective": null,
-          "commentsClose": "2026-10-19",
-          "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19159/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-9-27-and",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19159.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "director-of-national-intelligence",
@@ -2813,19 +2692,18 @@
       "department": "Office of the Director of National Intelligence",
       "counts": {},
       "total": 0,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=national-intelligence-office-of-the-national-director&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=national-intelligence-office-of-the-national-director&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
           "label": "Notices (0 of 0 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=national-intelligence-office-of-the-national-director&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=national-intelligence-office-of-the-national-director&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
-      "latest": [],
-      "routine": 0,
-      "stale": true
+      "latest": []
     },
     {
       "id": "director-of-the-central-intelligence-agency",
@@ -2834,19 +2712,18 @@
       "department": "Central Intelligence Agency",
       "counts": {},
       "total": 0,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=central-intelligence-agency&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=central-intelligence-agency&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
           "label": "Notices (0 of 0 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=central-intelligence-agency&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=central-intelligence-agency&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
-      "latest": [],
-      "routine": 0,
-      "stale": true
+      "latest": []
     },
     {
       "id": "united-states-trade-representative",
@@ -2854,20 +2731,42 @@
       "title": "United States Trade Representative",
       "department": "Office of the United States Trade Representative",
       "counts": {
-        "notice": 17
+        "notice": 18
       },
-      "total": 17,
+      "total": 18,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=trade-representative-office-of-united-states&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=trade-representative-office-of-united-states&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (17 of 30 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=trade-representative-office-of-united-states&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (18 of 30 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=trade-representative-office-of-united-states&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
+        {
+          "id": "2026-26229",
+          "kind": "notice",
+          "kindText": "Notice",
+          "date": "2026-12-28",
+          "signed": null,
+          "number": null,
+          "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
+          "action": "Notice.",
+          "abstract": "The Office of the United States Trade Representative (USTR) is providing notice that, based on the monthly average index price for Wholesale Boxed Beef Cut-Out Value Select 1-3 Central U.S. 600-750 pounds as reported by the U.S. Department of Agriculture (USDA), USTR has determined that the trigger price criterion of the price-based beef safeguard under the U.S.-Australia Free Trade Agreement…",
+          "significant": null,
+          "agencies": [
+            "Trade Representative, Office of United States"
+          ],
+          "effective": null,
+          "commentsClose": null,
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement",
+          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26229.pdf",
+          "routine": false,
+          "source": "federal_register"
+        },
         {
           "id": "2026-25558",
           "kind": "notice",
@@ -2972,31 +2871,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24555.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-24554",
-          "kind": "notice",
-          "kindText": "Notice",
-          "date": "2026-12-03",
-          "signed": null,
-          "number": null,
-          "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-          "action": "Notice of determination, request for comments, and notice of public hearing.",
-          "abstract": "The United States Trade Representative (Trade Representative) has determined that Thailand's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade…",
-          "significant": null,
-          "agencies": [
-            "Trade Representative, Office of United States"
-          ],
-          "effective": null,
-          "commentsClose": null,
-          "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24554.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     },
     {
       "id": "administrator-of-the-small-business-administration",
@@ -3004,18 +2880,18 @@
       "title": "Administrator of the Small Business Administration",
       "department": "Small Business Administration",
       "counts": {
-        "final_rule": 3,
-        "proposed_rule": 1
+        "final_rule": 3
       },
-      "total": 4,
+      "total": 3,
+      "routine": 0,
       "searches": [
         {
           "label": "Final and proposed rules",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=small-business-administration&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-18"
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=small-business-administration&conditions[type][]=RULE&conditions[type][]=PRORULE&conditions[publication_date][gte]=2026-09-27"
         },
         {
-          "label": "Notices (0 of 113 kept: significant or keyword match)",
-          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=small-business-administration&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-18"
+          "label": "Notices (0 of 114 kept: significant or keyword match)",
+          "url": "https://www.federalregister.gov/documents/search?conditions[agencies][]=small-business-administration&conditions[type][]=NOTICE&conditions[publication_date][gte]=2026-09-27"
         }
       ],
       "latest": [
@@ -3081,31 +2957,8 @@
           "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/pdf/2026-19878.pdf",
           "routine": false,
           "source": "federal_register"
-        },
-        {
-          "id": "2026-19546",
-          "kind": "proposed_rule",
-          "kindText": "Proposed rule",
-          "date": "2026-09-24",
-          "signed": null,
-          "number": null,
-          "title": "Small Business Size Standards",
-          "action": "Extension of comment periods.",
-          "abstract": "On August 20, 2026, the U.S. Small Business Administration (SBA or the Agency) published a notice of proposed rulemaking and a notice of availability of Revised Size Standards Methodology in the Federal Register to solicit public comments on the revised methodology and proposed Small Business Size Standards. Effective as of filing on September 21, 2026, SBA is extending the comment period for…",
-          "significant": null,
-          "agencies": [
-            "Small Business Administration"
-          ],
-          "effective": "2026-08-20",
-          "commentsClose": "2026-11-20",
-          "url": "https://www.federalregister.gov/documents/2026/09/24/2026-19546/small-business-size-standards",
-          "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-24/pdf/2026-19546.pdf",
-          "routine": false,
-          "source": "federal_register"
         }
-      ],
-      "routine": 0,
-      "stale": true
+      ]
     }
   ]
 }

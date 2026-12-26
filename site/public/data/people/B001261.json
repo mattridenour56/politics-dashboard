@@ -1,6 +1,6 @@
 {
   "id": "B001261",
-  "generated": "2026-12-25T14:52:15Z",
+  "generated": "2026-12-26T14:16:23Z",
   "name": "John Barrasso",
   "first": "John",
   "last": "Barrasso",
@@ -34,6 +34,7 @@
       "end": null
     }
   ],
+  "speakerTerms": [],
   "contact": {
     "office": "307 Dirksen Senate Office Building",
     "address": "307 Dirksen Senate Office Building Washington DC 20510",
@@ -898,8 +899,8 @@
         "stage": "passed_one_chamber",
         "cosponsors": 12,
         "cosponsorParties": {
-          "R": 6,
-          "D": 6
+          "D": 6,
+          "R": 6
         },
         "latestAction": {
           "date": "2026-05-12",
@@ -4169,13 +4170,35 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "No campaign promises reviewed yet.",
+      "inputs": {
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-25",
+        "source": "data/ai/promises/B001261.json",
+        "note": "The issue pages on the archived 2024 campaign site show only a title, with no readable text. The other campaign pages read were a biography, sign-up forms and older newsletters, articles and press releases, with no specific, checkable promise."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-25T15:57:36Z",
+    "computed": "2026-12-26T15:24:55Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
-    "configVersion": 1
+    "configVersion": 2
   },
   "money": {
     "cycle": 2026,

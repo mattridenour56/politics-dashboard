@@ -1,6 +1,6 @@
 {
   "id": "T000467",
-  "generated": "2026-12-25T14:52:15Z",
+  "generated": "2026-12-26T14:16:23Z",
   "name": "Glenn Thompson",
   "first": "Glenn",
   "last": "Thompson",
@@ -27,6 +27,7 @@
     "thisChamber": "2009-01-06"
   },
   "leadership": [],
+  "speakerTerms": [],
   "contact": {
     "office": "400 Cannon House Office Building",
     "address": "400 Cannon House Office Building Washington DC 20515-3815",
@@ -4465,13 +4466,35 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "No campaign promises reviewed yet.",
+      "inputs": {
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-25",
+        "source": "data/ai/promises/T000467.json",
+        "note": "The archived 2024 campaign site is a single page about Thompson's record and committee work. It has no issues page and makes no specific, checkable promise. Archived pages back to May 2023 were also listed."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-25T15:57:38Z",
+    "computed": "2026-12-26T15:24:57Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
-    "configVersion": 1
+    "configVersion": 2
   },
   "money": {
     "cycle": 2026,
