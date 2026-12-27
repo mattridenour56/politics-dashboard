@@ -1,6 +1,6 @@
 {
   "id": "Z000018",
-  "generated": "2026-12-26T14:16:23Z",
+  "generated": "2026-12-27T14:39:46Z",
   "name": "Ryan K. Zinke",
   "first": "Ryan",
   "last": "Zinke",
@@ -2427,13 +2427,34 @@
       "enoughData": false
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 70.0,
+      "band": "good",
+      "explanation": "10 promises tracked: 10 making progress. Average 70 of 100 points.",
+      "inputs": {
+        "promises": 10,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 10,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-26",
+        "source": "data/ai/promises/Z000018.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-26T15:24:57Z",
+    "computed": "2026-12-27T15:48:20Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 2
   },
