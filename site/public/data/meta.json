@@ -76,25 +76,28 @@
       "held": false
     },
     "meters": {
-      "lastAttempt": "2026-12-27T15:48:17Z",
+      "lastAttempt": "2026-12-27T21:40:35Z",
       "status": "ok",
-      "lastSuccess": "2026-12-27T15:48:17Z",
+      "lastSuccess": "2026-12-27T21:40:35Z",
       "items": 537,
       "warnings": [],
       "error": null,
-      "seconds": 4.4,
+      "seconds": 5.4,
       "held": false
     },
     "money": {
-      "lastAttempt": "2026-12-20T16:02:05Z",
+      "lastAttempt": "2026-12-27T17:00:30Z",
       "status": "ok",
-      "lastSuccess": "2026-12-20T16:02:05Z",
-      "items": 534,
+      "lastSuccess": "2026-12-27T17:00:30Z",
+      "items": 532,
       "warnings": [
+        "Stopped at this run's budget (4441 requests); 138 members wait for the next run.",
+        "O000174: RuntimeError: GET failed after 4 tries: HTTP 504 for https://api.open.fec.gov/v1/schedules/schedule_a/by_employer/?committee_id=C00718866&cycle=2024&sort=-total&per_page=40",
         "5 members have no FEC totals (see notes in their money files): G000608, B001328, Z000018, W000822, J000310"
       ],
       "error": null,
-      "seconds": 65.8
+      "seconds": 16805.1,
+      "held": false
     },
     "bill_news": {
       "lastAttempt": "2026-12-27T15:30:12Z",
@@ -178,5 +181,5 @@
       "seconds": 0.1
     }
   },
-  "lastRun": "2026-12-27T15:52:01Z"
+  "lastRun": "2026-12-27T21:40:40Z"
 }
