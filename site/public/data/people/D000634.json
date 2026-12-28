@@ -1,6 +1,6 @@
 {
   "id": "D000634",
-  "generated": "2026-12-27T14:39:46Z",
+  "generated": "2026-12-28T17:55:00Z",
   "name": "Troy Downing",
   "first": "Troy",
   "last": "Downing",
@@ -2959,11 +2959,33 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "No campaign promises reviewed yet.",
+      "inputs": {
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-27",
+        "source": "data/ai/promises/D000634.json",
+        "note": "The archived 2024 campaign site is a single page with a biography and donation form. It has no specific, checkable promises."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-27T21:40:39Z",
+    "computed": "2026-12-28T18:59:38Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 2
   },

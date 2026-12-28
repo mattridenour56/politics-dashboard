@@ -1,6 +1,6 @@
 {
   "id": "D000530",
-  "generated": "2026-12-27T14:39:46Z",
+  "generated": "2026-12-28T17:55:00Z",
   "name": "Christopher R. Deluzio",
   "first": "Chris",
   "last": "Deluzio",
@@ -7505,13 +7505,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 70.0,
+      "band": "good",
+      "explanation": "9 promises tracked: 9 making progress. Average 70 of 100 points.",
+      "inputs": {
+        "promises": 9,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 9,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-27",
+        "source": "data/ai/promises/D000530.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-27T21:40:39Z",
+    "computed": "2026-12-28T18:59:39Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 2
   },

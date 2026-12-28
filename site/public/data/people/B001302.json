@@ -1,6 +1,6 @@
 {
   "id": "B001302",
-  "generated": "2026-12-27T14:39:46Z",
+  "generated": "2026-12-28T17:55:00Z",
   "name": "Andy Biggs",
   "first": "Andy",
   "last": "Biggs",
@@ -4805,13 +4805,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 65.0,
+      "band": "fair",
+      "explanation": "8 promises tracked: 1 kept, 6 making progress, 1 moved against. Average 65 of 100 points.",
+      "inputs": {
+        "promises": 8,
+        "byStatus": {
+          "kept": 1,
+          "making_progress": 6,
+          "no_visible_action": 0,
+          "moved_against": 1,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-27",
+        "source": "data/ai/promises/B001302.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-27T21:40:37Z",
+    "computed": "2026-12-28T18:59:37Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 2
   },
