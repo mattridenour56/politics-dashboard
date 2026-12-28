@@ -187,6 +187,24 @@ and stop adding entries to it. The validator enforces this against the last comm
 On a later review you may add promises you missed (new ids, continuing the numbering),
 up to `maxPromises` live ones, each with its own baseline entry.
 
+**Returning members (they won a new term).** If `campaign.election` in their file is
+earlier than the election that won their current term (work it out from `term.start`, as
+in 3a), do the monthly update above for their earlier promises, then also add promises
+from the newer campaign:
+- Find the campaign site, its archived pages from before that election, and the promises
+  as in 3b-3d. Continue the numbering, and stop at `maxPromises` live promises in the whole
+  file. Each new promise gets a baseline entry that starts at the new `term.start` (3e).
+- Keep every earlier promise as history. Never edit, delete or retire one because it is
+  from an older campaign or to make room. If the new campaign repeats an earlier promise,
+  keep updating the earlier one and do not add it twice.
+- When you have added promises from the newer campaign, set `campaign.election`, `office`,
+  `site`, `siteSource` and `cdxQuery` to that campaign, add its pages to
+  `campaign.snapshots` after the earlier ones, and say in `note` which promise ids come
+  from which election.
+- If you could not add any (no site, no archived pages, nothing new and checkable, or no
+  room), leave `campaign` and the file's `status` as they are, say why in `note`, and add
+  one `--problem` line. The next review tries again.
+
 ## 5. Writing a progress entry
 
 ```json

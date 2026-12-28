@@ -782,7 +782,7 @@ or deletion of an earlier promise or progress entry (compared with the last comm
   "generated": "2026-12-18T16:00:00Z", "lastReview": "2026-12-18",
   "status": "ok",                       // ok | no_campaign_site | no_snapshots | no_specific_promises
   "note": null,                         // why there are no promises, or a caveat
-  "campaign": {
+  "campaign": {                         // latest campaign that promises were taken from; snapshots also keep earlier campaigns' pages
     "election": "2024-11-05", "office": "U.S. House, Illinois 14th district",
     "site": "https://...",              // campaign site (null if none found)
     "siteSource": "https://ballotpedia.org/...",          // where the address was found
