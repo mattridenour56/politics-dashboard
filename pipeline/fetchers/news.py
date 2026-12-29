@@ -37,7 +37,8 @@ def news_name(person: dict, overrides: dict) -> str:
     if person["id"] in overrides:
         return overrides[person["id"]]
     if person.get("last") and (person.get("nickname") or person.get("first")):
-        return f"{person.get('nickname') or person['first']} {person['last']}"
+        first = person.get("nickname") or gdelt_files.first_names(person)[-1]     # "Zachary (Zach)" -> "Zach"
+        return f"{first} {person['last']}"
     name = re.sub(r",.*$", "", person.get("name") or "")                 # drop ", Jr." etc.
     return " ".join(w for w in name.split() if not re.fullmatch(r"[A-Z]\.", w))  # drop middle initials
 
