@@ -1,9 +1,9 @@
 {
   "sources": {
     "members": {
-      "lastAttempt": "2026-12-29T00:03:41Z",
+      "lastAttempt": "2026-12-29T15:51:30Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T00:03:41Z",
+      "lastSuccess": "2026-12-29T15:51:30Z",
       "items": 560,
       "warnings": [
         "Caucus cpc: 2 listed people are not current members; ignored (C001127, G000585).",
@@ -19,45 +19,48 @@
         "Vacant House seat: TX-23."
       ],
       "error": null,
-      "seconds": 9.3,
+      "seconds": 11.2,
       "held": false
     },
     "votes_house": {
-      "lastAttempt": "2026-12-29T07:54:40Z",
+      "lastAttempt": "2026-12-29T15:51:41Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T07:54:40Z",
+      "lastSuccess": "2026-12-29T15:51:41Z",
       "items": 745,
-      "warnings": [],
+      "warnings": [
+        "House roll 2025-363: Clerk failed (GET failed after 4 tries: HTTP 500 for https://clerk.house.gov/evs/2025/roll363.xml); used Congress.gov.",
+        "House roll 2026-384: Clerk failed (GET failed after 4 tries: HTTP 500 for https://clerk.house.gov/evs/2026/roll384.xml); used Congress.gov."
+      ],
       "error": null,
-      "seconds": 1.1,
+      "seconds": 63.5,
       "held": false
     },
     "votes_senate": {
-      "lastAttempt": "2026-12-29T07:54:41Z",
+      "lastAttempt": "2026-12-29T15:52:45Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T07:54:41Z",
+      "lastSuccess": "2026-12-29T15:52:45Z",
       "items": 999,
       "warnings": [],
       "error": null,
-      "seconds": 0.9,
+      "seconds": 1.0,
       "held": false
     },
     "bills": {
-      "lastAttempt": "2026-12-29T00:03:52Z",
+      "lastAttempt": "2026-12-29T15:52:46Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T00:03:52Z",
-      "items": 21059,
+      "lastSuccess": "2026-12-29T15:52:46Z",
+      "items": 21060,
       "warnings": [
-        "119th Congress: 13454 bills still waiting for full detail (cosponsor lists from current members only); later runs continue (limits in config/pipeline.yaml)."
+        "119th Congress: 13023 bills still waiting for full detail (cosponsor lists from current members only); later runs continue (limits in config/pipeline.yaml)."
       ],
       "error": null,
-      "seconds": 3003.1,
+      "seconds": 3004.5,
       "held": false
     },
     "major_bills": {
-      "lastAttempt": "2026-12-29T01:10:10Z",
+      "lastAttempt": "2026-12-29T16:52:16Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T01:10:10Z",
+      "lastSuccess": "2026-12-29T16:52:16Z",
       "items": 1250,
       "warnings": [],
       "error": null,
@@ -65,23 +68,23 @@
       "held": false
     },
     "today": {
-      "lastAttempt": "2026-12-29T07:54:41Z",
+      "lastAttempt": "2026-12-29T16:52:16Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T07:54:41Z",
+      "lastSuccess": "2026-12-29T16:52:16Z",
       "items": 537,
       "warnings": [],
       "error": null,
-      "seconds": 0.5,
+      "seconds": 0.3,
       "held": false
     },
     "meters": {
-      "lastAttempt": "2026-12-29T01:10:11Z",
+      "lastAttempt": "2026-12-29T16:52:17Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T01:10:11Z",
+      "lastSuccess": "2026-12-29T16:52:17Z",
       "items": 537,
       "warnings": [],
       "error": null,
-      "seconds": 4.5,
+      "seconds": 6.0,
       "held": false
     },
     "money": {
@@ -99,51 +102,49 @@
       "held": false
     },
     "bill_news": {
-      "lastAttempt": "2026-12-29T00:53:55Z",
+      "lastAttempt": "2026-12-29T16:42:50Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T00:53:55Z",
-      "items": 683,
-      "warnings": [
-        "115 candidate bills still waiting for their news name (budget 300 lookups per night)."
-      ],
+      "lastSuccess": "2026-12-29T16:42:50Z",
+      "items": 730,
+      "warnings": [],
       "error": null,
-      "seconds": 974.7,
+      "seconds": 565.9,
       "held": false
     },
     "issues": {
-      "lastAttempt": "2026-12-29T01:10:15Z",
+      "lastAttempt": "2026-12-29T16:52:23Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T01:10:15Z",
+      "lastSuccess": "2026-12-29T16:52:23Z",
       "items": 9,
       "warnings": [],
       "error": null,
-      "seconds": 2.8,
+      "seconds": 3.6,
       "held": false
     },
     "executive": {
-      "lastAttempt": "2026-12-29T01:10:19Z",
+      "lastAttempt": "2026-12-29T16:52:28Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T01:10:19Z",
+      "lastSuccess": "2026-12-29T16:52:28Z",
       "items": 1258,
       "warnings": [],
       "error": null,
-      "seconds": 42.1,
+      "seconds": 42.4,
       "held": false
     },
     "news": {
-      "lastAttempt": "2026-12-29T01:11:01Z",
+      "lastAttempt": "2026-12-29T16:53:10Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T01:11:01Z",
+      "lastSuccess": "2026-12-29T16:53:10Z",
       "items": 559,
       "warnings": [],
       "error": null,
-      "seconds": 14.4,
+      "seconds": 19.7,
       "held": false
     },
     "allies": {
-      "lastAttempt": "2026-12-29T01:10:18Z",
+      "lastAttempt": "2026-12-29T16:52:26Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T01:10:18Z",
+      "lastSuccess": "2026-12-29T16:52:26Z",
       "items": 537,
       "warnings": [
         "gun-policy: nothing mapped in the window yet.",
@@ -152,29 +153,29 @@
         "ai-regulation: nothing mapped in the window yet."
       ],
       "error": null,
-      "seconds": 1.2,
+      "seconds": 1.6,
       "held": false
     },
     "home": {
-      "lastAttempt": "2026-12-29T07:54:42Z",
+      "lastAttempt": "2026-12-29T16:52:17Z",
       "held": false,
       "warnings": [],
       "status": "ok",
       "error": null,
-      "lastSuccess": "2026-12-29T07:54:42Z",
+      "lastSuccess": "2026-12-29T16:52:17Z",
       "items": 8,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "fairness": {
-      "lastAttempt": "2026-12-29T01:11:16Z",
+      "lastAttempt": "2026-12-29T16:53:30Z",
       "held": false,
       "warnings": [],
       "status": "ok",
       "error": null,
-      "lastSuccess": "2026-12-29T01:11:16Z",
+      "lastSuccess": "2026-12-29T16:53:30Z",
       "items": 537,
       "seconds": 0.1
     }
   },
-  "lastRun": "2026-12-29T07:54:42Z"
+  "lastRun": "2026-12-29T16:53:30Z"
 }
