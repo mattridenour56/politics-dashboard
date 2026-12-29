@@ -775,6 +775,8 @@ made from it are (`meters`, `allies`).
 Who is reviewed on which day: `config/promise_rotation.yaml` (+ overdue watchlist people), listed by
 `python pipeline/tools/ai_plan.py promises`. History is append-only: the validator rejects any edit
 or deletion of an earlier promise or progress entry (compared with the last commit).
+Limits (`ai.promises` in `config/pipeline.yaml`): at most `max_promises_per_person` active promises per
+member (20) and `max_promises_per_campaign` from any one campaign (10). Retired promises stay and do not count.
 
 ```json
 {

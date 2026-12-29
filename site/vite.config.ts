@@ -9,6 +9,8 @@ const read = (name: string) => parse(readFileSync(new URL(`../config/${name}`, i
 const scoring = read('scoring.yaml');
 // Data-quality rules for the Status page (what counts as late, plain names).
 const guards = read('guards.yaml');
+// Promise limits, for the "How it works" page.
+const promiseLimits = read('pipeline.yaml').ai.promises;
 const pick = (o: Record<string, unknown>, keys: string[]) => Object.fromEntries(keys.filter((k) => k in o).map((k) => [k, o[k]]));
 const each = (o: Record<string, Record<string, unknown>>, keys: string[]) =>
   Object.fromEntries(Object.entries(o).map(([k, v]) => [k, pick(v, keys)]));
@@ -25,6 +27,8 @@ export default defineConfig({
       promises: {
         labels: scoring.promise_adherence.status_labels,
         definitions: scoring.promise_adherence.status_definitions,
+        maxPerPerson: promiseLimits.max_promises_per_person,
+        maxPerCampaign: promiseLimits.max_promises_per_campaign,
       },
       // Shown on the "How it works" page, so the text can never disagree with the rules.
       rules: pick(scoring, ['attendance', 'party_line', 'effectiveness', 'bipartisanship', 'donor_sources', 'promise_adherence', 'allies']),

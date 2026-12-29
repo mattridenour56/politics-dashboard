@@ -44,8 +44,8 @@
       }
     },
     "promises": {
+      "description": "the limit on active promises is ai.promises.max_promises_per_person in config/pipeline.yaml (checked by validate_ai.py); retired ones stay listed and do not count",
       "type": "array",
-      "maxItems": 15,
       "items": {
         "type": "object",
         "required": ["id", "text", "quote", "source", "snapshotDate", "issue", "topic", "added", "status", "progress"],
