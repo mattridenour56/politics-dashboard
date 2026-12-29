@@ -21,7 +21,7 @@ FETCHER_MODULES: list[str] = [
     "votes_house",
     "votes_senate",
     "bills",
-    "bill_news",  # news counts per candidate bill (GDELT); before major_bills so the news rule is fresh
+    "bill_news",  # news counts per candidate bill (GDELT files); before major_bills so the news rule is fresh
     "major_bills",
     "today",
     "home",       # the few rows the home page shows, so visitors don't download whole vote files
@@ -30,12 +30,12 @@ FETCHER_MODULES: list[str] = [
     "issues",     # bills and votes per tracked issue (config/issues.yaml)
     "allies",     # issue alignment + allies per member, from ai/issue_map.json (Claude monthly task)
     "executive",  # Federal Register actions for the President and cabinet
-    "news",       # news links + footage per person (GDELT, Google News); slow, so late
+    "news",       # news links + footage per person (the same GDELT files)
     "fairness",   # scores, promise statuses and coverage by party and chamber; reads the rest, so last
 ]
 
 # Helper modules in this folder that are not fetchers: votestore (shared vote storage),
-# newsutil (news searches and de-duplication).
+# newsutil (news links and de-duplication), gdelt_files (reads GDELT's downloadable files).
 
 
 def load_all():
