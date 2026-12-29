@@ -1,26 +1,16 @@
 {
   "id": "M001214",
   "name": "Frank J. Mrvan",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Frank Mrvan",
-    "gdelt": "\"Frank Mrvan\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Frank Mrvan\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Frank Mrvan\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:18:20Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Frank+Mrvan%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Frank+Mrvan%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Frank+Mrvan%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Frank+Mrvan%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,28 +23,61 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001214.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001214.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY05HNEpCSTFTd0Vqcy15bkxqNVNTdlJid0VpV3dvMjlqZzg5T2RFZFY1V01Mc21MeTRwMXV1YmUzVFc4bXpkNXpibktrdks2aWFIczlUZUswMGx2bWhFTU9xOVBvZVNRNDdwMzZHQ3RyMVdpaWkxajNWb0hySzl5WndhYmY4Ml92MlZYVHFBZG9JVUtkeklhSFI1RmZoNWR6eHJKcmRDUHd5YWZGTGwyamdhVGFDMGpxMXlJeV9EVUJuRktFRHdDb1JCNnc?oc=5",
-      "title": "Press Release: Rep. Frank Mrvan Supports America the Beautiful Act, Cites Indiana Dunes Funding",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T20:21:00Z",
+      "url": "https://www.chicagotribune.com/2026/12/09/porter-county-commissioners-review-troublesome-roads/",
+      "title": "Porter County commissioners get review of county's most troublesome roads",
+      "outlet": null,
+      "domain": "chicagotribune.com",
+      "date": "2026-12-09T17:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbDQyMjVsT2JSU1k5LWtDaS1VekI4ZG1KNjZKVHo4T3JLcmVWMjl1UlMwSXBZQlVsbWZtQ1M3ZHBER3VDU1Zhb3lzNjQwTm9ieWdwb255dU9fTm0wRUZpd1NIVnJBWWIzdHNlVDg3cVg2QkJ0V3lrSTVIcDdlNkkxbmtrTF80Vkw2LU85NDB4eVhrOGt3OEdLMGd4ZHBXbDJ5WnA3TGtON1NNeGcxM0pjd0U3YkhOZ2d4emo5eUItTHdwNVk5d2REM2VWRk44WG9rdkhPRA?oc=5",
-      "title": "Press Release: Frank Mrvan Comments on Milwaukee Mosque Shooting and Muslim Community Security Concerns",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-12T22:20:00Z",
+      "url": "https://riponadvance.com/stories/indiana-republicans-join-bipartisan-call-for-air-force-to-end-base-lodging-closure-plan/",
+      "title": "Indiana Republicans join bipartisan call for Air Force to end base lodging closure plan",
+      "outlet": null,
+      "domain": "riponadvance.com",
+      "date": "2026-12-02T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/widely-criticized-industry-backed-permitting-reform-bill-heads-to-trumps-desk/",
+      "title": "Widely Criticized Industry-Backed Permitting Reform Bill Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-02T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://legalinsurrection.com/2026/12/house-passes-permitting-reform-bill-with-46-democrats-joining-republicans/",
+      "title": "House Passes Permitting Reform Bill With 46 Democrats Joining Republicans",
+      "outlet": null,
+      "domain": "legalinsurrection.com",
+      "date": "2026-12-02T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.insideindianabusiness.com/articles/indiana-delegation-urges-air-force-to-keep-grissom-lodging-facilities-open",
+      "title": "Indiana delegation urges Air Force to keep Grissom lodging facilities open",
+      "outlet": "Inside INdiana Business",
+      "domain": "insideindianabusiness.com",
+      "date": "2026-12-01T22:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

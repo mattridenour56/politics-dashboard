@@ -1,26 +1,16 @@
 {
   "id": "B001291",
   "name": "Brian Babin",
-  "generated": "2026-12-28T19:12:23Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Brian Babin",
-    "gdelt": "\"Brian Babin\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Brian Babin\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Brian Babin\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:12:23Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brian+Babin%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Brian+Babin%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Brian+Babin%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brian+Babin%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,127 +23,182 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001291.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001291.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYWZMdTdoYWVQTUs1Y1RQdkpwaDczUXhoOXRKQkZJUVgwcjZQelVJc0hsdF9Gc19qajk1aXhiSzdMeHp4cldicElabTJLaGxyYnlWbG5FTVZZWmQwU0VId3hybVhMRFF2LWJ0SGl1QnlOY05WTkEzY1EyYWpIRFQzenY4V1FoQ1NkWkZiUFhkQUV1dDJud0JXWUEwb2drVUNZaXRWczdxbGEwTDFxalJWNlZUYThuMHFXZjFzVGY2MVI3NkJscmc?oc=5",
-      "title": "Congress Passes Moran’s Rural Weather Monitoring Systems Act, Closing In on Radar Gaps in East Texas",
-      "outlet": "TexasGOPVote",
-      "domain": "texasgopvote.com",
-      "date": "2026-12-23T15:12:25Z",
+      "url": "https://perishablenews.com/seafood/shrimpers-celebrate-as-congress-delivers-three-major-wins-before-the-session-ends/",
+      "title": "Shrimpers Celebrate as Congress Delivers Three Major Wins Before the Session Ends",
+      "outlet": null,
+      "domain": "perishablenews.com",
+      "date": "2026-12-24T16:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOck9wTS1lbWtXQnJSa211M0dFMXZybWZxbVNLZGQwbkY1enhVT0dIT3RZSnJvUDFCdlk2dFVDZVJENWxjNjdqN3RWMzZhU1hONHVYUnN3SHgzRGFnMmJMUWRlVzA2UlZpaGxlb0ZnU0hCbjRDWHhjUzY0MG9RR0lRSWxJdHdDcU4xU3VkV1NCX3hyRjRrZXpVM0tnSXR0YXIyV2FHY3VDcUJTZXhNYW1zdEZTelJZeDI5bHVIZU5JTkgzYmtMRElmSks2YnpsOXU3TjlBYVV2VjVPcUdrVWN0LWJHV2w?oc=5",
-      "title": "East Texas Congressman Proposes Weather Bill To Better Serve Rural Communities",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-23T12:00:20Z",
+      "url": "https://www.mangalorean.com/us-lawmakers-allege-bias-in-key-climate-study/",
+      "title": "US lawmakers allege bias in key climate study",
+      "outlet": null,
+      "domain": "mangalorean.com",
+      "date": "2026-12-23T05:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMXpiOU1nekxYckdtODhyMVVVcnNRVzdhS0l0cHpJUzZkR20wSHprT05IUkM1RW01dmd4MEhwdHBGWVlpYVIyc2MwNDA4UkZiTHBaSEEzSDhaam15UzlHa3Ryd2xad2VVWUpIZlVtSlFHZ3pRTzlMMmZ4bEJ2RnI1VkZmODFWUQ?oc=5",
-      "title": "Meet Houston's new U.S. congressional delegation",
-      "outlet": "Houston Chronicle",
-      "domain": "houstonchronicle.com",
-      "date": "2026-12-23T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1VmaEZXZEVvdW1ENm1iUkJVOHZjaG9mUGEwRHMyTnotdWtvNzd5bHJDYzlES2pqZEwzczhsamY4WnBDSU1qeXNBd3ZfZFByVlA1Ql9NUXVkdktvTTdQYS1aTzhhUEpUZ1FxS3pmS0RmZ3NIdTFaak9GTFR3SWFrYlZ3Q2p6ZExma1d5MlVQQjlYSnNY?oc=5",
+      "url": "https://www.texasgopvote.com/economy/us-senate-passes-nehls-save-our-shrimpers-act-0017308",
       "title": "U.S. Senate Passes Nehls' Save Our Shrimpers Act",
-      "outlet": "TexasGOPVote",
+      "outlet": null,
       "domain": "texasgopvote.com",
-      "date": "2026-12-22T18:15:55Z",
+      "date": "2026-12-22T18:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazVtai1rYXYxRWZsbW9xTmdiOVhIZ2RuWE9WOUtaUzFtblhUS2g0MW4xWThXZm80UUhjM29GMFlTNjlubnhVZGZBY0dJa0FzMDVxeDdBTG5JOHBVa3VudkJvNnFJeThzWWNvTjRhWlNqRTdXVEVCR3NOa19Ob3ZOLWt2c19CcVVkaTY3clBrQVlPdFBSMEZRNWZVd2dhX0FHdGN6X2ZUNUxsN2J4U3JFS3pvbEQ2aTFNZExJ?oc=5",
-      "title": "Sens. Cruz, Cantwell Applaud NASA Reauthorization Bill Heading to President Trump’s Desk",
-      "outlet": "TexasGOPVote",
-      "domain": "texasgopvote.com",
-      "date": "2026-12-22T18:04:22Z",
+      "url": "https://thehayride.com/2026/12/nasa-authorization-act-ensures-space-exploration-in-texas/",
+      "title": "NASA Authorization Act ensures space exploration in Texas",
+      "outlet": null,
+      "domain": "thehayride.com",
+      "date": "2026-12-22T17:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3d1WXQ0eG04VVItSUVIUTFGZ1lTMnNlYmVzMFhvWXR6ZVA4WURGaDdQQ0FwTGNlS2EwZ05GbDUtbkFhLUVnX2tGRFY5T2lHM0JnRzNjd0gxY21HLTdxZnNfdXMzU2ZLeHpjSDRLM1JNQjZRdnFxc0drVlJydFRMaU81MnB5a3RZaEVhT1RRaEJWNk9pNkxtN1lDV3JZNHZEM0k1cnAwU0tsMjczMzNqUXFwR2Nrd3M?oc=5",
-      "title": "U.S. House sends Weather Act to President at the urging of Congressman Frank Lucas",
-      "outlet": "Oklahoma Energy Today",
-      "domain": "okenergytoday.com",
-      "date": "2026-12-22T15:08:50Z",
+      "url": "https://sanangelolive.com/news/politics/2026-12-21/bipartisan-save-our-shrimpers-act-backed-cruz-and-nehls-heads-president",
+      "title": "Bipartisan Save Our Shrimpers Act, Backed by Cruz and Nehls, Heads to the President",
+      "outlet": null,
+      "domain": "sanangelolive.com",
+      "date": "2026-12-21T17:53:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarín",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.wesh.com/article/house-passes-nasa-authorization-act/74733956",
+      "title": "House passes NASA Authorization Act",
+      "outlet": null,
+      "domain": "wesh.com",
+      "date": "2026-12-17T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREpFMzdNSVBLUU1xY1o2UFdEYzNaUEg0MkZFUWZUZncyZ051MXp1S2MzcHJNNkUzZ0hqNW9nXzFkRmwtdTBJbkJCcjBMNlFpcDJ2RjdXUGstYk02OF9rcXhKNEN5Z1lIOXJsc0NrSnc1aEttMEJmVk5wR1hxVlhqRkhTeTl3NmdiakdUOENlWXRuR0VMSmZYd1ZfRzU5QlNfUVhKMEdDWVJWUVd6MHQyOGpuWlZBMUE?oc=5",
-      "title": "Congress Vote: The House has passed H.R. 7273 - NASA Reauthorization Act of 2026",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T13:04:00Z",
+      "url": "https://wcbm.com/national-headline/randy-weber-corners-gina-hinojosa-over-greg-abbotts-border-operation-before-she-takes-office/",
+      "title": "Randy Weber Corners Gina Hinojosa Over Greg Abbott's Border Operation Before She Takes Office",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-15T21:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdC1KQ24xcVk0WGxmeHFqWmtvdlotekc4LWtCT0dOYjBQOTBIcmNoMXdxYWRzN1JIVHFScG1CcV9jc3J0Rjk4M3lJY0UwTGNiMUo3Nmd4R0NVcm9vR0NVX2JwLW5aMV9DUnNfYVJUOEc3R2lLRlpRanpyMU5SRXNLNjMwbG1kQXpzU2t3dWhVOVJlYkI5c0t3blZvcFk?oc=5",
-      "title": "US Bill Seeks to End H-4 Work Permits, Tighten H-1B Visa Regulations",
-      "outlet": "INDIA New England News",
-      "domain": "indianewengland.com",
-      "date": "2026-12-16T21:17:09Z",
+      "url": "https://www.foxnews.com/politics/gop-congressman-leads-push-urging-texas-gov-elect-gina-hinojosa-extend-border-crackdown",
+      "title": "Texas GOP lawmakers urge Gina Hinojosa to keep border security program running",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-15T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQk5QQmpuNzRaajdpRWlmS29paTVMU2RfajFkRC1pNFRtb0NKNmR4LUJHc2Q2aWZHb3F1d0RmTU9CR2FRWkhxOTZmd25YRmpXUm5GZUo0QmpPeU5KaFZEdXozRmhIQ2dTVk1Qa0VGNV9RQTBpOWJoQ2tDLWIwRktRU2pkNzNmR2VObmZMVWxqdXhhX3dvSUJ6VA?oc=5",
-      "title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-15T15:00:23Z",
+      "url": "https://wjla.com/features/i-team/usda-secretary-takes-notice-after-7news-exposes-taxpayer-funded-coyote-grief-experiment",
+      "title": "USDA secretary takes notice after 7News exposes taxpayer-funded coyote grief experiment",
+      "outlet": null,
+      "domain": "wjla.com",
+      "date": "2026-12-12T01:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTBqMUpRb2FvRnFZZnUtdlU5QXlxRG43emVhcks1dnBLcmtrNjd5TExtcG9Uc19CVERta1BmTHRidmVpSWlnX1I2RG5GRHMtSTk1bkJNUVFRMXRma0J2WmE5Wk5SbGtfU3c0Uks3dGotUDR4TTdMMVN3amtVMWNCSDNYSjJyUDFRdU5zX3M1Yl96cDRERnhDZWZuT3hhUUxtb0Fv?oc=5",
-      "title": "Other Barks & Bites for Friday, December 11: Judge Quattlebaum Warns of ‘Mulligan’ in Dewberry Damages Remand; Chief Judge Moore Dissents from Section 101 Ruling; and Meta Fails Pair of Challenges to EU Data Investigations",
-      "outlet": "IPWatchdog",
+      "url": "https://ipwatchdog.com/2026/12/11/bites-barks-chief-judge-moore-dissents-from-section-101-ruling-and/",
+      "title": "Other Barks & Bites for Friday, December 11: Judge Quattlebaum Warns of '\"Mulligan'\" in Dewberry Damages Remand; Chief Judge Moore Dissents from Section 101 Ruling; and Meta Fails Pair of Challenges to EU Data Investigations",
+      "outlet": null,
       "domain": "ipwatchdog.com",
-      "date": "2026-12-11T18:12:05Z",
+      "date": "2026-12-11T18:07:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wbap.com/2026/12/09/texas-republicans-unveil-broader-h-1b-fraud-crackdown/",
+      "title": "Texas Republicans Unveil Broader H-1B Fraud Crackdown",
+      "outlet": null,
+      "domain": "wbap.com",
+      "date": "2026-12-09T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://indianewengland.com/us-bill-seeks-to-end-h-4-work-permits-tighten-h-1b-visa-regulations/",
+      "title": "US Bill Seeks to End H-4 Work Permits, Tighten H-1B Visa Regulations",
+      "outlet": "Mangalorean.com",
+      "domain": "indianewengland.com",
+      "date": "2026-12-09T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dentonrc.com/news/politics/with-house-gop-in-the-minority-four-texans-seek-top-republican-spots-on-high-profile/article_747598ad-91be-4681-aa34-1de33c2109dc.html",
+      "title": "With House GOP in the minority, four Texans seek top Republican spots on high-profile committees",
+      "outlet": null,
+      "domain": "dentonrc.com",
+      "date": "2026-12-08T20:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texastribune.org/2026/12/08/texas-republicans-house-committees-ranking-member-fallon-gill-gooden-jackson-congress/",
+      "title": "Texans Fallon, Gill, Gooden, Jackson seek top committee posts",
+      "outlet": null,
+      "domain": "texastribune.org",
+      "date": "2026-12-08T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dentonrc.com/news/politics/in-bid-for-more-clout-texas-republicans-win-just-one-of-three-top-u-s/article_747598ad-91be-4681-aa34-1de33c2109dc.html",
+      "title": "In bid for more clout, Texas Republicans win just one of three top U.S. House committee races",
+      "outlet": null,
+      "domain": "dentonrc.com",
+      "date": "2026-12-08T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ipwatchdog.com/2026/12/04/bites-barks-research-security-act-would-require-safeguards-for-federally-funded-ip-and-uspto-rfi-seek/",
+      "title": "Other Barks & Bites for Friday, December 4",
+      "outlet": null,
+      "domain": "ipwatchdog.com",
+      "date": "2026-12-04T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

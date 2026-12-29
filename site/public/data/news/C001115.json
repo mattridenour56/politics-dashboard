@@ -1,26 +1,16 @@
 {
   "id": "C001115",
   "name": "Michael Cloud",
-  "generated": "2026-12-26T15:34:55Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Michael Cloud",
-    "gdelt": "\"Michael Cloud\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Michael Cloud\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Michael Cloud\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:34:55Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Michael+Cloud%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Michael+Cloud%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Michael+Cloud%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Michael+Cloud%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,116 +23,182 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/C001115.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/C001115.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1VmaEZXZEVvdW1ENm1iUkJVOHZjaG9mUGEwRHMyTnotdWtvNzd5bHJDYzlES2pqZEwzczhsamY4WnBDSU1qeXNBd3ZfZFByVlA1Ql9NUXVkdktvTTdQYS1aTzhhUEpUZ1FxS3pmS0RmZ3NIdTFaak9GTFR3SWFrYlZ3Q2p6ZExma1d5MlVQQjlYSnNY?oc=5",
+      "url": "https://perishablenews.com/seafood/shrimpers-celebrate-as-congress-delivers-three-major-wins-before-the-session-ends/",
+      "title": "Shrimpers Celebrate as Congress Delivers Three Major Wins Before the Session Ends",
+      "outlet": null,
+      "domain": "perishablenews.com",
+      "date": "2026-12-24T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/economy/us-senate-passes-nehls-save-our-shrimpers-act-0017308",
       "title": "U.S. Senate Passes Nehls' Save Our Shrimpers Act",
-      "outlet": "TexasGOPVote",
+      "outlet": null,
       "domain": "texasgopvote.com",
-      "date": "2026-12-22T18:15:55Z",
+      "date": "2026-12-22T18:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmpoUXpSNm5ycTZuRVktMExUaHlFbXBQNExDTWotd1FOZ2lwdElpREhoTFhJdWNtRlR5bEFjdXNIbERNQ1ItczFsQnJqVzR4X1JjdmZDZlNFUkwyR3pmVC05cy1GVXRCbm5Rd0s4U29aekdLNzJ5dEVJYVMtMlBmbVpiUzBOWHl6TGRZWEZOY284OUFESjNqMUNwMC05TmdsV2ozVVh3?oc=5",
-      "title": "Congress passes Save Our Shrimpers Act to protect domestic shrimp industry",
-      "outlet": "The Times of Houma/Thibodaux",
-      "domain": "houmatimes.com",
-      "date": "2026-12-21T15:00:00Z",
+      "url": "https://sanangelolive.com/news/politics/2026-12-21/bipartisan-save-our-shrimpers-act-backed-cruz-and-nehls-heads-president",
+      "title": "Bipartisan Save Our Shrimpers Act, Backed by Cruz and Nehls, Heads to the President",
+      "outlet": null,
+      "domain": "sanangelolive.com",
+      "date": "2026-12-21T17:53:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGNyTDJ0d1FYRm1rNW1ZU3JsVVN2Q0N4c3dpenlpN1pXVnFmM2RUUjhYbmh3bFlDSExHSkx2MFl6Rmo5OHczSHNvM3ZBdTd1RWJnQzdGaDE2ZUFUN1BlbFBNcnFTUGxxSkZLOHBLUF9VLXZXYWpZckszNWFocnBDYmRjcno5TkFKRE5uc0pxTnNYdjlXcEVFYkFCTTNKT3JpVHk3R0hYUmxIT283a1poTlV2SHprdWVpelI2VlVR?oc=5",
-      "title": "Watch Rep. Michael Cloud says ‘supporting the military should be a bipartisan effort’ - FBN",
-      "outlet": "FOX One",
-      "domain": "fox.com",
-      "date": "2026-12-18T14:15:20Z",
-      "video": true,
+      "url": "https://wcbm.com/national-headline/randy-weber-corners-gina-hinojosa-over-greg-abbotts-border-operation-before-she-takes-office/",
+      "title": "Randy Weber Corners Gina Hinojosa Over Greg Abbott's Border Operation Before She Takes Office",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-15T21:45:00Z",
+      "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://reason.com/2026/12/15/the-security-state-wants-to-reauthorize-warrantless-surveillance-asap/",
+      "title": "Congress is set to vote on renewing FISA's warrantless surveillance powers",
+      "outlet": null,
+      "domain": "reason.com",
+      "date": "2026-12-15T18:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://dailycaller.com/2026/12/15/house-gop-revisions-warrantless-spying-no-warrant/",
+      "title": "House GOP Makes Revisions To Warrantless Spying —But It Doesn't Include A Warrant",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-15T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBndmdvcW1RdGVyZllvaW5sNi14aTJjZlR2VFZXN19kSUItSkhkUzlMbnNmalBVaG91NC04czRHck5NTG1HVzViTXJUVjNnZVg1Y0kweVRuQ2NURGFvN1hDRnlrVjVHd0xRcEViX21aZFk0TzNuMm04?oc=5",
-      "title": "Who won in Texas? See live general election results for U.S. Senate, governor and more",
-      "outlet": "Austin American-Statesman",
-      "domain": "statesman.com",
-      "date": "2026-12-17T08:00:00Z",
+      "url": "https://www.foxnews.com/politics/gop-congressman-leads-push-urging-texas-gov-elect-gina-hinojosa-extend-border-crackdown",
+      "title": "Texas GOP lawmakers urge Gina Hinojosa to keep border security program running",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-15T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQk5QQmpuNzRaajdpRWlmS29paTVMU2RfajFkRC1pNFRtb0NKNmR4LUJHc2Q2aWZHb3F1d0RmTU9CR2FRWkhxOTZmd25YRmpXUm5GZUo0QmpPeU5KaFZEdXozRmhIQ2dTVk1Qa0VGNV9RQTBpOWJoQ2tDLWIwRktRU2pkNzNmR2VObmZMVWxqdXhhX3dvSUJ6VA?oc=5",
-      "title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-15T15:00:23Z",
+      "url": "https://www.deseret.com/opinion/2026/12/15/making-republicans-republican-again/",
+      "title": "Opinion: Make Republicans Republican again",
+      "outlet": null,
+      "domain": "deseret.com",
+      "date": "2026-12-15T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR1Y1NUR6VlVxcllVYnAwaENab25Mc3VfQy0wS3gtcUpWNWQwQjRXbWVVOXlnSklwdDlmRkI5enIyTU93YW5ZNERIYzVTVVRwb01DYld2cDRaMXBBeGpfOTQwaFBaNm00cjQwNUFHVXRqbjBYMF9oQUUydnBuaHRQS2hhenFVRzZoZW16UDhWYllJdUdxaG90amwxdW04RUtBQjlaME0yUExaTlE4MTJ6OGViWEZ6UU1FWmdOUFNPbGRRNEJDQno1U2pVTHBYRTQ5?oc=5",
-      "title": "House’s attempt to debate attaching warrantless spying to NDAA fails in procedural vote",
-      "outlet": "BizPac Review",
-      "domain": "bizpacreview.com",
-      "date": "2026-12-11T01:25:45Z",
+      "url": "https://dailycaller.com/2026/12/14/congressional-leaders-trump-officials-pass-warrantless-spying-tool-call-jay-clayton/",
+      "title": "Congressional Leaders, Trump Officials Huddle In Last-Ditch Attempt To Push Warrantless Spying Tool",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-14T17:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2JBcXdrZVlxR0hfSnZYV1VVZlJDaVpmeklqWmxCZE1VMzJnSThrdDB4elJJcXh5QU1hSmlnUlUwcVVZTEE2SGt4R28yb2o2aWtrT2lsdG5oN3ZGUnFNVmpSREFGQUtIb3FNcm5oQ2prQ0V0dkIyMkd4NmNHWld4TmJ1d0FHU3I1dUtldHBjaHZoWkpIcmlIdDI1aGhzaVh1VjhzNVBGcldnOG8?oc=5",
-      "title": "College sports act blocked: List of House Republicans who voted against it",
-      "outlet": "Newsweek",
-      "domain": "newsweek.com",
-      "date": "2026-12-10T22:18:00Z",
+      "url": "https://www.texasgopvote.com/pro-life/congressman-cloud-leads-members-congress-urging-supreme-court-hear-states-0017284",
+      "title": "Congressman Cloud Leads Members of Congress Urging Supreme Court to Hear States' Challenge to Abortion Pill Shield Laws",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-08T12:18:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1Mxd1J4Ymc3aEpoYTVaY05oWTZjWUR6UnJsdmFVajFUYVZZSmQ3TVk2SGhGZTNIOG83TmIyUVVYVWY0SlB2TGVmRjdJMzVMNWg4Zlc0alBUU0t5MERIV2ppeGV6VXBuYW9TcXVEeDVKZjFTQTJrRk9RaWRZMjFUM3VGMGd0VThxcVBGZjFndzcwU2NOMVE?oc=5",
-      "title": "Rep. Cloud to Newsmax: Senate Likely to Act to Avert Shutdown",
-      "outlet": "Newsmax",
-      "domain": "newsmax.com",
-      "date": "2026-12-10T14:02:00Z",
+      "url": "https://dailycaller.com/2026/12/07/bipartisan-group-lawmakers-oppose-adding-warrantless-spying-tool-to-must-pass-bills-ndaa/",
+      "title": "Bipartisan Group Of Lawmakers Oppose Adding Warrantless Spying Tool To Must-Pass Bill",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-07T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lifenews.com/2026/12/02/52-members-of-congress-ask-supreme-court-to-stop-mail-order-abortions/",
+      "title": "52 Members of Congress Ask Supreme Court to Stop Mail Order Abortions",
+      "outlet": null,
+      "domain": "lifenews.com",
+      "date": "2026-12-02T20:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnd.com/2026/12/lawmakers-urge-supreme-court-stop-deadly-drug-crossing/",
+      "title": "Lawmakers urge Supreme Court to stop deadly drug from crossing state lines * WorldNetDaily * by Elizabeth Troutman Mitchell, The Daily Signal",
+      "outlet": null,
+      "domain": "wnd.com",
+      "date": "2026-12-02T19:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/economy/congressman-cloud-introduces-egg-grower-grading-modernization-act-eggs-act-0017271",
+      "title": "Congressman Cloud Introduces the Egg Grower Grading Modernization Act (EGGS Act)",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-01T16:16:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.military.com/texas-va-clinic-could-be-renamed-for-medal-of-honor-hero-roy-binavidez",
+      "title": "Roy Benavidez VA Clinic Renaming Awaits Congress",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-01T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/us-lawmaker-aims-to-stop-babies-being-flushed-down-toilets.html",
+      "title": "US lawmaker aims to stop babies being flushed down toilets",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-11-29T04:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

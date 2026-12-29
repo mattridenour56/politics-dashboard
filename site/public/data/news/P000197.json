@@ -1,26 +1,16 @@
 {
   "id": "P000197",
   "name": "Nancy Pelosi",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Nancy Pelosi",
-    "gdelt": "\"Nancy Pelosi\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Nancy Pelosi\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Nancy Pelosi\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:15:40Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Nancy+Pelosi%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Nancy+Pelosi%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Nancy+Pelosi%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Nancy+Pelosi%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,611 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/P000197.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/P000197.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzRXRS16QTZCNVpfaGF3NjVSOTFjLW02UkJTOWxZNUpSVnZTb1VFQnVuTlZYV0pKbmhZaUtkRU8zbHdqNDRQQks3N2phWXdocWtIWkl5T2RRMHNsMHQ0VXZvdHpiekFOemtkZV9RX19EZ0FFaW1xeDhFN2FUZlVuT0E5Q2VmSGV5bXk2dnhHNVcxVklXWWxJVmo0emtEVUtHeHFqS3lPcnJPc1Z0ZXJ2b1cxSTFvdw?oc=5",
-      "title": "Watch: George W. Bush Gushes Over Nancy Pelosi's Legacy, Praises Her Patriotism, Faith, and Compassion",
-      "outlet": "The Western Journal",
-      "domain": "westernjournal.com",
-      "date": "2026-12-20T18:18:57Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxONXgxV3ZRXy13cUY3QnZQZERUWE1sMnZBb1JNNTY1UHQxS3FlWlhSOHNCdmhyYXhjbEtWSVU2NGJjQk1oUWVvaUFNa2Q0SFlrWU9pSE1HeFVGblNrYTQ2WGlOZG0yZ1NEN05SQkRNZnQ0c2JqMF9FTDJUUUJ4QVhMTkpBS2tmSzhYVF9MMlluVldEQndKTDZma0tOUF9MMXFxdWFJdm5aZXZTV0NCT1M1VTRKeG1Ha2hrMjRFNzNILU95c2xoRnZsWlBXd285M2NLUVRXdTBUazNzQWRPOERKTnhKRDFON1RaRzFSVTJna3RpellUa0ZZTEdVQlRQQVpMVktJTEZYN0ZraEp0OW4zSENnVFpzMm10RUxyZ1ZIRUZkcjNkdWZhSEFIell2anppZzM3Y0FtYXpleXU0WWZnSzYwUVhQek0tckkyMlpHVmdBYWN5SkF2cWhXOTRVSXhDbWpNcVpfSVFNM2duVllpdHVBQUxsR3VjUjJuNklfSlpHQm13M0l3QXZQMWk?oc=5",
-      "title": "‘It was a terrible, untruthful speech’: Former Democratic House Speaker Nancy Pelosi says she kept President Donald Trump’s 2020 State of the Union speech after tearing it up and plans to display it at her new institute",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-20T05:44:36Z",
+      "url": "https://missionlocal.org/2026/12/nancy-pelosi-roundtable-outgoing/",
+      "title": "Q&A: Nancy Pelosi has a few more things to say",
+      "outlet": null,
+      "domain": "missionlocal.org",
+      "date": "2026-12-28T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGOGJEQllmVTQ1YkpXSjNSZFRSQWF2Q2dDSjU0Z2FkQ0M1WjFDVjI1SGIzUjBNcTh3QnBSNC12UDk5dTFVclhXNFRpZnRkbmtNSHhDMDFsd2wwSjVORmY0STYwRHk5TUZkTmN4Z29kX19FOVlhN0ZET3VB0gF_QVVfeXFMT2hCRXhfcERCak1BUEFvRlZXRzBFd3hXZVdGNUx1VUZfMkVJdkw1THZUaDlVRXBHcTRrN3E5NGZOM2VqcU00Vk12YTc4aGQ1NWxRS09OTVM5V3puR0lrbXFqYm9ncEYxNU1CZTFVN2ZyakhGZlRhSzJNX3g5WUZRMA?oc=5",
-      "title": "Archive: 'This Week' Transcripts",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-20T03:44:08Z",
+      "url": "https://thyblackman.com/2026/12/27/nancy-pelosi-retirement-legacy-political-integrity/comment-page-1/",
+      "title": "Nancy Pelosi's Legacy: Historic Leadership and Political Integrity.",
+      "outlet": null,
+      "domain": "thyblackman.com",
+      "date": "2026-12-28T04:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1FRMC1JYXdpZUtPVmIzcXVRQlJyNWt6YnVMS0ZWQ1dvYWVqeEFUZDlCVEhPcEVlckdVdGowZnR2VlZ2ajFPdWJhNGREcEVDMUFKTHFzdUpORkdZbU5QRW1yOWg5cHhXdFBNR3F2MTdTSDhQY3pEUVBUdzl6VEpzaEdHTFh4UkRE?oc=5",
-      "title": "Lawmakers leaving Congress are breaking down in tears. What's going on?",
-      "outlet": "Yahoo News Canada",
-      "domain": "ca.news.yahoo.com",
-      "date": "2026-12-19T10:05:28Z",
+      "url": "https://redstate.com/rusty-weiss/2026/12/26/move-over-pelosi-outgoing-dem-jasmine-crockett-tops-all-of-congress-with-211-stock-surge-n2210898",
+      "title": "Move Over, Pelosi: Outgoing Dem Jasmine Crockett Tops All of Congress With Eye-Popping Stock Surge",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-26T12:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xS3pxZHdNRlNWYmwzZWJHaTc3dTN6LXdsRVZJeTQzSms4OTQ0Zy1lMHFRVU9scDdFQW5mNFNIbDB1RzNtQ0Y4dU9IRVd2bU5FWF9hVkJkdEJad1pfT1VoSA?oc=5",
-      "title": "Mikie Sherrill | Navy Career, New Jersey Governor, Role in Impeachment, Mod Squad, & Biography",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "https://www.aol.com/articles/nancy-pelosi-congresswoman-just-disclosed-153842000.html",
+      "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-25T15:38:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEMm5YWHU1XzlBMEs1b2puVTV3NGkxRjZFd3pCWVduLUM3ZjRlcFh1d29Ddkprc1R0VEZWbkc5N3MxVDc3OUx2RWwxWlNtdGFMM1dXTmo5MXZXQVlW?oc=5",
-      "title": "Adam Schiff | Pardon, Censure, Steve Garvey, Election Results, & Facts",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "https://www.newsweek.com/nancy-pelosi-daughter-confronts-haley-stevens-over-endorsing-republican-mike-rogers-abdul-el-sayed-12850238",
+      "title": "Nancy Pelosi's Daughter Confronts Haley Stevens Over Endorsing Republican",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-22T10:23:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRWpfSUFDNzNwdVhFbnY4ZkV2OWRYS3FYeDhuNVBKSEY5Y2xjcmgxUi1BamxJckx1dkh2bnRlRVFxQUNsRmRhMHVxMkFHZ2VHRnJVZU5aWDZvWG5EajhHSDVvR1NCOFRlblpBbnZLVDhXNFl2cHpCZUVSRXNWVHB6MWN5dGNJRFhRZG52LXlxdGxPdGI2b3VVLV9Na1oyMjhEbGNCUkgtWnJ0NUdGRlBnUUh2azNZWlJjbTBQNkhUSGEzWUN1WXhKRlpEM0hRVFk5OFlmb2NLLVM?oc=5",
-      "title": "Nancy Pelosi’s Happy Retirement News: Databricks Stake Up Over 5.49x in New Funding Round",
-      "outlet": "Benzinga",
-      "domain": "benzinga.com",
-      "date": "2026-12-18T21:30:42Z",
+      "url": "https://www.goshennews.com/opinion/another-opinion-schumer-and-pelosi-offered-a-blueprint-for-leaving-on-their-own-terms/article_2244fa54-57f7-4051-91b2-c46b79e65b04.html",
+      "title": "ANOTHER OPINION: Schumer and Pelosi offered a blueprint for leaving on their own terms",
+      "outlet": null,
+      "domain": "goshennews.com",
+      "date": "2026-12-22T05:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORC1EWXBsQjVpcmFrSE9hcmw2MWtLbFk1RnVmbkw3MHhkY29wb2x1ZnBXdFVTbkJmcDV1SThpTzFxU1hHV3JfVHl6a1R1c1hNQzdJMEFoVVhmRUN4ZE5yQ0dldVNiOUJUY3E1TXpoSXFVNlJWdzlLTHl2Q3o3RENRdEhnOVZ6a3h1NnVFRldJSGVqOEZVeEU2UVRtLWJnVFNQckVzLUt1Z21ONFhRbWZPWGFOdGI0Z9IB1wFBVV95cUxQRmRTaW5VVHZabUpnRVdnV2hjemNTdzI3RWlLY3hIWnRlY3QyeW1iYVRDOEswckktZ0pGTktEUm5CUWtQa3RIMDhTMk9vcnV1cEZoNXdxNFNsSEh6dHlJUkZneWdIQmtZaGxmWUQ4d2dOX3I4ZExDdjBGekt4T2VTTjh6MVhnb0JJMEJJaWwwWC1Rc3ZWbDVLMHVVeE1pMGdvSTc3bzNrSy1DcEFOYm9SV0R4bGJxc0otLXVYeHVmY3ZpY3RrY3NGYmF2TkxOV0RXbndsb1dzMA?oc=5",
-      "title": "Pelosi's Retiring, But She's Still Playing With Presidential Politics In New Hampshire",
-      "outlet": "Patch",
-      "domain": "patch.com",
-      "date": "2026-12-18T19:54:16Z",
+      "url": "https://www.dailykos.com/stories/2026/12/20/800143946/series/nancy-pelosis-pieces-of-trump-plus-objections-to-medicare-for-all/",
+      "title": "Nancy Pelosi's pieces of Trump, plus objections to Medicare for All",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-20T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcVZ6TldhSVhETURzR00xUlNfem40aEhnOVVJaUxzbXY2REdDYkxQVkRQa081V18tRHJYWVZLVG5PZzhNYkhoOEY1NmFac09GVEN2OWRTczFFWVJ0dWJaSjZGSUJ6TG5TNDFuNTBLRjJLVlZNVWVqd0YxTjdCRWlBd2h2LVNPSnppbzN0SXBadXdnc0ZUNkRPZjhoSi0xTGtTdmJrcXRqR1NyWUthdXZNRUpOUDRKaUtyTUVnNnNyRnc5SUN0X3daNUxnZFdieFk2cFhRVk1xX1gzNFBkaEgzaXBfUVZUMzExUDcyWjI1aFRJMmk5TGZiWWl4UmQ5WmpBSjBBWFViSWl0S3pXckhjZlZBZXFBUTFGQUk3R3NPaFhKVHExQ1JuZDlwOUdFUUtuTHBXUQ?oc=5",
-      "title": "Rep. Andy Ogles turns off replies on X after backlash over his vote against overriding Trump’s Epstein veto, as critics ask him, ‘Are you in the files’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T15:01:58Z",
+      "url": "https://www.ibtimes.co.uk/nancy-pelosi-final-house-votes-legacy-stock-trading-1839768",
+      "title": "Supporters Praise Nancy Pelosi's Exit After Trump Veto Override as Stock Trading Criticism Resurfaces",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-19T21:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNS2NiakVCSEI5NkgxVWp2aGxvcG9qcWVmTXJJQjFKVE1wbWNJc3FaMGZoN0VWZHQ5MFZoanNLeG9reFBmaXFHWjhQVGdzT3JRYmJpeFFsd1IybjMzRThfMkRMaG5Gc1B6RW90TjJfdFpTM19lTk9vaHh0dnd6TDlKUmg2N1NyVjlrLTd2cWhDcm9sTUVJUnQwWTlYRXhrc2hEQ1BRQk91MHlOSEMwLVZiRlBiaG9saHhBSHRDb2JqNlVib3oxWGRaYzdWam5sek85U3dTWDQtSWZ4ZVpKX2t1QWFwd3dzM2FiaHprbDlmeTl0TDh6WWR4WE4ydkU0N0lFRnNuVUp6bmpERE9Md3pERWNnQ2FtNkVOVUthdi1La0RpUkZzeFc2OG9nVG8wVlpnSF9GQVRpY3dtVEQ2bGNjUDZPd2VfSE9JUFdSc3UxZ0FlN2pyeHMzTUpHUXJaODZXX2ZiUnFueC04YnRBYzNGellMQ3ZUZDNkV2V0UGNtNA?oc=5",
-      "title": "Former President George W. Bush draws criticism from conservatives after praising retiring Democratic Rep. Nancy Pelosi for ‘her patriotism, her faith and her compassion for others’: ‘Sickening,’ Benny Johnson says",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T07:13:55Z",
+      "url": "https://www.herald-dispatch.com/opinion/other-editors-schumer-and-pelosi-leave-on-their-own-terms/article_7308bc54-adef-44a6-b955-ef06775925b5.html",
+      "title": "Other editors: Schumer and Pelosi leave on their own terms",
+      "outlet": null,
+      "domain": "herald-dispatch.com",
+      "date": "2026-12-18T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OeDFOWVQ5M0F5dDJiSVBqd3lNSjF3LU01LUlWMTFORTg2dWg0d3VReGN4QnhGd1RleVduZnF6bjRUNVNpbnYxdVFSUjlKYU9saERIWXE1UkRSYUQ0Vkk5N2U4YldIeUpyZHZGLQ?oc=5",
-      "title": "George W. Bush Infuriates MAGA With Heartfelt Tribute To Nancy Pelosi Ahead Of Her Retirement",
-      "outlet": "Comic Sands",
-      "domain": "comicsands.com",
-      "date": "2026-12-17T21:14:19Z",
+      "url": "https://abc7news.com/story/nancy-pelosi-is-leaving-congress-playbook-democrats-few-scores-settle/20169931/",
+      "title": "Nancy Pelosi is leaving Congress with a playbook for Democrats, and a few scores to settle",
+      "outlet": null,
+      "domain": "abc7news.com",
+      "date": "2026-12-17T01:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMl9jRk1jTlVUZnJZX2pwbEZKTTJ3Nkp3MEpsTkNQSFhzUWVra2REV19xem81YmJkQlBXV0lHTEdGYmNoS2Rod1dReTVpalZINU5HeWxNZTdSUXNnSVFlYkpTZXBlNC1DekpVWmYyVlZDSXlkbFl1Q05VLXp6aF9zX09lMko1cm5MaFZ2cDVjNThVV0JSMnB0RWdn?oc=5",
-      "title": "Nancy Pelosi Stock Picks Near Their End: Congresswoman Spends 21x Salary on New Investment",
-      "outlet": "Yahoo Finance",
-      "domain": "finance.yahoo.com",
-      "date": "2026-12-17T16:00:06Z",
+      "url": "https://radaronline.com/p/george-w-bush-maga-backlash-after-praising-nancy-pelosi/",
+      "title": "George W. Bush Faces MAGA Backlash After Praising Nancy Pelosi",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-16T22:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOd2JnaTJjejk4MFNoWFAzS0hnLVM0ajBNSEt1a253NTM3VHR0eDdmYU1ZMXJDMUNoTjBmWGU3WjhQQkxXTWRHbWVrTDUtallUUzREN1BnNm5fSWtVVnZ1NXRhUXpmX3lXR0ZGNnhfTWliVnYxTE4tUUJMYW1ESHRjR3J4RHFsZlVjeGVBbXp6SHpTdXV3SVFkblI4WDlXMFVKQm95YURHSWNfOHhLakpZNlFYRjRXWExSaDB0Rm5hUEhGcjJmcFZSOEpGSjhXMnlwc2ZHazJKS01jblc4bE5uYi1ZRVk3WGZCTVlCUHozNTRGVExacDhiWl9KbXBsZHoxbTVOVGtXZVV0dmxjWnRTQXBLN2xzM2FUdHViN242ci01MUtoSVFQQWV1WFdpcGM?oc=5",
-      "title": "WOW: Outgoing Rep. Nancy Mace used her House farewell speech to call Rep. Tim McBride a MAN, after McBride said she belonged in the dustbin of history",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T14:01:27Z",
+      "url": "https://www.dailykos.com/stories/2026/12/16/800142476/community/george-w-bush-celebrates-nancy-pelosi-maga-loses-its-mind/",
+      "title": "George W. Bush celebrates Nancy Pelosi - MAGA loses its mind",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-16T21:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTHpKMFpwVlVRR3A3MjlBcjJKMlN6ekUyQkQ1dXNLcVd1NVpOZnpIYVp0NlZUQkRLcEVMRm1nNTctMGtlWll0X1FON05qanpUV2ppd3RHSVRValN1QjBPWUdQVHhmeEdoTWdkSUpNTk4xRllkRjhOUEtxb0Q2NjFkTFdYWjZuX0hKVTdfSXVMTEZqSlRCZEtDd1JkTFNyWlZ5VGRCdjBZZ0RxamRxY1NIeXBwaXgyN0FmQ3M5Yjk4UkM0cEpRVThOa2tFbE9pU3dOYWZ4dmxqN3NrMWtzSGtmaVI3VTB3ZW5tYkI3NGlZdw?oc=5",
-      "title": "Congressman's Only 2026 Stock Buy Was SpaceX, He Sold 5 Months Later at a Loss - SpaceX (NASDAQ:SPCX)",
-      "outlet": "Benzinga",
-      "domain": "benzinga.com",
-      "date": "2026-12-17T00:16:06Z",
+      "url": "https://www.newsbusters.org/blogs/nb/nicholas-spinnato/2026/12/16/psaki-praises-legendary-pelosi-opposition-donald-trump",
+      "title": "Psaki Praises Pelosi for Leadership and Opposition to Donald Trump",
+      "outlet": null,
+      "domain": "newsbusters.org",
+      "date": "2026-12-16T16:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkEzSE9KY0otWGJnXzdpT2ZJM19zZHhrSEktWHdPd2RjVVlYM3pRc1l2a3lxZmxpaWZ3X2V5SHUyQWJKcmxZVkhGbngxbjdjVzFJWktDR3g2dHZ1U0RwcmU5RXJyd3h2TGEzTGNFLVRZREZqbndteC1KUGEzZkdnNjhxczlENjUzaHN6XzE2bTdVYldlRFRKLUtRVXF2UGhZbGhBczltTnNsZWV1UnNN?oc=5",
-      "title": "Ted Lieu urges Trump to stop sleeping at G20 summit",
-      "outlet": "Wonderwall",
-      "domain": "wonderwall.com",
-      "date": "2026-12-16T22:56:43Z",
+      "url": "https://www.theblaze.com/news/george-bush-nancy-pelosi-retirement",
+      "title": "George W. Bush fawns over Nancy Pelosi on her way out of Congress",
+      "outlet": null,
+      "domain": "theblaze.com",
+      "date": "2026-12-16T16:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdUtQbkt2eEZRbGFDXzd6eFkzWG12dWFudE9ra2M3TUgyRm5oTHk0V0Z3VHBMU0hUQUtOZWZmMHc4eXl5TVh5eDhBdndSX2tkaXVIYW9qNHdFRm1vY25hYXZaNkVIVmFSQUlNdkxMbGU2ZkhQRHN1cjJ5clNidzNqOWhhejBVMGk1d3ljOTNDM0E1N3BUUkFtaFh5OXZZV1djclJXRXZtU3FhTXlEYzF3SGJRQjNGTlptb1VsLWlQLWY?oc=5",
-      "title": "Family’s stock trades are complicating Ro Khanna’s path to the presidency",
-      "outlet": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "date": "2026-12-16T18:00:00Z",
+      "url": "https://crooksandliars.com/2026/12/maga-having-full-fledged-identity-crisis",
+      "title": "MAGA Is Having A Full-Fledged Identity Crisis After Bush Praised Pelosi",
+      "outlet": null,
+      "domain": "crooksandliars.com",
+      "date": "2026-12-16T13:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWRXVOUzVGcTJ6RFktTlN6b3U1SUViMTI0RFp0Z2tYdUxqcW83M0dKVlpaalljekxTRF9lWVg3bkRfeDh3RjM2X2wwM0ZQODdpMTJZV0xGS1hjbk9EVEJScTNoYi1yUFk?oc=5",
-      "title": "Nancy Pelosi Honored at Ceremony at GW",
-      "outlet": "GW Today",
-      "domain": "gwtoday.gwu.edu",
-      "date": "2026-12-16T14:28:53Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaVEzS0d5QlJNWHJoZDV4NURBZGVSZmhUVnlMU2NoTXA2eG1mcEVhT1dIVmNpSnZsZkZ1aXp5RVJyMVA5UWpFQVBWSGMyMm1ONllsS3U1Y3hLOUREMlJJLXpNMFIxQ0dXWXhjVi1CMGZRSGhncUk3LTBrUHNxZjFsQlc3UnZodUVQVHNjb0RBbEh2ODV6cFIxWWdRNzJKSWNhc1JYeHNCNzduVmtTU1J3WkNyYXROQVZJemFoazk1WVo1TVJkZmE3Ynd3ME9vSGtRd2hub0ZlS0VIdVprYXd3?oc=5",
-      "title": "Pelosi returns to San Francisco at the end of her tenure in Congress",
-      "outlet": "San Francisco Examiner",
+      "url": "https://www.sfexaminer.com/news/politics/pelosi-returns-to-sf-ending-her-long-tenure-in-congress/article_e9054838-ba79-44f8-a930-57b9b7d9c768.html",
+      "title": "Pelosi returns to SF ending her long tenure in Congress",
+      "outlet": null,
       "domain": "sfexaminer.com",
       "date": "2026-12-16T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSzdXU3JfS2QxdDZfaWp6M09Ia1dGYWZhMEhxUE5nZmJwWEpISFdfbVNsZ1VUb1hwN0RsR09ESmo2U3JGVGE3NWthTlp2Z25YbjR6VVM3cU1pdWU5bGx1ZkRWM0FQbjQ3UnVWaUkyS0lrZmFYQ2JEN19rTGtKcGdBZW5Uc1NHdw?oc=5",
-      "title": "George W. Bush Offers Nancy Pelosi Retirement Advice as She Prepares to Step Down After 40 Years in Congress",
-      "outlet": "People.com",
-      "domain": "people.com",
-      "date": "2026-12-16T01:40:39Z",
+      "url": "https://legalinsurrection.com/2026/12/george-w-bush-praises-nancy-pelosi-as-a-patriot-in-retirement-tribute/",
+      "title": "George W. Bush Praises Nancy Pelosi as a Patriot in Retirement Tribute",
+      "outlet": null,
+      "domain": "legalinsurrection.com",
+      "date": "2026-12-15T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTmFGYk1VbjhlWmxocE9CbGtucjhSUUdUMUtSVk9FbnVtREtaeVpySk8xemlwRUQyalZOanZ0aHdiTk1fRjVfczl2UWppMTRneExDeVNaQnRrZE1VZnZHS0l6TGhFX0VmLXhINjFMS3dFQWZCaHZ1WUhvczdGQ3N6VHV0VHZUTktuYUY2aUp0VkZzS3pRUG15eGxiYnNRdTB3Zjd1MTlZbFV3dU1hU0pyRGJTWDk1V2o0VGZ5VUdIUllIeE9vc0kzU0RySmEzNWo2a2F2TThHdGwyeW9ScEFaVmlHVQ?oc=5",
-      "title": "New Jersey Gov. Mikie Sherrill (D) said she will be \"furious\" if the 2028 Democratic presidential debate stage features only straight white men, remarks that echo similar complaints from Obama, Rep. Ilhan Omar (D-MN), and Nancy Pelosi in recent years.\n\nFull details in the comments.",
-      "outlet": "Facebook",
-      "domain": "facebook.com",
-      "date": "2026-12-16T00:00:12Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmNSb2tWYklLRzR5MmZHZVdQTW5aZ1U5VGpha2xhajQ1ZTlTUlhLS19zNEpHRE1WcVFpSV9hLXRMUWxVRmJKZnBCWUlyQ1ZxazBjOGNLYkRNWUY2T3ZwUnVJLTdOLVVidEp1MjE2YlIzSE9kam9vUGtZREJTd2poeXlZSzNnYXc2dG5HaXp1S0xFNGQ3blRuazdFcExLZ2lMVE82RXNEUnBCR2lTeWV3VFhUX3RuMmVscWx0TndGRkpmNk14SC1vZTNpZnJkRlVtQUQ2cURsLXZlYnZpM1pMVjVpNA?oc=5",
-      "title": "Congressman Sells Nvidia Stock, Buys Cybersecurity Stock - NVIDIA (NASDAQ:NVDA), Palo Alto Networks (NASD",
-      "outlet": "Benzinga",
-      "domain": "benzinga.com",
-      "date": "2026-12-15T22:31:07Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVRJanpmSERCNHRseU9rcTZQdUJiNFJNeTNQVXJEdkZjT1RmLW9xcXdrYjZYcDZoOG1XZFBfdFBaZVpBYnpFb2wyYnFBbzNNS0xoMXBlaWIzOVJzTm4xQ0RyMlVTUVJwRVJlX21UYzZ5VGVuanp1Wl94U0dPYjFDcXc2clFyMGwxOHZIcTJSN0F3UEZ1YU4xZU5Bd3Y?oc=5",
-      "title": "Speaker Johnson says he has ‘no regrets’ in classy farewell speech, touts ditching intimidation tactics as leader",
-      "outlet": "New York Post",
-      "domain": "nypost.com",
-      "date": "2026-12-15T21:48:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXZnYXhxWkpheXI3Q3pybVNMWFlwTGZoZzEtS0oyQUZYT0g2YnZZWGxiUUFZSmdpci13U0d6VURiVS1VcDV0Y2Y0ZGkwNDYzUXE0QWw1QnZ6M3Q3VHRmVENWTFEtd0I4dHBnNHlONUdoOVhGaHh2SWd2bUZBZVI2NzlNTjFBb1NsaVE0WA?oc=5",
-      "title": "Mike Johnson Admits to ‘Countless’ Mistakes in Final Floor Speech as House Speaker",
-      "outlet": "AOL.co.uk",
-      "domain": "aol.co.uk",
-      "date": "2026-12-15T18:26:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHNXa1ZTeVhuak1VekJXa3FPNDVQdXpLYXVLQUhSdUp2MEN3Tl9MRnRObjZMekpqSkl0Ulg2a2lZWWRUVFNvVlY0a0FTak9qaTlSSGFpa2htM1U2ZUpDRXlCaUJmblVnalpHWURQbE4wdkk2QndEbWhtSUQ5Vl9OUDNNUEVkMUpBbjI0VUJVcFNLYl9OM1lrYkY1UXFNMEhOREFqcNIBqgFBVV95cUxPRHVpZUFfRS1BMEEyeDU0M01JTy16SGdkSWpDclZGYlJ2MjVSTzlKOU5BUVd2QkRhN2owdHRDcGxWZWNjYi1odzRud1JnRDVuT0VsbkFxNHRuQ0Z2bXY4Y1BWdmZjRHd2QU8tNTZ0N1NOcmRJUkxYZGoyZU5TRzdQcWNuZXF2WDBONlFabGtwQlB0OURvTTZYN2VBdm1DTEd4X2JmSEtZX3lMZw?oc=5",
-      "title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
-      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/politics/sickening-pelosi-tribute-president-bush-sparks-conservative-firestorm",
+      "title": "George W Bush praises outgoing Rep. Nancy Pelosi, sparking criticism",
+      "outlet": null,
       "domain": "foxnews.com",
-      "date": "2026-12-15T16:17:13Z",
+      "date": "2026-12-15T16:17:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVlqdWZFMTR5am15MnBpU3RIWlpLbFBhVFd5bS1xZWQ1bnBvYTF2bHNGbXlvelRvb0xSNVVvR2tYLVFxMlhXSVlaTkxQWnFKa290ODFqUWgwRlFtRENSX2ZEZHkxV3c2RUZ5OXRUT3gwX0dOUS1Nd2dNZkF6RmFhTGNVV0lvWGhjbFBQaVpR0gGTAUFVX3lxTE9sbHR0OGpqYUVteFh1NjFLNnhKdEF0RmNUbWlGYXN5ODVDNFFuZXhQMi1ydDN2RVEwWkNMSEhsUHRpOHZYYTF0d2txdzUwWFJRVmQ3SF9UZ2ZGYV80MExBRS1YcWFTVXB5Tk5FUkJ0bEtscDZscGliRVVwNnluUnF1NE5xOGk5OW1HcmlWVklDNkFnaw?oc=5",
-      "title": "WHAT DO YOU THINK? George W Bush praises Nancy Pelosi",
-      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/politics/what-do-you-think-george-w-bush-praises-nancy-pelosi",
+      "title": "George W Bush praises Nancy Pelosi: What do you think?",
+      "outlet": null,
       "domain": "foxnews.com",
-      "date": "2026-12-15T13:46:13Z",
+      "date": "2026-12-15T13:46:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYm1RZjkyRms4Nno0RWJtRUo1Q1FCVkFSOWVNdFViVEwzNVJpaWoxbm5oWWRLZ1VZeUctTExmSlMtemsyZ3NPMTlycXNaWHRhYlVBRWZuYkNCeG5nbkRWdmtWWld3eTFsWFM0QnB3N1R0bFB6RDlWMXc4VTBHaG4tZjZYYW1veUxJNlhjNlNObzVtSFlKYXBMT2V0di1uTnZjZGMzdmJEakt3UdIBrwFBVV95cUxNeDg0d3RvN0pQRlFIM0R5RHg5bXZKalJ5Rzllem5XUFgxSDZHMWx4M09fR1lDYVRKYlkwaGFUR3U4b2Vtb2tUZ2xMOVN5Y3IyeFkzcEprOXllUjRZZDA0blpRV1lCZ1lidENaTGp6OXRLTWU3TFJTQWVEVzl3d1R5Ml9QNi1Cc2JkazE2SWM4UWFPQVVsMFRaLUFJQ3hQMFdjTHJIbmUwV0hJMFJvX3VB?oc=5",
-      "title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
-      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/politics/former-president-george-w-bush-credits-pelosi-patriotism-faith-compassion",
+      "title": "Former President George W Bush pays tribute to Rep. Nancy Pelosi",
+      "outlet": null,
       "domain": "foxnews.com",
-      "date": "2026-12-15T12:20:12Z",
+      "date": "2026-12-15T12:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUnZ6UG1oMDdLWl83ZHNDcldpbm5wVWh0ZDhRTGw3eFFiSGdmcWxpSkloZjRRM0l3V0xWV2Y4dlhINHVWS1RWZHZGelZIeTlvYjNxblF2YXNFQjFSRWwwTGlVV045RHhEbnF2dmszemg0TlNtV3dxLUhXMXJ0bWM5MkV3R2hhelNjNWJlMmZtLXVYdkVLQkYyZ3NTbVQycnFJZHEzVXM3QnV0RVdKMUt2Zk5XeXFodE5aT3J1NWsxYkkyeXFLMzA4dGVFRnlPV01oV0o3UW5iQ28?oc=5",
-      "title": "Nancy Pelosi’s Torn Scraps of Donald’s State of the Union to be Put on Display",
-      "outlet": "Daily Kos",
+      "url": "https://townhall.com/columnists/mattvespa/2026/12/15/george-you-didnt-have-to-do-this-for-nancy-pelosi-n2688096",
+      "title": "George, You Didn't Have to Do This for Nancy Pelosi",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-15T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/14/800142250/community/nancy-pelosis-torn-scraps-of-donalds-state-of-the-union-to-be-put-on-display/",
+      "title": "Nancy Pelosi's Torn Scraps of Donald's State of the Union to be Put on Display",
+      "outlet": null,
       "domain": "dailykos.com",
-      "date": "2026-12-15T02:02:24Z",
+      "date": "2026-12-15T02:02:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPeWJuSGk0TUhhSEd5WUVBX0NNUUVmRFdOVEUwYndWZmNxVm9MSjVVRDEzZE5iVzJZQ3FPeXRJSzFZclVSSG1OeU05QlZuaGo1TUhYLWN6SVB2RjFxZ2NPQmZkTjdoS0ZuYkUyUjhpa21PZG1qRGxfZWtsbERrUXZHVjAtTHI1clBqUnM3NFcwMlB1V3M2N0JTY2ZsMFVRU01pUTZFQmtXRW1iQndlVDNvUk81MGw3SlRqSEJGVGg3ejN0ck9OZ2VkdVJyTnp0Y1ZGQ1d4U2JlR3pXR282OUJ5X3FmR0hsc0lGTXlMdWgyV0VVZ2Vjb19XajUxOUpfcU9Tb05jc0dfeGZmdWFtTUpEczBQZVZXMm9QN0lmYlVkRnNJU2NZQjUzR1RQcDNKVW9sNy1xNGZyTnNRV3RQTTFiX0tBeUdsOGljNFZCUjRPekprQWh4b041Q2czNS1XaUxpaVhqeTUtTnR3XzE2QThPQTM0MFFFODBXUVdQUw?oc=5",
-      "title": "‘It was a terrible, untruthful speech’: Former Democratic House Speaker Nancy Pelosi says she plans to display President Donald Trump’s 2020 State of the Union address that she famously tore up at her new institute",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-15T00:30:04Z",
+      "url": "https://redstate.com/beckynoble/2026/12/14/pelosi-says-democrats-arent-beholden-to-socialists-socialists-may-have-other-ideas-n2210480",
+      "title": "Pelosi Says Democrats Aren't Beholden to Socialists — Socialists May Have Other Ideas",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-14T22:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOUVhsczVzWGx5cDZRSUZwWWItTlRneWR0dmRmc0VicnRMY3RISjVlcXZHREQwaUs4SFdialVMTWV4M1dKNUt1dFgxRXJXNVF2R0NleVlqMU5XZ1BJM3Vvd056Ry1LVWdBNlZ5VHhKNzdrcVk4Rk9NNGFaVV9SRlZsTVVpTVRHT3BKOGctOU9NeHo0LUx4NEpHbGdYZVBkQkROS3BZVWFYSTVaLWFzTkYwTktiM0ptT2NtbEJVVjNtOHVxRlQ5M1dIVDRsVnN2V25GWGx4VzBKMG93ck5MY2NqUjZYSTRyVkFOclo2dTcxb1JkWi1rTUZQQmlQUnNEWXhjYWRDTzlaRFMtaF9PWXR4Z1VSbDhYa0NXeTlQMnZ4RVV6YURBTGRNOS1GQ3VaQTF6Q3dIS0RVN0hqb2dZUE9KLXZhb0VBRFBVNnlJVUc1WmpLVnV6QlRJZGE1eHpDVE14OHVGSURZQktrZU9JR2Rua0lVX1VVY0Q0dm5KMXZJVTVrTkstWEdONzhB?oc=5",
-      "title": "‘Not beholden to them’: Former Democratic House Speaker Nancy Pelosi says House Democrats should respect newly elected members of the Democratic Socialists of America without being obligated to follow their political agenda",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-15T00:06:40Z",
+      "url": "https://www.theepochtimes.com/us/pelosi-says-house-democrats-should-not-be-beholden-to-dsa-members-6136741",
+      "title": "Pelosi Says House Democrats 'Should Not Be Beholden' to DSA Members",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-14T21:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlVsbUNyZlpGS05TcTBrRFozQ3ZtNHEtLU5mRDhYc1VyWl9XX3RCLXA1TzJGekFWOTFxUG53NEdrUHVvUndSV2thaTV6V2xQNTZOOVNSY1doWFdoeUcwYUtFSWxxYVpZaFBEaGlONFFEdWdUTzR1REQxTUFKc1F6ZHROdnZKV1lDZEhrR0pPaU1XV04wMjgteDRpc2xUaFZDY2lqSjJwMGQwdDlzZk43N0ZHM0RqY2p0ZUU4VEhn?oc=5",
-      "title": "Outgoing Rep. Nancy Pelosi Discusses Her Life, Career and Legacy",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-14T21:33:35Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUdlbVRNdjEwWUZIbUgtUUhXZmVSRVFhVndValQ4dEpIdUdOUEQzTlk3dkdCbjdNazNldDU0TlZCOEVqQ3B1NlZWeExIRWRCVC1qSVVsMG14MG5kcDVFNndRblk3ZXRWOGhzSW5teDZhRjZ0VVhtcHpud1p0MDNnNlVHTFN2aGhabFlfQmdoc3BDdThTc204a3dqYkdmWS1ydkJyeWg0OW55amc5bHRyZjN3YWlzVncyQVpJSmNid2JiQi1Xb3cxLVJ3elllMGZzXzNqRVkwUQ?oc=5",
-      "title": "House Speaker Emerita Nancy Pelosi on Her Life and Career Ahead of Her Retirement",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-14T21:33:35Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlVhZ3V3bGoyekZVX1lEeUVXNXljcWIySVRQU1p0bUhPX2dabHl3UWZuWUZPdERBMDd3dE0za1Foa2Q4NnJNVVBsLVlaLUJKRjNIeHN0eW5lV3pnZHd0U1JLRzJrS2l0UjZCTnJvRXdsaEVmbEZiXzBRdkV1TS1BYjRLRzhDSTljSWd1S2xidmJiT0NJMFJwQUdFWDVNX21xOFpCS1JEX0VNd1I5a292LUgtN0wxQmc?oc=5",
-      "title": "N.J. Governor Says She’ll Be ‘Furious’ If Only ‘Straight White Men’ Run for President in 2028",
-      "outlet": "People.com",
-      "domain": "people.com",
-      "date": "2026-12-14T19:26:31Z",
+      "url": "https://www.foxnews.com/media/pelosi-downplays-socialist-wing-influence-new-congress-democrats-not-beholden",
+      "title": "Nancy Pelosi says Democrats aren't 'beholden' to DSA wing of the party",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-14T18:23:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmEzTXVVT25RaUpOUGF2SkY2SlR1N3RsWVJVVGkzUmpVd3BLMzRXMXRWM0lfWWloZzNPZFY0MEJIVk9zamgzTWNQdDA5RnZmOWdjRUdVSjNMdW1sX3BhYlRaNXZGXzJRU3o0bWdXWkNiLUJiRFpZNlRGYTR2bVJGUTZwY3g0cE5lb1dPV3hZZjVQNEtudmhmbGhlOEJBZVp4VEdn?oc=5",
-      "title": "Pelosi reveals what became of Trump’s shredded speech",
-      "outlet": "BizPac Review",
-      "domain": "bizpacreview.com",
-      "date": "2026-12-14T19:03:56Z",
+      "url": "https://twitchy.com/dougp/2026/12/14/nancy-pelosi-tells-cnn-she-doesnt-think-about-trump-all-that-much-n2435372",
+      "title": "Nancy Pelosi Tells CNN She Doesn't Think About Trump All That Much (Let's Check on That)",
+      "outlet": null,
+      "domain": "twitchy.com",
+      "date": "2026-12-14T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVI1RDJaRmY4NnlYSXpPQ1pScUhTREtwdUg4aGtxNGIyMW1YZUsxSmkwcUlwSE5MeGxEcDhOeGlBZFdBV1hGMG9BTlBzaUpkUTFETVBxMUJVNmQxLWp2QXRwMFBCLUVVUHh4TG1CY1RTd0xvVzJ6LW41d19MTGVwSmROUkFrYWhHRnpFb0lzNGZIOFRoMVlybHBkbDRWdFF5V1hWVTZR?oc=5",
-      "title": "Nancy Pelosi Says She Kept Torn Pieces of Trump’s State of the Union Speech and Will Display Them Publicly",
-      "outlet": "People.com",
-      "domain": "people.com",
-      "date": "2026-12-14T17:38:51Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUDFITkVIU1ZIQWJWdjY0OE9PRjRnaWU2aHBFYlA2aXFFV2lKdWlfZWdzOHVGYXgxcWZZOHBydFFVcW1kUjZqS0twMHd0TzVxODlzR29vdFBoZHVTTnNWeXZ2czVFRUdTTmJ2QTRXY3QtUzRPWG1LTlJpdXREVzVVTUJqNE5mY2RNVy1SX05HV2R3NTRBZDlRUHAxcTVINzNielpxMVY3V21ZeXUybjBYU095MGI4YlRCVUNNQ0NsQjNXVEVyQUJpd29taFo0dm4yMWJBMw?oc=5",
-      "title": "California Congresswoman Nancy Pelosi’s Farewell Floor Speech (Video)",
-      "outlet": "Sierra Sun Times",
-      "domain": "goldrushcam.com",
-      "date": "2026-12-14T11:15:54Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2IxbWhtOVFJVHd5a3ZuT3o0dlJJc3g5UE0xVnhxeWd5eXdIS0VmUk1JZGlSanltMDVqcUtIVm9CQ3V5czNCVmdKMEEtTHRQUkJfUjVGclA1a0JZX2FZc29VVEZGRDBERGs3RlhTbURuY3FnbUpJYUp5cHNPeGF2bW5oQ1YwLXhCazBBY1kxTnpBWHlBNTYyN1lYclE?oc=5",
+      "url": "https://www.thedailybeast.com/nancy-pelosi-spills-what-happened-to-her-torn-copy-of-sotu-address",
       "title": "Nancy Pelosi Spills What Happened to Her Torn Copy of SOTU Address",
-      "outlet": "The Daily Beast",
+      "outlet": null,
       "domain": "thedailybeast.com",
-      "date": "2026-12-14T08:24:05Z",
+      "date": "2026-12-14T03:56:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uUjFVbDQzM0RpNzZhTWllVjdkaDNmNS1qVW1qMHlnMlFnNHhkMVVOV1BZWjl5NDRTd3d0OU1kcXg2bVpXZnBDVTZWdy1QUFRHMzVPeWJCZElJTzFwc09INmd1VQ?oc=5",
-      "title": "Jasmine Crockett",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-14T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQy0tc0RMYURoNU5SdmEtaFhpVi14UVU4VllLdkVfbzZQdEo3Q0NEZU9MY25OeFRnb2hqdTJJWEZTUkZoOW9xWnh5SThqNEJxLWNrUERVWWhpcTJHSjZRVHNYQ0hDMjRTY3VmM0ZKTk1ld1o1c2hBRWVaWkZPTHhYeHgzd2hDdkZvN0RZaF9nUkM0bThIWWpTcWtEQjBLZFNpNWpCLVRCb01WckRDNkZMQi1JdlMzNWM0V1NOTldUVUZaZmN1YXh1OEZfRktFZTl2WlZPcXJLS3dLOWF1Y01SV1k0TkJxTmxGUGJlcU1qSDNmRDR1Nk44VmZvQW1CNk1HV295eGln?oc=5",
-      "title": "Nancy Pelosi Reveals She Kept Trump’s State Of The Union Speech That She Ripped Up On Live TV: ‘Manifestation Of Lies’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-14T04:32:24Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFMwSVFCTzBUekhuWWtqLUVTZl9XbGRSVldUVjVHTllnVWY4NmZVM1dyRi1ZR2xqY29xMU9ZaWhzZFdray1HVF8wQXZMUlE5dkZHUk9aQnNXSGFUUVdVN1RFSms1SHNTOHprTVk0NU94VDBlMEh1T0kzRVVtN1BOdnN1OXBzbFg4YXZXWkI1MDdJOGh4dUpDRXNvVS05NDZXVlpMNVh4VU1BV1V0YmJjNG53?oc=5",
-      "title": "Raskin on 2028 Presidential Run: I Would Look at That if Dems Need Me",
-      "outlet": "Breitbart",
-      "domain": "breitbart.com",
-      "date": "2026-12-14T01:45:52Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTDVhSHlLRXZMTUxsdWtYbUVnYlpjNnRCS3Q3Sjk1dXY3b2lBUV9CQmVSLVpacjJqTGluV0Y5TjlhckZ3dGdHUk91bTdSbTJrZHk3c2hjbXFxTXdzSkpib1JzemE2Q2lGQ3p5cG5CSlEzUGFWZGtwQXczbzVmOFlfOEN1Zk5tWlAyTC1QYmVYN2RFVWJ1TGR5ZEh0d3EwRzA1bzItc2g0TUY3ZXc?oc=5",
-      "title": "Pelosi: Trump ‘Will Never Have Anything Great to Describe Himself’",
-      "outlet": "Breitbart",
-      "domain": "breitbart.com",
-      "date": "2026-12-13T23:55:56Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkZrUUgzbkNMQ2ZlZjA3by0yTG5ULVV6c3BuWXJzR05qazJ3bU10ODlTNW5Ha185a0g4NmxXc05mR1lFTlowZ05kR1AyZ3Jrcjlzb2k3UjYzNER5LUR2M1Vwbm9lczZLdl9GNERycDBzdTM0RlJ4anhWQUxTZ0lrVGdlVU1mNTJodHkyM2ZGNlRzNWNmWDVTVlZYWXRQU1JzRkZxNXhic2VXODNZMlV3?oc=5",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/nancy-pelosi-retire-trump-projects-b3101945.html",
       "title": "Nancy Pelosi gets in one last good zing against Trump on her way out the door",
-      "outlet": "The Independent",
+      "outlet": null,
       "domain": "independent.co.uk",
       "date": "2026-12-13T23:47:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83amJ2alZNemFfRDBTQzFEem5ZN0JYbzdobjNhVmJ3RlpNYjhTWFNocWxHc3A3a0dMU0JYQzFxc05nODhsOGpZYVBlWk9DYW9rRnVzdE0xekdBZ2xZdEd5c3o1THNlYlNWdmFOX1owdGdaaV8zdXB3Z1hMUG0?oc=5",
-      "title": "Nancy Pelosi says 'of course' she kept torn pieces of Trump's 2020 State of the Union speech",
-      "outlet": "AOL.com",
+      "url": "https://www.foxnews.com/media/nancy-pelosi-says-course-kept-torn-pieces-trumps-2020-state-of-the-union-speech",
+      "title": "Nancy Pelosi kept torn pieces of Trump's 2020 State of the Union speech",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-13T22:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsbusters.org/blogs/nb/jorge-bonilla/2026/12/13/predictable-cnns-dana-bash-fangirls-all-over-pelosi-exit",
+      "title": "PREDICTABLE: CNN's Dana Bash Fangirls All Over Pelosi Exit Interview",
+      "outlet": null,
+      "domain": "newsbusters.org",
+      "date": "2026-12-13T21:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://pjmedia.com/david-manney/2026/12/13/pelosi-says-she-ignores-trump-shes-displaying-his-torn-speech-n4960352",
+      "title": "Pelosi Says She Ignores Trump, but She's Displaying His Torn Speech",
+      "outlet": "PJ Media",
+      "domain": "pjmedia.com",
+      "date": "2026-12-13T20:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicalwire.com/2026/12/13/nancy-pelosi-saved-ripped-up-copy-of-trumps-speech/",
+      "title": "Nancy Pelosi Saved Ripped Up Copy of Trump's Speech",
+      "outlet": null,
+      "domain": "politicalwire.com",
+      "date": "2026-12-13T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://redstate.com/nick-arama/2026/12/13/pelosis-twisted-confession-about-what-she-did-with-that-trump-speech-she-ripped-up-n2210440",
+      "title": "Pelosi's Twisted Confession About What She Did With That Trump Speech She Ripped Up",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-13T19:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://2paragraphs.com/2026/12/pelosi-lights-up-trump-for-putting-his-name-on-buildings-hell-never-have-anything-great-to-describe-himself/",
+      "title": "Pelosi Lights Up Trump for Putting His Name on Buildings: \"He'll Never Have Anything Great to Describe Himself\"",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-13T16:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://radaronline.com/p/nancy-pelosi-donald-trumps-kennedy-center-name-change-prepares-leave-congress/",
+      "title": "Nancy Pelosi Slams Trump's Insecurity Over Kennedy Center Name Change",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-13T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/nancy-pelosi-takes-parting-shot-at-trump-before-retirement",
+      "title": "Nancy Pelosi Takes Parting Shot at Trump Before Retirement",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-13T15:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/13/pelosi-trump-will-never-have-anything-great-to-describe-himself/",
+      "title": "Pelosi: Trump 'Will Never Have Anything Great to Describe Himself'",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-13T15:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wtxl.com/politics/departing-congress-after-40-years-pelosi-says-she-chooses-to-just-ignore-trump-antics",
+      "title": "Leaving Congress after 40 years, Pelosi says she chooses to 'just ignore' Trump",
+      "outlet": null,
+      "domain": "wtxl.com",
+      "date": "2026-12-13T15:22:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.oann.com/newsroom/pelosi-claims-her-strategy-for-trump-was-to-just-ignore-him/",
+      "title": "Pelosi claims her strategy for Trump was to 'just ignore' him – One America News Network",
+      "outlet": null,
+      "domain": "oann.com",
+      "date": "2026-12-13T15:16:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsbusters.org/blogs/nb/alex-christy/2026/12/12/david-brooks-calls-nancy-pelosi-best-speaker-his-lifetime",
+      "title": "David Brooks Calls Nancy Pelosi The Best Speaker Of His Lifetime",
+      "outlet": null,
+      "domain": "newsbusters.org",
+      "date": "2026-12-12T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theblaze.com/news/democrats-are-mythologizing-pelosis-career-here-are-3-examples-that-actually-speak-to-her-legacy",
+      "title": "Democrats are mythologizing Pelosi's career. Here are 3 examples that actually speak to her legacy.",
+      "outlet": null,
+      "domain": "theblaze.com",
+      "date": "2026-12-11T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/nancy-pelosi-not-afraid-to-stand-before-god-proud-of-my-wounds.html",
+      "title": "Nancy Pelosi not afraid to stand before God: 'Proud of my wounds'",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-12-11T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquisitr.com/alexandra-pelosi-documentary-nancy-pelosi-ms-now/",
+      "title": "Alexandra Pelosi's MS NOW film features mother Nancy Pelosi",
+      "outlet": null,
+      "domain": "inquisitr.com",
+      "date": "2026-12-11T15:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsroomamerica.com/a/EyY8AMg1LBWYiRDYOiUs5pDOp2I/the_los_angeles_times_reports_rep_elect_scott_wiener_is_outlining_an_ambitious_first_year_agenda_in_washington_as_he_prepares_to_follow_nancy_pelosi_who_gave_her_farewell_speech_this_week.html",
+      "title": "Media Monitor: L.A. Times Profiles Rep.-elect Scott Wiener as He Prepares to Succeed Nancy Pelosi",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-11T14:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/nancy-pelosi-long-time-china-hawk-delivers-final-speech-in-us-congress",
+      "title": "Nancy Pelosi, long-time China hawk, delivers final speech in US Congress",
+      "outlet": null,
+      "domain": "thestar.com.my",
+      "date": "2026-12-11T11:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/politics/newsletter/2026-12-11/chabria-column-scott-wiener-congress",
+      "title": "He's replacing Nancy Pelosi. But he doesn't 'mimic' anyone",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-11T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.az/news/us-armenian-diaspora-loses-pelosi",
+      "title": "US Armenian diaspora loses Pelosi",
+      "outlet": null,
+      "domain": "news.az",
+      "date": "2026-12-11T09:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.amren.com/news/2026/12/nancy-pelosi-farewell-speech-immigrants-make-america-more-american/",
+      "title": "Nancy Pelosi Farewell Speech: 'Immigrants Make America More American' - American Renaissance",
+      "outlet": null,
+      "domain": "amren.com",
+      "date": "2026-12-10T23:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-16358861/Pelosi-warns-Democrats-impeachment-Trump.html",
+      "title": "Pelosi warns incoming Democratic majority not to impeach Trump",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-10T06:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/09/opinion/nancy-pelosi-first-woman-speaker-leaves-legacy-of-division/",
+      "title": "Nancy Pelosi, first woman speaker, leaves legacy of division",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-10T01:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.noozhawk.com/santa-barbaras-fr-john-hardin-receives-first-nancy-pelosi-humanitarian-award/",
+      "title": "Santa Barbara's Fr. John Hardin Receives First Nancy Pelosi Humanitarian Award",
+      "outlet": null,
+      "domain": "noozhawk.com",
+      "date": "2026-12-10T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wlec.com/uncategorized/nancy-pelosis-exiting-advice-to-house-democratic-leaders-just-do-the-bills/",
+      "title": "Nancy Pelosi's exiting advice to House Democratic leaders: 'Just do the bills'",
+      "outlet": null,
+      "domain": "wlec.com",
+      "date": "2026-12-09T21:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/10/2003869226",
+      "title": "Pelosi urges change in farewell speech to US Congress",
+      "outlet": null,
+      "domain": "taipeitimes.com",
+      "date": "2026-12-09T21:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicalwire.com/2026/12/09/nancy-pelosi-says-she-and-joe-biden-are-all-good-now/",
+      "title": "Nancy Pelosi Says She and Joe Biden Are All Good Now",
+      "outlet": null,
+      "domain": "politicalwire.com",
+      "date": "2026-12-09T21:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ivn.us/nancy-pelosi-farewell-speech-few-republicans-showed-up/",
+      "title": "Nancy Pelosi Says Goodbye to Congress After Nearly 40 Years. Few Republicans Showed Up.",
+      "outlet": null,
+      "domain": "ivn.us",
+      "date": "2026-12-09T20:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.investmentwatchblog.com/washington-farewells-mcconnell-struggles-through-final-senate-remarks-pelosi-calls-for-sweeping-change-reveals-she-asked-biden-to-take-a-cognitive-test/",
+      "title": "WASHINGTON FAREWELLS: McConnell struggles through final Senate remarks. Pelosi calls for sweeping change. Reveals she asked Biden to take a cognitive test.",
+      "outlet": "Investment Watch Blog",
+      "domain": "investmentwatchblog.com",
+      "date": "2026-12-09T20:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://twitchy.com/justmindy/2026/12/09/nancy-pelosi-wanted-biden-to-take-a-cognitive-test-n2435240",
+      "title": "'I'm Tested All the Time': Biden Refused the Cognitive Test Pelosi Requested Before Dropping Out – Twitchy: Hilarious Political Commentary & Current Events",
+      "outlet": null,
+      "domain": "twitchy.com",
+      "date": "2026-12-09T20:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/9/800139806/community/nancy-pelosi-says-farewell/",
+      "title": "Speaker Emerita Nancy Pelosi says Farewell",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-09T20:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ukiahdailyjournal.com/2026/12/09/democrats-generational-change/",
+      "title": "Democrats are on cusp of generational change as Schumer, Pelosi retire",
+      "outlet": null,
+      "domain": "ukiahdailyjournal.com",
+      "date": "2026-12-09T19:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsone.com/6877228/nancy-pelosi-final-bow-congress/",
+      "title": "Nancy Pelosi Takes Her Final Bow After 40 Years In Congress",
+      "outlet": null,
+      "domain": "newsone.com",
+      "date": "2026-12-09T18:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://patriotpost.us/articles/1003423-a-not-so-fond-farewell-to-nancy-pelosi",
+      "title": "A Not-So-Fond Farewell to Nancy Pelosi",
+      "outlet": null,
+      "domain": "patriotpost.us",
+      "date": "2026-12-09T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdbo.com/news/politics/democrats-are-cusp/DSOWDG54SYY4FD7HM4BDZSWYFM/",
+      "title": "Democrats on the cusp of generational change as Schumer, Pelosi step aside",
+      "outlet": null,
+      "domain": "wdbo.com",
+      "date": "2026-12-09T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wfmj.com/news/political/democrats-are-on-the-cusp-of-generational-change-as-schumer-pelosi-make-way-for-new/article_8ddaa13f-43f7-5f19-86f8-9aeeb7a6140e.html",
+      "title": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders",
+      "outlet": null,
+      "domain": "wfmj.com",
+      "date": "2026-12-09T17:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kcra.com/article/pelosis-farewell-address-caps-nearly-40-years-in-congress/74646243",
+      "title": "Pelosi's farewell address caps nearly 40 years in Congress",
+      "outlet": null,
+      "domain": "kcra.com",
+      "date": "2026-12-08T22:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.baltimoresun.com/2026/12/08/pelosis-farewell-address-caps-nearly-40-years-in-congress/",
+      "title": "Baltimore native Pelosi bids farewell to Congress",
+      "outlet": null,
+      "domain": "baltimoresun.com",
+      "date": "2026-12-08T22:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/news/house/4826873/nancy-pelosi-working-families-final-house-speech/",
+      "title": "Pelosi to make case for working families in final House floor speech",
+      "outlet": null,
+      "domain": "washingtonexaminer.com",
+      "date": "2026-12-08T22:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/how-nancy-pelosis-net-worth-changed-during-her-time-in-congress-12806232",
+      "title": "How Nancy Pelosi's Net Worth Changed During Her Time in Congress",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-08T22:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.sitkasentinel.com/stories/nancy-pelosis-nearly-40-years-in-congress-in-photos,191756",
+      "title": "Nancy Pelosi's nearly 40 years in Congress, in photos - Daily Sitka Sentinel",
+      "outlet": null,
+      "domain": "sitkasentinel.com",
+      "date": "2026-12-08T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://sfist.com/2026/12/08/nancy-pelosi-to-give-farewell-speech-on-house-floor/",
+      "title": "Nancy Pelosi to Give Farewell Speech on House Floor",
+      "outlet": null,
+      "domain": "sfist.com",
+      "date": "2026-12-08T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/nancy-pelosis-legacy-looms-over-200536000.html",
+      "title": "Nancy Pelosi's legacy looms over House Democrats' next era",
+      "outlet": null,
       "domain": "aol.com",
-      "date": "2026-12-13T22:09:48Z",
+      "date": "2026-12-08T19:39:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTlY1S1ZxZ1hJZkNiVktTRW5WNFMtbFg0YWw2Nm5VbHJJbTlrWkprSExvZ1NCazd3aXctbnYzNEVHSGpRVTdLWEttY3NqYUgxSGdwNzEweDRtSno3YjdCOWRhNEw5anhBUnZJVVRVamlFRFJIRGk1am5FaWFkd3Jtdzl5bmpTdllCa1ZZdnh4WUV4SDZFQ2VkYVVzTEc1aUM2MjZ6bmJQV3VSMXV5?oc=5",
-      "title": "Analysis | Nancy Pelosi exits Congress as a titan with a message for her party",
-      "outlet": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "date": "2026-12-13T19:00:00Z",
+      "url": "https://www.oann.com/newsroom/pelosi-delivers-farewell-address-after-nearly-4-decades-in-congress/",
+      "title": "Pelosi delivers farewell address after nearly 4 decades in Congress",
+      "outlet": null,
+      "domain": "oann.com",
+      "date": "2026-12-08T18:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSl9VVDdDbThOdHlWQUlMdzhtRHVUOUNwWVpkZldMLTRBZlJvZW5fSEE2aEpBWGFiUk5uNDBIMHZJcnJna1k1X3BTUU9RYVphODVITUthVlp2YlVvSGw0czZXcGpXdDNybE1CUW1GX2ZrYmpSNnVPaG12WnF1YkZPSEYwcy3SAYoBQVVfeXFMTnlOTkhYbE16R1JqSHg5T0M1TFEyc0ZCVmJSSEswVHJBazREejFpS0lMZHVqMV9Zby1GMktEN2hVa1M2ZnpheC1qRE42X1BIQURsT3NleXFmRkJEZGdSWXVSaDRyaHh2T2NrQ1FpOFJ4YWtCOUlfZWZzdFJmT1J0bFpiMVYxLVBlT09R?oc=5",
-      "title": "Pelosi reveals she kept Trump’s torn State of the Union speech",
-      "outlet": "The Hill",
-      "domain": "thehill.com",
-      "date": "2026-12-13T15:13:00Z",
+      "url": "https://www.ktvu.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress",
+      "title": "Nancy Pelosi to deliver farewell address after nearly 40 years in Congress",
+      "outlet": null,
+      "domain": "ktvu.com",
+      "date": "2026-12-08T16:55:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1NWMFh5bkhaVnhkSTB3NmlMck5nVDZOMjFOa0RmczNqYW1rcmJmb1N6MGpUaTY5aGJ0dDdCUERDMWFSRlltQ0IwVGhfazB4dUd5NGhqWmNlQ2ZUWkRMTmtyWXV5UGRpelJNZXBsdlJkYVczN0JkNWt4d0d6Qk81WS1YU1FNXzEyeV9nbw?oc=5",
-      "title": "Democratic congresswoman Maxine Waters, 88, defiantly vows to die in office",
-      "outlet": "AOL.ca",
-      "domain": "aol.ca",
-      "date": "2026-12-12T16:24:17Z",
+      "url": "https://www.fox29.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress",
+      "title": "Nancy Pelosi delivers farewell address after nearly 40 years in Congress",
+      "outlet": null,
+      "domain": "fox29.com",
+      "date": "2026-12-08T16:55:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTF2QWhrOVFUVDJMT2JzOTlvaVdwcUJLbXlpYWdONnUzQzJ4VzF6bjhEbUhiREdvNHRvTjkyd3ZUNW9JbG9kbmVIeEo5dG1BdklVcGFnX1lSUnFOUUNiVEJiYmphMGJjT1FTcW9wRmFWeHhVVEUzc2lWVGZRX2RpOVNR?oc=5",
-      "title": "Rep. Thompson and supporters reflect on his 28-year run in Congress",
-      "outlet": "The Press Democrat",
-      "domain": "pressdemocrat.com",
-      "date": "2026-12-12T15:25:37Z",
+      "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
+      "title": "Nancy Pelosi to give farewell address tonight from House floor",
+      "outlet": null,
+      "domain": "cbsnews.com",
+      "date": "2026-12-08T14:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQblg5MDd3UlYwNmFPdlVjU0FDdjJzbktDUjdYN0FONThFQWlpNFJfdWc4UDk5X1NCOUFHTkE1amx3NFc1SndvRE9ScFhnX05YM3pVNmY2cGE4WDBzR2R1RmNUZVJsX1NNLU5mdVh6dEdzR3FCNUtWX2h4MXp6ZDZoQkcwR1hjWWNNLXExMUNNMHhFVU1NbGhNRzFCNmVUaE9QdHlvSVVzc0lTLTVFWEgtaWVtNU1DX0xkazMzcw?oc=5",
-      "title": "Photos: Rep. Mike Thompson's long career serving Northern California",
-      "outlet": "The Press Democrat",
-      "domain": "pressdemocrat.com",
-      "date": "2026-12-12T15:22:37Z",
+      "url": "https://www.realclearpolitics.com/congress/podcasts/r-2026-12-08",
+      "title": "RCP Podcast: AOC For Senate? Pelosi's Legacy, Democrats' Redistricting Pushback",
+      "outlet": null,
+      "domain": "realclearpolitics.com",
+      "date": "2026-12-08T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84cXpBY3RxOWxGSEZnNjRSSDFsMzM0YkpkeW1wOXdraVJaUFlmM0dsVjlnbTdpU01KTEhuXy1HTWttSGkzSzdyVGpfRmlRWWZjakFrNk96bHFxYm1WMXppT29ZM0VmTVB2dkVwQ05zUURSZE5zNy02OERYcw?oc=5",
-      "title": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
-      "outlet": "AOL.com",
-      "domain": "aol.com",
-      "date": "2026-12-12T12:00:27Z",
-      "video": true,
+      "url": "https://abc7.com/story/nancy-pelosi-1st-woman-house-speaker-deliver-farewell-address-congress/20131271/",
+      "title": "Nancy Pelosi, 1st woman House speaker, to deliver farewell address to Congress",
+      "outlet": null,
+      "domain": "abc7.com",
+      "date": "2026-12-08T10:05:00Z",
+      "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNY3lFVGM3TC1IcVFkWUl1ZlhtTDRSTFgybmNWbDlQWVRpM3UwaDliMzJQR0pKcktna2Y4bzhNMHY1UGZ3YjFoT2MxZzUtbVY3aGRvWllQdjNWbmt3SGNsLUplY2RmUTBEdVZLSkFsXzJCZTVlNTdyTkYyeC15ZGJmSkRYVzRGMjIyY1phYjR5VHdrV255Tl9KVWViTVNnSUFseGR1eTR3dTNEVjh6OUJ0QVQxTEV6TC02ZDlFT2gzTks1UGtTZHV3NndZdkkzXzdsMVplVG5rc3ZLT0VpeDE0VExzNnAta1ozOXpvLWhrTlFNNWQySFF4YWFiemVJckxUQ3NaOFQwTGlfdmVpa2ItZ29jdTN6VjVJNHFTSWJNdHlwMWV2STRuTUdVWmVNMmxZNVlNcko5NmpjSmtFUXA2aDhTWXBpWmVyQTFfeERwV2E?oc=5",
-      "title": "‘I haven’t said no’: Outgoing Democratic congresswoman Haley Stevens faces questions about becoming Trump’s next U.N. ambassador amid reports of a planned meeting with the president",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-12T08:00:00Z",
+      "url": "https://twitchy.com/dougp/2026/12/04/how-will-nancy-pelosi-vote-on-upcoming-stock-trading-ban-now-that-shes-leaving-place-your-bets-n2435049",
+      "title": "How Will Nancy Pelosi Vote on Upcoming Stock Trading Ban Now That She's Leaving (Place Your Bets!)",
+      "outlet": null,
+      "domain": "twitchy.com",
+      "date": "2026-12-04T20:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXN1cDBta2dXeGM5RFU1RUNua090d1dpSy1TT0RvNmM3d2JSaHA5TkdOcHJDSzlBXzFyTWR2eTZ6TXhjMFlyV2R0Wk9rYWF2ZTdRa3NySnctNzN0UHRzb2tYQ1JhT0w0NDJkV2NfekVESm02Sm16T3NSc0s0eFJKX19jUEJqWWFUd0lWRl9nNzFMMTFTeU40QTE3SXlsN3VQbnNLbl9QbWczdlY5RGFsNEE5bUZSNnc?oc=5",
-      "title": "Rep. Tim Burchett hosts 15 minute Christmas party on Capitol Hill",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-11T13:14:24Z",
+      "url": "https://www.redbluffdailynews.com/2026/12/09/nancy-pelosi-finishes-on-a-high-note-well-more-like-a-medium-note/",
+      "title": "Nancy Pelosi finishes on a high note — well, more like a medium note",
+      "outlet": null,
+      "domain": "redbluffdailynews.com",
+      "date": "2026-12-03T18:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vM05XMlZuaWxjLVk4MlpuZnlQaVlrUTVVRUMtR0gtMnRJVzNMMlF6MXJhZFNQLWJRamk1NThHX2U0Q3NpU1N0Tks4TFR1YW5mSERKS25GSFUxakFxYmFwM0JVejhXTUQ0MHF0UnFBR19SUXc?oc=5",
-      "title": "Evening Roundup, Dec. 10: Defunding the War on Iran and International Human Rights Day",
-      "outlet": "The Contrarian",
-      "domain": "contrariannews.org",
-      "date": "2026-12-11T00:13:28Z",
+      "url": "https://www.dailykos.com/stories/2026/11/30/800135808/community/randy-fine-says-democrats-who-trade-stocks/",
+      "title": "Rep. Randy Fine (R-FL) demands death penalty for Ro Khanna and Nancy Pelosi",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-11-30T22:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUZhcE54bGtOdXIxZlFWOGJxR0Z2ckhacjl5emRlaGZEVXl0UDhULU5XeFR4cVpPRzJlaXl5d1JWeFhWdmVDdW1oeE5XcHdzTmRRcDRuY21iMndaZDROanNObU44aklMTlBWV3dFb2lQWEtDZmgyVm90MVBDQUxHMzQzUFZUU25WVi14RG1xbVRRNi0yQ3g0UllnQ2ZkQWRtRnBsckVFWXU5aWhQc3A0RzRCWWVqcDY1MzdpSDlQQkZ3VmdCTG5qSlBR?oc=5",
-      "title": "Why Democrats Voted Against Banning Lawmakers From Trading Stocks",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-10T19:23:39Z",
+      "url": "https://www.rawstory.com/insider-trading/",
+      "title": "MAGA congressman floats 'death penalty' and targets Pelosi and Khanna's stock trades",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-11-30T19:45:00Z",
       "video": false,
       "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQU9nb250WkJCWWxEcVN0QjVHRzdxWlNLNmJtTGdJOFdpRWUtcU5SS3FIV1U3WWlKV3NJMW5pNHF3T1cxWThqcTREYXJzRmEwMy1ReGo5M0dSXzB4MlhkNzAzMmNHWDVSQkJLQVdzQ1R3MzJBdlZiT0luc3hDa0lRRzAwd3cwTlNwcDZlbXNJUm9kVjdC?oc=5",
-      "title": "Pelosi and Khanna vote against ban on congressional stock trading",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-10T17:30:41Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzYkRpSWl4MWxZd0lHbndyS3B4MmxVWWEwVHpuUXpsdUtuWjZaRWIxS215UUFVZ0ZPYk5BZmxrdEFNb0ROUFBWQ3RtUFVhUV8xUVdDVFZRWURZRGtvT3gtQUI4YmdJWVNXaGNXVUZYTjNrbHlu?oc=5",
-      "title": "Nancy Pelosi’s exiting advice to House Democratic leaders: ‘Just do the bills’",
-      "outlet": "Orange County Register",
-      "domain": "ocregister.com",
-      "date": "2026-12-10T16:15:38Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb21Hci1hbkRIYXE4NzI2Q1BOYm5tbTh3YjB0aWpXendyY2JLbzRjNlRNZXBNRTZqYXRVakZPREtYM2o3SjFNdng2aHhETmxMRURrb2tLSnk2SVM2ajlmRGkzYVpxbW1LQUxfOW1GREJaRmVFalo3UmNMZTVWbXRTYW0xT2RpYTFQZXBQSHFfRXZreFJIVmJfOXhpaTdEZVNhSXEtRFJEQk82MG5fWmdJVGNSeVB2OFUwTUVQNzZEQ0JPMUdKSnlpMg?oc=5",
-      "title": "Trailblazing Democrat demonized by GOP gets rare Republican praise after farewell speech",
-      "outlet": "AL.com",
-      "domain": "al.com",
-      "date": "2026-12-10T15:43:00Z",
-      "video": false,
-      "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

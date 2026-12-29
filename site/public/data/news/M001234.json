@@ -1,26 +1,16 @@
 {
   "id": "M001234",
   "name": "Kelly Morrison",
-  "generated": "2026-12-26T15:32:31Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Kelly Morrison",
-    "gdelt": "\"Kelly Morrison\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Kelly Morrison\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Kelly Morrison\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:32:31Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kelly+Morrison%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Kelly+Morrison%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Kelly+Morrison%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kelly+Morrison%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,303 +23,677 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001234.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001234.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXBGVHhYNUROV1RYak1oZHdFQ2U0MDZ3R1hQTzg2QjRjNDdISGViakVQM0RMTndWTms5eWNia1YwWGNFYUxhV1AybE1jOE9yV1RWZ09oLUlhV3hXRXZSOVNYQ21KZG9teGpHdmJQcDlGNzFxcnM5NjNKNWdiSTNIUE1Vd0dZX0XSAYwBQVVfeXFMUFFHOHUzTTlYYlBPMUpZakFkQXdKNm4tWk5fTkN0dHMydnhCODBTcUFDMkxBN29RdkRZcVgxc3BNTy1IXy1TeE5FQ1NxMmJ6TlF5b1lWS09sSlVPSW9KQ2tkdExwZUFDNEhaZXZvOV85YWx2UlowY1lrSlQ3blpWQVZ0TDZ3NjdsMTdFajk?oc=5",
-      "title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
-      "outlet": "The Hill",
-      "domain": "thehill.com",
-      "date": "2026-12-22T17:47:00Z",
+      "url": "https://www.inquirer.com/politics/cuba-us-trump-threat-atack-congress-warning-democrats-20261227.html",
+      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-28T05:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3M1cnpoZVZ6ZTFrMTYxOUlOODU0a1p5YlJ3czg5WldfbEUyRURrZkFNWXpIV2xXX2xrRUJjdjZfRU1sZmZjanJ0M0pMamRSeUFxS0tXSF9MSzh5RkRlZWN1UUhjejJ2Z2RPQTMwaWtkR3ZWeUlMNkdYa3Z6QmNtVmc5d0pIcDlXX1c2bFdaWkxzb1lxV3V0YnBaSDBrd285djY2WEcxa2hHSVlIRVpOQmVVOVlaWW0yZzdHckJFYkpQdG4tRUxTTW01UkcxNXRiVFpJYmVMUlFTQTdiT1lFRF92cnREMUNIZkE?oc=5",
-      "title": "Who is Kelly Morrison? Amy Klobuchar picks Minnesota Representative as her Senate replacement",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-22T06:43:00Z",
+      "url": "https://www.dailykos.com/stories/2026/12/25/800144420/community/gnr-for-a-blue-christmas-2026/",
+      "title": "GNR for Blue Christmas, 2026: The \"gift\" of democracy",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-25T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTVqWlhIaDBkMG5UeTdJZF9DeXV2akJ4bHdkclN0WWpHTjA3ek5ZVGJ2SkVTdHhEMU51RFBmZUFmcURIR1haMTFBZnk4cU84WFl2NkVENXQydTZDOEo0aW9Pc0lNUURsdEZETDRLc1FWZnYxMmlWd2JlazRKLWRILTRCSQ?oc=5",
-      "title": "Who is Kelly Morrison? State’s next U.S. senator rode a suburban shift to power",
-      "outlet": "Star Tribune",
-      "domain": "startribune.com",
-      "date": "2026-12-21T23:07:17Z",
+      "url": "https://pjmedia.com/lucas-greenberg/2026/12/24/klobuchars-senate-pick-co-authored-bill-to-subsidize-health-care-for-illegal-immigrants-n4960756",
+      "title": "Klobuchar's Senate Pick Co-Authored Bill to Subsidize Healthcare for Illegal Aliens",
+      "outlet": "PJ Media",
+      "domain": "pjmedia.com",
+      "date": "2026-12-24T19:44:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUxVRzJ5d3pJN2c2N3VJMHVDd3JROGVsemwzVGpzQWtxeTFXT25peUp4SnQ1YmkwdlI0UlJaYmJqVmZDRXJBRXdOT1dIOTd5a2JuODhhakplWkZFTW5BdEhtOU9QLXg5U25VRm1zLWVYTGVQVXU1dUVDRHdHbTg4Ump2Q1VnN1JLNDQ3d3hhX0JfYi13ZkZYdjRuTG1xNlpTczQ4SzRzb1Q1QngwWnBwcm5B?oc=5",
-      "title": "Amy Klobuchar names Rep. Kelly Morrison to replace her in Se...",
-      "outlet": "New Hampshire Union Leader",
-      "domain": "unionleader.com",
-      "date": "2026-12-21T21:11:52Z",
+      "url": "https://www.elyecho.com/article/5558,klobuchar-to-appoint-kelly-morrison-to-take-her-seat",
+      "title": "Klobuchar to appoint Kelly Morrison to take her seat",
+      "outlet": null,
+      "domain": "elyecho.com",
+      "date": "2026-12-24T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTI2TnoyaXRLaF95MFZHTmtxNUZpbTVuSFF3cHA2ano3cUsxcnh1Vl9zV09mRHBBS2d5Z0k5Z29KY1QzYmVlam1XY3h6Qm5LUVBCMkYwTDkzWDRiTGoySnJYZkRmTWliUWpHQzhZbFFzU1BjMmN1TmRvQVgwekh3N1FNNFRIal9ZTzMtRnZOeTVlZWdZX2RnSTNYTGFDWnRnX0p6SG16OXB0ekxncU9nMG9OS2lsRi1VSjBqZ3QtUlhYbGxyTWpOSXI3Y05vQm1XaHBUTWN4ZWFRUQ?oc=5",
-      "title": "314 Action Fund Congratulates Representative Dr. Kelly Morrison on Appointment to the U.S. Senate",
-      "outlet": "3.14 Action",
-      "domain": "314action.org",
-      "date": "2026-12-21T20:31:31Z",
+      "url": "https://www.mankatofreepress.com/extra/klobuchar-taps-former-lawmakers-mankato-superintendent-for-cabinet-posts/article_74bdc35f-5e25-4321-9ad2-74bd466bf99c.html",
+      "title": "Klobuchar taps former lawmakers, Mankato superintendent for cabinet posts",
+      "outlet": null,
+      "domain": "mankatofreepress.com",
+      "date": "2026-12-24T09:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVpVVE1xODlFaFlqUUdjYmRZdFZxbTNqY2dLZzJzbzU5VFRCSmo3azVXd1Q0SjZ5VDdrOEpDMWhoN1R1eHBmSTdKUElGQnZHdWhWMjAwdFdGdG1CZW5hbFhZVWJBQlNzWlR6TUNiR2FTQVFhenBYM2t5MEt0aUtNOWhKdXEwZzQ5TkJKbUJfRjQ4aWlJRzRWcHV3V0dGOTM2RUhyc21RMk9UVzdpSE5R?oc=5",
-      "title": "Klobuchar chooses Democratic congresswoman to fill her US Senate seat",
-      "outlet": "Baltimore Sun",
-      "domain": "baltimoresun.com",
-      "date": "2026-12-21T19:36:12Z",
+      "url": "https://www.minnpost.com/newsletter/minnesota-prevails-in-court-against-the-trump-administration-on-family-planning-grants/",
+      "title": "Minnesota prevails in court against the Trump administration on family planning grants",
+      "outlet": null,
+      "domain": "minnpost.com",
+      "date": "2026-12-23T22:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmg0aXJ5aTFHZUZVM1BlOEZFUXl5MUdldVBlbVlGQUdyaERhNHBlb1oyUkdzOEZibzgxNy1zUE9NZm84a19RY0J2aTRNQ2kzRmJvQS00N054T0d2UnFUNElQRDJmOGVJc2RXRVZjb1VNQmdNSHR6a0lnUkVKX2NmbHNrWDh0by1jNUE?oc=5",
-      "title": "Klobuchar picks Rep. Kelly Morrison to fill her Senate seat",
-      "outlet": "The San Joaquin Valley Sun",
-      "domain": "sjvsun.com",
-      "date": "2026-12-21T19:28:04Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXVQeXlleXk3YWlQV3c0Zk5IRlBUN0xfeThabVdxdURmN1ktOWtrMWJVMHRrdkxBMVcxWDlIbW1INkh6RU5teHU3aXYtT2ZBMGVvNDduZjE4ekpFQWFyc2FOT3pidmwtWk95TF82SkF4MEtsZTBPbDNFNDRBSU1fWno1bWpid1k?oc=5",
-      "title": "What happens to Kelly Morrison’s U.S. House seat?",
-      "outlet": "Star Tribune",
-      "domain": "startribune.com",
-      "date": "2026-12-21T19:22:16Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeE5laWlmR29GblJfa0tXZHhmb0VhajVJNTlFQzZNMFc1TWtKbFRRd3otMDMwRDFLNGVWVDhyNG1qcHFQc21vU1Fxaktla2t5UlFkVUYxbmJ0WUFZRVdDdXhCOTBNVFlPLVFyeTFNQ011WWhNLTBTVTFjMWhIdzItVDJicGcyblhJTi1od0VjdVVQbk95NjFrUFRfMFNyYXg3dC15b1ZOVDdPdUlzUmJSNGxBeFVyWXp3QTJv?oc=5",
-      "title": "Outspoken RFK Jr. critic Kelly Morrison tapped to replace Amy Klobuchar in Senate",
-      "outlet": "New York Post",
-      "domain": "nypost.com",
-      "date": "2026-12-21T18:37:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1mT0lnQVYyMGhzV2FJT1lTU3lBaXN0LWRDaElxZmJOU0RiZkk1VEV5ZldGazNKZ1lNTURB?oc=5",
-      "title": "Klobuchar Names Rep. Kelly Morrison to Fill Senate Seat",
-      "outlet": "Howl.link",
-      "domain": "t.co",
-      "date": "2026-12-21T18:35:26Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFdaeWFmd0hqVDQwekJjbkIwYVdXbVlTQS1pVVF0NEpiZVF3SU1xR1lsRGFSY3cwREJVVGF3RVhSRUczZ0ZkZzdma004R0xoem9XeHR2amszOVMtZ3JXMnpIZjFZMXBReFc1bUtQcXdueEY4R2xwN1I2b3hBQ3dZWEJKeE9tbjNNcHZxTjAxanlfX29BR3hmV2JvUkpXZXhYSXFMSUxfV2NrS0g5ODUxTzhUWlVEYU0w0gG4AUFVX3lxTE1YV1p5YWZ3SGpUNDB6QmNuQjBhV1dtWVNBLWlVUXQ0SmJlUXdJTXFHWWxEYVJjdzBEQlVUYXdFWFJFRzNnRmRnN2ZrTThHTGh6b1d4dHZqazM5Uy1nclcyekhmMVkxcFF4VzVtS1Bxd254RjhHbHA3UjZveEFDd1lYQkp4T21uM01wdnFOMDFqeV9fb0FHeGZXYm9SSldleFhJcUxJTF9XY2tLSDk4NTFPOFRaVURhTTA?oc=5",
-      "title": "Klobuchar picks Minnesota US Rep. Kelly Morrison to replace her in Senate (Video)",
-      "outlet": "Social News XYZ",
-      "domain": "socialnews.xyz",
-      "date": "2026-12-21T16:09:50Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUlYRDlkYVEtRFJ1Szl6QWFfd2h0WmZHMFBOUl9kRWlwT2lpNmtlMFNrMjl4cUt6OGh6dHVVQzRka1NYX0V3Ulplc3E3b2c4TV9rVjdaRkkxT0dNbWZEdDd5S2pQTTB4QlRTSlE5SjkzYW50Sk1jb1hDbnVRS0lCTHN3WjhCaGthM0JsVHdHZUJycUhkMG9VcEZUSDhBelBOcUpLajVPcw?oc=5",
-      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
-      "outlet": "NBC News",
-      "domain": "nbcnews.com",
-      "date": "2026-12-21T16:04:58Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRllVSzVLblBSdklXMlpQUFA4aW5CMzNqMThsZUc3Z2gtYVNWTi1QOGwweDE1UzQxSmR3cXFvTl9IanJDanlYVjFDYml6RVFQSFJnVFlaeUlRdURMVkZ1ZEpuVGRqb1ZabWlrNUozMFBoVURXT0M2NkJ5UmZZdDhjNERHY002UmZacWlESkdNdkcyU1hOWU02bXM3RzRscmhHcWZqaGFONUFBM3drTW1tSU84NA?oc=5",
-      "title": "Klobuchar Names Rep. Kelly Morrison, a Physician, to Succeed Her in the Senate",
-      "outlet": "The Eastern Herald",
-      "domain": "easternherald.com",
-      "date": "2026-12-21T16:00:18Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWHl0NzZhS1dIcVFybmFkeDRPZ1RIVE1xTEoyLWQtQ193Wjk0Y3V3OUlMV3l3X1NCWHpNMTNVLURqSVdZcG4tODlReDM3YldhaTRHUzYyZVdQTk1BSXVBT3FDbGRyUGdaUEl6MExTY2Y5V00zaThxMDBjdjBBcmZZQXJ2Zw?oc=5",
-      "title": "Amy Klobuchar names her own Senate replacement. Who is it?",
-      "outlet": "Rock Hill Herald",
-      "domain": "heraldonline.com",
-      "date": "2026-12-21T15:29:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdC1yd09iYTlfYVVYY04tQ1ZuOEN6N0hacEUxUGptRnRWZk9LX0JGRXFvUXplTVdRNzlGaG00RnNEZElORG5JeERpRkQxSzZ2OUpwTDVRYVNNa05GaXZKNHJ4bGlRN3dwSFV6bnA0Q1hWY1VxTlQ4U2wyYjljU0tESUI2dHVUV1RpM1RSNW1jMzlDbmFBWU8xT3VzeXhna2s?oc=5",
-      "title": "Who is Kelly Morrison? The OB-GYN congresswoman Klobuchar picked for her Senate seat",
-      "outlet": "Nacionale",
-      "domain": "nacionale.com",
-      "date": "2026-12-21T15:28:38Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXFkVGVEZy1RUHRFTTFSRmxmdXRXdmZXdEZ4Zy0tQVlOWGMxSVFIWTdCMHF5amlGMUxYTk5JNlQxZUNHVERqbHJWLUtIMGVydUliU0ZrRnlUZmRnYzdNemRtTnp4RThKaHRackIzOW45QXQwZVdybUhFUi02Y3cwQjdpWGVtNnFTalFldi1NaUlQdXJBZFRtU3pUc2s?oc=5",
-      "title": "Rep. Kelly Morrison to take Klobuchar's Senate seat",
-      "outlet": "Breakingthenews.net",
-      "domain": "breakingthenews.net",
-      "date": "2026-12-21T15:23:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEkwWE5lS2xmTnJUNVYzS2I1YWd2Z3hPYWotV3BtdkxyZElWQ2tobTFqV244azNEQXRybHljRjlkZXB3ZGNtMXV0OVdPX0hqWk5VZ1JFZDlnT2thU3BzOGVUUG9lanNlZldRX05nUXdjblNVVlg2LXIzd2lIbE1Ldm16OFh2ZUVaT3kwdHhiVDNoekpW?oc=5",
-      "title": "Kelly Morrison Latest News: Klobuchar Taps Minnesota Doctor-Turned-Congresswoman for U.S. Senate Seat",
-      "outlet": "International Business Times Australia",
-      "domain": "ibtimes.com.au",
-      "date": "2026-12-21T15:14:01Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcmEwR2tUS0NhVElwNnNjakNRVnF1S1UzdGxOcHFzbFRFQ21DR0Nra3hKWWJJWThCVGY0VmNRdUd3bGdXcTBseU5RVlpZWUpZT3NiVXUzQm5QUTl4b25XUDhyb1p0bUhmQ0U1ZG9YbVYtaW84RWtCZjdlSHNGX3R0WEhzdUc3NEVJcjBEN0t2cTlrMFN4elQ1U0d6eTg0X3QzTURGaU8wcWx0RmpmRkY4RXlmWjIxWmpkeTkzaVQycEQ?oc=5",
-      "title": "Minnesota Gov.-elect Klobuchar picks Rep. Kelly Morrison for Senate successor",
-      "outlet": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "date": "2026-12-21T15:04:59Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0M3aDJOa1VMT1A3Z25GRG0yMVo2LVNoWi1vZnowQ0F5UHRKdkxtTjVBSURDNnNKaThXbXlhYVZOZ2xTZEVXMnlKbVBlVzdhSzB0ckR4UkJpcjhuN2E5VzBRNzQwc015cVV0TEQ1djQtM3RucnhmUUVQRVhfUl90UThEbElROTVl?oc=5",
-      "title": "Amy Klobuchar Picks Rep. Kelly Morrison to Succeed Her in the Senate",
-      "outlet": "Latin Times",
-      "domain": "latintimes.com",
-      "date": "2026-12-21T14:45:40Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbUROWTlQUEU5YlJaTFo3aERBRjkteTVMbEZhY0JYelVMQXN3S09waFlmbndsT0JScEh5TlJuLTNMR2pVMkdrSUp5WlNxM3dTUWw2REo4NlVDXzVmRW5yOVdiT19fS0tiNmc2d3VxMnFuRGF2VEVGNW5hdlZ5bUs0ZV9LSWx4ZDQzY1VoM1ZsTFFLakNtVVp2VkVNY0otcEp6ZU9rWnQyNW14ZUxQU1ZWS0g0TEpuTzJjZ25YUGloczQtclY3Z21lOFlIZGNuWG95THFtUHVLczcwdTFIR2RFWTlxd054SDFTQl9Oa0I2eGpZV1lPZ3h6ZzNwMTkyQS1PZ29XSlRHYTRFMUxPTngtbVAwdFVJem5k?oc=5",
-      "title": "Minnesota Gov. Amy Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in the Senate",
-      "outlet": "Idaho State Journal",
-      "domain": "idahostatejournal.com",
-      "date": "2026-12-21T14:29:11Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUG1TMGh0TzZkWWZ6czlpTE9UdzVON1RFQVR2Y3QxLTc1QTdMT1NHcWktS1ZxbXAtQWp1WjlndUJEUmtGckJZQTBYOUxBd3ItRVptUEVZUWV4TlN2R1lQSUZYRURadGdJOHZ5YUtwSEdMNFc0X1Q3dmNRUE93TnI4OHdWTGVPM21BenZnYlVYQXQ?oc=5",
-      "title": "Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Replacement in Minnesota",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-21T14:27:41Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHo1eVhfYzZHWDBreHptTGhVRDdXQWlzOTh5c2NRS1hEUV9hTjVMRFhsb3RlMkNwZ0dLbUp5ckNlQUxjbTJYTlZpeldCdTRDMnIzSGNGcnpuRVlTN0w2bFdrRWg0U19XTXJicy10emhmWTEySlRZVzdYTVl6cG9Ecm56NWcxUFdCUjJiU21ibWF1SkhjYl9nOHJheDJlbDlHdno00gG3AUFVX3lxTE1Qcnp0T05waFpZWmg2LWVsTVJkdzVMVExLWFNJd3VOTktoT3FaZ3JCMTlvUGtOV3pfVjJCZTlYU25CWVN5cjhJVjRVdkx1RHh5WVVnOUJ1bGQ0SElPNFFQVVA2dDFLVVl0Y0RvWEE5QzM1ZlZEUkQxUTVpenJDSWhkaWJhQkdNbVNQblBFZEZ0cUlmaHludFdWQUVfZmExRHlGeW93YUgtUHI5U0kyOVNFN3VJaFpTTQ?oc=5",
-      "title": "Klobuchar to appoint Rep. Kelly Morrison as U.S. senator for Minnesota",
-      "outlet": "Northern News Now",
-      "domain": "northernnewsnow.com",
-      "date": "2026-12-21T14:25:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWtvOHl2LXo0QnZjMmxyYWJvX3FhejZnNmdTU3BVV29oVmphT3I5aG9sVDhfaU5JTGdFM0g5U09lVWJyQUJzeHZBSWRaOEtOSy1tSXMxVVV3UUJoazU5SEs2aFZpOC03T3c0X3A5SzBaMDBlaFN3SDhtVTBoc0dPQ0ladEdTNHdoXzktVkdHMHhCazdt0gGaAUFVX3lxTE1OUkNOUjc0em5jdFJickZ1RlR4bFNOMUhTV01kYUo0a1dKZjY0ZUlCel9hVmNIVk1ObTktaWdfcmUweTZ4UnBqSmtWZ3AtaDI2NjlUNDNmb3pmYzZIUGtKVDd1QldxNWN2R2FISFlSSUEwV3JpT2ktbTBTTWxnVWhrc1RVS2x2ZFRuLXg0eFo1aDQwU25UNDNCYlE?oc=5",
-      "title": "Amy Klobuchar names Rep. Kelly Morrison to Minnesota's US Senate seat",
-      "outlet": "FOX 9 Minneapolis-St. Paul",
+      "url": "https://www.fox9.com/news/whos-running-rep-kelly-morrison-cd-3-special-election",
+      "title": "Who's running for Rep. Kelly Morrison's CD-3 seat?",
+      "outlet": null,
       "domain": "fox9.com",
-      "date": "2026-12-21T14:22:51Z",
+      "date": "2026-12-22T22:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObFJXMkxONWwwUy1WNmI3QmJYUlpFcHBLNDhib1N0Z1g1eWhVbk5HNnh1ZjhCUXFXMnM0NTc3MWhDZ0czQ0cyMzFiZHh6Yk1obnFlaU1xMWtuQldqbW1URWFNUThaek9pNkJtbVctZjRZeUNKaGsyVy1KWEJVdXV0WkM2UlUtUC13NGt6aDVGX0hYNlk2T0hKLTltZ19Xdm9hWThob2JxMFlwUGplSE9vbmJoRWQybXVOZ09aU08tZldtekFFa253Y1VVX0hZcDhtSU83c0xoUVVzUE80Mm5JQ3FnOFVNWHhTczlOMDI4QkNORFQwcWNCNmNGdk9Sdw?oc=5",
-      "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-      "outlet": "The Cumberland Times-News",
-      "domain": "times-news.com",
+      "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/",
+      "title": "International News Briefs for Tuesday, December 22, 2026",
+      "outlet": null,
+      "domain": "havanatimes.org",
+      "date": "2026-12-22T16:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.willmarradio.com/news/klobuchar-taps-u-s-rep-kelly-morrison-to-replace-her-in-senate/article_ab25f4f2-0804-4c83-a44d-89ea7d66e718.html",
+      "title": "Klobuchar taps U.S. Rep. Kelly Morrison to replace her in Senate",
+      "outlet": null,
+      "domain": "willmarradio.com",
+      "date": "2026-12-22T13:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/",
+      "title": "Early Edition: December 22, 2026",
+      "outlet": null,
+      "domain": "justsecurity.org",
+      "date": "2026-12-22T13:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "title": "Trump administration 'places profits over national interests', says Democrat after House votes to limit AI chip exports – US politics live",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-22T12:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/article/-newsoms-death-row-commutation-plan-6139918",
+      "title": "🎧 Newsom's Death Row Commutation Plan",
+      "outlet": "The Epoch Times",
+      "domain": "theepochtimes.com",
+      "date": "2026-12-22T12:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/moderate-senators-pick-replace-senate-sets-wave-conservative-backlash-dr-death",
+      "title": "Amy Klobuchar taps Kelly Morrison for Senate seat, sparking backlash",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-22T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.winnipegfreepress.com/world/2026/12/22/ap-news-in-brief-at-1204-a-m-est-538",
+      "title": "AP News in Brief at 12:04 a.m. EST",
+      "outlet": "Winnipeg Free Press",
+      "domain": "winnipegfreepress.com",
+      "date": "2026-12-22T05:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kare11.com/article/news/local/breaking-the-news/dr-kelly-morrison-discusses-priorities-senate-appointment/89-0e59467c-ff05-4950-b97a-916c53389cdf",
+      "title": "Q&A: Dr. Kelly Morrison discusses priorities after Senate appointment",
+      "outlet": null,
+      "domain": "kare11.com",
+      "date": "2026-12-22T02:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hottalkradio.com/news/2026/12/22/",
+      "title": "Hot Talk Radio | News and Information with Commentary and Streaming",
+      "outlet": null,
+      "domain": "hottalkradio.com",
+      "date": "2026-12-22T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-8-05-p-m-est/article_7b17eb06-cc6b-5cdf-95ab-9d63b45bcb63.html",
+      "title": "AP News Summary at 8:05 p.m. EST",
+      "outlet": null,
+      "domain": "hngnews.com",
+      "date": "2026-12-22T01:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/21/800145283/community/west-coast-cookbook-speakeasy-daily-special-river-city-hash-mondays-podcast-audio/",
+      "title": "West Coast Cookbook & Speakeasy Daily Special, River City Hash Mondays Podcast (Audio)",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-22T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.democracynow.org/2026/12/22/headlines/outgoing_minnesota_sen_amy_klobuchar_will_name_rep_kelly_morrison_to_fill_senate_seat",
+      "title": "Outgoing Minnesota Sen. Amy Klobuchar Will Name Rep. Kelly Morrison to Fill Senate Seat",
+      "outlet": null,
+      "domain": "democracynow.org",
+      "date": "2026-12-22T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lifenews.com/2026/12/21/amy-klobuchar-picks-doctor-death-to-replace-her-in-senate/",
+      "title": "Amy Klobuchar Picks \"Doctor Death\" to Replace Her in Senate",
+      "outlet": null,
+      "domain": "lifenews.com",
+      "date": "2026-12-21T21:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.advocate.com/politics/national/amy-klobuchar-kelly-morrison-senate",
+      "title": "Klobuchar appoints LGBTQ+ ally Kelly Morrison to U.S. Senate",
+      "outlet": null,
+      "domain": "advocate.com",
+      "date": "2026-12-21T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thepinknews.com/2026/12/21/klobuchar-morrison-senate-2026/",
+      "title": "Who is Kelly Morrison? Amy Klobuchar's Senate pick and LGBTQ+ rights ally",
+      "outlet": null,
+      "domain": "thepinknews.com",
+      "date": "2026-12-21T20:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/kelly-morrison-replace-amy-klobuchar-senate-1840159",
+      "title": "Kelly Morrison To Replace Amy Klobuchar in Senate After Minnesota Governor-Elect Names Her Pick",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-21T20:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/219273/amy-klobuchar-picks-replacement-senate-kelly-morrison",
+      "title": "Amy Klobuchar Announces Who Will Replace Her in Senate",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-21T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/where-klobuchars-senate-replacement-kelly-morrison-stands-on-5-key-issues-12847125",
+      "title": "Where Klobuchar's Senate Replacement Kelly Morrison Stands on 5 Key Issues",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-21T19:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://time.com/article/2026/12/21/kelly-morrison-amy-klobuchar-minnesota-senate/",
+      "title": "What to Know About Kelly Morrison, Minnesota's New Incoming Senator",
+      "outlet": null,
+      "domain": "time.com",
+      "date": "2026-12-21T19:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/21/us-news/outspoken-rfk-jr-critic-kelly-morrison-tapped-to-replace-amy-klobuchar-in-senate/",
+      "title": "Outspoken RFK Jr. critic Kelly Morrison tapped to replace Amy Klobuchar in Senate",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-21T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.yahoo.com/news/politics/article/who-is-kelly-morrison-meet-the-ob-gyn-who-will-replace-amy-klobuchar-in-the-senate-185813825.html",
+      "title": "Who is Kelly Morrison? Meet the ob-gyn who will replace Amy Klobuchar in the Senate",
+      "outlet": null,
+      "domain": "yahoo.com",
+      "date": "2026-12-21T18:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wtov9.com/news/nation-world/amy-klobuchar-taps-democratic-congresswoman-kelly-morrison-to-fill-senate-seat-healthcare-affordability-economy-elections-rrt",
+      "title": "Klobuchar taps Democratic congresswoman to fill Senate seat",
+      "outlet": null,
+      "domain": "wtov9.com",
+      "date": "2026-12-21T17:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/21/amy-klobuchar-appoints-kelly-morrison-senate/",
+      "title": "Amy Klobuchar Announces Who She'll Appoint As Her Successor In Senate",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-21T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/national-international/gov-elect-amy-klobuchar-rep-kelly-morrison-succeed-senate/4198720/",
+      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to Senate – NBC4 Washington",
+      "outlet": "NBC New York",
+      "domain": "nbcwashington.com",
+      "date": "2026-12-21T17:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcsandiego.com/news/national-international/gov-elect-amy-klobuchar-rep-kelly-morrison-succeed-senate/4116584/",
+      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to Senate – NBC 7 San Diego",
+      "outlet": null,
+      "domain": "nbcsandiego.com",
+      "date": "2026-12-21T17:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcphiladelphia.com/news/national-international/gov-elect-amy-klobuchar-rep-kelly-morrison-succeed-senate/4515626/",
+      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to Senate – NBC10 Philadelphia",
+      "outlet": null,
+      "domain": "nbcphiladelphia.com",
+      "date": "2026-12-21T17:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcdfw.com/news/national-international/gov-elect-amy-klobuchar-rep-kelly-morrison-succeed-senate/4120493/",
+      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to Senate – NBC 5 Dallas-Fort Worth",
+      "outlet": null,
+      "domain": "nbcdfw.com",
+      "date": "2026-12-21T17:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wxow.com/news/minnesota-news/klobuchar-names-kelly-morrison-to-replace-her-in-us-senate/article_8dcbca0e-fdfd-5413-93d3-6a46636ad7f8.html",
+      "title": "Klobuchar names Kelly Morrison to replace her in US Senate",
+      "outlet": null,
+      "domain": "wxow.com",
+      "date": "2026-12-21T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4841188/amy-klobuchar-appoints-rep-kelly-morrison-to-replace-her-in-the-senate/",
+      "title": "Amy Klobuchar appoints Rep. Kelly Morrison to replace her in the Senate",
+      "outlet": null,
+      "domain": "washingtonexaminer.com",
+      "date": "2026-12-21T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bemidjipioneer.com/news/minnesota/klobuchar-names-kelly-morrison-as-her-u-s-senate-successor",
+      "title": "Gov.-elect Klobuchar names Rep. Kelly Morrison as her U.S. Senate successor",
+      "outlet": null,
+      "domain": "bemidjipioneer.com",
+      "date": "2026-12-21T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsroomamerica.com/tag/political_appointments",
+      "title": "Tag: political_appointments",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-21T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsroomamerica.com/tag/kelly_morrison",
+      "title": "Tag: kelly_morrison",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-21T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/21/800145007/community/west-coast-cookbook-speakeasy-river-city-hash-mondays-8am-pt-11am-et/",
+      "title": "West Coast Cookbook & Speakeasy, River City Hash Mondays 8am PT/11am ET",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-21T15:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://knsiradio.com/2026/12/21/governor-elect-amy-klobuchar-names-congresswoman-kelly-morrison-as-u-s-senate-replacement/",
+      "title": "Governor-Elect Amy Klobuchar Names Congresswoman Kelly Morrison as U.S. Senate Replacement",
+      "outlet": null,
+      "domain": "knsiradio.com",
+      "date": "2026-12-21T15:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wcbm.com/national-headline/amy-klobuchar-announces-her-senate-replacement/",
+      "title": "Amy Klobuchar Announces Her Senate Replacement",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-21T15:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.com.au/klobuchar-appoints-kelly-morrison-minnesota-senate-seat-1881364",
+      "title": "Kelly Morrison Latest News: Klobuchar Taps Minnesota Doctor-Turned-Congresswoman for U.S. Senate Seat",
+      "outlet": null,
+      "domain": "ibtimes.com.au",
+      "date": "2026-12-21T15:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsroomamerica.com/a/TLTh3xfMnwMLCcKdyZUcVbLfzCl/the_washington_post_reports_minnesota_gov_elect_amy_klobuchar_will_appoint_first_term_congresswoman_kelly_morrison_a_democrat_and_former_state_lawmaker_to_the_senate_in_january.html",
+      "title": "Media Monitor: Klobuchar to Name Rep. Kelly Morrison as Senate Successor",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-21T15:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776",
+      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
+      "outlet": null,
+      "domain": "nbcnews.com",
+      "date": "2026-12-21T15:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.onenewspage.com/story/amy-klobuchar-appoints-representative-kelly-morrison-to-replace-her-in-senate-4d238a44/",
+      "title": "Klobuchar Appoints Kelly Morrison to Senate Seat: Multi-Source Coverage",
+      "outlet": "One News Page",
+      "domain": "onenewspage.com",
+      "date": "2026-12-21T14:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://y94.com/2026/12/21/klobuchar-picks-rep-kelly-morrison-to-fill-her-senate-seat/",
+      "title": "Klobuchar picks Rep. Kelly Morrison to fill her Senate seat",
+      "outlet": null,
+      "domain": "y94.com",
+      "date": "2026-12-21T14:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+      "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-21T14:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kimt.com/news/minnesota-congresswoman-is-chosen-to-fill-open-u-s-senate-seat/article_b0ba72a0-2d2b-467b-a79e-a3d9dcbf6eda.html",
+      "title": "Minnesota congresswoman is chosen to fill open U.S. Senate seat",
+      "outlet": null,
+      "domain": "kimt.com",
       "date": "2026-12-21T14:18:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbEFIYlYxcHNwLUhvUHotZTQ3SjhUZURVN1p1dzloUzVTVGRsVTdYWE1mTzhOT3I5UGRjaGNSd2JtTDg5WkowQmpiNFgtY01TN29qVW93RTRDNUtJNC15ZGtweF9IS3Buc05IS0hVcDUwM3J5QWFSUHRVdE1lYXMwd2ZPNUl4R2dIMmlSUjh5SXpvRFh1Y3NrdElxMXo5ZGo2djJIVmYyUV9uTFBJOWU2Qm91WTNNTUE?oc=5",
-      "title": "Gov.-elect Amy Klobuchar identifies Rep. Kelly Morrison as her U.S. Senate successor",
-      "outlet": "MPR News",
-      "domain": "mprnews.org",
-      "date": "2026-12-21T14:07:00Z",
+      "url": "https://mix949.com/ixp/67/p/klobuchar-senate-pick-morrison/",
+      "title": "Klobuchar Picks Kelly Morrison To Fill Open Senate Seat",
+      "outlet": null,
+      "domain": "mix949.com",
+      "date": "2026-12-21T13:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXhXMEt5YzJLWndkbHp6cTVtakFRWUgyVGhjMzZDUmNicktVVG43Q3FvSFlEOXN5aVVGQ01PMGIxTWxXRk5rdm1rUDUxT3RFRTBpZmk4dFQySXNIdlVxN1RrcWI2LTZsaXlVTlhNZU1zNDlPRHRWblQyb0NQa3gtbDNFcmxTWUYyemc?oc=5",
-      "title": "Amy Klobuchar appoints Kelly Morrison to replace her in the Senate",
-      "outlet": "The Boston Globe",
-      "domain": "bostonglobe.com",
-      "date": "2026-12-21T11:47:00Z",
+      "url": "https://www.oann.com/newsroom/minn-gov-elect-klobuchar-taps-kelly-morrison-to-fill-senate-seat/",
+      "title": "Minn.: Gov.-elect Klobuchar taps Kelly Morrison to fill Senate seat",
+      "outlet": null,
+      "domain": "oann.com",
+      "date": "2026-12-21T12:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkV6emZDNnNCSGF0SWZ3SmFOLUlSZTVWazZrVXNJN1ZkY2VkLUFqU043TU83YU43VjlyYTNEMTRvalZYYklaN0tDVmJoelFHTjRTN04zRVBsYTIyU2U4SlVsTlZ6VkdOdlNPMjB1QTY5UWdxakhEMEhjZ2tEXzRUS0pwR05HS0E?oc=5",
-      "title": "It appears Rep. Morrison and Sec. of State Simon are final two for Klobuchar Senate seat",
-      "outlet": "Audacy",
-      "domain": "audacy.com",
-      "date": "2026-12-17T14:17:00Z",
+      "url": "https://www.newsweek.com/second-alex-pretti-shooter-faces-criminal-probe-under-new-bill-12840065",
+      "title": "Second Alex Pretti Shooter Faces Criminal Probe Under New Bill",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-18T16:24:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.minnpost.com/dc-memo/2026/12/minnesota-republicans-and-democrats-who-rarely-agree-unite-to-override-trump-veto-of-epstein-bill/",
+      "title": "Minnesota Dems, GOPers unite in overriding veto of Epstein bill",
+      "outlet": null,
+      "domain": "minnpost.com",
+      "date": "2026-12-17T21:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.valleynewslive.com/2026/12/15/house-passes-morrisons-foreign-robocall-elimination-act-bill-heads-president/",
+      "title": "House passes Morrison's Foreign Robocall Elimination Act; bill heads to president",
+      "outlet": null,
+      "domain": "valleynewslive.com",
+      "date": "2026-12-15T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kfyrtv.com/2026/12/14/17-house-members-ask-congress-sugarbeet-disaster-relief-year-end-spending-package/",
+      "title": "17 House members ask Congress for sugarbeet disaster relief in year-end spending package",
+      "outlet": null,
+      "domain": "kfyrtv.com",
+      "date": "2026-12-14T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/11/senators-governor-appointments-klobuchar-blackburn-tuberville",
+      "title": "3 senators are headed to governor's mansions: What to know",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-12T00:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdio.com/top-stories/klobuchar-bids-farewell-to-senate-says-minnesota-needs-her-home/",
+      "title": "Klobuchar bids farewell to Senate, says Minnesota needs her home",
+      "outlet": null,
+      "domain": "wdio.com",
+      "date": "2026-12-08T22:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ivpressonline.com/news/democratic-physicians-in-congress-introduce-bill-to-repeal-medicaid-work-requirements/article_233c6f4c-e823-44b8-b00a-4f5302446d12.html",
+      "title": "Democratic physicians in Congress introduce bill to repeal Medicaid work requirements",
+      "outlet": null,
+      "domain": "ivpressonline.com",
+      "date": "2026-12-05T08:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://y94.com/2026/12/03/angie-craig-not-interested-in-being-appointed-to-klobuchars-senate-seat/",
+      "title": "Angie Craig not interested in being appointed to Klobuchar's Senate seat",
+      "outlet": null,
+      "domain": "y94.com",
+      "date": "2026-12-03T16:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailycamera.com/2026/12/03/jeff-hurd-only-republican-congress-colorado/",
+      "title": "Jeff Hurd, soon Colorado's lone Republican in Congress, talks strategy",
+      "outlet": null,
+      "domain": "dailycamera.com",
+      "date": "2026-12-03T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kunc.org/news/2026-11-30/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job",
+      "title": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
+      "outlet": null,
+      "domain": "kunc.org",
+      "date": "2026-11-29T12:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

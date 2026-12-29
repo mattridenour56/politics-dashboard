@@ -1,26 +1,16 @@
 {
   "id": "S001225",
   "name": "Eric Sorensen",
-  "generated": "2026-12-26T15:31:07Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Eric Sorensen",
-    "gdelt": "\"Eric Sorensen\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Eric Sorensen\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Eric Sorensen\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:31:07Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Eric+Sorensen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Eric+Sorensen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Eric+Sorensen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Eric+Sorensen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,83 +23,325 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/S001225.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/S001225.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYWZMdTdoYWVQTUs1Y1RQdkpwaDczUXhoOXRKQkZJUVgwcjZQelVJc0hsdF9Gc19qajk1aXhiSzdMeHp4cldicElabTJLaGxyYnlWbG5FTVZZWmQwU0VId3hybVhMRFF2LWJ0SGl1QnlOY05WTkEzY1EyYWpIRFQzenY4V1FoQ1NkWkZiUFhkQUV1dDJud0JXWUEwb2drVUNZaXRWczdxbGEwTDFxalJWNlZUYThuMHFXZjFzVGY2MVI3NkJscmc?oc=5",
-      "title": "Congress Passes Moran’s Rural Weather Monitoring Systems Act, Closing In on Radar Gaps in East Texas",
-      "outlet": "TexasGOPVote",
-      "domain": "texasgopvote.com",
-      "date": "2026-12-23T15:12:25Z",
+      "url": "https://www.kwqc.com:443/2026/12/28/quad-cities-elected-officials-react-us-strikes-cuba/",
+      "title": "Quad Cities Area lawmakers react to U.S. strikes in Cuba",
+      "outlet": null,
+      "domain": "kwqc.com",
+      "date": "2026-12-28T21:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNmxPZG1iUHdnYXpJNDNBek0zby12ZFpCbThuSzAza2NQTm03T0V4bDBoQ0pZX0cwTVVWRzVLV01TRzVYbW1fY21YTzRoNXZ1Wjd3RGZRbEJfNGY0a3M4VzZ1T3JiUWUzVDNpT2hqekQ4UlNtZjJRY19JTHNNcXR2UVllSVZ0SVZzMFJaNVR0VzdhdEtlZjZlbDBqcThjTjF1aWlGQkJNUzk0NHRBcnJLekM1UXctOVFvZ0xoWWRUOWpROFVGekEwMGxjWlBjaF9Hamo0NWlyd3dQc3Y0QmJBb1V5V2RmMERMZ1lB?oc=5",
-      "title": "Advocate urges data center reforms as congressman backs restrictions",
-      "outlet": "Marietta Daily Journal",
-      "domain": "mdjonline.com",
+      "url": "https://www.texasgopvote.com/government/congress-passes-moran-s-rural-weather-monitoring-systems-act-closing-radar-gaps-0017312",
+      "title": "Congress Passes Moran's Rural Weather Monitoring Systems Act, Closing In on Radar Gaps in East Texas",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-23T16:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.decaturradio.com/2026/12/24/consumer-advocate-urges-data-center-reforms-as-congressman-backs-restrictions/",
+      "title": "Consumer advocate urges data center reforms as congressman backs restrictions",
+      "outlet": null,
+      "domain": "decaturradio.com",
       "date": "2026-12-22T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGR6TEhNdTdfWi1oVlMtZkVsTWhsODZyZXFrWGVUcnYzMEx2UDFHUDRBYWpDSDRJRlB0Z20xRktJNTNjUWswZ3RNZ0Fkcl9POTJJSDgyZmQ1cVVJckNkallWcm5PbHM2NmpjN081REw3djk2WDNVTlZNUHNuY1ZiMnJ6WmFScVpvM0NzLVdVM1pVQdIBlwFBVV95cUxQNm1EMjg1Ml9lMzJielNoeW1UaFZ3WHlqWTNoZUU2VTNVaDQ0WF8yNUplWDJMRFRCdWVHSU5lTm44NXl3SXJEZmp5ckNJS25haEFIVTBJakVOWmRqZXNVUDNrUnEtMXdXZ25PelpySjZJTVdaend1M0l5SGhnQlUzblJCeWVTSnREcVRIQ3h4QXhxUTlvLV93?oc=5",
-      "title": "LaHood and Sorensen vote to overturn Trump’s Epstein Act veto",
-      "outlet": "CIProud.com",
-      "domain": "centralillinoisproud.com",
-      "date": "2026-12-17T19:50:50Z",
+      "url": "https://www.washingtonblade.com/2026/12/18/congress-overrides-trumps-veto-of-epstein-transparency-law/",
+      "title": "Congress overrides Trump's veto of Epstein transparency law",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-18T20:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdk9ic200N3BRR0dFdHo5WDN0Q0E1dTRPU3BoLXNxQW1IQXo4UmtWcDU0SE9wQU90elZFY19WQVpVUUdZaGtjeGY4WjRmTmE0VEZhRGQ3Mmk3OTlQNmlpZDFTcExUcjJtbjZxYl9BeVZld1BXYnNQdVRTWW5ESFU3SDFxUjNiVHhSaUpiN2Y3aTQ4NHJveVJrWEZ5bUM0THpmQU1xSHZkb3Z6Z2NzY2NVdWtETExaQW8?oc=5",
-      "title": "United Way QC Hosting Opportunities To Meet State And Local Legislators",
-      "outlet": "QuadCities.com",
-      "domain": "quadcities.com",
-      "date": "2026-12-15T04:08:50Z",
+      "url": "https://www.dailyherald.com/2026/12/16/congress-may-finally-pass-the-farm-bill-but-illinois-farmers-face-uncertainty-on-conservation-funds/",
+      "title": "Illinois farmers face uncertainty on Farm Bill conservation funds",
+      "outlet": null,
+      "domain": "dailyherald.com",
+      "date": "2026-12-16T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVEzSjloejdMcWxoeGtVT0NoQVpXV3JKS3B5VTU4N2tMcEVBUktNN2x5OE8xNTBlM0ItVUFEX0pLblZCa1Vqa3pyYm1vaEU3UUVkdVVxQTFOM2cwcExtLXROM0N2cFlKUWJmWXBuNmxROGtaN1Q0UE1nbl9vX29lcTIxMzc0OExjazUwTlFPV1dqaldXSkNkeTJ4VmxmZGVJaWZ2VEhMcUJ0ZDdSQ2FKelZ1YXI1UDVFRVlaeHlfYk5ILVZN?oc=5",
-      "title": "Press Release: Eric Sorensen Backs Bill to Regulate Data Center Development on Federal Land",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-14T22:20:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjRNTml6ZHZjM0VtRXdVcFpPZVg2YnJhdEoxaGRyVHdWX0oxZHdVRl9lWXBfNXdOb240MC1FeXFvLVBQTHJBZE41aU10dm8xTVQ1V3I3Z2hfcm1uNXMyR1pRUjhyMDJpd0U4d3ljdTBqY2NNaTZpb3hSQlhmdk01bE5QdjFKcXh4WDVUVldOMlpxanlF0gGaAUFVX3lxTE1lcXp0U01ETlpyT2d0aDNySnljaGptSWEwV1lfREZpR2w2V1ZmaDktOTlRZXFBUE5oNE5Md2laUHIteU5LREZ1emp4T0dxXzVmckhkbjRnQ1JhR0JJRE1ScUFhY1Z6NWZCMkhiVjFEWEdocC15YnRtS3J3Wi1Xd0s5V2pzRC1obmxGZkVONjM2cW45QkFMZVF6LUE?oc=5",
-      "title": "Congress’ delay of SNAP error-based state cost-sharing won’t impact Illinois",
-      "outlet": "The Center Square",
-      "domain": "thecentersquare.com",
+      "url": "https://www.vandaliaradio.com/2026/12/15/164760/",
+      "title": "Congress' delay of SNAP error-based state cost-sharing won't impact Illinois",
+      "outlet": null,
+      "domain": "vandaliaradio.com",
       "date": "2026-12-14T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1lrclFvcmtzVGJ1X01ncHY3MlNOOU9wVVFER0VJUTA4b1E0YW5kYzNWSHM2VWtOSTNqSFVsNnpUT29qWEJpY3RybzlZZ2hOM2pkZ3ZPNDRRYjhxdFlNYzJUZVc4V2FmWFBOOW1kV0hIUnl6M1pybWpQOTNQU3phZ3JSa2NSS1diRmQ3VDZINm5ub1Z3M3ZQZGZ2alJhMFV6dHhSR3lJUzhpdUJPeTM1MkNlbVA0bkpaSWFHSQ?oc=5",
-      "title": "Press Release: Eric Sorensen Speaks in Support of Bipartisan Farm Bill on House Floor",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-11T16:21:00Z",
+      "url": "https://www.wglt.org/local-news/2026-12-11/lahood-sorensen-back-farm-bill-in-bipartisan-house-vote",
+      "title": "LaHood, Sorensen back farm bill in bipartisan House vote",
+      "outlet": null,
+      "domain": "wglt.org",
+      "date": "2026-12-11T18:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wlj.net/farm-bill-nears-passage/",
+      "title": "Farm Bill nears passage",
+      "outlet": null,
+      "domain": "wlj.net",
+      "date": "2026-12-11T16:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wqad.com/article/news/national/military-news/lead-azide-detonation-iowa-army-ammunition-plant-lawmakers-seeking-answers/526-558daead-a133-40eb-b0bf-84044116e460",
+      "title": "Lawmakers seeking answers in wake of Army lead azide detonation",
+      "outlet": null,
+      "domain": "wqad.com",
+      "date": "2026-12-04T01:52:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ktvu.com/news/independent-researchers-say-lead-azide-detonation-did-not-spread-toxic-plume",
+      "title": "Iowa lead azide detonation did not spread toxic plume, independent researchers say",
+      "outlet": null,
+      "domain": "ktvu.com",
+      "date": "2026-12-02T18:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/widely-criticized-industry-backed-permitting-reform-bill-heads-to-trumps-desk/",
+      "title": "Widely Criticized Industry-Backed Permitting Reform Bill Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-02T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://legalinsurrection.com/2026/12/house-passes-permitting-reform-bill-with-46-democrats-joining-republicans/",
+      "title": "House Passes Permitting Reform Bill With 46 Democrats Joining Republicans",
+      "outlet": null,
+      "domain": "legalinsurrection.com",
+      "date": "2026-12-02T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/news/us-news/lawmakers-ask-army-investigate-outrageous-failure-handling-iowa-detona-rcna612320",
+      "title": "Lawmakers ask Army to investigate 'outrageous failure' in handling of Iowa detonation",
+      "outlet": null,
+      "domain": "nbcnews.com",
+      "date": "2026-12-02T08:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox6now.com/news/outrageous-failure-lawmakers-ask-investigation-iowa-lead-azide-detonation",
+      "title": "'Outrageous failure': Iowa, Illinois lawmakers call for investigation of lead azide detonation",
+      "outlet": null,
+      "domain": "fox6now.com",
+      "date": "2026-12-02T00:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ketv.com/article/iowa-lead-azide-detonation-army-investigation/74582352",
+      "title": "Army confirms investigation into lead azide detonation lead-up",
+      "outlet": null,
+      "domain": "ketv.com",
+      "date": "2026-12-02T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.spencerdailyreporter.com/articles/news-spencerreporter-2/lawmakers-call-for-investigation-of-army-regarding-lead-azide-detonation/",
+      "title": "Lawmakers call for investigation of Army regarding lead azide detonation",
+      "outlet": null,
+      "domain": "spencerdailyreporter.com",
+      "date": "2026-12-01T22:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.stripes.com/branches/army/2026-12-01/lawmakers-investigation-army-lead-azide-detonation-23633983.html",
+      "title": "Lawmakers call for an investigation into Iowa detonation",
+      "outlet": null,
+      "domain": "stripes.com",
+      "date": "2026-12-01T21:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.thegazette.com/news/lawmakers-ask-army-to-investigate-outrageous-failure-in-handling-lead-azide-detonation/article_701e0ea6-3681-47f4-9324-d0e3d998882a.html",
+      "title": "Lawmakers ask Army to investigate 'outrageous failure' in handling lead azide detonation",
+      "outlet": null,
+      "domain": "thegazette.com",
+      "date": "2026-12-01T21:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wqad.com/article/news/local/illinois-iowa-lawmakers-seeking-answers-army-lead-azide-detonation/526-b1c57112-25b2-4714-a7f8-707ca42073a6",
+      "title": "Illinois and Iowa lawmakers seek answers from Army about lead azide detonation",
+      "outlet": null,
+      "domain": "wqad.com",
+      "date": "2026-12-01T20:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.military.com/lawmakers-seek-watchdog-probe-of-armys-outrageous-failure-in-iowa-blast",
+      "title": "Lawmakers Seek Watchdog Probe of Army's 'Outrageous Failure' in Iowa Blast",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-01T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.41nbc.com/lawmakers-investigation-army-iowa-lead-azide-detonation/",
+      "title": "Lawmakers Seek Investigation Into Army's Handling of 5 Tons of Lead Azide in Iowa",
+      "outlet": null,
+      "domain": "41nbc.com",
+      "date": "2026-12-01T17:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksl.com:443/article/51649053/lawmakers-ask-army-to-investigate-outrageous-failure-in-its-iowa-lead-azide-detonation",
+      "title": "Lawmakers ask Army to investigate 'outrageous failure' in its Iowa lead azide detonation",
+      "outlet": null,
+      "domain": "ksl.com",
+      "date": "2026-12-01T17:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://globalnews.ca/news/12173222/us-army-investigation-iowa-detonation/",
+      "title": "Lawmakers push U.S. Army for probe on Iowa lead azide detonation - National",
+      "outlet": null,
+      "domain": "globalnews.ca",
+      "date": "2026-12-01T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kcci.com/article/army-detonation-iowa-lead-azide-investigation-outrageous-failure/74575681",
+      "title": "Senators push for answers about lead azide detonation in Iowa",
+      "outlet": null,
+      "domain": "kcci.com",
+      "date": "2026-12-01T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ukiahdailyjournal.com/2026/12/01/lawmakers-army-iowa-lead-azide-detonation/",
+      "title": "Lawmakers ask Army to investigate Iowa lead azide detonation",
+      "outlet": null,
+      "domain": "ukiahdailyjournal.com",
+      "date": "2026-12-01T12:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/12/01/tammy-duckworth-lawmakers-ask-army-iowa-lead-azide-detonation/",
+      "title": "Sen. Tammy Duckworth, lawmakers ask Army to probe Iowa detonation",
+      "outlet": null,
+      "domain": "chicagotribune.com",
+      "date": "2026-12-01T12:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdbo.com/news/national/lawmakers-ask-army/IVQM2VDTVU3RHLL2F3LK3GFUDY/",
+      "title": "Lawmakers seek probe of Army's handling of Iowa detonation",
+      "outlet": null,
+      "domain": "wdbo.com",
+      "date": "2026-12-01T11:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cbs2iowa.com/news/local/lawmakers-ask-army-to-investigate-failure-in-how-it-handled-iowa-lead-azide-detonation",
+      "title": "Lawmakers ask Army to investigate 'failure' in how it handled Iowa lead azide detonation",
+      "outlet": null,
+      "domain": "cbs2iowa.com",
+      "date": "2026-12-01T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/11/30/tenn-democrat-makes-history-as-first-pansexual-house-member/",
+      "title": "Tenn. Democrat makes history as first pansexual House member",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-11-30T21:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

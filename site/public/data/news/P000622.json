@@ -1,26 +1,16 @@
 {
   "id": "P000622",
   "name": "Jimmy Patronis",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Jimmy Patronis",
-    "gdelt": "\"Jimmy Patronis\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Jimmy Patronis\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Jimmy Patronis\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:17:01Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jimmy+Patronis%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Jimmy+Patronis%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Jimmy+Patronis%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jimmy+Patronis%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,127 +23,127 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/P000622.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/P000622.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGlldnkzcDVudkZkS3lNNURhTjhZVDB1Znc2TmxvVE9xNFZBU1JzYS1aM0RRamthVkt4SnN1UFBiVVhfS05xLWxuR2U0Y21nU3pZTkhIamRMTnFnTWRZWWsycmtNZ1BmY3JSOTF2NTVlQVIzVnlEQWdqVk55UWZKcTM4b1BJQUQ2ZTFaaTZXZ2FERV9KS3lvU2ZyRFEyb3FIRVpsNA?oc=5",
-      "title": "Orlando Rep. Maxwell Frost’s Disaster Legislation Passed",
-      "outlet": "West Orlando News",
-      "domain": "westorlandonews.com",
-      "date": "2026-12-21T02:52:56Z",
+      "url": "https://www.wcjb.com/2026/12/28/florida-low-risk-retaliation-following-military-strikes-cuba-experts-say/",
+      "title": "Florida at low risk for retaliation following military strikes on Cuba, experts say",
+      "outlet": null,
+      "domain": "wcjb.com",
+      "date": "2026-12-29T00:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaDNKOXlCWjVpamVORDVaSlJteVpZbmkzek9xT0NwU1NhbllEazMxODRsZ2thNHQ3eFVoWjNGOGFkelNsb2FTdjRESnR2a1BrYjlzMWRpUzBOekpsZkl3eW9wY1FCaVd5VkpEbUxLZ1BWYUhYUDM2Vk5NODlXcXhDeXVnZWdwZktzdlN1V0UtR3VZa0kwTlRQVGczb1VGQVo3anZoZ1ZmczBEa3RwOHhLcU9QWm51YjZra19kdU95ZlJpcHhrMzNxWWE1TlRVMFRXY0FWdmplYjBmVDhF?oc=5",
-      "title": "Press Release: Jimmy Patronis Announces $48.9 Million Federal Investment for Pensacola Shipbuilding Project",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T22:22:00Z",
-      "video": false,
+      "url": "https://www.breitbart.com/clips/2026/12/26/gop-rep-patronis-derangement-over-iran-conflict-but-not-ukraine-baffles-me/",
+      "title": "GOP Rep. Patronis: Derangement over Iran Conflict but Not Ukraine 'Baffles Me'",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-27T06:37:00Z",
+      "video": true,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0Z4WkdxWVJUM2NCWWpZVXNHa3docE90UGc0WWVkWEpKTlVCa2Z3NER4WFUySWdGeTM5RVRYVGEwcTRGWXQxQkhKbWFzSEp6N3VsTE0yZkVEVEdvYUYzZHZGV1U5NW13OXlNcWgtS1Q1NnJZNU9tSDAwN1UxU19ZYlFOVEczc243R2RxNzQ3bVhzdnZiY0dyeXNpZDFCVUEtcmswV3JZdXZuM0ZzRU5mN1BWMzFLZW8yMk1MLUtn?oc=5",
-      "title": "Press Release: Jimmy Patronis Votes to Advance Water Resources Development Act of 2026",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T00:20:00Z",
+      "url": "https://weartv.com/news/local/northwest-florida-lawmakers-outline-gop-plans-as-democrats-take-over-congress-in-january",
+      "title": "Northwest Florida lawmakers outline GOP plans as Democrats take over Congress in January",
+      "outlet": null,
+      "domain": "weartv.com",
+      "date": "2026-12-24T16:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEJSVHI4eXh4QWNMVExSYnFzdldYVjVDLWhRaWViNkYzc2xxLWs4aTZwYWZ4S0NJRDNHTlRtS2dFLVBRMktzaGJ2T2t3MF9NeGVxTGxMMWRJS0ZwTW5ON3M5SWlYWjFoYVRIbUNPQ2pDTENSb3pWVGE1dVRORVNSSVU1RFVNaE0tRk5DdGtnWUt4NmdYUXRpT0VXa01yc2FWcFVMeUVkSlRpcWpxQzU2WEUyT3hmdUE?oc=5",
-      "title": "Press Release: Patronis Advances Legislation on Chinese-Made Vehicle Restrictions",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T18:22:00Z",
+      "url": "https://weartv.com/news/local/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits",
+      "title": "Pensacola-area Legal Leaf shuts five stores after federal hemp-derived THC ban",
+      "outlet": null,
+      "domain": "weartv.com",
+      "date": "2026-12-24T16:12:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://maritime-executive.com/corporate/birdon-applauds-50m-federal-award-to-support-advanced-ship-manufacturing",
+      "title": "Birdon Applauds $50M Federal Award to Support Advanced Ship Manufacturing",
+      "outlet": null,
+      "domain": "maritime-executive.com",
+      "date": "2026-12-18T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTBvSjFzMXg5V3JzdVI3anVBN0ZEb01tNHJDbTBybnMwZmRmMTNIN3AwOE9ybEVlekE2RWpnSGswRFIxNnVPNEZhMlYtQUZJMlUtY01SME9GYzRwMXVCYTRXX0VPZ3lud1UyYnRnMGVrczBLYWlfU2lYT3ZBMVJBTXlHNVJINHpUZWUzeFBpTU04ekRpMlFJQ202R0lnbWVHSHBjdFZrNG1oY212QlI3NUwtVC1tR2VRbUdENER3aE1iM1hUSm5ad20zdDM?oc=5",
-      "title": "Miami-Dade Mayor vetoes County Commission plans for private jet terminal, airport hotels",
-      "outlet": "Florida Politics",
-      "domain": "floridapolitics.com",
-      "date": "2026-12-16T19:54:37Z",
+      "url": "https://weartv.com/news/local/northwest-florida-lawmakers-share-how-failed-defense-policy-bill-will-impact-local-troops",
+      "title": "Northwest Florida lawmakers share how failed defense policy bill will impact local troops",
+      "outlet": null,
+      "domain": "weartv.com",
+      "date": "2026-12-17T22:12:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnI0OXZycGlhVTNRWXNJQUxrV0VDdXVKMUo3RGlCRy0wRGVZWXBuZG5sWDRudG1nM2VQVGM1Z2NyZG0tbUlJNDlndlBjNWs5SHUxTkVuMW5Sajh5N2d6Ukt3VlYwNHFYNlhwV1AyMkNFVHh4OHVzRVhkblVzcEhDb0JpYjRPdw?oc=5",
-      "title": "Greek Americans Score Big in US Midterm Elections",
-      "outlet": "tovima.com",
-      "domain": "tovima.com",
-      "date": "2026-12-15T14:58:24Z",
+      "url": "https://www.wdbo.com/news/local/frost-bill-aims-protect-disaster-survivors-passes-us-house/I7SHJMJZ45BAJGNDDMNA3SLKSY/",
+      "title": "Frost bill aims to protect disaster survivors passes U.S. House",
+      "outlet": null,
+      "domain": "wdbo.com",
+      "date": "2026-12-10T13:23:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV2phUUVYb3BBOU9zR3JGSFpTV1EwbkhkM0dmbmlnbWR4ZHREVTdRNnFPMU9RbkZ2bkF3TVBqLUItaTJUekZrQ2gwYWFxLWFWMjFQWFZ1MUJ3UU0zNW1YdVlDdS1HOUtNR1N6NWMwM1lvUS03YjkwdjQ4UkxzMXFTWnVyWXpjaGVCV09MYzBRUmt0MzVFLXZMQzl2SUFxN1Zxa084U3VpWlV4VmJERGJfVVhuYk1fcDM3SHR0VEhNYWFTXzRYdklLSENLcVpVYWQ4b3BYLUVVb3pyQQ?oc=5",
-      "title": "Chatzivasileiou to ANA-MPA: Strengthening transatlantic cooperation a priority for Greece's EU presidency",
-      "outlet": "Μακεδονικό Πρακτορείο Ειδήσεων",
-      "domain": "amna.gr",
-      "date": "2026-12-15T08:00:00Z",
+      "url": "https://weartv.com/news/local/santa-rosa-county-may-tap-reserves-as-it-awaits-federal-reimbursement-for-debris-cleanup",
+      "title": "Santa Rosa County may tap reserves as it awaits federal reimbursement for debris cleanup",
+      "outlet": null,
+      "domain": "weartv.com",
+      "date": "2026-12-09T22:43:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxObVBQOWFlNnJnUVBjTWJLQVcxalRUa3EyQkRYTThUY2ZXQzhqOTJucFRfSFRKdDNTSkhSMzFCX2MwSFRrTjkyYWxRaFJPcUtwNFJITTYxeTMxem5jcU9reTktci1IZ3dHTWJ2N1luT1c0dlNpc3llaGR4YkYxanl3Qk9OSTYzT09IUnBlZVJKd1N6emN0cF9CS3h6LWVpWHNFRnlJeTdKczgzUkRDaU5KNnNkVkoyME9fNkxJOUp2ZWhDZDAwZDBfaHNQT2s2TTJSV2pWU1FfWjZWRHA0S0dYZ2NoMWZuWmdQYk8wMWVUV1lNZnZLSXhpcF95SW9jeW1yOWV4X3NQRF9YZW9nNVZlY25EX3I?oc=5",
-      "title": "JUICE — 12.14.2026 — Rubio Earns Patriot of the Year Award and 'President Rubio' Calls — Haridopolos Chosen to Vice Chair Largest Conservative Caucus — and More...",
-      "outlet": "Floridian Press",
-      "domain": "floridianpress.com",
-      "date": "2026-12-14T12:05:12Z",
+      "url": "https://vancouversun.com/news/judge-to-openai-no-continued-secrecy-of-tumbler-ridge-shooters-chatgpt-logs/",
+      "title": "California judge rules to open Tumbler Ridge shooter's ChatGPT logs",
+      "outlet": null,
+      "domain": "vancouversun.com",
+      "date": "2026-12-05T23:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnBlUTBLcFp4bkV5R0hRczZDaTQwQmh1RU5zeGpZRnBlcHN2Y3RneDVRTVcxN1JLMGVtZDFORThqYlVELUdGdEV1ZjgxUEFSQm5WUUxyamZ6aTc1U1VkazE4QW9Kbm0tTkRoREdwUm9uSmEyUF9odGFubHYwWk1Ybi1wY3RjUQ?oc=5",
-      "title": "Trump administration removes ABA's accreditation Archives",
-      "outlet": "Floridian Press",
-      "domain": "floridianpress.com",
-      "date": "2026-12-12T01:39:27Z",
+      "url": "https://weartv.com/news/local/escambia-county-sends-hurricane-isaias-debris-mulch-to-landfill-raising-reuse-questions",
+      "title": "Escambia County sends Hurricane Isaias debris mulch to landfill, raising reuse questions",
+      "outlet": null,
+      "domain": "weartv.com",
+      "date": "2026-12-05T21:26:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQXJ4QWtwRE5veGlOdG8wZWdaMHRTRXZMQWhEVzA5eWY2ZGxkdTRLeXNnWU5BVmJqb3ExbmNGd0tRaElUaTV0d2t3RHJPTnczX3B0T1hjc1F5NWpHd1dVY1Y4Ql80SF9VcGEyZzZqQjRDUmV3dEVZRW9admtxV2JZcG5PV0U5RUtOQ0R0VWJJWFpzbTllNE9MWDZkUVE3aDlUZy1RUzNZMGt6M3luY2pnX05EX3hTb1hHeW12MlVFY3hMOWRvZzgzQkQ0dXViRnl4dHNxZW4weUt3ejRaYUlRRklXZDdzNHJCb1NaQkR2VU5IN1poN19EOW1qaFR0QnhY?oc=5",
-      "title": "Last Squeeze — 12.11.2026 — House Passes Comprehensive Farm Bill — Sydney Gruters Endorses Evan Power for GOP Chair Re-Election — and Much More...",
-      "outlet": "Floridian Press",
-      "domain": "floridianpress.com",
-      "date": "2026-12-11T21:01:17Z",
+      "url": "https://weartv.com/news/local/navy-warns-pilot-retention-is-slipping-leaving-gaps-in-key-aviation-leadership-roles",
+      "title": "Navy warns pilot retention is slipping, leaving gaps in key aviation leadership roles",
+      "outlet": null,
+      "domain": "weartv.com",
+      "date": "2026-12-03T21:29:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

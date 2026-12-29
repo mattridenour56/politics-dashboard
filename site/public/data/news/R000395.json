@@ -1,26 +1,16 @@
 {
   "id": "R000395",
   "name": "Harold Rogers",
-  "generated": "2026-12-26T15:31:28Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Hal Rogers",
-    "gdelt": "\"Hal Rogers\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Hal Rogers\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Hal Rogers\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:31:28Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Hal+Rogers%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Hal+Rogers%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Hal+Rogers%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Hal+Rogers%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,105 +23,61 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/R000395.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/R000395.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcnY3eHAtM2tKMkc2bWttclR1UW9xNHUxNFliYlR3Zi1FSWpjNU04VmRTdHNFSHk5Vjd0Y2c0VjRLTTAtOVh0LXl1STZDMXpwR2hnVnFJdUZiSEliakxzWlh0MU5BT1ZHcUpaRkZtNTZyS3Q4X0R4UGZ3a1pXUnlnY19mSEtWM1Bzd0JSSkowTHFXV21TOHVJMDRzWUpYNXJOVG10ZWZmTk9VbGdtRXNSSlFic2pDUGJ0X3pNZ3RhR1ZycW1lZXRhTGZ2YjdmbUtmemxibHpRZzUyTmV2d05B?oc=5",
-      "title": "Press Release: Hal Rogers Votes to Advance Major Veterans’ Benefits Package to President’s Desk",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T18:22:00Z",
+      "url": "https://www.herald-dispatch.com/opinion/other-editors-schumer-and-pelosi-leave-on-their-own-terms/article_7308bc54-adef-44a6-b955-ef06775925b5.html",
+      "title": "Other editors: Schumer and Pelosi leave on their own terms",
+      "outlet": null,
+      "domain": "herald-dispatch.com",
+      "date": "2026-12-18T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMldwcHpLSFVkei1saEZSbE1tTHpKWXlrWnV6cXdDVW5aUE9xOFJnbHpjem93U2R5enlQRnVJV3NZVWJGVG5kZDdFVElFdktMenJIczh0V09NcXk4MS1BcTlYQlZ3QkpLWkkxTmxsdDhDMzFpYV9PUTRobklpSzhpTUxLbkp2SHRWODBEZ2FTMUUzNlhDLWVyQWxRek93OFV5YkJYRHVIb3dYWVlpRGZjaUFR?oc=5",
-      "title": "Kentucky lawmakers split as House passes Protect College Sports Act",
-      "outlet": "LEX 18 News",
-      "domain": "lex18.com",
-      "date": "2026-12-16T16:24:47Z",
+      "url": "http://www.rollcall.com/2026/12/16/hill-would-add-nearly-54b-for-work-not-in-militarys-plans",
+      "title": "Hill would add nearly $54B for work not in military's plans",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-16T21:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVNmb253NkFTbjJqeTd6UVdkYzNMRU1jcV9Wa3YteVUtUjA3VFNEU2hia1N3ZWNlTHdodWV2dGl3QkVTUUFoMTFyM3FDZEdZSGg4eDRERWZVajNaajZjLXg1cDMxWTNNNTA0WVNhTS1aanFwMTBVMllBbTducUY2RzM0cnp4TlZib1FEUHF2OVZ6RURwcFI3Wk92RTE?oc=5",
-      "title": "Press Release: Hal Rogers Votes on Protect College Sports Act",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-16T14:20:00Z",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/15/editorial-roundup-united-states-223",
+      "title": "Editorial Roundup: United States",
+      "outlet": "Winnipeg Free Press",
+      "domain": "winnipegfreepress.com",
+      "date": "2026-12-15T20:49:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVWtKa0hCbmJRQXJEbUhGYWpwQWtzeENBZWgxWEp1V1Y4TDlGc1hnS2RSRG9SX1hlTGdUM1M0bTB1cUtVUkdEcXlmTXRrNzJyYWQyQmdENHh1TklBb0J5VjBoS0hhUHE1?oc=5",
-      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T11:16:35Z",
+      "url": "https://www.newsweek.com/congress-gets-younger-how-the-average-age-will-change-in-new-term-12818386",
+      "title": "Congress Gets Younger: How the Average Age Will Change in New Term",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-12T14:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVEZRTnNuV19zNEsyc2Y4RTJaTWQ5RzViVXA2OHlfd2xTZmVxY1lGbTRueGZFd0xCZmUwQjJ5Tl9TZzhlT21tTzc1MEJGaVNTSE5nd1laVkt4endPTDZFSEV5TWtRN3pnZlZyYTRDNklqM0lxM1Nfb0ptTEwxb2h4WnRVMmszTHZxblM0dmtWMEV1b3BWX3o0Szh2TTFHUVJLZGRkX1VLamx0U0RZRnc?oc=5",
-      "title": "Backdoor Earmarks Persist Despite Massive Pentagon Budget Request",
-      "outlet": "Taxpayers for Common Sense",
-      "domain": "taxpayer.net",
-      "date": "2026-12-16T05:23:09Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFFYUVlnS0tPa2VsUUptUlM2bEgzejVnM0RPTktXUW5RNHRaek9DQkNYX1g4YlNIM1Z0NWQzZ2cybW5XSUd4UkFINnNVR1ludlg4M1lDWmNSdlJSZXJPQUZJNGxSZEFPT3JvUDBFYmxkcU9ldEV4Y1RFNUhqLUY2cERMZVNQak01LUs2YnI4RVktQjdLRkJyVmszREpsYTlj?oc=5",
-      "title": "Press Release: Hal Rogers Votes for Year-End Health Care Package",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-15T22:20:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLVNodkdxSmFIQVdYNHpmQXBBMkx1N2pvMUN4MWdZUFJtbnNFV2xjdUFaVEQxVE1LNzU2UzhiUExUdXF2blVkaXdHMHJDOFFhRnBCOXozLUI3SVlqN211VUcycEhQU0E3aGJJSnlNYURWYjZOQmxRRWtscm9KQmJiSGlUbnFxamJKWG9FMS1MR2l5My1DVzJyMnFCT3JiczYxejNXWGhtYlFONkVsVFk2S21SRzNEOW94VzQ3RmZ1QkFRRFhEa2xtYm9US0FKNnI0MzBfVTlFOEJMY3U5Mmc0Mzgzb1Y4RjA?oc=5",
-      "title": "GUEST COLUMN: Mike Duncan labored for his party and his region",
-      "outlet": "thetimestribune.com",
-      "domain": "thetimestribune.com",
-      "date": "2026-12-15T19:48:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMmxJdXJWTEJibzZTVVp2X19nX3BMbTNzSFhST3VOTHh0VUtEN1AwZ0M4RGdFVjRzZ3hWckRwbEtVU01HQ1Z6SXVtR0thdnJ4WmRRSU92UFM4RGtNazNvdmRsTXhBMDJ6Z09qUGtObzZQcE83VWItZ2t2REdYQTZ3dkRMWFVIVkdJcVJBY1JfeURGNjhsZEdDcENJR2xDMUFxT3o5QThmbWFpQ1FLWmpoTEdtYzFNTXMzUUZMOUt4YmRlTDJ4bnlHcnc0MXpPRk1EV29hN2Y1UUQtSWJhRm5aMkEzVVpzZmhCSl9j?oc=5",
-      "title": "Mike Duncan remembered for service to Center for Rural Development",
-      "outlet": "somerset-kentucky.com",
-      "domain": "somerset-kentucky.com",
-      "date": "2026-12-14T17:45:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRk84X0lldjlkcmN5alNwN19GYUU3cFVaSldEZF84cVZxU013aHJZekh2S292S0MyTXN0djNZQ2JOdTBQQktSU2JjUHB1SWlrTUp2MFJoR2ZZeFgzY1dnQlZnVWRnR25hT0dabUxxUjVETTk0d0I3cWRIR29NMUQ2c2RDOFdET0pOZkdvUmZhdDJybm45Snlzb0pXWQ?oc=5",
-      "title": "Congresswoman, 88, Ripped for Morbid Retirement Plans",
-      "outlet": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/congresswoman-maxine-waters-88-ripped-for-morbid-retirement-plans",
+      "title": "Congresswoman Maxine Waters, 88, Ripped for Morbid Retirement Plans",
+      "outlet": null,
       "domain": "thedailybeast.com",
       "date": "2026-12-11T01:39:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

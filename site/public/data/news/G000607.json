@@ -1,26 +1,16 @@
 {
   "id": "G000607",
   "name": "James Gallagher",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "James Gallagher",
-    "gdelt": "\"James Gallagher\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"James Gallagher\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"James Gallagher\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:15:25Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22James+Gallagher%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22James+Gallagher%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22James+Gallagher%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22James+Gallagher%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,61 +23,259 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/G000607.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/G000607.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0toRm1lWGx0QTFaNkdSLTU5cWRFbzFIdEJaU254VkM0R3ozdXhQZ1dMQ292LUlRbUZZNzF1MU4tb1I5UDZ0VUdMZ00xYVo4TTg3SE15WXp2WlRhZ2wxUE5LOEowNTdaRFZWZ0ZTaXZJMGQ3WjFSdHFyb2RqMHJDdllpMTYwSnVIck9XTlVCWk8tanlnaFJKVVdzMF9lUDliTzNGLVRR?oc=5",
-      "title": "Rep. James Gallagher votes to release Epstein files, calls for prosecutions",
-      "outlet": "KRCR",
+      "url": "https://www.kten.com/news/southwest-congressional-members-divided-on-strike-on-cuba/article_2dc2688f-ad26-53fe-8301-2e7cc06f53d0.html",
+      "title": "Southwest congressional members divided on strike on Cuba",
+      "outlet": null,
+      "domain": "kten.com",
+      "date": "2026-12-28T22:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
+      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
+      "outlet": null,
+      "domain": "maritime-executive.com",
+      "date": "2026-12-25T09:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kpay.com/kpay-news/972395",
+      "title": "Two Chico Council Members Don't Stand For Pledge",
+      "outlet": null,
+      "domain": "kpay.com",
+      "date": "2026-12-24T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.zerohedge.com/political/big-fascist-energy-california-mayor-lashes-out-after-council-members-sit-through-pledge",
+      "title": "\"Big Fascist Energy\": California Mayor Lashes Out After Council Members Sit Through Pledge Of Allegiance",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-24T03:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
+      "title": "Trump signs resolutions striking down California vessel regulations",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-23T22:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/social-justice/2026/12/23/radical-trend-more-local-city-council-members-refuse-to-stand-for-pledge-of-allegiance/",
+      "title": "Trend: More Local City Council Members Refuse to Stand for Pledge",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-23T22:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kdrv.com/news/local/trump-blocks-california-harbor-rules-to-slash-shipping-costs/article_2586e6ff-00b6-4169-989e-a252106d06f4.html",
+      "title": "Trump blocks California harbor rules to slash shipping costs",
+      "outlet": null,
+      "domain": "kdrv.com",
+      "date": "2026-12-23T22:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/23/us-news/rural-northern-california-loses-lone-gop-congressman-with-redrawn-map/",
+      "title": "Rural Northern California loses lone GOP congressman with redrawn map",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-23T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.oann.com/newsroom/calif-gop-rep-james-gallagher-bashes-chico-council-members-who-sat-during-the-pledge-of-allegiance/",
+      "title": "Calif.: GOP Rep. James Gallagher bashes Chico council members who sat during the Pledge of Allegiance",
+      "outlet": null,
+      "domain": "oann.com",
+      "date": "2026-12-23T18:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
+      "title": "Chico council members who sat during pledge, drawing criticism from GOP congressman",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-23T02:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/22/us-news/chico-council-members-sit-for-pledge-drawing-gop-backlash/",
+      "title": "Chico council members sit for Pledge, drawing GOP backlash",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-23T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://krcrtv.com/news/local/chico-councilmember-cites-constitution-after-sitting-for-pledge-of-allegiance",
+      "title": "Redding Chico Eureka",
+      "outlet": null,
       "domain": "krcrtv.com",
-      "date": "2026-12-19T00:18:37Z",
+      "date": "2026-12-21T21:56:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHRrbmo2R295eXh2d1ZuOFhUNEwzODlvT1JCeUdBc2VoVWstUzVyRXdxNFIzWTJaNXg2MVYwRUdPX0xuaFpDZTVGTUhKSktlN1JFT3l3WGRUUGZMby1FMFQwUjgzcGpPWUVEZFdJYmFxQTNSLVQwc1Rsby1hYVNwVlJMaXBfd2VhQWpFaTU2OVdNTjk3WEJVN3N2d1VyYTDSAaQBQVVfeXFMUEY4UXZscUs4bVpjam1yZHdfU25RdldmdWwwOUk2YTV5eVJsendpQkRTRUtxcWFjc0gxMU43TlB1UWZ1dmxhZ3liZGVRTTFla0QyaDVXNmdkSldvVDFkNWxZeFRRWmlMUjFWQzY4OFFxbXpTdVYzUmlFMUw2ZHh6T0ZmaFJyYnh6R29GaGxFOS14TTgzMHFrWXRnd0IxdVc3ZFFjM1U?oc=5",
-      "title": "Phillips 66 CEO lays out pipeline plan to ease California’s gas pain",
-      "outlet": "Fox Business",
+      "url": "https://newsroomamerica.com/a/EyWpYgb8uCGAD66UgG0uChuijWO/governor_gretchen_whitmer_named_appointees_to_24_state_boards_and_commissions_including_the_board_of_law_examiners_judicial_tenure_commission_and_michigan_tech_board_of_trustees.html",
+      "title": "Whitmer Announces Appointments to 24 Michigan Boards and Commissions",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-17T20:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.freshplaza.com/north-america/article/9903537/california-walnut-commission-applauds-signing-of-u-s-india-bilateral-trade-agreement/",
+      "title": "California Walnut Commission applauds signing of U.S.-India Bilateral Trade Agreement",
+      "outlet": null,
+      "domain": "freshplaza.com",
+      "date": "2026-12-17T13:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://obrag.org/2026/12/potential-san-diego-mayoral-candidate-scott-peters-one-of-7-california-democrats-who-helped-trump-push-through-law-to-speed-up-data-center-and-energy-projects/comment-page-1/",
+      "title": "Potential San Diego Mayoral Candidate Scott Peters : One of 7 California Democrats Who Helped Trump Push Through Law to Speed Up Data Center and Energy Projects",
+      "outlet": null,
+      "domain": "obrag.org",
+      "date": "2026-12-15T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxbusiness.com/media/phillips-66-ceo-lays-out-pipeline-plan-ease-californias-gas-pain",
+      "title": "Phillips 66's Western Gateway Pipeline aims to cut California gas prices",
+      "outlet": null,
       "domain": "foxbusiness.com",
-      "date": "2026-12-15T19:26:00Z",
+      "date": "2026-12-15T00:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZW9ScldXREtqMjg4S2xkX2t3NmJOcV94NUF3QXZYUDRIa1l5ZHlpWWMyRzVORWlMbkR0dF8tWUgzRG1hQ0RfZUJQOWdvTkEzdGhhbDNZbXFLLTJpQ3JXYjI2eVlMR0Z6a0xxR3pqbjVZbmhPOVNzNllsWXBhMkM4Tmxjb0NLT19GSWhob041UW1sTXhoNHF6Zk01R09xSzlHOHNqNkw2dFMtUmJLN0JYdDVNd2tfcTl1UXVXV2dlTGZZNTVhZ3FKcEJNeWhiMVlKbE54YQ?oc=5",
-      "title": "Watch Feds seize 385,000-plus marijuana plants in California raid with suspected Chinese crime ties - FBN",
-      "outlet": "FOX One",
-      "domain": "fox.com",
-      "date": "2026-12-14T08:00:00Z",
-      "video": true,
+      "url": "https://www.kdrv.com/community/new-5-year-farm-bill-brings-wildfire-water-aid-to-north-state/article_bcd32fd6-4f61-4e10-8790-66d1e487668f.html",
+      "title": "New 5-year Farm Bill brings wildfire, water aid to North State",
+      "outlet": null,
+      "domain": "kdrv.com",
+      "date": "2026-12-11T21:38:00Z",
+      "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5",
-      "title": "Democrats flipped 49 House seats. Here are all the districts that changed control in the midterms.",
-      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/losangeles/live-updates/live-updates-california-midterm-election-results-for-key-2026-races/",
+      "title": "Becerra elected California governor, Prop. 39 rejected as election results in key 2026 races remain outstanding",
+      "outlet": null,
       "domain": "cbsnews.com",
-      "date": "2026-12-13T04:37:06Z",
+      "date": "2026-12-10T00:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT2pXNHZ6bVlpalZrcTRGTF9zM0lEanlSWEpxX1E1VF84OFkzZ3lEbURkdVY5V0ZxNlF6SnhZNVRacTZLSU5rR1JwRlY0MVVXM2FJQjJMVE9OTkhobHVaTGQtSVRRRzdvam40Q21yVFdNWkFFSXhFbEpualRQY1FMaEg1dWk0d9IBiwFBVV95cUxNdGxHR2Z2T000cFlEVDBvRTN1emRXNUdjdE1tT3Y2SzFxSGVvaWVoTkNCcDlPTFpMdTZtV2laYUlqTFpoMmZIR0NVSlV2anlGd0Znd1BkSTFZMFNIOXVQOXBrYUNWVHhmdW5QSjZCNGJ4Q25OYWtQdkdNVG5STURlbTlIVTJhVERDVHJN?oc=5",
-      "title": "Who won the redistricting war? So far, it looks like Democrats",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-12T08:00:00Z",
+      "url": "https://www.times-standard.com/2026/12/09/congress-moves-to-undo-california-ship-emissions-rules-clouding-plans-at-ports/",
+      "title": "Congress moves to undo California ship emissions rules, clouding plans at ports",
+      "outlet": null,
+      "domain": "times-standard.com",
+      "date": "2026-12-09T17:33:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.times-standard.com/2026/12/05/gallagher-eel-river-dams-bill-potter-valley/",
+      "title": "Outgoing Northern California congressman's Eel River dams bill, D.C. legal petition ratchet up drama around Potter Valley Project",
+      "outlet": null,
+      "domain": "times-standard.com",
+      "date": "2026-12-05T19:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.pressdemocrat.com/2026/12/05/gallagher-eel-river-dams-bill-potter-valley/",
+      "title": "Lame-duck congressman's proposed Eel River dams takeover ratchets up drama around Northern California water project",
+      "outlet": null,
+      "domain": "pressdemocrat.com",
+      "date": "2026-12-05T15:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.irishecho.com/2026/12/rep-neal-gives-notice-on-unity-resolution-in-congress",
+      "title": "Rep. Neal gives notice on Unity Resolution in Congress",
+      "outlet": null,
+      "domain": "irishecho.com",
+      "date": "2026-12-03T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.appeal-democrat.com/news/rural-yuba-county-waits-as-fight-to-save-landline-phones-comes-to-a-boiling-point/article_6d734e98-6da1-4f2d-a094-ba2cd8e88227.html",
+      "title": "Rural Yuba County waits as fight to save landline phones comes to a boiling point",
+      "outlet": null,
+      "domain": "appeal-democrat.com",
+      "date": "2026-11-30T17:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

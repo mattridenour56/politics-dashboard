@@ -1,26 +1,16 @@
 {
   "id": "G000601",
   "name": "Craig A. Goldman",
-  "generated": "2026-12-26T15:34:37Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Craig Goldman",
-    "gdelt": "\"Craig Goldman\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Craig Goldman\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Craig Goldman\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:34:37Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Craig+Goldman%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Craig+Goldman%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Craig+Goldman%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Craig+Goldman%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,127 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/G000601.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/G000601.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV0k5SVFkMWlROG11YnI0RXBaMXBxQVBmSThEVVlEQjVfd09ha2RGRTAwOVoyQVVtYWhBSEhLbUVaelRZVEFtclJLMExfeWFMcWRNSEo0TGdHQ1pXM203dnIxNnVXRFpSLW1zOU5HOFZSNkE0d05HSEtfVDZJTDJtN2I2WWVWeUtTeHNYUzZ2U0E4TlA0NlJxS0dheG1rRkdxTG12MHQ4VDlFaG5CY2h4M2FlVS00aEJBR3k3QnBicGhlVzU4eEJCaUExVG53bmdpUVl2NlAyRXUtNTlETWswWGxqV251c1NQZkRFaDBUTTREaEZzZUhObmppUmNRMHM1?oc=5",
-      "title": "Following the GOP midterm wipeout, Republican Congressman describes the mood on Capitol Hill as a 'very odd feeling'",
-      "outlet": "WFAA",
-      "domain": "wfaa.com",
-      "date": "2026-12-18T01:28:59Z",
+      "url": "https://www.rismedia.com/2026/12/28/rismedia-top-stories-of-2026/",
+      "title": "RISMedia's REplay: 2026's Biggest Bombshells, Market Moves and C-Suite Switch-Ups",
+      "outlet": "RISMedia",
+      "domain": "rismedia.com",
+      "date": "2026-12-28T18:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXlpZnlqc1lDYzJqb2dTWG4tYS1KQkN1eFFydWptV3Zoc2dvVWh6NWI3dnZQLW1RUXlNclNTMU1DWkRkaHZNSHRGQjREUnQzTEpGbXhybGozaG1tOGY3bGdfWlpaeXNFU3VwQzk4c3dKNkROX3N2U2d2U2xFa2hrTzh1YnBtUktCbmFOajFHckVwcWloQUY5bnM0NlFIQWRfMUI0ak04Y0w1UkNvd0s5R2xIQnhtV1dIZmc?oc=5",
-      "title": "The New York Times. . The House and Senate on Thursday rejected President Trump’s last-minute veto of a bill that would compel the Justice Department to release more files from the investigation of Jeffrey Epstein. https://nytimes.visitlink.me/TI86Rk",
-      "outlet": "Facebook",
-      "domain": "facebook.com",
-      "date": "2026-12-18T00:52:02Z",
+      "url": "http://www.jpost.com/american-politics/article-919424",
+      "title": "New US Congress is still far more religious than its voters",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-27T00:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOak1DMHluZVhDbjVRWkVXbFFCZDA4MG85bjByNzhpNWRXUlNYTGx4Rjd1OC13TEsyckhUWlJmMGl5Q0x0Vkp0ZGxWVHh3R2VvdFdLSWhWdVlONzZoSTIzdGdNX3ZWS1ZJWEpjNm0tMUJ4UzRpZWg1QUREdG1BWFg2aGNLck9QQjVPZDllVjFHUE5pNmltNm8zMnJsUWZDWGcwc2J6eGhERV84T0t1dkl3X3R4emRPSENEOF9Dd1lDUDZlQVk?oc=5",
-      "title": "Rep. Van Duyne’s Recover COVID Unemployment Fraud in Banks Act Included in House-Passed Year End Tax Package",
-      "outlet": "TexasGOPVote",
+      "url": "https://www.pilotonline.com/2026/12/28/losing-faith-the-new-congress-will-count-more-nonreligious-members/",
+      "title": "Losing faith? The new Congress will count more nonreligious members",
+      "outlet": null,
+      "domain": "pilotonline.com",
+      "date": "2026-12-24T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wbap.com/2026/12/17/u-s-rep-keith-self-tells-dx-he-will-reintroduce-anti-sharia-bills-as-muslim-caucus-takes-shape/",
+      "title": "U.S. Rep. Keith Self Tells DX He Will Reintroduce Anti-Sharia Bills As Muslim Caucus Takes Shape",
+      "outlet": null,
+      "domain": "wbap.com",
+      "date": "2026-12-17T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/energy/rep-craig-goldman-lead-rsc-house-energy-action-team-0017297",
+      "title": "Rep. Craig Goldman to Lead RSC House Energy Action Team",
+      "outlet": null,
       "domain": "texasgopvote.com",
-      "date": "2026-12-15T20:37:53Z",
+      "date": "2026-12-14T15:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPek03eXRBcnRKamlobFQtWUNZTzFISnhycXZCTktrMWZRSjd1Sk1vWm5PV2ZBaFRXT3dCa3VpaGpoVmxsRHNsWUNMNnl3VDJQdDhuSnFJQW9lSU01YjJWaUZpWVhWM29DaThwMG5YdHNBZG5leUd1Vk9WRHhqNDUwNjFsazMxLXdGeUMtdHo3VU1TaDk4T0NPME1fZ3RxRFpSd3lqeDA4OGxaX1hxRWp4N25vd3dwcVNfOXc5Zjd6QlFFb2UyVlE?oc=5",
-      "title": "Representative Craig Goldman introduces H.R. 11300: Horse Protection Improvement Act of 2026",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-12T15:55:00Z",
+      "url": "https://www.texasgopvote.com/economy/rep-goldman-introduces-landmark-bill-protect-horses-and-preserve-texas-equine-0017294",
+      "title": "Rep. Goldman Introduces Landmark Bill to Protect Horses and Preserve Texas' Equine Industry",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-13T00:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/10/august-pfluger-republican-study-committee-gavel-ben-cline-heritage-interview/",
+      "title": "EXCLUSIVE: Rep. August Pfluger Hands Off Conservative Caucus Gavel, Credits His Team For Big Wins",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-10T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/trump-name-drops-dem-loser-haley-stevens-at-white-house-hanukkah-event",
+      "title": "Trump Name Drops Dem Loser Haley Stevens at White House Hanukkah Event",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-10T10:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jewishvoicesnj.org/articles/israeli-students-to-learn-about-the-mass-exodus-of-jews-from-arab-countries/",
+      "title": "Israeli students to learn about the mass exodus of Jews from Arab countries",
+      "outlet": null,
+      "domain": "jewishvoicesnj.org",
+      "date": "2026-12-09T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miragenews.com/trump-signs-permitting-reform-to-cut-energy-1788532/",
+      "title": "Trump Signs Permitting Reform to Cut Energy Bills and Spur Building",
+      "outlet": null,
+      "domain": "miragenews.com",
+      "date": "2026-12-04T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.israelnationalnews.com/news/437556",
+      "title": "Israel brings Jewish refugees' history into classrooms",
+      "outlet": null,
+      "domain": "israelnationalnews.com",
+      "date": "2026-12-01T11:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

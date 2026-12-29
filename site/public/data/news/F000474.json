@@ -1,26 +1,16 @@
 {
   "id": "F000474",
   "name": "Mike Flood",
-  "generated": "2026-12-26T15:33:01Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Mike Flood",
-    "gdelt": "\"Mike Flood\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Mike Flood\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Mike Flood\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:33:01Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mike+Flood%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Mike+Flood%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Mike+Flood%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mike+Flood%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,193 +23,369 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/F000474.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/F000474.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN2RyR1ZRVEdLdDl4dWk3ampEYkdqQklvZ2lKTUdPTWhyMkhsbGZVR0p4Tlk0dGNnWlUyYnNvSGF4WWZpT0x0SGU0U1N5UFFoVWFhVXUzWldqZ2FUZzUwX25kVTgxR1RkaGoyTWNhTTk5aGg3UVFtRDh3VU1pdDNCb185NFFRekNxUEVXNGQ1WHNSam1tbV9RRG83SQ?oc=5",
-      "title": "Hill touts U.S. House committee leadership as he prepares to hand over gavel",
-      "outlet": "The Arkansas Democrat-Gazette",
-      "domain": "arkansasonline.com",
-      "date": "2026-12-24T20:18:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2NtTUFsUUwtanhraWxUWlNUNHBDMHBKMTlYLURGYVh5LVRaNFVEa0tpQ1pyVzFuRkg4SE5UQjBSRmtld0wtbjhkLURxRG1ZbHpMSmZpMGxZUldBYnZpeDQza3hIVGJhajFhYVBJZXZncEZHUjZvLVNvU1llcDFsdEVfV1ZrRGFYSmM2TUlDODRXUEJFYkJScXBkQUs0N2lxeXVoSUxMamR1eTJPc0FvZ0F6RUpLNGdPX0NNMUJ5Zm56QQ?oc=5",
-      "title": "Norfolk Area Week in Review",
-      "outlet": "norfolkneradio.com",
-      "domain": "norfolkneradio.com",
-      "date": "2026-12-24T19:30:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb01mZnd2RUgxZ2hmV3VzcFVZLWMtQjZCUF9mNjBhOWgwYXltVTNhOFMxVm9HekFaTi1oblA3NHZaOWdnQm52X0JENUs2OFI2SVVjc183RGF2akZLa2xiQjJQWVIwYXV6dUdwcVRFYkg0NDVrRF9pYzl3VnhyeGp6ZGY2MkJQOVBmUVRzQ0ptMHZpT1k5ZDEybUlGNlZSeVhsVU1qMnZR?oc=5",
-      "title": "Rep. Mike Flood among travelers heading out ahead of holiday storm",
-      "outlet": "KETV",
-      "domain": "ketv.com",
-      "date": "2026-12-22T18:21:02Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeE5NZXM3eUYxdk5SZjd2aFQ4azBUbUhaNkEweXlKRm5peEFfcHlxNDdNMFVsZUZVTEIxcWNxZlJvYk1GYUo3aFE0MWhNcDF5OVYwQXFBY0tpMmRCSFp0Y0ZYSzB6VFFpQzIwT2Z2TTJJTVRNeDgwc2wxN1EwSDdiX2tmb3Vqc3pTY0V4ZlF4MWtXR2VsVmtEenlvekxFeEdRMVBHbVg4MjFidXJKRXVJMWpyamk?oc=5",
-      "title": "Congress Passes Weather Act to Improve Forecasting of Severe Storms",
-      "outlet": "KTSA",
-      "domain": "ktsa.com",
-      "date": "2026-12-22T17:09:17Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcEJVazgwQlFwT1BaOEh4Z01OVllPVEstWk9pNjU2NVVFeThHaTdtdVUwckRJbkRKMGFEdDg5SE5KS3AzU2VaV2lGblBIc2hmc0NBWWJWRk1YNUZnTjlRc0JtSG5HNWJSVmJNczI3YjRHcDUxcGxyZmhBSXl4WjF3QTducEg2OTc2bmV4MjVROGlpN1ZZa0Z5TzdnazhVcThMSzBCRmthS28xbVJUaUpGZS1nN1hFdHZTNTk1eE1QQXZ2YlBTWmNZek5CaWpSN3c4Q05UUGpvNTVzZlRnbm15eUVkVk9CNlF3S3JDTF8tclo1emM3LWZteXJaWjI?oc=5",
-      "title": "Flood applauds Congress for passing 'most significant weather bill in last 30 years'",
-      "outlet": "norfolkneradio.com",
-      "domain": "norfolkneradio.com",
-      "date": "2026-12-22T11:57:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaVkzZ2JUNFhoR1Ffd0N6SFoxeFhSWko1UDlBV3NyRjY0OEs2NWtGbGlGTXM4SWZZV3YyRG1ORzNZV09hQTdzdExjQTYweC13bVBHX1BYUkVBRzJ5NHI1QncyX2hwcVZ5SFBFcy1oaUxDRTZwWkNnT3pVdzlaRVZyTXA0ZDRiVDQ?oc=5",
-      "title": "Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-21T22:24:59Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRHVnOWMwNTBTY250OEZXcy1DdlRWMnN1Ql8xb3BscS01TjE2LVpyTm9QVTNCQ3ZOMkNfc1dKUUIxU3J0dWpvQ3k1VlVSa0NkbTdMWVZxcFJHaFJnaUh5MHFsRU4tMXNYRkxuRGJ4T01PNVhydHNnQVBuX202eG00SlVibTVSZGVzQjRZTXpySEdaMDhpUmE2T21aQzlWYTc5M1JKSHY3a19vZ0tZRkJHODhRSldiQQ?oc=5",
-      "title": "Press Release: Mike Flood Says Farm Bill Heads to President Trump’s Desk",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T18:22:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWDg0LXpQbzYxTVZZb3RlZm94bzNFZjJUZ09rbzY0ZGd3OXhsSTgyTFdUcm9ObGtMeE9Na2lJNE1TRWZ6Zk15TmpuLUk4bG4xZnpsb1NtSHc4SmRqSlFvNzRvbEhzY1BKcmpHT0lKZnRycTdhNE5LWk90MmxzdTA3MHJOMVJrZzRqYXlENFVjLWNvcGRNRXN5V3lPYWNOVEt2cjRuVDZtZV9leHV2ZFE3bkc3RHVGbVkxTDBwMGg5UkFhYVZ4QzAzTnU4bVF6ZUV6Mzg5cVAxVGY5TktnczJEUzlB?oc=5",
-      "title": "Flood stresses importance of passing Defense Authorization Act",
-      "outlet": "norfolkneradio.com",
-      "domain": "norfolkneradio.com",
-      "date": "2026-12-17T14:46:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53YlNtVW95b2pUYkVyUlRJOGJoMkYyWFRZb3dqTldaeUx2NmctNEtMTEtPdmlEYlFIaU9R?oc=5",
-      "title": "Flood Tells Bloomberg He Wants His Yes on FISA Recorded Tonight | The Daily Letter",
-      "outlet": "Howl.Link",
-      "domain": "t.co",
-      "date": "2026-12-17T02:10:46Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHh6TGF3QTBGT3lRbUZTME5RSUhnNkdsU3ZfYlMwalJHZDFFOGwwRGV4NXc0NmZkdkpUUWo3QmNHNVVwb0pFa3VGcW9MRngyMjVlbXVfREtlVUFsbWVBWllZaWR1UTVMOXd6MDRvMWVzd0FLaDFhdUdoenBiOEtVX2lFVW5zNkZlOEF2WEFvZnY2N1JEVzgtVGdDNnFQMkRldkxlV1Bwak5nZERoZVpJY1ZIVE5Edw?oc=5",
-      "title": "America’s Postal Service Faces a Fight for Its Future in 2027",
-      "outlet": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "date": "2026-12-16T21:40:09Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1lrbVBfZTNHMEtCbDJjbWpKMmxiX2JJVnJMOU5FRk9adzhDei1CY1VKc3JQUlRKNlJNNkg0MWxUMGhSaXhnbk9uMDZSNDJfYjNKUXJnRFFxNVo5OUxQNDRId0VydG52VXcyTi1tZVBTd3o0QVhfWC11cDZuWWxqcFdsem1CZHgwYnpCdWdkOTlZVFItWE5SSFF5akJZdDloeWtLMHNUbm92UG8?oc=5",
-      "title": "Watch Defense Spending Bill Faces 'Tough Road' to Passage, Says Rep. Mike Flood",
-      "outlet": "Bloomberg",
-      "domain": "bloomberg.com",
-      "date": "2026-12-16T19:27:20Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMU51NkExUDAyeU15TjFjTHhmc0dablNDREhnb19leWdZYjNEZUxBZ2ZNVS10MVU1M1VnTnVSZTVzTGNnaGlBWmhHOUNjcG8yczVCX1NYRlV6TS1XQkxRMUxtTEd1WkxsTWVhMERoa0psRWJDOWZfR2QyWnFZTHpXbEJfNkdrRC1ycEFFN1RELXJpMEYzanJYTmQtNENCbjBsWGhFYjBjQThiVkJUS0t3Zjhn?oc=5",
-      "title": "Moran Elected Chairman of Republican Main Street Caucus for the 120th Congress",
-      "outlet": "TexasGOPVote",
-      "domain": "texasgopvote.com",
-      "date": "2026-12-16T01:42:41Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TdGdCZkNrblZXYmpvcngwY0s4ckFmRnNPdzdraXRLaWRyTDhkXzU5REl0c1lGTmZnZEt2VlNveUllR1cxc1J2Unk5Zy1vVWhPWkZScWxOS01MR19VdVBZcHg3aHZTdGgxZ2w5dXFZSzZ5V1pRLUFTWU9R?oc=5",
-      "title": "Rep. Flood Celebrates House Passage of Bipartisan Health Care Package to Expand Access and Lower Costs for Nebraska Families",
-      "outlet": "North Platte Post",
-      "domain": "northplattepost.com",
-      "date": "2026-12-15T19:04:01Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTAwRGFCWUhCQXdCbWNSMkVzNG1YWDhBOHFsWm1UTDVmOHczMHVPeW9DVmFHbGp5SGItRmstWUI5Nm8wS1dLRjVvTTM1RkVSVUhWcGhyUDB0QzlZdjBHdTlzYVRLOERPczZRQUF6R2ZwdmdHa3FoVzE2TjUxYnJuQ3FnR3FRc3IyX2d3eERYLVFJZ1VjTUtRbGVKc2puWEh4WWdVeng4RWp1SDNmTkJ6dA?oc=5",
-      "title": "Rep. Flood Pushing for Bill to Protect College Athletics",
-      "outlet": "KTSA",
-      "domain": "ktsa.com",
-      "date": "2026-12-14T21:58:51Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0ViN0pOQ2NzNTBnTkhZbkpCdEdpTEhWQkM2aG1PUEJWLU5acnNyUFIxMDlaRzF5RlU1VVdZXzNXbnJQTWdMdTV2VVZDak1mTS0xTk5PNjdoV1dCZDEtcFlmZjNTVDEtWFR6TEhWQ1pEMWNtU0t0bFdHQ01DX1NQd0t3eF9OV2RLSWk5aDB6V1AwSmdsUlQ5bzB5R2NlT1lsRC1pVHI3eEh3YkpXckZHLUtJQ08?oc=5",
-      "title": "Flood has developing role in setting Republican strategy",
-      "outlet": "Southeast News Channel Nebraska",
-      "domain": "southeast.newschannelnebraska.com",
-      "date": "2026-12-14T20:54:05Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLURwUWdYT0lxc2p1YzU1dEM4R2lBWmpIN1NPdWF6TUJMLXVQVW40aUlnSDBVUWw0Z29md3B4cl9wVDMwTkVtMDFVQ3BabEcwOGd1c1JVcVBSX211S21ualY0UVZnUWNBZDlFVkllZC1UbnFaVm5qeUpzcktTdnk4clJTUkRnUjRKcDNOUUxlczNsMmQ1RElTdWtFRTc?oc=5",
-      "title": "Flood: Stopgap Funding Bill Leaves Lincoln, Nebraska Projects on Hold",
-      "outlet": "KLIN",
+      "url": "https://klin.com/2026/12/28/nebraska-leaders-respond-after-u-s-airstrikes-on-cuba/",
+      "title": "Nebraska Leaders Respond After U-S Airstrikes on Cuba",
+      "outlet": null,
       "domain": "klin.com",
-      "date": "2026-12-14T12:45:25Z",
+      "date": "2026-12-28T21:31:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVVNsYlBOM1d6RS1yZmhGdTkzZXc5UFJPY0FTUDA2R2JHRFp5V3VUR3E4bjBPc3MtVUJHbDFURjdnal9HZUpUbTFJTmJNSm9sLVBKbXlhZlNFbkdqY3lXUmxOeGFvODJSa0NTZlh6cXBLWk8weW0yTmlraUxYa3RxM2xySWpiSllxS0NEUFc2cTUzRG1ndG5IcUZ1akhUYU3SAbMBQVVfeXFMTzQ1eDRhSkowSlBqWENQZVJMNVF0cE8yUzlvMU5pbldaVlVQX0NmMU82a3lYQThfYjJWVkF4LUhiMXUwcGZEWl8wSlJvbUJUeV80d05DMG4zcGhKWHBaWG5ZSzNNLXVXM3JYMmo4YUxUTkQzM3gxSngtMWZNcHlaYl9yUHk0Qk9DeV96MkFkTDV6N3NCcG9kczdrWmhPMkNlMTE2dzZFZ1pJS0FYWGtsZUwtX00?oc=5",
-      "title": "Nebraska lawmakers and organizations react to House passage of farm bill",
-      "outlet": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-11T19:13:00Z",
+      "url": "https://www.klkntv.com/nebraska-politicians-respond-to-trumps-cuba-strikes/",
+      "title": "Nebraska politicians respond to Trump's Cuba strikes",
+      "outlet": null,
+      "domain": "klkntv.com",
+      "date": "2026-12-28T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://klin.com/2026/12/22/congress-passes-bill-to-upgrade-weather-radar-and-improve-severe-weather-warnings/",
+      "title": "Congress Passes Bill to Upgrade Weather Radar and Improve Severe Weather Warnings",
+      "outlet": null,
+      "domain": "klin.com",
+      "date": "2026-12-22T20:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ktiv.com/2026/12/18/political-leaders-siouxland-weigh-passing-farm-bill/",
+      "title": "Political leaders for Siouxland weigh in on the passing of the Farm Bill",
+      "outlet": null,
+      "domain": "ktiv.com",
+      "date": "2026-12-19T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://klin.com/2026/12/18/farm-bill-heads-to-president-trump-after-overwhelming-senate-approval/",
+      "title": "Farm Bill Heads to President Trump After Overwhelming Senate Approval",
+      "outlet": null,
+      "domain": "klin.com",
+      "date": "2026-12-18T18:32:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wowt.com/2026/12/18/nebraska-lawmakers-farm-groups-react-senate-passage-farm-bill/",
+      "title": "Nebraska lawmakers, farm groups react to Senate passage of farm bill",
+      "outlet": null,
+      "domain": "wowt.com",
+      "date": "2026-12-18T17:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ojaivalleynews.com/news/water/steelhead-population-and-physical-solution-questions-heard-at-water-trial/article_169968cd-7168-4758-a0c7-3048d189e577.html",
+      "title": "Steelhead population and 'physical solution' questions heard at water trial",
+      "outlet": null,
+      "domain": "ojaivalleynews.com",
+      "date": "2026-12-18T00:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/economy/moran-elected-chairman-republican-main-street-caucus-120th-congress-0017300",
+      "title": "Moran Elected Chairman of Republican Main Street Caucus for the 120th Congress",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-16T01:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cedarnews.net/newstasks/1282034/flood-stopgap-funding-bill-leaves-lincoln-nebraska/",
+      "title": "Flood: Stopgap Funding Bill Leaves Lincoln, Nebraska Projects on Hold",
+      "outlet": null,
+      "domain": "cedarnews.net",
+      "date": "2026-12-14T12:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ketv.com/article/omaha-bars-worry-hemp-ban-cause-loss/74681611",
+      "title": "Local bars worry hemp ban causes a loss in business",
+      "outlet": null,
+      "domain": "ketv.com",
+      "date": "2026-12-12T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksnblocal4.com/2026/12/11/nebraska-lawmakers-organizations-react-house-passage-farm-bill/",
+      "title": "Nebraska lawmakers and organizations react to House passage of farm bill",
+      "outlet": null,
+      "domain": "ksnblocal4.com",
+      "date": "2026-12-11T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nebraskapublicmedia.org/en/news/news-articles/nebraska-reps-praise-house-passage-of-farm-bill-which-now-moves-to-senate/",
+      "title": "Nebraska reps praise House passage of Farm Bill, which now moves to Senate",
+      "outlet": null,
+      "domain": "nebraskapublicmedia.org",
+      "date": "2026-12-11T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.klkntv.com/nebraska-legislators-react-to-house-passage-of-the-farm-bill/",
+      "title": "Nebraska legislators react to House passage of the Farm Bill",
+      "outlet": null,
+      "domain": "klkntv.com",
+      "date": "2026-12-11T18:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ktvz.com/news/2026/12/10/bynum-introduces-bipartisan-bill-to-expand-job-training-opportunities/",
+      "title": "Bynum introduces bipartisan bill to expand job training opportunities",
+      "outlet": null,
+      "domain": "ktvz.com",
+      "date": "2026-12-10T20:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ktiv.com/2026/12/09/nebraska-farm-bureau-federation-backs-bipartisan-farm-bill-draft-says-congress-needs-act-this-year/",
+      "title": "Nebraska Farm Bureau Federation backs bipartisan farm bill draft, says Congress needs to act this year",
+      "outlet": null,
+      "domain": "ktiv.com",
+      "date": "2026-12-10T00:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.royalgazette.com/reinsurance/business/article/20261209/abir-welcomes-us-terrorism-insurance-backstop-extension/",
+      "title": "Abir welcomes US terrorism insurance backstop extension",
+      "outlet": null,
+      "domain": "royalgazette.com",
+      "date": "2026-12-09T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.legalnewsline.com/legislation-and-government/group-applauds-7-year-terrorism-risk-insurance-extension/article_f29ed07e-49dd-4b95-a1a6-03cd921f2a1a.html",
+      "title": "Group applauds 7-year terrorism risk insurance extension",
+      "outlet": null,
+      "domain": "legalnewsline.com",
+      "date": "2026-12-09T13:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://northplattebulletin.com/flood-leads-bill-to-help-rural-hospitals/",
+      "title": "Flood leads bill to help rural hospitals",
+      "outlet": null,
+      "domain": "northplattebulletin.com",
+      "date": "2026-12-09T01:16:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nhbr.com/nh-developers-urge-reforms-to-federal-plague-on-affordable-housing/",
+      "title": "NH developers urge reforms to federal 'plague' on affordable housing",
+      "outlet": null,
+      "domain": "nhbr.com",
+      "date": "2026-12-08T16:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/07/save-our-bacon-act-farm-bill/",
+      "title": "Major Provision Left Out Of Swamp's Favorite Pork Bill — But No One Is Saying Why",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-07T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://norfolkdailynews.com/select/news/proposed-medicaid-cuts-could-threaten-in-home-care-services-across-rural-nebraska/article_10b12d9e-f2c1-5afd-bd60-ccda0d5a1da9.html",
+      "title": "Proposed Medicaid cuts could threaten in-home care services across rural Nebraska",
+      "outlet": null,
+      "domain": "norfolkdailynews.com",
+      "date": "2026-12-05T15:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://norfolkdailynews.com/select/news/flood-discusses-bipartisanship-ai-funding-the-government/article_65d79a32-21b3-55d1-8ff8-98b00a826483.html",
+      "title": "Flood discusses bipartisanship, AI, funding the government",
+      "outlet": null,
+      "domain": "norfolkdailynews.com",
+      "date": "2026-12-04T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.editorandpublisher.com/stories/535news-builds-a-news-model-founded-on-legislative-journalism,264685",
+      "title": "535.news builds a news model founded on legislative journalism",
+      "outlet": null,
+      "domain": "editorandpublisher.com",
+      "date": "2026-12-04T07:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties",
+      "title": "Jensen Huang grilled by Senate Banking Committee over Nvidia chips",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-04T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/03/at-the-races-unfinished-business",
+      "title": "At the Races: Unfinished business",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-03T22:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wowt.com/2026/12/03/rep-mike-flood-honors-sammy-nahorny-house-floor/",
+      "title": "Rep. Mike Flood honors Sammy Nahorny on House floor",
+      "outlet": null,
+      "domain": "wowt.com",
+      "date": "2026-12-03T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://klin.com/2026/12/03/congressman-mike-flood-named-chair-of-house-republican-leadership-committee/",
+      "title": "Congressman Mike Flood Named Chair of House Republican Leadership Committee",
+      "outlet": null,
+      "domain": "klin.com",
+      "date": "2026-12-03T13:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.knopnews2.com/2026/12/02/north-platte-canteen-gold-medal-bill-heads-trumps-desk/",
+      "title": "North Platte Canteen gold medal bill heads to Trump's desk",
+      "outlet": null,
+      "domain": "knopnews2.com",
+      "date": "2026-12-02T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://norfolkdailynews.com/select/feature/madison-county-commissioners-recognize-the-late-lee-klein/article_4c48e318-0b6e-4db5-8a97-9e72f461bd36.html",
+      "title": "Madison County commissioners recognize the late Lee Klein",
+      "outlet": null,
+      "domain": "norfolkdailynews.com",
+      "date": "2026-12-02T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/jim-jordan-revolt-new-report/",
+      "title": "Jim Jordan's old allies threaten walk out as GOP moves to punish rebels: report",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-02T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nebraskapublicmedia.org/en/news/news-articles/warren-buffett-who-put-omaha-on-investing-map-dies/",
+      "title": "Warren Buffett, who put Omaha on investing map, dies",
+      "outlet": null,
+      "domain": "nebraskapublicmedia.org",
+      "date": "2026-12-02T02:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ketv.com/article/warren-buffett-death-omaha-business-reactions/74581892",
+      "title": "Warren Buffett death prompts Omaha, Nebraska tributes",
+      "outlet": null,
+      "domain": "ketv.com",
+      "date": "2026-12-02T01:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://klin.com/2026/11/30/666076/",
+      "title": "Flood Expects Congress to Avoid Shutdown; Farm Bill, E15 Remain Unresolved",
+      "outlet": null,
+      "domain": "klin.com",
+      "date": "2026-11-30T18:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

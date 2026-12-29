@@ -1,26 +1,16 @@
 {
   "id": "L000582",
   "name": "Ted Lieu",
-  "generated": "2026-12-28T19:05:23Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Ted Lieu",
-    "gdelt": "\"Ted Lieu\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Ted Lieu\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Ted Lieu\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:05:23Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "nightly",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ted+Lieu%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Ted+Lieu%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Ted+Lieu%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ted+Lieu%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,424 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/L000582.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/L000582.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOHZ0em9ieHo1THQtOTk3eXNDb09HeGJXVTlZTmluSVYxWDZfcnlrZnZaQzJEM2IxODEzN004ZS1KMHZ4MEp2cVp2cHg5TlJkNS1qOGVsYnhqcnk0dS1BS0tZZWhjYlBlTkN1ZXlEeWNJZWdzMDhuWHktT3hXbXJmbmVtZmdHdUZpdkhWU3NhbGFkWWlsMlVMNDNST0FDVV9xWHNMRVBkQVZHSUl5UUNsZjNhMXBDb3RfN3QtdVJ2Qks4dmVNbFM2ajN0YVduM1ZNN2d3RVR1SkVjNHNXOUU0SjhWR0RERndIa2V1Mk9rOFNNQU0zRXdOT0EwMTl5dVdGQUkyYUJWOA?oc=5",
-      "title": "Joe Wilson to introduce legislation to designate Russia as a \"state sponsor of terror\" and United Russia Party as a \"Foreign Terrorist Organization\"",
-      "outlet": "primetimer.com",
-      "domain": "primetimer.com",
-      "date": "2026-12-24T16:44:00Z",
+      "url": "https://www.latimes.com/politics/story/2026-12-28/trumps-military-action-cuba-congress",
+      "title": "Cuba attack deepens congressional clash over Trump's war powers",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-28T22:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sSDhjZzNFZWIxRzFsMldLSDgxTWFhWkxpZVU3cTBWcU81N2pXOGV2bGQtNEtuT1F6QnEzaE9lUkRPQ0sxTE5FeUxNdUNTNWZFaWtyVm13VUZxN3N3amVUX3dXMGp0OFpab2xDdzQySjUyd1dB?oc=5",
-      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-24T10:18:11Z",
+      "url": "https://www.sbsun.com/2026/12/28/southern-california-lawmakers-react-to-president-trumps-order-to-strike-cuba/",
+      "title": "Southern California lawmakers react to President Trump's order to strike Cuba – San Bernardino Sun",
+      "outlet": null,
+      "domain": "sbsun.com",
+      "date": "2026-12-28T18:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQRnMtQWhUN0tNNzBsZ3U1MjlNYjZIdG1lalAweTJhNlptbUR3cTkxX201OGFEcThsMkM4UEVtTEVHb3Zacll1RHlIYklnUmxkUGhpSjNiMFk2M1h2anFaSUhwWTVxdGNYanpxYVU0a0tYN3JUc1F0cU5hNXRIYVJ1VmhMX252bVhvM1ZSOEp0ZC0xRHpuMXRmXzBJcTRlejUybmNBdEVheTVUUmNsVmh1dncwNWFRX1FJeTl3b3ZCenRuOTV2dWlYLWQzTGNPZ1RDT3ZKTFBkMU9pODJ3dDFVWWprb1ozaVhadFNYdVdrWUhLWG4tLVowREFVUFMyZGJHTkFfMWhUUGZvdXVJUnJMd0FEVFMxOS1ER2FIYVJLN1RLNzAzMkRMdlRoSTl6UlMyQkFhT3I4TUc5bDBGcHNF?oc=5",
-      "title": "‘Substantial evidence’: House Ethics Committee refers Tennessee Rep. Andy Ogles to DOJ over campaign finance violations as he prepares to leave office",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-23T12:25:47Z",
+      "url": "https://www.ocregister.com/2026/12/28/southern-california-lawmakers-react-to-president-trumps-order-to-strike-cuba/",
+      "title": "Southern California lawmakers react to President Trump's order to strike Cuba – Orange County Register",
+      "outlet": null,
+      "domain": "ocregister.com",
+      "date": "2026-12-28T18:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEd4Tkp1Ymd5bktNLTZXelhLaWZBSVZ1N2diQUdVWTdrOXRUQzRfS3RKRWNwci1TQVFHcXFkSXhkR3BjMWtfVVZnY0VNU1BROWlvUm1jQXlRVGFQUFJ2Ulp0MDVEeGJaclRXREZWRzl1T0RYSE9QODQwcFNCWHlmaVpB?oc=5",
-      "title": "'Seems Impossible Until It Happens': Ted Lieu Urges Democrats To Keep Fighting After 2-Year SNAP Delay",
-      "outlet": "International Business Times UK",
+      "url": "https://www.sbsun.com/2026/12/28/southern-california-house-members-break-racial-glass-ceiling-in-new-leadership-roles/",
+      "title": "Southern California House members break racial glass ceiling in new leadership roles",
+      "outlet": null,
+      "domain": "sbsun.com",
+      "date": "2026-12-28T14:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
+      "title": "How Californians in Congress seek to lead on federal AI safety",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-27T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+      "title": "Lawmakers join effort to reject Trump administration's attack on coastal states",
+      "outlet": "News",
+      "domain": "thenewsguard.com",
+      "date": "2026-12-26T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/joe-wilson-russia-united-russia-terrorism-designations-1840779",
+      "title": "'Russia Is a Terrorist State': GOP Congressman Joe Wilson Plans Bill to Designate It a State Sponsor of Terrorism",
+      "outlet": null,
       "domain": "ibtimes.co.uk",
-      "date": "2026-12-23T12:15:54Z",
+      "date": "2026-12-24T13:28:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVDlicXV2TXBmb2p6UmdFTWF4T3ZxOXZjaEdSRmU0TFNmVWZjQWRGSWRBZVVMUGp1bmNnNy1yMWFFazlsb3d1S0IyUjlkOXNxc2U1REQ5WGhpZE56SmhjbUUwQnhfSXpXNHU4ZndVc19KWXBZYXQ3V1ZlVVFIN19IV3lGUkJTclBpTWJiQlI4UTlQbHU1SGpVZzM3UGRQWk9PTE1TSlEwNkJxbkFZZXpBdEZCQnJyUnE4UFBhV2xNSDJkRW1fWmVkajVoRTBFZWN6el9jaVZYMWFRaDNocXdj?oc=5",
-      "title": "‘Seems Impossible Until It Happens’: Ted Lieu Tells Democrats To Keep Fighting After SNAP Win",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-23T11:09:25Z",
+      "url": "https://signalscv.com/2026/12/trump-undecided-on-ai-chip-export-control-bill-passed-by-congress/",
+      "title": "Trump undecided on AI chip export control bill passed by Congress",
+      "outlet": null,
+      "domain": "signalscv.com",
+      "date": "2026-12-23T19:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdDhsLVQ5c1BHOGRzYXpiRzdfbXNwVmw5Y242bFE4WlY3UGVfcFFKaTFsdmMxMFpXU0hyQzc0SGszM25yaF8tWVZNblNIYzhFeG83MHcwTjdkWXpTY0xwd0c5SG4yaDJsYXJhTGRhVWc1NS1NTlJRWmc3ZmdGUXV0LUZIRVRHVFVBNVhsUmFmX2JLLWtjZ3otN2xaMTJGX1dFV2RKUjM0UnVFUS00NTd5dldJcUlBZEF0SU5oLWJaLW45SVR3Y05EeEQ5LVdkOHVvRzJWNFdsamRPM3NqZGhmQWVyR1VBZjZTZzhJcUpTdGdvN0dlMnJtdkZwRV9yQVBSN2paTUxWVWk?oc=5",
-      "title": "“If Trump exercises his veto, Congress will override him”: Ted Lieu warns White House over AI chip export control bills",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-23T03:40:00Z",
+      "url": "https://www.metroweekly.com/2026/12/jonah-segil-gay-teen-lgbtq-health-research/",
+      "title": "Meet the Gay Teen Who Raised $236,000 for LGBTQ Health Research",
+      "outlet": null,
+      "domain": "metroweekly.com",
+      "date": "2026-12-23T17:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVm5NOUtyTmNkajIwYXlFNi1QVzlKaElVMEFkeFV3WU1XZnRJYmJpWVR5X2c2UnRNUjZfT004RHRsNkctaGI4YmJmbElZNV9rSWhlcW1JeV9NUXZZeVQ1ZFc3MFp0VUktSFltT3FhVnZPU2lBbUM0MmxIQ2JrQkstQmJFTnpZalpIV0c5X0hWSzNCQldpdW55bWJ4NmFBWVE4Y29IREc0QmY?oc=5",
-      "title": "Dem Star Humiliates JD Vance in Brutal Roast",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-23T03:12:11Z",
+      "url": "https://www.ibtimes.co.uk/ted-lieu-democrats-snap-cost-sharing-delay-1840584",
+      "title": "'Seems Impossible Until It Happens': Ted Lieu Urges Democrats To Keep Fighting After 2-Year SNAP Delay",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-23T12:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUjNTYkVQenVIY0dhODB0bHptZ1plY3I5RFJrVV9XS3pHZVY3RFBmSlNJZ2d5RVZvb3IyUDZXOEtONUNTcXhOckkzc3lkNTNMRkVha1FrTDNEamxJb2ZwQ3hmN01YakVMbmlpRUs4Zkk5MHlLQURHclJtc1FudndMUnl2RDZZNi1ldEV5cl9wTnVTYng4cGRhSWNEYXlKRWVsU0xUYUpnQmM5bHVnWVJ1c2RSb0ZNSXZvT3ZVbDJWV0hleHNzblNCVnBWUDZ4Zl9WSDB2TlhLdUtCMG1mVDQ3WkNhcUZZbWFEWjRHaGhYUC1Icm02UWxrOEIwU1VLTVVwX3dfTTVwanlHNk1zdktDUFNfbkZJa3pYUWR0Z3A4QUNqbXVuLTZzX2pwOUdFd1pzaWJQSU82aDMwRklqMWpMS2dIU0tXd21Nem5UQWtIREE3ODQ4T2FHOUFjZVVPc29KSnZsQkRSenl2RnpvUXdqdTNnSkw1SGNVLS1pXzNTNTk?oc=5",
-      "title": "Republican Representative Derrick Van Orden has harsh words for Thomas Massie over his remarks about Melania Trump, saying he would physically confront him on the House floor if the comments were about his own wife",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-22T18:08:08Z",
+      "url": "https://www.foreignpolicyjournal.com/2026/12/22/vietnams-920-million-trump-tower-deal-and-crypto-billions-put-corruption-spotlight-on-white-house/",
+      "title": "Vietnam's $920 Million Trump Tower Deal And Crypto Billions Put Corruption Spotlight On White House",
+      "outlet": null,
+      "domain": "foreignpolicyjournal.com",
+      "date": "2026-12-23T03:13:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNblZ0dUZSRUFsWjZoU3VQU0k0UTgwMk9BblM2UC03Ung5amh6Tm5yR3prazlvUC1pMXhvRGp1cWhRSFJsUHRLYUlvcmxSNnV5NEp4bFhEUmxzaGo5aGdsX2VNeVdIbi13OEYyOFp3eGZFc2drWm5nZnJwQ3I1SkpZejNzazhOejdDaWNGX215TmQ1WEpqalZxOVFDMzY5Q2g4WEJBTi0ydEZmamJiQmJxN2kwN0FxcVJiOFROanp6SmR3Zmx4Sm1BcUhKbkNmYlVvTzFmVlo5bnRhUmhjMWRBRg?oc=5",
-      "title": "Reps. Whitesides, Lieu Introduce Bill To Help Workers Facing AI-Related Job Losses",
-      "outlet": "KHTS Radio",
-      "domain": "hometownstation.com",
-      "date": "2026-12-22T17:29:20Z",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/incoming-congress-poised-to-put-prerelease-safety-testing-at-top-of-ai-agenda/",
+      "title": "PYMNTS | Incoming Congress to Put Safety Testing at Top of AI Agenda",
+      "outlet": null,
+      "domain": "pymnts.com",
+      "date": "2026-12-23T00:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sbl9QVklqODVoUXZRc01vYnhJZ3pRZTVHNjNEUXFmdURValctM1pNTlFJQ0I0NmJvSWFWUzcwQUJtR24wNnVZaFpvb0p1Z24wUkVnVGFCOFBaTjBJYXJfc0R4cThoNmZXSnRr?oc=5",
-      "title": "Nancy Mace Rejects Lieu Claims About Trump and Epstein Files",
-      "outlet": "Limapagi",
-      "domain": "limapagi.id",
-      "date": "2026-12-22T13:33:21Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tNWlMOFc0MjBuWGJGcVI0VFlrQS1TRVF1V0V1Z05tRXRscjlENjlfYndlU1pkUHJoN2dqZElteE8zY1g0SkhRaTk0MmVwekVlbGQ5MkF3VDdYUEEwLWI5OVRsUmZGMTBMUDBHcWd3?oc=5",
-      "title": "Nancy Mace Rejects Claims Trump Raped Minors in Epstein Files",
-      "outlet": "cwibc.co.id",
-      "domain": "cwibc.co.id",
-      "date": "2026-12-22T13:27:50Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPaEY5ZGhrdmljYl9nQVh3Sy0tZVhGWlpvVjBVUHNaYkprMk14UkNqNlZYSUx4WXY0UGlmTDVhdVdGbkFNUGk5ZjBGOUtWWk4tajBCOFZOZncwNno3Q3poU1FqRVhCZE1OVlBuQXNNR0lmZjRja2ZvZ3pGNlNXWWtxc0V6aGt1NDdNVXBPaWhlM1ExOEl0cUxuaGlSdmdQUzNBSl92eEotdlkyZF9hVzVQR0lCQzlZNHREa2VRMFB3TEMza0sxQXhkSGdUalJscWlOQlZYeW8ycTNhR0REU1FxU24wUkg4UHhnOHlXbW5mOWNzOGkwdDFGcHlzRF82ZXB1TXJuTkphX1NTS2ZVOUtINEVueFpJSUFaNTdndUI5SnlRMWNnMkFEY1NfRVBCWmI3TmRLSjBRTjRQWHd1c3c?oc=5",
-      "title": "Nancy Mace tells Don Lemon it is ‘absolutely false’ that Epstein files show Trump abused minors and says Rep. Ted Lieu ‘should probably be sued’ for the claim",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-22T13:15:18Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUdJQ0NuWTFnR2d0N3hIYWlZeEZZVnBjaTk1VzV4NGE4NjRwRmh0ODZZUmxpZGhpOUJGenpiVnNweTlKSF8xb2RTTFZiQW9fVDZKVzkxRTlrdld4XzFoUGtoem9ZYVZBYzhwYW9lWUkzRDBtNE1lRHlvV1gxY2Q4NFdnRnQxSnVwTW5YVURSTkczRXhieWIzRFBScUlrbzRWbXFqMlY2NXdQQUZsbDBwZ0Z3?oc=5",
+      "url": "https://lufkindailynews.com/news_reuters/national/factbox-ai-firms-seek-to-shape-us-rules-before-democrats-take-control-of-congress/article_6f1049ba-1221-5f68-a953-fc99c13e5bcb.html",
       "title": "Factbox-AI firms seek to shape US rules before Democrats take control of Congress",
-      "outlet": "WTVB",
-      "domain": "wtvbam.com",
-      "date": "2026-12-22T12:10:48Z",
+      "outlet": null,
+      "domain": "lufkindailynews.com",
+      "date": "2026-12-22T18:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEw5T0V5TmQ3N2lwZnc1YlR4YjR4eVY3aHdXM2hzNjJtWWlxTkVSYmc2TUNxNmtpdEVKaE9VNnpVZlY5TjhoVzJQVlZJT1ZsMGxnd3dlX1drRzRndFJFLXFtUjVVNUhlN193djk1bkhMS3NBb0hwSXZjOUh3aE5iN3VucjAyRFk1OUNyY1VEaGJicnpFZ1U5MHVwMlNFNkhjZUhtc0RoTlVVV05feTU4?oc=5",
+      "url": "https://www.933thedrive.com/2026/12/22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/",
       "title": "Factbox-AI giants seek to shape US rules ahead of Democratic takeover of Congress",
-      "outlet": "WKZO",
-      "domain": "wkzo.com",
-      "date": "2026-12-22T11:31:38Z",
+      "outlet": null,
+      "domain": "933thedrive.com",
+      "date": "2026-12-22T11:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbThWSzJ2dVZ0WTNlWGpvWGJ1c1BPVUlEZW5UTG5PQWtIaDAtdjcyY0Rqcjg0eFZfS0FQeFVTVVZ1X0x4NFQ4YlF4d1dJc2ZZNmp0QlN1RVZvZmFLT3FmZHlrcm9lT0xoZmwwNXpEUkYzYmI4ZmQ5ZXZoQlNkcXY0dnd2SVo3OHpsMm1nbGh1M2NGb3VFY2dtdkRpMXNsTmp6SzhRUGZmREZueF93NjRPRVpPOXRvVk1DN0tLcUJFR0IweE9ndXlmZmZrQXB4QVhRUkhDLWltTkV2Uk0?oc=5",
-      "title": "Ted Lieu takes a swipe at OpenAI after it ends experiment in which agents held a virtual wedding and trained a model called “daughter”",
-      "outlet": "Soap Central",
-      "domain": "soapcentral.com",
-      "date": "2026-12-21T21:38:25Z",
+      "url": "https://www.thenation.com/article/politics/aipac-democrats-congress-israel-military-aid/",
+      "title": "Meet the AIPAC-Backed Democrats Who Will Oversee Arms Sales to Israel",
+      "outlet": null,
+      "domain": "thenation.com",
+      "date": "2026-12-22T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3haSVN4Z3hlWkFLem1GZ2gyTXRtU0lmNElpV1lWVkZ0c2NPY0FpMFlNZ0k1SXpYMWluRTUzZDltOGl4T0VXTjM5c2J5QXBMWGJMMmxXSk9Hdjkwckg1Tkx0TEg3QXhTUnNjazRqaTQ0ZWJ5eEpsVkh2NGczcXF5TFIxVmFXWUpoYVFvT050VnF3VVNJa3N4QXp0M3ZoUWRYak10UlpNYm9QUXpCNkhoNnlRbDRFSGNyOGo3MG5HWWFwd2liLVp5TENxTzNTalB3Q0JtcDhrSzdfQjdlLWlN?oc=5",
-      "title": "Don Lemon Asks Nancy Mace if the Epstein Files ‘Contain Information’ That Trump ‘Raped Minors’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-21T20:27:00Z",
+      "url": "https://radaronline.com/p/what-about-corruption-cnns-jake-tapper-grills-outgoing-speaker-mike-johnson-over-trump-family-making-a-lot-of-money-while-americans-struggle-to-put-food-on-the-table/",
+      "title": "Johnson Says Trump Family Wealth Narrative Hurt Republicans In Midterms",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-20T20:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNZ0ltdmY3UVdDSmp6SF9xSy1zMWpCUklxemF0VE03aTMwZUNtb1NNcGx3dXR6NXhLVlhueVBadndtRmJ6MGJHeThPREI5Z3RJVEhRVkhaUEVzTW5UbWRtdm1FZ2dpMDY2MlZ1akpBYnhQYndCdWRIRXZQNy0tYXhEZTJuWVVmM25ibXQyX21PS0hDV093ZXhQUERFUThXRmhWTHJ0anN1YWlzREVPZFFtWm9mQjdlU0lkaVNMRS1KZTZyUUk0X3g1SGtZLWRpRGJxWmJVWkY4ME9sUGJHVFpKRXg4T2xPT3VVSFUtX2w1X2RlU25sUGl5eEh1NDFRN2pnd0Z3cjI4TDRfY2NOLS0tbFVCWEhhWVdMUXktTjVlcFBwOXRBZUtOaHh2QUptZw?oc=5",
-      "title": "Donald Trump Called Out By Congressman After Being Caught On Video Appearing To Sleep At G20 Summit: 'It Is Embarrassing, It Is Weak, It Is Disrespectful'",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-21T18:22:00Z",
+      "url": "https://indiawest.com/democrats-propose-new-ai-rules-to-protect-american-jobs/",
+      "title": "Democrats Propose AI Bill of Rights to Protect American Jobs",
+      "outlet": null,
+      "domain": "indiawest.com",
+      "date": "2026-12-20T14:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mTnhBa1l1aGRHaHBJQjY3OEJyOFFIaDI4ZWE2T1lGWm90NFV1MXBzMVF2MFU2Tk1EdnZuNXlMaVNhV0c3cG1uZXNlOFdoMnpoXzVBNUtTV1RKLTI1MnJSVFMxQ1REMmZycjg2d1BUX3RpRjBNMVliS1pB?oc=5",
-      "title": "Ted Lieu says Epstein files contain allegations of Donald Trump hurting and abusing minors",
-      "outlet": "AOL.ca",
-      "domain": "aol.ca",
-      "date": "2026-12-20T13:24:46Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOV3otUEFkUF9DTzJhcVBDXzlpdWJocE42MzFVQmFWUHVsZXV0LTVNdEVhZjB4SGtnR1FoaWVtVkF5T1RwVXlqQ0ptYnRlZ0dVVnlpaXo5UWt6VmFsQ1RLSWdDWXBHNzNrYWEzSjN0dC1nZWxDRWVNUU1CWXdQN3d0U3FuWDRBOEduaHpxcGhxOFp0SDlnVWthSTlsb2o0LU9COExyT2tXUVc0X1ZkdkRjLV9jZFJEa296MGdOYUwtUkpMUVFSY2VXa0RuUzhyTFh0emNzUENITC1EWjdnSXVYSFJpZWZZRWtlVWFWNmZybnY5Q0ZuZ01PYVpjaWlvMmViYWFQazlGUWFiVDQ2Si1VN0tPWGVuSDkzczl4Ykx1eDVVV3A5Nm1iTnFaUVNnU3hRYklIYnNGaFFtUDNES2VUNVFiUVVZZV9DQ1hEQUxkUEpxOGRHVEl2Wi14cEgzckxVQmJ1RzBseW4tbFJRNUlqMkFWRm9lOXVSTHhod213?oc=5",
-      "title": "Conservative commentator Ben Shapiro criticizes President Donald Trump’s decision to veto the Jeffrey Epstein transparency bill after Congress voted to override his veto, calling the move ‘political suicide’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-19T23:27:14Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSzJzUmNNSEI1eS13ZS1ER3pteU5MZDZ1eEdoSXFsZXIxbC1qYUNhT0RIV0dMR19UYml4Sng2ZWxmNHlLSHpvU0ZqcXFvbE9ZU2ZDRjZyU3BRVW5CLTlaOGZ3NkFOQXhFSXBwSlNaeTRWMDFCdU1mNkVWX2FGX1JTdDhMSEpfUF85SkZDeUw5LXV3dks1WVJIMnFaWE91QVY1d09IQzBGejZxc2JlRU1JZXlZSEJzb0FSeDcxRHhoN0xQZXd6NFUxd1BieTNkc252b1gzUWFnX0tyS1pEa0lhb2RBbzhqVlpSSm5XOVptaHdYZDB6VXVLazlTU2RRWUhFWkHSAYcCQVVfeXFMUEhmdF85NDNwSm93UkVFekVhZ0x2V292WHhiNk9HOTQ0NlE0b1U5ZkcxWnNGRVB6a3lfcTIxRDNWTFRQMGZJSlU1UHdLX1A5Mjd1YWdrRVBIN2g3WFF6RVltcGthTjBOcXJLeUNZV0ZwR1RMcUtrSHJ4UzlPZTVVUE9nbENJUjRmOHVLbzc5Z2xBODh0MHpVVFZ4aVFQQ2w0S0NlS2w5b19GcTk1R0VsMkowYnh6cFRscnRtQzFTY1VXZTFlZkQwV3JfTzJwcVJWV2tXQ2NoS0Z1Q1R5a0RhMm4zdnNRYU1GWG5ENTJlRGVKVjZFVXh2ZnZwYUdzS0JsTVZCWnl1UUU?oc=5",
-      "title": "‘I'm more popular than ever’: Trump claims Republicans apologised after overriding his Epstein files veto",
-      "outlet": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/im-more-popular-than-ever-trump-claims-republicans-apologised-after-overriding-his-epstein-files-veto/articleshow/136867666.cms",
+      "title": "Donald Trump Epstein Files Veto: 'I'm more popular than ever': Trump claims Republicans apologised after overriding his Epstein files veto",
+      "outlet": null,
       "domain": "timesofindia.indiatimes.com",
-      "date": "2026-12-19T03:15:00Z",
+      "date": "2026-12-19T03:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNS0x2ZTRPdElwZk9Lb3FBMUMtdk9WUllnVEF6VXRVdjN5RHg5RnJHRWtLUl9tSWdtVWlvd0Z3NWh6NVo3OGc1LURvdGJrUTd4aURqMkx0M29NNjhWR2FDSFJRMTh6YTlDdlJkMk54WGFvcjBIZTlzaXpRaVZuS1Q2SmVZSnRGNHVNQjRkWGctRTMzZmxfZEg5ZHFMeU5XZkhQczBuTzhjS1pwMm90NVFBZy16YUctS19XbUdwVXFzUFdCMWtrZmZDMHREYmc5b3R6NHF6N3Y2ZzdfQXN2WDBrRTlreEVDb1Q4WUtvYXdNNnI1MGdfN0FXY016WVY2ZUFSUWtIa1EyRXlVc1BnQTI2bXZIQVVNSWpFNl9ZaWI0bDBlbXBsWEx3eQ?oc=5",
-      "title": "GOP Congressman Calls on Trump to Fire Pentagon's Colby, Says No One in Administration Has Done More Damage to \"Prospects of World Peace\"",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T22:49:30Z",
+      "url": "https://www.alternet.org/conway-trump-2678775266/",
+      "title": "George Conway flags a disturbing 'manifestation of Trump's psychosis'",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-18T18:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0thVmtPd2E1SmdWU1RKSks3U0hLSDRBdERmQ3dQT0lVQ3hyeklpb1pBajUtd1d3UU9IMktZQnJjZmFWYmdTT0x5R0xJT3B3SFVtMWxqNXQ1V3FSazlvX3JEMnVsb1R2dzJRRmxvcmZaU2Z5VTFkYTI3eEFDYnlQUzhQT0h2M0dLMGpranIzdVdxazJucVFfWjdDQ3JxZGw2Z1ZFUzVEaEF6NEE3UnlMUA?oc=5",
-      "title": "Jeffries, Gottheimer and House Democrats unveil AI Bill of Rights ahead of 120th Congress",
-      "outlet": "WRNJ Radio",
-      "domain": "wrnjradio.com",
-      "date": "2026-12-17T09:19:17Z",
+      "url": "https://www.dailybulletin.com/2026/12/18/doing-nothing-on-ai-isnt-an-option-but-the-alignment-problem-stands-in-the-way/",
+      "title": "Doing nothing on AI isn't an option. But the alignment problem stands in the way.",
+      "outlet": "Daily Bulletin",
+      "domain": "dailybulletin.com",
+      "date": "2026-12-18T15:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ycWd0NnBhUG4zMmtxQ0c1TE12YmJHUUdpdFVPWUFhdkdHUXFhUTg0Sld4QV9sSEZET2c3N3lyNjMxaDJITElPNFJBZ0g0ZUhMMUE?oc=5",
-      "title": "Vetoed",
-      "outlet": "Civil Discourse with Joyce Vance",
-      "domain": "joycevance.substack.com",
-      "date": "2026-12-17T07:43:29Z",
+      "url": "https://www.alternet.org/alternet-exclusives/trump-failure/",
+      "title": "Trump's a giant fail at everything — yet the media's still giving him cover",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T23:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDlLUHAwdjNEWFA1UUxyQVc4dzI1a20xR3ZIaFIyRVRrcEZnU2g4VFpsQlg4Uy1ld19OZkZvMUc0TUVYdkFicUNYVFZWUXJtSnBhTV9Ec2JXZkloa0FJQmdxVXQxejhZVkVCVjA1NHpEaU42MHI2RDFSejdIWUUwaGQ5QXQ5UUloTnd0Mld4NEd3WU9SRkxiaUpIaVpBc1pnRUUwU1FzaFpYeENzZ3pkcVhmNERiWjBranhGQ2Z5NFk?oc=5",
-      "title": "Towns that don’t want data centers shouldn’t get them, N.J. congressman says in AI plan",
-      "outlet": "NJ.com",
-      "domain": "nj.com",
-      "date": "2026-12-17T01:00:00Z",
+      "url": "https://wwmt.com/news/connect-to-congress/can-democrats-and-trump-find-common-ground-on-ai-regulation-encryption-recursive-self-improvement-data-centers",
+      "title": "Can Democrats and Trump find common ground on AI regulation?",
+      "outlet": null,
+      "domain": "wwmt.com",
+      "date": "2026-12-17T20:38:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYm5lZGZ1ZjVBVjVIRmFFRmVsSXRRX1E0SVd2THJaN1hsd0dMa1JBRDM5N013WS1SSmF6b003VTUwNWxpcGpoS1UyR3RuYjhhLXZLdVVwSGpOLXVXMWVfemNnWm4xODFqMWtZdE5xSEFodGM0N2hISkJOS0lYTVNVWVl4VE5EV1VjWmR1SFpBNUh3WjVfU0NsTmVRRkRwU3pTNXl5WnFjN2dSc3g0QmVncG9wUFJBUXRqWjlaNDkyblJQTEMybnc5OVlVVnBfcnhvQ0FwSXlQUHVTOEo5Y3UwM1AyNFdDVjR6T3RIWnBCQlVUYTVoeWlydDY3TnJYZ281MkFfaXRn?oc=5",
-      "title": "“What Are You Scared Of?”: Ted Lieu on if Televised Press Are Not Showing Video of Trump “Falling Asleep at the G20”",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T00:48:45Z",
+      "url": "https://krcrtv.com/news/nation-world/can-democrats-and-trump-find-common-ground-on-ai-regulation-encryption-recursive-self-improvement-data-centers",
+      "title": "Redding Chico Eureka",
+      "outlet": null,
+      "domain": "krcrtv.com",
+      "date": "2026-12-17T20:38:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51NXJ3Z2wwblE5eWlKdDJ4Z1VDbG5CX0NjV3BsZjl1SHF6cjZhb2o5Z3ZXY2c5UXBBclIwQ3pYNFJ3YXJRdm9xeERYYmN3TW9SVkdpSFdTbTE2ZmNmMlpkZQ?oc=5",
-      "title": "Dem Rep. Ted Lieu Tells Trump To 'Stop Sleeping' At G20 Summit In Blistering Callout: 'It Is Embarrassing'",
-      "outlet": "Comic Sands",
-      "domain": "comicsands.com",
-      "date": "2026-12-17T00:25:34Z",
+      "url": "https://reason.com/2026/12/17/house-democrats-ai-bill-of-rights-previews-a-heavy-handed-regulatory-agenda/",
+      "title": "AI Bill of Rights previews Democrats' heavy-handed regulatory agenda",
+      "outlet": null,
+      "domain": "reason.com",
+      "date": "2026-12-17T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeS03MHhXLVJVS0V3MWNDX2lYUVJvcDhxX1hHQ2w0bFlJbF9lSlNQVVdWNGRaUXZlaGtWcTVFSU9EUzFsN2JBR2Vva2ExMDdVZjZuMHlELWh4QVpyblpWdGUzMGpqWk9icVc2aUluamF4eXpxYl96Q0Y0Q3dVXzdESDRlZ094dWN5aHZ0M2FtUm9oVndGU3VZY05INE1naWNULVJBWVVYTlZ3VDVwTzU1ZmxMQUpyRm1MMnhVVmhOY3FsTG53Ynlhci1FQ3ZaOV9iZkltWWd6WWtjazd5Zk5VY1dueF9sdTd0WkRjb2pqdE5Lc1p2QVdHQTkzOEw5X2EtTTRBQmN0VFNYOHdVNExTcVFhcGp3b1Q1S19YaHU3Q0RHSGJaSlZSd01YZUlrbExvR3NGMDN2LVY0NTB2UGFUUFVMVXFHWktIZEtkYVYwRHRjVWRWdXVGbkgwRVdSbHVtRzJHaGoxT1JlQ0Jjek9QNU95SUVmbXg2RW5DLVRLajQ?oc=5",
-      "title": "‘It is weak. It is disrespectful’: Democratic Representative Ted Lieu urges President Donald Trump to stop sleeping during meetings after footage of him appearing to doze off at the G20 summit circulates online",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T22:57:16Z",
+      "url": "https://patriotpost.us/articles/1003625-thursday-executive-news-summary",
+      "title": "Thursday Executive News Summary",
+      "outlet": null,
+      "domain": "patriotpost.us",
+      "date": "2026-12-17T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2VUblI5QXVYUFEtYjQ3NXIxY1dKLVRwZzEtSWtuOFc5M19FbG5qbjFGaWJFbkZGUjJUVm1kZERVU1ZqTTBESHJJaXRKbFpBbGpWNTBYTTBmOXVfZ0ptZk1DOW13VTBOWnY1LVZQRi1sYjVocHpOSU4xQUo1dk9GZDhDVU5uUENJbDN1WG9lQ05NaWQxU3IyWEZTbUhtSnMzTXpCWVJOWmFWY3JSeS1vOWdaVjBaUQ?oc=5",
-      "title": "Ted Lieu urges Trump to stop sleeping at G20 summit",
-      "outlet": "Wonderwall",
-      "domain": "wonderwall.com",
-      "date": "2026-12-16T22:56:43Z",
+      "url": "https://www.publishersweekly.com:443/pw/by-topic/industry-news/publisher-news/article/102055-perlmutter-hearing-delayed-ai-bill-of-rights-proposed.html",
+      "title": "Perlmutter Hearing Delayed; 'AI Bill of Rights' Proposed",
+      "outlet": null,
+      "domain": "publishersweekly.com",
+      "date": "2026-12-17T16:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQeGFLMDd3YVpWOFl6Z1hkbHI3ZkdlVXRjaWdDbEt5SkRmQ1ZXMlUtcVo2bmladmxZOVFsY1pMeXQ5VzdkVFB1T2dfaEVOTHl3cEdqa2FZODltSVl3TlBHM054aDdEN1ZtS3p4T1hoZGpKSW1xZmNxVUxFbTdPVk9GNTVuUmRxelQwRVRjY2JtOFh3R3cyR1ljX0lkWkZlcFZwcE1KeFJkZ2Z2R3dyVzlIOXBMQTdSVWNJQVZZbTJGeS1sdXJzYmlWT1RWQ213Q3J0YXI5RjFuMGJPenJ3WTNTVEZjRGRwUFhlbXpvdV8zMzc4NlBrOFh6T2FnVFlZa2VyODZxcTdQUWZqQU5iWXJaamphbzNycl82OGhPekhOTGhMQnJVVkkwanRsU0RTaEJUT2dHUHpJYzB2dmFVOUcyb2Jic2g1c1YyZjJWXzZDa3N2UF9fLVRoZThTb1hPVEFpWGpRZm9sSFhwczFDU09wcE1ncWJIWDZPZElTVXRSYjlaUnBiXzg1NzRESUxEOGQw?oc=5",
-      "title": "Donald Trump tells G20 leaders to work through lunch, saying he does it ‘all the time,’ as Democratic Rep. Ted Lieu calls on the president to ‘stop sleeping’ during the summit: ‘It is embarrassing. It is weak. It is disrespectful’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T21:53:54Z",
+      "url": "https://www.ibtimes.co.uk/house-democrats-ai-bill-rights-framework-1839381",
+      "title": "AI Bill of Rights: Democrats Demand Human Control as Fears Grow Over Machines Making Life-Changing Decisions",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-17T14:04:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSURYc180Vm1Td2pDdlVVYUZIQXBfM1RLTk1XVzA3YXFTUVU4dEZOczBhaTVTbkkzU0FNUlBGUkJ0ZXNJRXJIcUpNUHJ0dS1xQ2Faa1BNWHl1MjdDMFN1N2ZOS0N5eFdEYmU1WWc3aXJOVFZERXhZamJvakExUVFnLUlJc1B6U2sxUG5jNy1YQWJBZjk1T05acTlETjdCR01Jak1vSGJBN29qbUl0R09mMzROOTMzdm9yeENtQjM5N2c1WUNTMTlCZHFINW9jQS1sQi01QndwWE5xM0xZS2IxUk5YZ0lMV1o1SGI3bGFabThPeHdYM2Zydg?oc=5",
-      "title": "Donald Trump urges G20 leaders to work through lunch",
-      "outlet": "Wonderwall",
-      "domain": "wonderwall.com",
-      "date": "2026-12-16T21:25:56Z",
+      "url": "https://drudge.com/news/296167/lawmaker-asks-trump-stop-sleeping-g20",
+      "title": "Lawmaker Asks Trump to Stop Sleeping at G20",
+      "outlet": null,
+      "domain": "drudge.com",
+      "date": "2026-12-17T14:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVW5CU1l1OUk3aXE2TjBwMFlKMll2a3hWSVJHZlhFRk1Kbm03LXZNRWk4dWx4VXhYQ05JZ0dTS1hlZGFxcGtpNVhMcjJ3TngyYjdKOTEtaFlOa24xSF9hVW1NUlY2c2VJM0R5czRSRjJ4UDJrSXp4Wm1IT01MaEpIT3hMYktJcnhxVER1c1hvaEh5T1M4M0ZNS0hHTVZDT0ZReUVveTRtb1E2c0RYbm13MElNQWFfWVdSNlR3eW1zQ2ZPck84bmMzOHEtT0MtRVZDSUJpLVh6S1k2Nmc2N1B6WFd1bThuT0ktMC1QdFdRck9CUQ?oc=5",
-      "title": "Speaker-designate Jeffries, House Democratic Commission on AI and the Innovation Economy Release AI Bill of Rights",
-      "outlet": "Congresswoman Valerie Foushee (.gov)",
-      "domain": "foushee.house.gov",
-      "date": "2026-12-16T20:45:00Z",
+      "url": "https://www.dailykos.com/stories/2026/12/17/800143352/community/abbreviated-pundit-roundup/",
+      "title": "Abbreviated Pundit Roundup: Some explaining to do",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-17T11:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1Z0NGZhWVdHckM2STNfRXJRRXo0cTM5OTA5cTBXM2tkUV93TWx3WU9TWDJWcHVuUFBFcVdXUlowakR4dExhQjJZOUtON1JVaExUdGprMlJZRUdaSjhRSndqQkJaLTkwMzd1OF9UdUNOd1NnRWp1Tk5ybU9reUdxMG9RUzdPamR3c3d3S0gyS3kwR1VHVjZRMy1KUF9VZURLTzBvU092R0tFYmtnSHlKbnpMRl8?oc=5",
-      "title": "Trump implored to ‘stop sleeping’ in public after G20 nod-off videos go viral",
-      "outlet": "The Independent",
-      "domain": "independent.co.uk",
-      "date": "2026-12-16T16:14:00Z",
+      "url": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over",
+      "title": "What is the 'singularity' that tech leaders are sounding the alarm over?",
+      "outlet": null,
+      "domain": "aljazeera.com",
+      "date": "2026-12-17T08:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZHRxaE9BdVFFZU1yXzhkX2ZGa3RmenhpOTZsaExFMm9yck8yZTlYMmlWSzFrbjdfRkxsdnVaVW5xR2k1RkU3WDM3YTN2UHVJbUhsQ0JGSWVxWDVzMVhnbzd3Z281NzZFNkxuVnVtejdKMDUxa3ZmdURMbFRXNnY2WmlHSV9zNHB6VGZwOFhpdjVDdTZPQkFSMDNQSENnczdxbC1vb2VlOFFsTXdPTnN2MUhSdkxGb2Etb1ZWWHR2ZG4xSWwzQ2gtSURDUkttaFVXVkFPNlcxUk1uRHlYOW9TMUFQeG9QdWFid2dwU3I2dWpSdmR3c2JTS2pDVEliV3FiNFpDU0JtdzNOS1pCRHRtMHBSRUpoclJoT2lV?oc=5",
-      "title": "“It Is Time to Pass the Baton”: Ro Khanna Says Joe Neguse Will Be Senator From Colorado in 2028 and Could One Day Lead the Nation",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T08:00:00Z",
+      "url": "https://www.military.com/congress-passes-historic-60-provision-benefits-bill-affecting-millions-of-veterans",
+      "title": "TCAVA Veterans Benefits Bill Passes Congress: What Changes",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-17T07:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTDkxRVJ3RkxhMTJkcER3TC0yU3M1bUZHdWs0UGRZaEM0VGRHRXdocjBPSnpJbTVNZDVaTmhUWlNJUnlCVXpoalNEUzViMURERGZnc1hnMzhsYWgyUllBaVVGRUhFZ2VxQzdCd2VCV3RmX0psTUxybGlXenUyUjVaYmQ4M2o3VFgwMjVqX3Y4Z2hhZGNBRzZ6SzdOU01ZMHI2amtEQl9QbjhEanZYUU9admluV3UtdnZkUV9vcW5KUnhlQXFQcW1rUjQ0bm9aODFaak53dmZfbDRWTHRhTVdXUmJ3?oc=5",
-      "title": "‘Embarrassing. Weak. Disrespectful’: Ted Lieu Slams Trump Over Alleged Sleeping During G20 Summit",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T07:55:55Z",
+      "url": "https://www.theepochtimes.com/us/house-democrats-unveil-ai-bill-of-rights-promise-early-votes-on-guardrails-in-new-congress-6137727",
+      "title": "House Democrats Unveil AI Bill of Rights, Promise Early Votes on Guardrails in New Congress",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-16T22:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQc2hHaTZoa0tDak1Td3dCWHR3Z3hBOUpTRWsyT0dfbEZSM3FUeGFUR3lRUkd3MlBySFlNT3JmV1NORklIM1RqMDAweTVZOV9rODltRHk2OGc2QlRLcHF5S09SWVVfYjRoaWdEeGtWNzN5RWt6aWV0QW5QZmthWUxGOUx1YVd6OWtJQlY2eklJR0VLamVYMjNfbkJaU1dXSU4tLU91MU5LZU96T1lBOGcyTC1MR2ZZSlZhaWlMMHM5M3hPN2dXLXFHQkJjZkpSM1d4S3AzNi1Ja0E2a2ota1pvRDV6d296TkxNVGtqdUNFQkpfTm4ydFFzOHVMQndpcEdkNFVaNXBEVi01U2QweDZrNFdGQQ?oc=5",
-      "title": "Two passenger jets carrying a combined 310 people collide at New York’s JFK Airport, leaving three people with minor injuries",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T06:48:07Z",
+      "url": "https://deadline.com/2026/12/democrats-ai-bill-of-rights-copyright-1237252495/",
+      "title": "Democrats Call For Protection From AI Bots \"That Scrape Content\"",
+      "outlet": null,
+      "domain": "deadline.com",
+      "date": "2026-12-16T19:44:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVBsaUhYLXctaE5Od0pjOUtVUGNDaGlVVVU5OGxxRzhVcnFXcG5kd01zcGU1dkkyVGtPWE80ajRXZmxTT2k5aXNLaEJ0b1ZkWVp4R0xBcjF6UHV0SkJ1LWVJQjIycWNsdDgyenJCOEJSX1pvbGt4YUljMkF0SXEyMk1nWmFCVEpveGtLYXZBYWphakZaTURfb3BzUWttclFNNUNN?oc=5",
-      "title": "California Congressman Demands Trump ‘Stop Sleeping’ at G20 Summit: ‘It Is Weak’",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-15T22:11:47Z",
+      "url": "https://www.ibtimes.com/jeffries-democratic-ai-bill-rights-data-centers-3810976",
+      "title": "Democrats Want Government Reviews Before Advanced AI Models Go Public. Their 'AI Bill Of Rights' Also Targets Data Centers.",
+      "outlet": null,
+      "domain": "ibtimes.com",
+      "date": "2026-12-16T19:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQeld4WkYzYlFMRUhTendTZkRKODRKWnlOYWxrd1lVd2t3UG9xRDBhVXM1SW1KTnlZeGwzMGhJSTFFYkJYMDlVQjA4YjBWU0ZjeGRwcDBPbXJ4TkZOTHYxc09JRlhTenJNSWZKRVRiTmlwb0V1aTVod21HUDRKczJzS1JDM1BiYm5ac1hIOE93cTdaVl9zS3gtTmN1eEVzbEFQTzNVMGttQVdLN21FMnJLSVc1R1lmSGtMQV9BVGU0THd3WjlfQnJiZWhzeENJanRuQ3RTV24tb25CaG1McTJNOGlXbFdLaW9UWGo1RzJ5WGZLSVJObHg5S0oxS2pzRDc5bXNzM2VjT3dPQV8yZmFfX1ktanZaOGhqYk5CVEllNkZjZjRGSzBqd2pUc2E0YlBpbjlBMTliYllmQ184MVFpdEI4d21BcVg1NXlOZWw0VjdkX05KaWliNVdqdFJTbmxHNXdYcU1iU3dFbHl0NVJUcHlzUU9VVmVZZlEyV05IY18wNldQeW5QSzlMczc5QzA?oc=5",
-      "title": "Democratic Representative Haley Stevens draws criticism online after raising her arm in defense of capitalism during a television interview alongside Republican Representative Mike Lawler: ‘Long live the capital markets!’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-14T15:54:05Z",
+      "url": "https://www.thenews.com.pk/latest/1427931-incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-for-companies",
+      "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests for companies",
+      "outlet": null,
+      "domain": "thenews.com.pk",
+      "date": "2026-12-16T18:42:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BeGYzVWlrVG8tdmwxbXhHbEpzQTIzWHhBYkZsb0FDZ29QN0RMbWhsYXFrenV0ZWxCSWo2bFVBRk84Wkx1TWh5TTR6Q0Jvd2RQM0F2R0tIVjQyVFN4U2ZYeEtrdkE1cGlRS3RtV1h1V004OVRRRzJoYVg4Q1ZDZw?oc=5",
-      "title": "Why an Anthropic Exit Has Congress Talking About Pausing AI",
-      "outlet": "BeInCrypto",
-      "domain": "beincrypto.com",
-      "date": "2026-12-10T21:00:00Z",
+      "url": "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12",
+      "title": "House Democrats Release Their AI 'Bill of Rights'",
+      "outlet": null,
+      "domain": "businessinsider.com",
+      "date": "2026-12-16T18:33:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-admin-fights-cbp-agent-jesus-ochoa-charged-alex-pretti-murder-12829541",
+      "title": "Trump Admin Vows Fight as Agent Jesus Ochoa Charged With Alex Pretti Murder",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-16T08:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-has-an-ai-warning-for-the-government-dont-kill-the-american-dream-by-restricting-and-bringing-/articleshow/136775416.cms",
+      "title": "Kevin O'Leary Ai Regulation Warning: Canadian billionaire Kevin O'Leary has an AI warning for the government: Don't kill the American Dream by restricting and bringing …",
+      "outlet": null,
+      "domain": "timesofindia.indiatimes.com",
+      "date": "2026-12-16T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/15/800142576/news/trump-g20-embarrassment-sleep/",
+      "title": "Trump embarrasses the US as he snoozes through G20",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-16T01:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-accused-of-sleeping-at-g20-before-calling-for-working-lunch-12828463",
+      "title": "Trump Accused of Sleeping at G20 Before Asking Leaders to Work Through Lunch",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-15T21:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70396095-consumer-technology-association-u-s-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027-008.htm",
+      "title": "Consumer Technology Association: U.S. and Global Government Leaders Headline Innovation Policy Programming at CES 2027",
+      "outlet": null,
+      "domain": "finanznachrichten.de",
+      "date": "2026-12-15T21:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/hakeem-jeffries-progressive-critics-back-down-despite-voter-disapproval-12827947",
+      "title": "Hakeem Jeffries' Progressive Critics Back Down Despite Voter Disapproval",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-15T18:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.news8000.com/news/national-world/anthropic-ceo-we-dont-know-how-ai-works/article_38b181c4-f269-5850-8c08-3636acedcdd8.html",
+      "title": "Anthropic CEO: We don't know how AI works",
+      "outlet": null,
+      "domain": "news8000.com",
+      "date": "2026-12-15T18:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/democrats-tout-iran-war-opposition-after-extending-pentagon-funding-12827852",
+      "title": "Democrats Tout Iran War Opposition After Extending Unrestricted Pentagon Funding",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-15T17:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.military.com/the-cost-of-war-goes-beyond-the-battlefield-as-incoming-congress-faces-new-priorities",
+      "title": "The Cost of War Goes Beyond the Battlefield as Incoming Congress Faces New Priorities",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-15T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.com/ai-safety-group-ad-campaign-freeze-advanced-ai-development-3810851",
+      "title": "A Campaign Wants Congress To Put The Brakes On AI. Its Case Is Built On Warnings From Musk, Altman And Amodei.",
+      "outlet": null,
+      "domain": "ibtimes.com",
+      "date": "2026-12-15T11:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/trump-criticised-apparent-fatigue-g20-summit-1838708",
+      "title": "'An Embarrassment to America': Trump Criticised After Appearing to Fall Asleep at G20 Summit",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-14T20:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/congress-passes-ena-backed-tylers-law-302966903.html",
+      "title": "Congress Passes ENA-Backed Tyler's Law",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-14T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bostonglobe.com/2026/12/13/opinion/trump-health-age-biden-election/",
+      "title": "The president is unwell",
+      "outlet": null,
+      "domain": "bostonglobe.com",
+      "date": "2026-12-13T08:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailybruin.com/2026/12/11/north-westwood-neighborhood-council-recap-dec-11",
+      "title": "North Westwood Neighborhood Council recap – Dec. 11",
+      "outlet": null,
+      "domain": "dailybruin.com",
+      "date": "2026-12-12T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.military.com/congress-proposes-two-tier-military-pay-raises-in-latest-2027-defense-bills",
+      "title": "Congress Proposes Two-Tier Military Pay Raises in Latest 2027 Defense Bills",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-11T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/marco-rubio-ai-si-reporter-trump-executive-order-12814035",
+      "title": "Marco Rubio Corrects Reporter for Saying 'AI'—Then Says It Himself",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-10T21:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/trump-impeachment-vote-fails-as-jeffries-democratic-leaders-vote-present/",
+      "title": "Trump Impeachment Vote Fails as Jeffries, Democratic Leaders Vote \"Present\"",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-10T18:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wbap.com/2026/12/10/mace-seeks-to-restrict-foreign-born-officials-could-ted-cruz-be-affected/",
+      "title": "Mace Seeks To Restrict Foreign-Born Officials: Could Ted Cruz Be Affected?",
+      "outlet": null,
+      "domain": "wbap.com",
+      "date": "2026-12-10T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://alaska-native-news.com/asian-american-pacific-islander-representation-in-congress-to-reach-record-high/87482/",
+      "title": "Asian American Pacific Islander representation in Congress to reach record high",
+      "outlet": null,
+      "domain": "alaska-native-news.com",
+      "date": "2026-12-08T19:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/trump-november-3rd-election-reference-after-midterms-1837451",
+      "title": "Donald Trump Warns of Losing November Election During California Speech 31 Days After Midterm Voting",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-08T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kpfa.org/episode/background-briefing-5am-december-8-2026/",
+      "title": "Background Briefing (5am) - December 8, 2026",
+      "outlet": null,
+      "domain": "kpfa.org",
+      "date": "2026-12-08T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/218698/donald-trump-forgets-election-already-happened",
+      "title": "Trump, 80, Forgets the Election Already Happened",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-07T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/raw-investigates/trump-veto/",
+      "title": "Mr Veto's smug threat is a GOP time bomb — if Dems quit fighting",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-07T12:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://freebeacon.com/democrats/qatari-lobbyists-shower-politicians-like-abdul-el-sayed-with-personal-donations-while-meeting-with-them-on-behalf-of-hamas-friendly-gulf-state/",
+      "title": "Qatari Lobbyists Shower Politicians Like Abdul El-Sayed With 'Personal' Donations While Meeting With Them on Behalf of Hamas-Friendly Gulf State",
+      "outlet": null,
+      "domain": "freebeacon.com",
+      "date": "2026-12-07T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/trump-third-term-midterm-defeat-reagan-library-1837040",
+      "title": "Trump Joked About Serving a 'Third Term' at Reagan Library Before Speaking as Though Midterms Had Yet To Happen",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-07T06:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/trump-no-country-left-election-remarks-1837002",
+      "title": "Trump Says US Would Have 'No Country Left' Without Election Victory Weeks After Midterms",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-06T20:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-election-dates-mix-up-reagan-library-past-speeches-12797445",
+      "title": "Trump Appears to Mix Up 2024 Election and 2026 Midterm Dates: What Past Speeches Reveal",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-05T20:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/donald-trumps-cognitive-health-questioned-ted-lieu-after-remarks-november-midterm-elections-1836856",
+      "title": "Donald Trump's Cognitive Health Questioned by Ted Lieu After Remarks on November Midterm Elections",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-05T13:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+      "title": "From global regulation to 'kill switch': five ways the world could rein in AI",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-04T14:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ocregister.com/2026/12/03/two-members-of-congress-on-the-lame-duck-congress/",
+      "title": "Two members of Congress on the lame-duck Congress",
+      "outlet": null,
+      "domain": "ocregister.com",
+      "date": "2026-12-03T23:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.zerohedge.com/political/it-filled-maga-majority-schumer-refuses-rule-out-packing-supreme-court",
+      "title": "\"It Is Filled With A MAGA Majority\": Schumer Refuses To Rule Out Packing Supreme Court",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-03T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.crossmap.com/2026/12/02/supreme-court-hears-challenge-of-semiautomatic-rifle-bans/",
+      "title": "Supreme Court hears challenge of semiautomatic rifle bans",
+      "outlet": null,
+      "domain": "news.crossmap.com",
+      "date": "2026-12-03T06:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/schumer-says-supreme-court-needs-a-lot-of-change-6132043",
+      "title": "Schumer Says Supreme Court 'Needs a Lot of Change'",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-03T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/02/jensen-huang-acknowledges-some-nvidia-chips-were-diverted-to-china/",
+      "title": "Jensen Huang acknowledges some Nvidia chips were diverted to China",
+      "outlet": null,
+      "domain": "siliconangle.com",
+      "date": "2026-12-02T21:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.crossmap.com/2026/12/02/religious-freedom-challenge-to-school-vaccination-mandate-emerges-on-supreme-court-s-shadow/",
+      "title": "Religious freedom challenge to school vaccination mandate emerges on Supreme Court's shadow docket",
+      "outlet": null,
+      "domain": "news.crossmap.com",
+      "date": "2026-12-02T21:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/02/report-bernie-sanders-to-declare-ai-a-national-emergency-and-threat-to-human-survival/",
+      "title": "Report: Bernie Sanders to Declare AI a National Emergency and Threat to Human Survival",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-02T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/us-politics/article-16337501/Rising-Democrat-Jon-Ossoff-talks-2028-plan-unloads-Trumps-tyrant-Stephen-Miller-blistering-attack.html",
+      "title": "Rising Democrat Jon Ossoff talks 2028 plan as he unloads on Trump's 'tyrant' Stephen Miller in blistering attack",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-02T12:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wxyz.com/politics/bipartisan-fentanyl-bill-passes-another-hurdle-closer-to-president-trumps-desk",
+      "title": "Bipartisan fentanyl bill passes another hurdle, closer to President Trump's desk",
+      "outlet": null,
+      "domain": "wxyz.com",
+      "date": "2026-12-01T21:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://riponadvance.com/featured/lattas-bipartisan-bicameral-fentanyl-testing-bill-heads-to-presidents-desk/",
+      "title": "Latta's bipartisan, bicameral fentanyl testing bill heads to president's desk",
+      "outlet": null,
+      "domain": "riponadvance.com",
+      "date": "2026-12-01T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312",
+      "title": "Anthropic CEO Names 5 Principles for AI Rules as Democrats Eye Oversight",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-11-30T17:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mmm-online.com/features/policy-2027-scrutiny-of-trump-health-policies-among-expectations-for-2027/",
+      "title": "Policy 2027: Scrutiny of Trump health policies among expectations for 2027",
+      "outlet": null,
+      "domain": "mmm-online.com",
+      "date": "2026-11-30T08:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://pjmedia.com/robert-spencer/2026/11/29/ro-khanna-shows-again-that-leftists-cant-even-pretend-to-be-normal-human-beings-n4959847",
+      "title": "Ro Khanna Raises the Question Again: Why Can't Leftists Even Pretend to Be Normal Human Beings?",
+      "outlet": null,
+      "domain": "pjmedia.com",
+      "date": "2026-11-29T23:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/raw-investigates/trump-subpoenas-2678512677/",
+      "title": "Trump's vow to defy the law detonates if Congress pulls this trigger",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-11-29T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
+      "title": "How California's new House members seek to make their mark",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-11-29T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

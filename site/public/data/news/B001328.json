@@ -1,26 +1,16 @@
 {
   "id": "B001328",
   "name": "Everton Blair Jr.",
-  "generated": "2026-12-28T19:06:44Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Everton Blair",
-    "gdelt": "\"Everton Blair\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Everton Blair\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Everton Blair\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:06:44Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Everton+Blair%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Everton+Blair%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Everton+Blair%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Everton+Blair%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,61 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001328.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001328.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3pOQ1VHdVVrX21acno5VnJSekEydV9zUEFYemQwN01rdWJQaDZsUWJqQ2pvemJRc0xiMnhnTTZVbzJBSmxoUVZ5T1pGa2NjMnNhNXFTM0dvbTN1NUZrWFV2UUt0MFRCa21qZWtTRW5JT3ZkWjVSMW5JenItd29Pb18zRWtPdjJJTERnWkVrdk5qekV0ZTExdWF1cjBFcERkSjdMemhrYWdXV2llUTl5QjBoUDExVGxFQWdidXRvS1BtMUdhMmdnT21oLTA2My1FY1pMTA?oc=5",
-      "title": "Georgia’s Congressional Delegation Unanimously Supports Epstein Files Transparency Act II Veto Override",
-      "outlet": "Discover Dade",
-      "domain": "discoverdade.com",
-      "date": "2026-12-18T03:45:57Z",
+      "url": "https://chattooga1180.com/georgias-entire-congressional-delegation-including-congressman-clay-fuller-votes-to-override-trumps-epstein-files-veto/",
+      "title": "Georgia's Entire Congressional Delegation, Including Congressman Clay Fuller, Votes to Override Trump's Epstein Files Veto",
+      "outlet": null,
+      "domain": "chattooga1180.com",
+      "date": "2026-12-19T08:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHYxSkpYc24xaDQ4UnFDSEMwUHl5X0w0Y0gwVDlUQWJxTm9xMDdNQm1yMFVqbkFINnBHU3F3R2UzU2ttT0hwVG0yMWttdmUtWWZ5MnFZMWdSWExwNnA0bUJ2QTJlSnEyM1ltT3hoNkF6c1V1TE1JWVAwWUxmdGlWc09DcHkySGltbEhrR2VNX1dzdw?oc=5",
-      "title": "Ranking Member Maxine Waters Leads 22 Committee Democrats In Introducing Bill to Restore CFPB as Consumer Costs from Trump’s Shutdown Set to Exceed $34 Billion",
-      "outlet": "House Financial Services Committee Democrats (.gov)",
-      "domain": "democrats-financialservices.house.gov",
-      "date": "2026-12-17T22:15:03Z",
+      "url": "https://www.rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html",
+      "title": "New US Bill Seeks To Rein In SpaceX Over Ukraine Satellite Restrictions",
+      "outlet": null,
+      "domain": "rferl.org",
+      "date": "2026-12-19T06:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3BDVUFPSERIa1FpdVlvUXVxWFBVLUtvNk9EVGEtWmo2WEk0ZS05MWtuNnJGeU1Gb0poSElNcjd5cEhJdDdtNUxSMmp4X1hycTBZSE41ZU9SWWduU3Q4a181QkFhUGoyMllQalE5ZEFLdGZUYTZRV3hBLUlyaFh6Mm9fenUwU2tEQlJCVVJEOHJTdjlMQWtIY01Kejhya0ltWHlPMFNjZkZOR0NBRWtlTw?oc=5",
-      "title": "Sunburn — The morning read of what’s hot in Florida politics — 12.16.26",
-      "outlet": "Florida Politics",
-      "domain": "floridapolitics.com",
-      "date": "2026-12-16T14:41:09Z",
+      "url": "http://www.rollcall.com/2026/12/16/photos-of-the-year-all-the-news-in-16-images",
+      "title": "Photos of the Year: All the news in 16 images",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-16T13:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXNUWVJlbTFkdm5zd05HTXRPdjBjRG9iTnF0NlZVZElpVnY4eGhRT0tKMG9WdG1tY0lpODVEVU5rZ0piLWpBQmEzNllfMDdrT2xQdjNSOUJMNGtieHdMWjZENDhFWHZhRFd1cllLaEFFU0h1c1Q4M2dqVDZOampqbmhZNkNnOGZhSWQ1bnF5a1dFN0RZR0E3RFpmVmV3YjRGblg5ZFJ3?oc=5",
-      "title": "Congress passes funding bill, preventing government shutdown",
-      "outlet": "Los Angeles Blade",
-      "domain": "losangelesblade.com",
-      "date": "2026-12-14T21:19:17Z",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "title": "Dems' bill would pause SpaceX federal funds until Starlink probes done",
+      "outlet": null,
+      "domain": "cnbc.com",
+      "date": "2026-12-16T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.roadandtrack.com/news/a74631319/end-flock-abuse-act-federal-bill/",
+      "title": "Congressional Bill Would Put Warrant Requirement on License-Plate Searches",
+      "outlet": null,
+      "domain": "roadandtrack.com",
+      "date": "2026-12-07T17:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

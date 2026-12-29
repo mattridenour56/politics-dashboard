@@ -1,26 +1,16 @@
 {
   "id": "M001220",
   "name": "Morgan McGarvey",
-  "generated": "2026-12-26T15:31:22Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Morgan McGarvey",
-    "gdelt": "\"Morgan McGarvey\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Morgan McGarvey\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Morgan McGarvey\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:31:22Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Morgan+McGarvey%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Morgan+McGarvey%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Morgan+McGarvey%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Morgan+McGarvey%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,138 +23,127 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001220.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001220.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQX0tPRVdpY1RXQTRKWUVMRF9MQzV0eFR3SnE5WUNpR3RUbjVjZmV6N1Q4U29pRDhtTFlIaHNCWEhIZTZpSXFyVWlwQjllb3J2TWJ2WGRRVUtFaVM2YXU0Q1YxUXEyczRVNUt2dVNRbFFsMDAzQW5oM2pmaThpS2c5STV0NFdsTERSemNibk5DemNZcjk1UVY4V0dMZFhxQ0d3TURITTA2N1E2RUgwd2tsdkYxbzJac3JJelktWk4yMXc0T2pTMEFJNklVSFVGak9lVXkzYndRemxJSnQ3MFh4U3ZZWl9xQkVUSkhhSU1MRmo1ZFpXOTVHRHBJVnNtT1ZmUkHSAYcCQVVfeXFMTzZSd29uRFQ2Zk12OE51eDhfWW9lN1BMRG52NEFteTdobTZvOC1tTFNvdGtfY1Vjb2JoczlDT3dUMGRsajJ4UU1RYWxrTkZQOVpSZEp6S1NVMnhmbll2R0VicmY0M05OblBvMWRLekJCYmJxUVBpSUZ0cjdUMnVmRktIWldFUFBwai1YR0wzaXVDNzRuaXBzUmtKRFFnVkJxNEFGdENiRjRBMEhOSUxOSFhSeGh2enJfc0NIUDAwSGtnNEN1NEcxazFqZ2dqN2tTMUtHMy1lV3lXYUl6ZVZwX3B5Q2puT19VVFpWRkZ1WjBBR1FMUmoxSE9XWWpaZmhqemxPOGVfcVE?oc=5",
-      "title": "'Why do you need $17B more?': McGarvey hounds Oracle chief Ellison over no-bid VA contract hike",
-      "outlet": "The Economic Times",
-      "domain": "m.economictimes.com",
-      "date": "2026-12-23T19:14:21Z",
+      "url": "https://www.irishecho.com/2026/12/us-congress-members-call-on-on-north-of-ireland-secretary-of-state-to-establish-irish-border-poll-criteria",
+      "title": "Congress members call on British Secretary of State to clarify Irish border poll criteria",
+      "outlet": null,
+      "domain": "irishecho.com",
+      "date": "2026-12-21T15:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMkM1andnd0FiSm1qY1Z3VmJ4ZFdGSXhSOXgwcmg2YmQxcWN5WDNJUTVxa0t5cGstOUVoY1REWkNPbjN3UGQ4M081aXpHSU9VTjVMV1dJNUN0UkhMWGphc3ppUmotSWtOaGpLV0tFdXRYWjhmSng1RjhOYmhwWHdjTHRzS1NpdnE5czFJMUZ5aGxFTGZTTVhoZ3JraHp3Qm0yYTU3X2Q5U2ZMOTVqN0xocnMxd0dsbG5rWTZJZGFiX1JLbmNpU0lNem9Wd25rMVNOT19RTGJyaG9nTkFvV0hIR0NtRzFhb2hQR1E?oc=5",
-      "title": "McGarvey explains vote to override Trump's veto on second Epstein bill",
-      "outlet": "WHAS11",
+      "url": "https://www.irishcentral.com/news/brendan-boyle-irish-border-poll",
+      "title": "US Congress members urge Northern Ireland Secretary of State on Irish border poll criteria",
+      "outlet": null,
+      "domain": "irishcentral.com",
+      "date": "2026-12-18T15:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://jowhar.com/us-lawmakers-press-bryant-to-respond-on-proposed-irish-border-referendum/",
+      "title": "US lawmakers press Bryant to respond on proposed Irish border referendum - Jowhar News Leader",
+      "outlet": null,
+      "domain": "jowhar.com",
+      "date": "2026-12-17T22:52:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rte.ie/news/world/2026/1217/1603306-united-ireland-us/",
+      "title": "US politicians urge Bryant to address Irish border poll",
+      "outlet": null,
+      "domain": "rte.ie",
+      "date": "2026-12-17T19:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+      "outlet": null,
+      "domain": "theregister.com",
+      "date": "2026-12-11T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.healthcaredive.com/news/oracles-ellison-in-the-hot-seat-as-lawmakers-scrutinize-va-ehr-project/877093/",
+      "title": "Oracle's Ellison in the hot seat as lawmakers scrutinize VA EHR project",
+      "outlet": null,
+      "domain": "healthcaredive.com",
+      "date": "2026-12-11T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.navytimes.com/news/pentagon-congress/2026/12/11/oracle-chairman-promises-va-contract-absolutely-will-not-go-over-27b/",
+      "title": "Oracle chairman promises VA contract 'absolutely will not' go over $27B",
+      "outlet": null,
+      "domain": "navytimes.com",
+      "date": "2026-12-11T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.springfieldnewssun.com/local/oracle-founder-to-lawmakers-updating-veterans-health-records-system-is-the-tech-giant-s-most/article_b9b85adf-6908-565d-b056-c5cabff78692.html",
+      "title": "Oracle founder to lawmakers: Updating veterans health records system is the tech giant's 'most critical mission'",
+      "outlet": null,
+      "domain": "springfieldnewssun.com",
+      "date": "2026-12-11T15:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.courant.com/2026/12/10/cts-jahana-hayes-wins-race-to-lead-house-education-labor-committee/",
+      "title": "CT's Jahana Hayes wins race to lead House education, labor committee",
+      "outlet": null,
+      "domain": "courant.com",
+      "date": "2026-12-10T16:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/colorado-nicu-law-dad-parental-leave",
+      "title": "A Colorado law is helping dads take parental leave. A national policy could follow",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-08T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.whas11.com/article/news/national/house-passes-environmental-permitting-reform-bill-sending-to-trumps-desk/417-9b81c885-4e2a-4250-8bda-5da9a9e3f168",
+      "title": "House passes environmental permitting reform bill, sending it to Trump's desk",
+      "outlet": null,
       "domain": "whas11.com",
-      "date": "2026-12-17T18:29:00Z",
+      "date": "2026-12-03T00:55:00Z",
       "video": false,
       "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalpBWGthald6Nk0zN1V0SU5iX2NFWUhzYzdTdDZqamNxbGlpMHg2VWpaZGJkaG9kV013VTZWWmlEVDVPd29idG9wRV94NUc3ZldNa2JEb3VKb1BCZlJOaTBzSmVhS2ZrZTZ1aS1XdWpJSEpNQVdaTG40TmNOeXI2dTV2Z0VWOFZES3VBUGcyb3pJN0lkTW0xTjlWa0h0ZDd3TUNyUGRnNjNWMUo3Rl9sejNGS1FSS3BJSXZYbFg0QmU?oc=5",
-      "title": "Press Release: Morgan McGarvey Votes to Override Trump Veto on Epstein Transparency Bill",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T18:22:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdG5XeWhwdUlnVFU3dTZ6TlRnRXN4Q2xDelVCWldnU1VFeHpxb3h0RklGT1JzbkZzR1ZXMGMyRHV3ZFVsZE9sWDkzeEFCeVFfYzNMREJqQTZWeXlkZWQ0LUE2VnpVcGI4MkJNb3BqUHNxVDhSYnVselZCOFFUVjBKSWstT0xkQVZLVld0VGVmR2FwVG1KY3BQQVRLWm5kanpxVkd1NjRIS3ZxTVlPcXhLWENSVkZFS0hMR1R3c01hUlA1Z1BSRlloTw?oc=5",
-      "title": "Press Release: Morgan McGarvey Introduces Bill to Expand Affordable Housing Near Transit Lines",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T16:22:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZHlxS29ZLUp2SHp4OEw4bTFPVkxMejgzSmx2bGlCX3NKM05wVnlDZlJ2cThmOEd4WS1hVHhFRHJ3UGoyWFFacnd2bmhVNllkSlhHeTdwTlNaVnNfV2tWenNSaGJYMkhmWnlKSmowRC1QdHVvVHAwZktCSkJ4dENjVlppeWxfQi1jbW1qNWlkSnFfQXlNRzRxQjlfSW9kdTUxdkhWXzhRRU0tVmpDZlRVM1Z2ajBwLTdfdGNlZUNDRU41ODVWbXIwTWVFMjhwMXo0VzNwVWFYdUJzWk4wOVZMTVBvMHV4ekZHUDR4RlFmV3B6LVI2Vzc5ajJ5RQ?oc=5",
-      "title": "House passes amended college sports bill. What it could mean for Kentucky's college teams",
-      "outlet": "WHAS11",
-      "domain": "whas11.com",
-      "date": "2026-12-17T13:29:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOazZraTNDYzhHWWRQRVVRUjV0dnFhMFZIbWZNSW5COHRnRnJiTEVIV2FQVkVTTF9MRGtKNy03cTByVDhhTVBxWmwwM1dGb0Y2akN3UjBkcEx4Ti1NMEJiY0JDcWtTcE9BVHdsTkM4azJCLTY3dTlKQzZkTEZGX1YtS1dnbUY3R1diaFIxY2ZPTmZialZvbUFtZ3ladFRidU1RLWJnejZ2ZkEzRF9NNHE0Nlo1VWVWaTZia2d6Wg?oc=5",
-      "title": "Press Release: Morgan McGarvey Elected Vice Chair of Congressional Progressive Caucus",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-16T22:21:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlBMcHp2dmk4alA5Sng3cXBXbXp3SnlSUmo1dzZ4N1BWbVo3RERxaF9Cbi1SSldTWF9YaTh3OGV6RmozQWtDSFAwcm5JQkdPY2hZQmRyZXF5cjBIQnR3THpJWTJVcEFPTGhUNmF6LUd4WUFKT1ZBT2M1MjRBc0cyWWh0bFdiQ3AwTnNidmFXYU5hcFVDeEJsb2dpOFA5VWRDb1JfT2x3?oc=5",
-      "title": "Press Release: Morgan McGarvey Elected to Democratic Leadership Role",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-16T18:21:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMldwcHpLSFVkei1saEZSbE1tTHpKWXlrWnV6cXdDVW5aUE9xOFJnbHpjem93U2R5enlQRnVJV3NZVWJGVG5kZDdFVElFdktMenJIczh0V09NcXk4MS1BcTlYQlZ3QkpLWkkxTmxsdDhDMzFpYV9PUTRobklpSzhpTUxLbkp2SHRWODBEZ2FTMUUzNlhDLWVyQWxRek93OFV5YkJYRHVIb3dYWVlpRGZjaUFR?oc=5",
-      "title": "Kentucky lawmakers split as House passes Protect College Sports Act",
-      "outlet": "LEX 18 News",
-      "domain": "lex18.com",
-      "date": "2026-12-16T16:24:47Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWEFsWXpVNW5yRXlnLUtWOENZSlc1MVhPWDh5Nnd0dVk5eGRKREI0VXNfenI1dW1mcFp5Z3lLeEdrX1pOamZEclBFb3VZQlA3NlJhN3lqSDRLcFlpbW82QXFXRmNrM0J4X2tXdFJUZGlGVjV0azVqQ0hHUzM5NjBtMmZhdzE2SzVSckhCU1k4YUlzN1VWWVNzb3VlelZESjg?oc=5",
-      "title": "Oracle founder to lawmakers: Updating veterans health records system is tech giant’s ‘most critical mission’",
-      "outlet": "Stars and Stripes",
-      "domain": "stripes.com",
-      "date": "2026-12-11T15:35:31Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTkU1aThJU21BMFpxTDFHc1VaX2tDSVlnMjBPY1QyMnlpc0VVT3hVMlRVNC1UMVh3WllEQi1OcFBlMFJiNmNfTUd3bm9kZTJBWVNyTy1hN0xnOUdlOFBUY1MwV0w0dm9vWWdIWjVNMU5laWpaemp4elhZU2EwTUVNSXJ6a3UwNDkwS09veXJOZ01oWURCSHlkMnJIX25aVXVaRFotbUJfT1AxQUJMWDc5alZiUzdNWHh3QXVhb1ZpYkFSdGNoeWRmM3gyS25uXzYwNGJGQ09hYzVSVk80RU9vLTdjMEZQaENJSk44QjZ2cGZpVVVFdVFQUlItSXlFMndz?oc=5",
-      "title": "'First 100 days': Incoming Kentucky congressman seeks ban on congressional stock trading",
-      "outlet": "WHAS11",
-      "domain": "whas11.com",
-      "date": "2026-12-11T04:12:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkN5ZzdaSk4xZmc3bjhqWXBSQWFRSUJ1Vzkta01LU1dYNW8tdTdBRFVLWUZJaDdpejNfb3pvMS1taEh4NzdzdmxUbllxbFhOQnk4OFJaQWUwcHBPdnRZY3BzdXdGWVZrRFBMWGtGWTJDaWlrSVFHNU9QWUlrTFhUSzBzZEFIY3JZWHNScmdLUU1NT09scVE?oc=5",
-      "title": "House passes bill to expand Mammoth Cave National Park",
-      "outlet": "Glasgow News 1",
-      "domain": "glasgownews1.com",
-      "date": "2026-12-10T16:40:05Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVE5KZXdUandla09VYXdMM0tOd2Q0LVNCVTBVVFZpU0o0QjZhZ3hIR1NwN0UwOUkzeDFHb2JhWkpYYk1Bc3Y3NUJ2azMyQjdHb3pPR1N0el9aTW41OUZjMHE4YXAwcHNIZGZnRVh2QlVWTmRJZW51bnBTYWZoeG12dlJRWDhxZEdSa1VB?oc=5",
-      "title": "Jahana Hayes wins race to lead House education, labor committee",
-      "outlet": "CT Mirror",
-      "domain": "ctmirror.org",
-      "date": "2026-12-10T16:26:25Z",
-      "video": false,
-      "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

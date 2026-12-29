@@ -1,26 +1,16 @@
 {
   "id": "O000019",
   "name": "Jay Obernolte",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Jay Obernolte",
-    "gdelt": "\"Jay Obernolte\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Jay Obernolte\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Jay Obernolte\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:16:01Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jay+Obernolte%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Jay+Obernolte%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Jay+Obernolte%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jay+Obernolte%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,160 +23,237 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/O000019.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/O000019.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGFpR2xmQ1o0UERobHM5bnZVNmtOR2tfdEVYZ29wTlZvdTFZVVg4YXZfVUNwVm12NjdLQktvOUlZbHNKdnN2cXFnRk9fUTZRSG5ldmdpQ2trTlNOYVdsZC1taVhyd0hJby1iai0zQ2pDTUZrb0VTaFFPRVFtbzFYazJqQThwekM5dVNyZDF6TU1wd29yb0p0VV9adGVWLUxxbjltOE81ZEZ4bm4zX3RlS1ZleEtmZw?oc=5",
-      "title": "Press Release: Obernolte Marks House Passage of Major Richard Star Veterans Bill",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-20T18:21:00Z",
+      "url": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
+      "title": "How Californians in Congress seek to lead on federal AI safety",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-27T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUV5S3ZxQzB5X2UxTnF3MGt0eWRkT1NxaEJBbHJBNDJrRWZObmtTeWpRVzBMQzBzd1kzbF9BdEZtZmZOa2tfSFRFeXctanNtY0E5VGl2bG13N19hQnZxa0ZQcHlHdkhaamI2QlE4bmdhQWttWTM4QmI2UkEzbi15T1hINldNbU5hOHpVdVFYbnU0ckFYMndJZlNGZjg0V2JWdXJ0X0U1dHVYZU1ueW1Icm93QlJ3OTZ5SGI0Y0RSOTZSdw?oc=5",
-      "title": "Rep. Obernolte Supports Bipartisan America the Beautiful Act to Strengthen National Parks and Public Lands",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-20T18:08:55Z",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/ai-firms-seek-to-shape-us-rules-before-democrats-take-control-of-congress/articleshow/136967345.cms",
+      "title": "AI firms seek to shape US rules before Democrats take control of Congress",
+      "outlet": null,
+      "domain": "economictimes.indiatimes.com",
+      "date": "2026-12-23T03:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVzhzQ3JMWFhFa29xRkdWUGJQSjJocmluMy1PVF84dG95ck9UeVZTNmtkdWdRdXNuQnljMzk0QU1TU2RHdjNMc2I2V0dWUHlCWmlUNFlfWEdMUW5fMzVtNjFiUVA1VVpQX1RpNWhqT2ZxYzUzZ3daX3c0MnNucXE2QXZZVnJBa1k1LUpPMFBIRGl1YkkxZlVhQU5ZSnlGMFdGVzVUWURLT1hKMEhnMUdyaHZQNGJTMHdlazJCcjBxYXg?oc=5",
-      "title": "Rep. Obernolte Applauds Final Passage of Major Richard Star Take Care of America’s Veterans Act",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-20T18:06:40Z",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/incoming-congress-poised-to-put-prerelease-safety-testing-at-top-of-ai-agenda/",
+      "title": "PYMNTS | Incoming Congress to Put Safety Testing at Top of AI Agenda",
+      "outlet": null,
+      "domain": "pymnts.com",
+      "date": "2026-12-23T00:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzVUY2JSVnBDTWl3MElsWkhaS3hZRnF0b1JYOTV1R3FOSHJKQTJ6RkRHeElYNUpJb24tYXpyOGlLNDdNVHRzLTQ2UkpGRHIybUtJcV9rdkJ2cTZQODZXdGRxSlJuRDRTamNpOURlTlFzVXFER2oxNE1pRWVOclJSdWFPdUhOOWFBM3VzRXVOYTlFU05BZ01ydUpYLTliZzlMMzg2ZkFENHNWNFJrSUdhTWFFUHFmckM1cGdQSm5TbE5SZw?oc=5",
-      "title": "House Passes Bipartisan Water Resources Development Act Including Obernolte-Backed Provisions",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-20T17:50:46Z",
+      "url": "https://www.business-standard.com/immigration/green-card-for-foreign-students-us-bill-seeks-to-protect-opt-programme-126122200798_1.html",
+      "title": "Green card for foreign students? US Bill seeks to protect OPT programme",
+      "outlet": null,
+      "domain": "business-standard.com",
+      "date": "2026-12-22T13:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWFKOXI0SjBJX2VYeE4teTdaY0ZmM21NQ2djMk5GdzZiSVR0VDF2b1F6VGxUckxWSkpVTW5SUjRDZ2JSeV9kWkhEZFJTWThtV2IxYXFOS29qb0FISEFXdzVNWmFXWWp2S1dMTGlVVHBhQkl1SXpQWGlVdGVEVElmZFNhNGE1TndiTmExUWt1T2NxdlA3U1FVZXNfYw?oc=5",
-      "title": "Moran, Bost offer bicameral bill to support military veterans",
-      "outlet": "Ripon Advance",
-      "domain": "riponadvance.com",
-      "date": "2026-12-18T08:50:50Z",
+      "url": "https://www.thenews.com.pk/latest/1428651-inside-ai-giants-push-to-shape-us-rules-before-democrats-take-congress",
+      "title": "Inside AI giants' push to shape US rules before Democrats take Congress",
+      "outlet": null,
+      "domain": "thenews.com.pk",
+      "date": "2026-12-22T11:55:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZDJYMXhTV0JtYkVLcVB3RmEyLTBYbHM0SFZ4TmRLMTl2UVE2Y2E2ZUxSd0hIVVhwTm1lUFE1M1BYa3pMZ2RqbVV0VjYtb2lKSm02Y29kb0JsaWlaVVlzX2ZoLWdLeG9fUVUxOGNSU3l1Z21NVENPWjVLVHR4MWdZcUFNM1FwTXFRejhzRzFrd3lvbUhkM0xZM1JFNzFQaW9ZU3drT3A5NmYtdjZ6X1VtMUtWVjFMTnl6X2Y5V2F0bm1zN3lJTWVxSERzNDlkQnE0MzdfQUdUcm4?oc=5",
-      "title": "Press Release: Rep. Jay Obernolte Votes to Override Presidential Veto of Epstein Files Transparency Act II",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T16:22:00Z",
+      "url": "https://www.autoweek.com/news/a74736015/chinese-car-ban-until-2042/",
+      "title": "The US Just Slammed the Door on Chinese Cars Until 2042",
+      "outlet": null,
+      "domain": "autoweek.com",
+      "date": "2026-12-17T22:18:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHp4bFU5Xzd5bFNrR3k2WlM0dkQ5dmJXVzdraDRKNmxUV1BTX3pjaXEzMmVWcTU1SFdVTWljbkdqeVJORFpsVDAzM2NCNVIzbUxWbjAxMWo0QzhxRlBSaGRYVnhyT29LMnRucW0xb2hESXQyQlJfZWZxeFpJd3ltZnh2cWFZcXJOLWVWbUhR0gGOAUFVX3lxTE9kenhsVTlfN3lsU2tHeTZaUzR2RDl2YldXN2toNEo2bFRXUFNfemNpcTMyZVZxNTVIV1VNaWNuR2p5Uk5EWmxUMDMzY0I1UjNtTFZuMDExajRDOHFGUFJoZFhWeHJPb0sydG5xbTFvaERJdDJCUl9lZnF4Wkl3eW1meHZxYVlxck4tZVZtSFE?oc=5",
+      "url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no",
+      "title": "House passes ROTOR Act in 413-9 vote, sends aviation bill to Trump",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-17T12:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1850001.html",
       "title": "US Congress clears curbs on Chinese chip tools",
-      "outlet": "Social News XYZ",
-      "domain": "socialnews.xyz",
-      "date": "2026-12-17T08:01:14Z",
+      "outlet": null,
+      "domain": "prokerala.com",
+      "date": "2026-12-17T03:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmlnempIU1M2dmktc3JQWVFXOFliNjhZRFJJQnVIX0lRZ0RtcTBaMURHZS10cjdTMldXT2lnNzQ5OGdzMHlabGZYWTNnRlZScWlnMUdPRUV0Vmpib3BWZ2lhNlppN292bDVSdFFvTHhJck1wcGxIS3Q5cTM1NWlpUi1OUQ?oc=5",
-      "title": "House passes CREATE AI Act for research access",
-      "outlet": "CASRAI",
-      "domain": "casrai.org",
-      "date": "2026-12-16T04:37:07Z",
+      "url": "https://www.theepochtimes.com/us/house-democrats-unveil-ai-bill-of-rights-promise-early-votes-on-guardrails-in-new-congress-6137727",
+      "title": "House Democrats Unveil AI Bill of Rights, Promise Early Votes on Guardrails in New Congress",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-16T22:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlNUYkJJdVJqUDNZZ2syOWNMem9FTmNQbXFSV2lPcm9qamNXTzJNZ0tjejBfXzJ3bG5NdlpqeE5QZUE4VnlELUdIVzFnWTFLWG85dElDcVFsWktDZmdQSFVxMW1jQTlsd3YwSFp4a3ZaU1JOVkktVkJEbmxNWG5NZ3h1YzlwdndrV19pM2tXV1ZhenNJUGN6LTg1eHZqTXU0Mk1n?oc=5",
-      "title": "Rep. Obernolte’s Bipartisan CREATE AI Act Passes House",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-15T17:15:53Z",
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9923684",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-16T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFROeHJFWlF3RXJXWmRzMGZNdU83a05PNVlwTnpwOE5FLUgzcnpEb1hjZnhxS19rOGhkaHFUWmFaWVByTWRoamdlbm56SndYTk9oN2hKVS1YczN3Q09DMGZLNXNaYkFFdTM1bzFCY2lOYWs2QUtRUTNFTS1aNVFqcGpqMU9rM09SdWozeW84bmN5MFIwdjVtN2tpRkkwbmstMVp4TUhRWVZtTlpqYnZUbm43dlVzNnM?oc=5",
-      "title": "Rep. Obernolte Applauds House Passage of Rural Obstetrics Readiness Act",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-15T17:13:58Z",
+      "url": "https://www.prokerala.com/news/articles/a1849957.html",
+      "title": "US: Senate bill would codify student work programme",
+      "outlet": null,
+      "domain": "prokerala.com",
+      "date": "2026-12-16T18:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlpEc3dIdzd3VFlrdDFnbnM1S0FxZm1vTnFyWUJiMFFHaWQ4blgzNmk1RlAxZ3VvcUpjWVZkUEFvR1Z0NTV0d2FDN01RS2p6ZGhRYVE1SUxnbzhmT2hZbm9vMVlmNmVucjdFWkVmeTdKUjRBRjNvVkhIT2pVcnoxVTVfY0syNFYxZHdSQWticlNwRFhjOHAxSlZqR3dOYmRma0JMMQ?oc=5",
-      "title": "Rep. Obernolte’s Bipartisan Chip EQUIP Act Passes House",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-15T17:11:23Z",
+      "url": "https://www.zerohedge.com/political/democrats-plot-regulate-ai-nukes-major-turf-war-erupts-they-even-take-power",
+      "title": "As Democrats Plot To Regulate AI Like Nukes, Major Turf War Erupts Before They Even Take Power",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-16T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHN3eVNjS213eFdHbFVtbXdHUVlBdF9VSHZDaHlIMDRyT3hPLVhqbXlDZXFQNXdTdHZuZG13RTBZZnAzRWN3aEE4S1p1VE83M0hTMVF3enQ3bzBMc3JueDc0MHhXbTFsUmRCSjc2VEh5MlNWNlRoSFEzanBzbGtVeThReS1iVWtMYTVXNXZqS09rRl9zemI0Tm1hMWU?oc=5",
-      "title": "GUARD Act offered by Moolenaar, Obernolte targets robot imports",
-      "outlet": "Ripon Advance",
-      "domain": "riponadvance.com",
-      "date": "2026-12-14T19:32:06Z",
+      "url": "https://www.newsweek.com/final-push-john-wayne-airport-republicans-new-bill-12828262",
+      "title": "New Push in John Wayne Airport Fight as Republicans Team Up To Keep Name",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-16T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hUlp2RUgwZWdJZ3VPR3BPUjVGdlZxcDhvUnVIYnI1MzROOHFDRVh2QlotbUV3UVZkb0U3UVhXclowblI4NWhlNHZiR2NvRXRiTU1aWktia3hFV25WMElOelFYVUgyb0ZFZTdyN1dwNVRKeTc2TVE?oc=5",
-      "title": "Kansas U.S. House Election Live Results 2026",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "date": "2026-12-14T08:00:00Z",
+      "url": "https://www.moderntiredealer.com/suppliers/news/55425490/members-of-congress-raise-concerns-about-california-mandate",
+      "title": "Members of Congress Raise Concerns About California Mandate",
+      "outlet": null,
+      "domain": "moderntiredealer.com",
+      "date": "2026-12-16T00:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZFNiRjV0YmowMTRhS3RWb0sxOVlOSVNYZG85c2duRWR5bW9NTTNLYUJKWlk1UW81NXNwcnhMUGNyUGQybkJCWFdOR0FtRnpmTDl6Snc5SkFpam9CWkpGTmRwOU9ZaE1Hb092RnEyeFg3OHkySFhseVRXVEpZNWY2dzNjdmw0aVVURUxlRzZ6NDNjQkYtQ0FaU3hUUUdqN29jOUJQcWRJUzhLUUtGaW10RHZZOEgwbUkwTFZtQ3ZidWhlejhlNVkwWG1WNA?oc=5",
-      "title": "Blue wave claimed most California House Republicans. Why 2 from the Inland Empire survived",
-      "outlet": "Daily Bulletin",
-      "domain": "dailybulletin.com",
-      "date": "2026-12-13T14:01:27Z",
+      "url": "https://radio.foxnews.com/2026/12/12/congress-keeps-the-lights-on-now-what/",
+      "title": "Congress Keeps the Lights On–Now What?",
+      "outlet": null,
+      "domain": "radio.foxnews.com",
+      "date": "2026-12-12T11:08:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.mexicoledger.com/premium/stacker/stories/despite-democratsrsquo-big-win-mid-decade-redistricting-still-benefited-republicans-in-the-2026,188702",
+      "title": "Despite Democrats' big win, mid-decade redistricting still benefited Republicans in the 2026 election",
+      "outlet": null,
+      "domain": "mexicoledger.com",
+      "date": "2026-12-10T16:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wrganews.com/2026/12/07/schumer-opens-door-to-senate-overhaul-that-could-strip-republicans-of-key-leverage-and-more-top-headlines/",
+      "title": "Schumer opens door to Senate overhaul that could strip Republicans of key leverage and more top headlines",
+      "outlet": null,
+      "domain": "wrganews.com",
+      "date": "2026-12-07T12:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://radio.foxnews.com/2026/12/07/ai-in-the-wrong-hands-the-national-security-threat-facing-america/",
+      "title": "AI in the Wrong Hands: The National Security Threat Facing America",
+      "outlet": null,
+      "domain": "radio.foxnews.com",
+      "date": "2026-12-07T11:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sgvtribune.com/2026/11/30/la-countys-voter-turnout-in-midterm-elections-was-nearly-54-according-to-registrars-office/",
+      "title": "LA County's voter turnout in midterm elections was nearly 54%, according to registrar's office – San Gabriel Valley Tribune",
+      "outlet": "Pasadena Star News",
+      "domain": "sgvtribune.com",
+      "date": "2026-12-01T00:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312",
+      "title": "Anthropic CEO Names 5 Principles for AI Rules as Democrats Eye Oversight",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-11-30T17:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thyblackman.com/2026/11/28/republicans-are-a-bunch-of-hypocrites-when-it-comes-to-black-voters/",
+      "title": "Republicans, Black Voters and the GOP's Political Glaucoma.",
+      "outlet": null,
+      "domain": "thyblackman.com",
+      "date": "2026-11-29T06:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

@@ -1,26 +1,16 @@
 {
   "id": "L000606",
   "name": "George Latimer",
-  "generated": "2026-12-28T19:10:08Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "George Latimer",
-    "gdelt": "\"George Latimer\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"George Latimer\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"George Latimer\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:10:08Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22George+Latimer%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22George+Latimer%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22George+Latimer%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22George+Latimer%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,39 +23,50 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/L000606.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/L000606.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zZVMwY0hLdWZGU3RLeXVVMHJ1emJvX3FZRElLMEpobVd6X0xNWVVQMzFEdjN6VzVFTVIzeVRZWjRyNk9NR1hGbk9xUDR0bWszYTA0dnY5TVlkanY5VzZZU0FxN0F2NXNLTVJTRVNLYkxNZml3OU11U0NCa0I?oc=5",
-      "title": "Congressman Latimer Visits Mount Vernon School",
-      "outlet": "Yonkers Times",
-      "domain": "yonkerstimes.com",
-      "date": "2026-12-21T13:23:45Z",
+      "url": "http://riverdalepress.com/stories/bronx-advocates-say-federal-infrastructure-law-puts-environmental-safeguards-at-risk,253567",
+      "title": "Bronx advocates say federal infrastructure law puts environmental safeguards at risk",
+      "outlet": "The Riverdale Press",
+      "domain": "riverdalepress.com",
+      "date": "2026-12-11T17:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdGE1MXJ6Mk5HRy1KYmw5bVdQMXlxbEphQ0ZKZllTd3pqSVEyY216by1PZnhhMGxvd1M4TXJjc2x3Z3NsZ0t0cUQxR0V3dDNRbUV5NjNIZnZGQTZKMVgwRnJtenV4LS1LejdfR0g4d2pVMGNvQ0tLa3p0M3BVWjJuSVRMdGttS1Z2dHVMT09zcnhqd2V0RHM5OV9vam1teFUzWVc3UVdYS2VMbW1jT0xDNXlsRFowang3dW4wSExMSUwwWWNxQkJSS2VUVnQzTVRxWHZkblhSbExNSUl1LWNoMTM5X3R4UnBLX1dMTHg0UmR3ampaTHhmYg?oc=5",
-      "title": "Rep. Torres, Governor Hochul Announce Nearly $10 Million in State Funding to Build Cardiac Catheterization Lab at Lincoln Hospital",
-      "outlet": "Congressman Ritchie Torres (.gov)",
-      "domain": "ritchietorres.house.gov",
-      "date": "2026-12-21T12:30:04Z",
+      "url": "https://www.azernews.az/analysis/268724.html",
+      "title": "ANCA undermines America's interests in South Caucasus",
+      "outlet": null,
+      "domain": "azernews.az",
+      "date": "2026-12-05T13:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RUG9lTk1pZ3JsWklaVFFxRVRYS3lkTTlzYnl5MkI4X29HdTEzYjVFaHVRT0Z0anJWaDVzSWZLVnZPaldpXzM3RUtDeEZQYXVWUHNlUmFhVjQ1UzIwTk1UOEVNYzVaQ2J4UlRSbWktSzJXUQ?oc=5",
-      "title": "Larchmont Seniors Honored For Service",
-      "outlet": "Larchmont Loop",
-      "domain": "larchmontloop.com",
-      "date": "2026-12-10T19:45:08Z",
+      "url": "https://www.dailygazette.com/lpn/cjfund/political/mayer-selected-democratic-senate-majority-leader-stewart-cousins/article_1e81e12b-7ee2-4796-9e44-a1a7cbd50268.html",
+      "title": "Senate Dems select Mayer to succeed Stewart-Cousins",
+      "outlet": null,
+      "domain": "dailygazette.com",
+      "date": "2026-12-04T20:33:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wamc.org/news/2026-12-01/yonkers-remembers-andrea-stewart-cousins-who-began-her-lawmaking-career-in-westchester",
+      "title": "Yonkers remembers Andrea Stewart-Cousins, who began her lawmaking career in Westchester",
+      "outlet": null,
+      "domain": "wamc.org",
+      "date": "2026-12-01T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

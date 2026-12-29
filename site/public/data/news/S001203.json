@@ -1,26 +1,16 @@
 {
   "id": "S001203",
   "name": "Tina Smith",
-  "generated": "2026-12-26T15:28:01Z",
+  "generated": "2026-12-29T01:11:10Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Tina Smith",
-    "gdelt": "\"Tina Smith\" Senator sourcelang:english",
-    "google": "\"Tina Smith\" (Senator OR Sen.)"
+    "words": "\"Tina Smith\" Senator"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:28:01Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:10Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Tina+Smith%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Tina+Smith%22+%28Senator+OR+Sen.%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Tina+Smith%22+%28Senator+OR+Sen.%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Tina+Smith%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,556 +23,721 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/S001203.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/S001203.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTVOaFFybFhfM2Job0JlNTllUDZjQWpnWUJLbFRpbVhVekJrMW1wZUkwSkJhaVV0dkhPZVgyQUVjajMwUWhuUDN4QVZnck1NSUZWNlprZWRwTk1QUEpuTVBlWjRlZkhkLUtwNjRMYXhwdUhNZzl2bTBPN2NFVkt5Yy1ocnNHNzFIZ1VSd3k4UjhnNHM?oc=5",
-      "title": "Klobuchar to appoint Kelly Morrison to take her seat",
-      "outlet": "The Ely Echo",
+      "url": "https://www.keyc.com/2026/12/28/minnesota-iowa-party-leaders-react-us-airstrikes-against-cuba/",
+      "title": "Minnesota party leaders react to U.S. airstrikes against Cuba",
+      "outlet": null,
+      "domain": "keyc.com",
+      "date": "2026-12-28T20:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/family/cornyn-colleagues-provision-ensure-excellence-mental-health-passes-house-0017319",
+      "title": "Cornyn, Colleagues' Provision to Ensure Excellence in Mental Health Passes House",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-28T19:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox9.com/news/us-strikes-against-cuba-minnesota-politicians-react",
+      "title": "US strikes against Cuba: Minnesota politicians react",
+      "outlet": null,
+      "domain": "fox9.com",
+      "date": "2026-12-28T18:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.elyecho.com/article/5562,city-of-babbitt-still-in-the-running-for-over-1-million-in-federal-funds-for-street-repairs",
+      "title": "City of Babbitt still in the running for over $1 million in federal funds for street repairs",
+      "outlet": null,
       "domain": "elyecho.com",
-      "date": "2026-12-24T12:00:00Z",
+      "date": "2026-12-24T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHdteHRvUWdLME55dklYVzM3SDhkNzk0VkRiYUJIWl9MSC1majByRnU2SU9TYk55RE44NEthbHJMLXFPLUcxVl9uMlpGU0N4bVc3WElnRjhmS21BbjFQZnNsRXcwNVVvTGhMeU5CU1FtS2l6NXZ3VW9jZEVvaS11U1VsWEJ4NTZLUDFvdW5xRlRSOXRNYXBhTVg4SDRZZFpDOHBGZ1JB?oc=5",
-      "title": "Bill to allow Peace Corps symbols on gravestones & memorials passes Congress",
-      "outlet": "The Mighty 790 KFGO",
-      "domain": "kfgo.com",
-      "date": "2026-12-23T13:00:18Z",
+      "url": "https://www.elyecho.com/article/5558,klobuchar-to-appoint-kelly-morrison-to-take-her-seat",
+      "title": "Klobuchar to appoint Kelly Morrison to take her seat",
+      "outlet": null,
+      "domain": "elyecho.com",
+      "date": "2026-12-24T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLTJ0TGo4Nkl5dGs1NFllZmVGTTEyNlE4bWxnTEdJSy1hQVBvWXZ0QlZWdXRkU3pNY1lSb040eEJ4ZWtVeVNUVVFJR1J2YWRrMld4ZkR4VWh0M3pZWC1SVmQyVmRJLWlKZTExaWlLTUJXd1BGUFVaU2tVT1UzamlxcWNLLUF3bWJsMGFadWxBem9KQldzb0xvMGZpY0ZIcVRhbllseWkxNlJkN3hBTFk4Vk8wdnBuWGpsU2JOd1JQRzR2WjI5M2tYT0Z2UHgtdTg1dFRFZ0JTa0hLb1VTd2w0?oc=5",
-      "title": "Minneapolis prosecutors have charged three of Trump’s immigration agents with crimes: what happens now?",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-23T08:00:00Z",
+      "url": "https://www.ibtimes.co.uk/uae-royal-trump-crypto-stake-congressional-scrutiny-1840787",
+      "title": "'Spy Sheikh' Dumps 49% Trump Crypto Stake as Democrats Close in on Explosive Congressional Probes",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-24T13:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3lSV2FJcHkxWWR6bUNjblM4WjM1YTB4RjN6SkY5bEhEU0pmaWpIaGU2VW9JVGstekN1RkQxdXVZWHU1ZEp5SU9jS3NxZ3p5cG1vRXl3dEtoak1XY216OFluUVQwclhfbEdxY19xSWR6b0FGWXk0VVNna0tkT0E1NHdzYzA5N0xXelgxRjV3bzQ0enlzX2UzSkxkVm1QQ3Roa1M5c01BbEYzVk5jVTRiQzBvTnhlRU8zUk1KN2V1TGhfM25uVDFMNjBxbVkxZ2p2?oc=5",
-      "title": "U.S. Senator Tina Smith’s Bipartisan Legislation to Honor Deceased Peace Corps Volunteers Set to Become Law",
-      "outlet": "Senator Tina Smith (.gov)",
-      "domain": "smith.senate.gov",
-      "date": "2026-12-23T00:25:49Z",
+      "url": "https://www.zerohedge.com/crypto/uaes-spy-sheikh-suddenly-gives-his-secret-500-million-trump-crypto-deal-and-guess-who-gets",
+      "title": "UAE's 'Spy Sheikh' Suddenly Gives Up His Secret $500 Million Trump Crypto Deal... And Guess Who Gets It",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-23T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0tlOFNBLWl5TFBKT0c2RThWYmI4ajE5UDg1S2RFOXBmSWw2OXhQNDNxZ2JWRHo3VmhEbHlsWW5WRkl2eFl4YWJrUDNEbl9fQmpKLTBFa3lVc0QtTXNNZEQ3WHIyOG0tbThKSDcyMzdTSmI1NWdpbFJqRlRtU1BiQkhMRlRndzNaTDVJb080dG5iTzVGbk45bzNVTmlPTnktVV9WMV9POG4?oc=5",
-      "title": "Readers Write: Property taxes, ‘Minnesota way,’ prescription drug access",
-      "outlet": "Star Tribune",
-      "domain": "startribune.com",
-      "date": "2026-12-23T00:05:54Z",
+      "url": "https://redstate.com/rusty-weiss/2026/12/22/klobuchar-sold-herself-as-a-moderate-then-handed-her-senate-seat-to-dr-death-n2210755",
+      "title": "Klobuchar Sold Herself As a Moderate — Then Handed Her Senate Seat to 'Dr. Death'",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-22T17:38:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWxTVWJnd0FjaURELTRTeXkwbXdaeXZHZVROMnp0dnM1QUx3bVlEcWNQWDYtdWhCZ0daeTZvUm9LZ3dDd1g2TkJvcXpnSGJ2dGNISmR2Z1EtTHpONHRsOXlVeFllSl9mNlV2aDRTeVQ4bHhrNnNnVGlQUG92b2JveDBJcno1Q3JQN0F1NG5ySXdYcWVTbVVRcFpRQktqZXoybDdrSnR5MEd3Y1paNWhYUVZhVVA5c3BIdGRyNDE0TFNscVZ0X3JRUnJ1bw?oc=5",
-      "title": "‘Moderate’ senator’s pick to replace her in the Senate sets off wave of conservative backlash: ‘Dr. Death’",
-      "outlet": "Sean Hannity",
-      "domain": "hannity.com",
-      "date": "2026-12-22T13:47:30Z",
+      "url": "https://www.foxnews.com/politics/moderate-senators-pick-replace-senate-sets-wave-conservative-backlash-dr-death",
+      "title": "Amy Klobuchar taps Kelly Morrison for Senate seat, sparking backlash",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-22T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3R4RHY1OG5JVVpNYXlkZ0JYMXRkMjJrdU1MX1lkdG1lajVELTBTSjhHUlBzbzVsQms3aEJiTl90TmZDVE9mcVZ4c2dDYzEtZTVGUlk0SXVNbk1TLTZKM1lnVlZ4N0NYZ2l4Skk2WHFJa052YXRTOFBLNW9neW1LT3FkUmxOWWVOc0pCbm1KQ0lZMzRBWV9XRDY3ZFptYlpjQkxj?oc=5",
+      "url": "https://www.theepochtimes.com/us/minnesota-governor-elect-klobuchar-taps-morrison-to-fill-senate-seat-6139577",
       "title": "Minnesota Governor-Elect Klobuchar Taps Morrison to Fill Senate Seat",
-      "outlet": "NTD News",
-      "domain": "ntd.com",
-      "date": "2026-12-21T21:17:16Z",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-21T19:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVlNcmFqaTR6U3dwTFFoWmM3bmdIdjRTRi0tRU1Kc3hFT3ZpOHJDWWtkUEJ0NXplcVVKSEtCTzRBUEFBSk01OExmZFpOMk51dlNPdzBKSXlMeVBLRmF3NnFBYnRtLXpsVHFkMlJ1TVF3R1J2Q3RvemFfOHlNa3EwcktiNGVyZjUzYUxfbHROLTlycWpLWmxyTk5tbUdUN3pRa29YaWdIeGtGSlBEenBPZw?oc=5",
-      "title": "Amy Klobuchar names Rep. Kelly Morrison to replace her in Senate",
-      "outlet": "New Hampshire Union Leader",
-      "domain": "unionleader.com",
-      "date": "2026-12-21T21:13:44Z",
+      "url": "https://www.minnpost.com/national/washington/2026/12/in-choosing-kelly-morrison-as-her-successor-sen-amy-klobuchar-is-sending-a-reliable-democratic-moderate-to-the-senate/",
+      "title": "In Kelly Morrison, Klobuchar chose a reliable Democratic moderate",
+      "outlet": null,
+      "domain": "minnpost.com",
+      "date": "2026-12-21T17:07:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlMWFNd29KTXlOUzJYS2RIczlWUFI1MW01dURZc3BZaXFKNTlZdzRpUnF2c3hlcklldU5FQ3hJOUgzdDBWczNjMnI1eXVkakoxckd5SFg4Q1NWeXA1RHRYSGo4UGhjbTJZdkQ1UzQtRmdCM3I0bC1SOUVjRi0?oc=5",
-      "title": "How every senator voted on Trump’s judicial nominees in the 119th Congress",
-      "outlet": "Nomination Notes",
-      "domain": "nominationnotes.substack.com",
-      "date": "2026-12-21T17:48:37Z",
+      "url": "https://whp580.iheart.com/content/2026-12-21-morrison-tapped-to-finish-klobuchars-senate-term/",
+      "title": "Morrison Tapped To Finish Klobuchar's Senate Term",
+      "outlet": null,
+      "domain": "whp580.iheart.com",
+      "date": "2026-12-21T16:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTjVVbERndHMwZFpOUTN3cUhEUmxJWEZnbFlrQkk4Q3ZXX1UyTXJkSXRWQTF3VWxlUjFqX21tQU41TVhPdzZRbmVXME0xYTNDalR3b3R0RFIyT3c5WHNCNF9PTHlXY1UzZi1SamlGOTROdDVzbEE3T19lNGROb2pPUDRiY1dYbEtwUVJHSTZjT1FpZFdESEtkQmU3M3BtUUNZOW1NdmVzM04tN3ZrV2piblNjdjdKdjBEeUpxSlNlTERMTWlDMGpReUtjSVRQcTRjTmFkdHYxRWZVbFk?oc=5",
-      "title": "Minnesota Gov.-elect Klobuchar picks Rep. Kelly Morrison for Senate successor",
-      "outlet": "The Detroit News",
-      "domain": "detroitnews.com",
-      "date": "2026-12-21T16:32:00Z",
+      "url": "https://www.el-balad.com/17077944",
+      "title": "Kelly Morrison: Amy Klobuchar picks her for U.S. Senate seat",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-21T14:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHdYSmdZcFBoZjNYaVQzVFM3Z2Zla2VKTVk4TzNGUi1Nb0VidkNDX0J2R1pnN2h1VWI5VU1NUGpNdFlTWWhLVE5ZTDJqZTZXMDdLVGhNQUNJMkk5d2RHVFdFb2pRZW52VWFoNU1TS2w1QmVXMks2WTdqMFhUS0ZveTBoLUx0YkNNcG1MZzNKUk5TRVFCUmtxdTNGNl90SEpQaHl5ZUJMT2dwcjNUbHdNSzN5dTZTbGZMSlVrOUtJSnY?oc=5",
-      "title": "Amy Klobuchar names her own Senate replacement. Who is it?",
-      "outlet": "Detroit Free Press",
-      "domain": "freep.com",
-      "date": "2026-12-21T15:29:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMVJxQTJkaTlsOUh6cGw0eE5jLTUyMGx4ZnpqUFJiRXNCcFZhNmViSHhDaGlVa3hPYk8tNmhJYmx0YUdES21QcHpmcEJNOE55TjVCb0UtdDctYVZnejlWbFBiaGdkYnZQMlRoNWxnM0ZJcWItMUlVNVRsaE5HVFFGR1Rxc0RwTUV4RExzT1kwVzZnOUhNMXNFT0MwQlBtRG9hMzVkbE5zbHdKWlVHenpQM3lsWjNWZ3MwVUNtTGgzcE4zVEhtTkZaNDFCQmMyOFNNdS1Oag?oc=5",
-      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-21T15:09:33Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wZVJjb0lxN19JTVJacS14bk5JZklJUlRmejg2T0hqeWp1Y3MwT25iQ3p4TXJJZFZGczQxSnFSeU5YbUtDN1VBSjRyUThfYk9VaXpPQS1QLXlQWmYweUlDdnJCR01namNxeE1wQnJR?oc=5",
-      "title": "Klobuchar Names Kelly Morrison to Fill Minnesota Senate Seat",
-      "outlet": "Peradaban.id",
-      "domain": "peradaban.id",
-      "date": "2026-12-21T14:36:52Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbEFIYlYxcHNwLUhvUHotZTQ3SjhUZURVN1p1dzloUzVTVGRsVTdYWE1mTzhOT3I5UGRjaGNSd2JtTDg5WkowQmpiNFgtY01TN29qVW93RTRDNUtJNC15ZGtweF9IS3Buc05IS0hVcDUwM3J5QWFSUHRVdE1lYXMwd2ZPNUl4R2dIMmlSUjh5SXpvRFh1Y3NrdElxMXo5ZGo2djJIVmYyUV9uTFBJOWU2Qm91WTNNTUE?oc=5",
-      "title": "Gov.-elect Amy Klobuchar identifies Rep. Kelly Morrison as her U.S. Senate successor",
-      "outlet": "MPR News",
+      "url": "https://www.mprnews.org/story/2026/12/17/govelect-amy-klobuchar-identifies-kelly-morrison-as-her-us-senate-successor",
+      "title": "Rep. Kelly Morrison selected as U.S. Senate successor to Gov.-elect Amy Klobuchar",
+      "outlet": null,
       "domain": "mprnews.org",
       "date": "2026-12-21T14:07:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFBsTzZ6TDNqT2NjTFZJV2pJeGgyR3I2bklUT0xubkZPNFlLSGZrQUNpVUZxVnk3OWRaODNzSlVrSGJKNnlVVWszY3NLb3ZEWHJWQ3NERGQzN3NrR25qNGlpSmdNUjZYTU9FUTI0dWtyX1daRlRnUTV6VjVmbkp5NUV0dHZ0WGRMSDJpTm8yY1VuQVdzb01nU1cyb2JMNkJGbTR1Z0d2MmEtNmJOdE9kTHU1RVpFWEVUWU4xUk9qRzLSAbwBQVVfeXFMUHRUdm5uVmVWcnB0S0w5RWx5YWhxdk43YS1QSTYtUGFnUDRZZ1pZdHpWaWtIUzdYVWFmOUdHOFlQaWtmYW05Zk5GT0p5V2djNEZucm5sbklUOVdLRk1sUXRNc0VYd0tvVnFyeWF4NnBlTlVxTFQ2MWNXTVpFWDdIOHo3RG1HMEZtNXNQS3BqbTUwdkk2clR0aktaWFN1a1FKWGQ3OXRCdXBDdG04UTBuTDAySTYtNzFXNXpzVlM?oc=5",
-      "title": "Tim Scott raises doubts over Howard Lutnick’s testimony on chip diversion to China",
-      "outlet": "The News International",
+      "url": "https://www.thenews.com.pk/latest/1428490-tim-scott-raises-doubts-over-howard-lutnicks-testimony-on-chip-diversion-to-china",
+      "title": "Tim Scott raises doubts over Howard Lutnick's testimony on chip diversion to China",
+      "outlet": null,
       "domain": "thenews.com.pk",
       "date": "2026-12-21T04:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTEg0d1NiYlRHZHJZcFFQTTcydkVuQ1A2dnB3M1Bqb3dlMzQxWW82UTRHRTYtZ1JLWEhvMl9FUHFnOUljUEsyTW5yaDFNeXBRVFZlOVlYdWo2cFdEV2xQcjBNREtxd1ZqSjMxVlJ1dlF2R1Ita0s4Rl9uclVRM1VrZw?oc=5",
-      "title": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
-      "outlet": "NBC News",
-      "domain": "nbcnews.com",
-      "date": "2026-12-20T23:00:00Z",
+      "url": "https://www.newsbusters.org/blogs/nb/jorge-bonilla/2026/12/20/abc-nbc-manage-pay-lip-service-mn-somali-fraud-scandals-without",
+      "title": "ABC and NBC Discuss Minnesota Fraud, Omit Ilhan Omar",
+      "outlet": null,
+      "domain": "newsbusters.org",
+      "date": "2026-12-20T21:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2x6UGdBZ2xDTm5XVHRqbXE5LUV3b19nVFZZRVFud25wLTBMMjFpbTZyN0F2Wm5HMDVWdFB0UWFkT2VzYmdnWFNOOU5oY2s2bXMzcmFhal9LNDRSM3J1U0lGSTFQTXFMVEJHdVZRdFl1V3dVUENQSzFQZzdKeEpDQXRvNEF1TU82MXAyNjZiTkFoWVpzLXlMZkdRYUpRZ2N0VUpEN1dtbmlUa2lJeXhXd0JyZw?oc=5",
-      "title": "Minnesota senator says Border Patrol agent charges ‘not about politics’",
-      "outlet": "Washington Examiner",
-      "domain": "washingtonexaminer.com",
-      "date": "2026-12-20T22:37:10Z",
+      "url": "https://www.prnewswire.com/news-releases/congress-passes-landmark-medically-tailored-meals-legislation-marking-historic-victory-for-food-is-medicine-movement-302972340.html",
+      "title": "Congress Passes Landmark Medically Tailored Meals Legislation, Marking Historic Victory for Food is Medicine Movement",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-20T19:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb3gtMlB2YzM1STlhMnVOOEJBanNPdFVEQzZybTVlRjlmUFVJMWI0VmY3VlBRY1VvM2wxQmJsRm1XUkZ5TXZ4bVRjYzdmTzBPR2dybVZRUVhqbk1vTFVCWmpHQzkyMURZUmNaVUZVQjdLclFOckdQckoxeVdqTE1VcFR1aW1kQ2tERVlqbFV4M0s1dFhlVlRJN0YtMEVkYjNCN0p0RTYwOWxhUlNFM0RRQll0M1B0ZEZkTjNlN0JjblpfRzQ4M3c5eG01ZUNyRmEyTmNsU1B0SE8?oc=5",
+      "url": "https://wjdx.iheart.com/content/2026-12-20-scott-questions-lutnicks-truthfulness-in-senate-testimony/",
       "title": "Scott Questions Lutnick's Truthfulness In Senate Testimony",
-      "outlet": "WBZ NewsRadio 1030",
-      "domain": "wbznewsradio.iheart.com",
-      "date": "2026-12-20T19:03:00Z",
+      "outlet": null,
+      "domain": "wjdx.iheart.com",
+      "date": "2026-12-20T19:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHhGYWVWQjZGWk5FcU43eHBKUWhwTHgwVjNJZ3ZIVjhEd0JWeTN5NWJtaVhRSmFGeWcyUDc4OWhUdWxkb0JvZUtobkF6emdWY0RlbTRFNW5vcWR2ZnZ5WGdWYy1EeTBDYjd1S3luVjdmeEhVd3otaGlrZ09kVlowdFBnNTFRcG5GQl9BR190UVM0Rk1HdFhmQXJBbjA5di1rZTB5Umg2Vi1jU2hneElWRlp1cGZ1Zw?oc=5",
-      "title": "Dec. 20 – Sen. Tim Scott, Sen. Tina Smith and Rep. Thomas Massie",
-      "outlet": "NBC News",
-      "domain": "nbcnews.com",
-      "date": "2026-12-20T18:42:59Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeU9mZVNENXpfV0dKT0cyTVh0WGo1a2x5VHVXUnAtRHJMMEd4N1RqQzRMTFJldGdsa3BSQ3FIcDdlcDN4M0tFYzBBOTV2Um1XUXJxYXRhcWJZNDR1R05IQ1BndTRXSk9hODNLajFPQ01DMHJ6N05VUW93a19PVzBPZ1czMkVKOUJKUVpqSVo3dkh2YVAxUTl2c3FFM0xFU29zbDhrWXBYbVI?oc=5",
-      "title": "Murder Charges in Alex Pretti Case ‘Not About Politics’—Minnesota Senator",
-      "outlet": "Newsweek",
+      "url": "https://www.newsweek.com/murder-charges-in-alex-pretti-case-not-about-politics-minnesota-senator-12844072",
+      "title": "Murder Charges in Alex Pretti Case 'Not About Politics'—Minnesota Senator",
+      "outlet": null,
       "domain": "newsweek.com",
       "date": "2026-12-20T17:35:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDQtVXA0SmRDQlE5NzJVOEQ1VzB6Qk94cVMyb055ZjZlZXQwRjJrWUxWQXB5RjA3M25seGFYZnoxMDNMcFk3SnVpUmdvSjBIbTEzeHBGZjVvU05PTFoxOHFUczN0VVJKUVFfaTdTa21CbTlIZEo2M24ybTY0YjduWUdiZDVoTXFkck1icHhtSHNIU0U?oc=5",
-      "title": "Meet the Press Transcript Archive: All the Full Interviews",
-      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+      "title": "Tim Scott says he's unsure Howard Lutnick gave 'the whole truth' at hearing on chip diversion to China",
+      "outlet": null,
       "domain": "nbcnews.com",
-      "date": "2026-12-20T17:14:00Z",
+      "date": "2026-12-20T15:13:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0VERm1haDlTVW0tYlhaMzJHd2JHQVZIMWZHSlBBSDRJUVFXWTBMR244RDhKbjRyU0FXakRWb2NVY0I3MGFmMUtVdWpReEp4Wlo2NmpKaGZGVFR5T0ZPYkRSakVxVnRoTEpsMXY0QkwtSFg3anhGc2d5cnJLM2pjd21xVFpDQ1dwX3M3OXljSm5qMnM?oc=5",
-      "title": "Meet the Press – December 20, 2026",
-      "outlet": "NBC News",
-      "domain": "nbcnews.com",
-      "date": "2026-12-20T16:30:26Z",
+      "url": "https://www.dailykos.com/stories/2026/12/18/800143265/community/cheers-and-jeers-chestnuts-roasting-friday/",
+      "title": "Cheers and Jeers: Chestnuts Roasting FRIDAY!",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-19T00:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYTJTMmNra0RpTmpCWS1pc1RvbzBvNkg3djFDMGFpUVZ2MWxLM2ZWOWdaX2h4UzhWUk5BSkVkTGg0azRDaUowVzBGTmJtczIyWVJjcTBjeEd6dGFsbVJzTDM4akppZ3lKSWpmNk90NGFUVlRrNmhkb2pPcTJPU3VPYUthOWctd1NwTVJFRVdFdGtGSlBpMjJoMHJoMlNGSVNKTmNkMDFyTVk0SjdLUFpQU0dUQzFtTk5sb2dIdjIzYTQ?oc=5",
-      "title": "Tim Scott Questions Lutnick Testimony Over Nvidia Chips to China",
-      "outlet": "ClashReport",
-      "domain": "clashreport.com",
-      "date": "2026-12-20T16:25:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDhuUnJWVWtMaFVTa1FmdE1UTDByc0VLcW1BNG9TSDBFbHBXV1l6YlhfaTdPVkZINjJXOWR6RWlDVjlQMERVX1dRYkdWRjJQcE8yTzhfX3RaRVFVQzJKWXhUME56QlNRT3B1cG1pRWFETTZUbWhhOER6TnU4amo0NjlzeUhiYW5mWVc2Y2NySGRjQUI5Q0hyRHFoZlR6dzBwSnpjSWtXcGRKY2t4dm9oeV9fSFVpYW5NNUVTSjNhUjNyc0pDZ3ZTNGxGTkJhY055MFdpOEdjbnpnbXV4dEVBa3ZB?oc=5",
-      "title": "‘He did nothing but shift blame’: Tina Smith calls Lutnick’s testimony ‘defiant’ and ‘defensive’",
-      "outlet": "NBC News",
-      "domain": "nbcnews.com",
-      "date": "2026-12-20T14:29:19Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb1RwckFVQWN6SzR4QlVZc21nNzBNWGhpUWJlRUhBMTVNRl9IWGx0Y2hXa1AtWWtLRml1Q0dwQ2NBNkVYYzJLSHd2bGtmakRjcGN1VVM1SFRNQlREYWRGbGpMWEVhQ2RfR3JXbU5Eem9ZMzRLeTVCZ3h1WXpkNnB1OHVBR2VYUkxJMXJ5ejZtUEJ5TnM0M0kweWpLQ1ZpQ2NKcUZ2ZlFxQWR2Zkpib3RHak5KSFJrblZMNGFmV1ZUdXd5S19yc2dVamJKY04yM0dyNVZFeUw2djhjSUVSWU1XSTln?oc=5",
-      "title": "Tina Smith says Ochoa indictment is about accountability, ‘not about politics’: Full interview",
-      "outlet": "NBC News",
-      "domain": "nbcnews.com",
-      "date": "2026-12-20T14:26:56Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcldhWS1ud0RoVUJLWU42aVhQdVdiaHVuU0QtSmFDMlRxdVk3clQ1UmRST1ZlTDVzQlNjcnNxbmRreEdrbkx0YUtyYTBSMzYzbXRsMTFZOEVaTF9VMXVwellkQUhIR0Y2dGNFcTdDcldwSGVPOTFQRWVWc0NFYjkyZm4zSVFRbllkbi1seV8xYjFNU3llaVMxZjlmc29MZWM4V2ZzVzZpMloxSUJuLVAwc3Z2U1Z6cjBEdU9hN2FOQnZKbnNJMmNGRUJtajBGWXdQ?oc=5",
-      "title": "Senate passes Protect College Sports Act, a blow to college hockey's talent pool",
-      "outlet": "Duluth News Tribune",
-      "domain": "duluthnewstribune.com",
-      "date": "2026-12-20T07:54:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXpHZzFsWl9qU0dsSEhQN1pwSGJRaVR3R3dnVHd1RG5GYVJXTUpGc0VMT3BhY2lnM0c5eWhILWRRN1A3czlhMkF3em5NeWdsWFZIUXBoY3p1bER2alRRQUhhSWpSYW9LaW81d2FHZTRiaFRwUlE3NW9jY0dNMS10c2NZNXlxUFMwYkJiZHBlRlAwaDNSX0hOYjMxcHZHMElZUmt3TjlGRlIzU3dibHJUVC03UEJ0NWVfRGc?oc=5",
-      "title": "Tuberculosis cases confirmed at Appleton Detention Facility in Minnesota",
-      "outlet": "Bemidji Pioneer",
-      "domain": "bemidjipioneer.com",
-      "date": "2026-12-19T22:48:14Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWJwNnlHbExnVTRnM0VEV3NzSU9aZDA0Z2s0NXJleUV4V1BoRGlHUVhaYXFlTVU1NjVKR2pSWVBrOXlwVXY3YVNtZWNtZklGSG5rX0V0LTZ4YXVmUDdzbF80bWRYUFdtLTZzS1VmRDhlUnpVeTlUV25hZXdpYXFVSVhPdkpYdkF1?oc=5",
-      "title": "Tina Smith: As I leave office, I’ve been reflecting on the Minnesota way",
-      "outlet": "Star Tribune",
-      "domain": "startribune.com",
-      "date": "2026-12-19T19:30:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNi1qS1Q4aV9rbFU4ZTB6NXViUU04TlVNZHB2Q3YxbjItNnNnQkJjc3dBcjZRV0lmU3JyRE41VzVaMGJyTW1BZnRwZmRyb2VDcFhqR1RweXA2OWg2OUlzUkxjSHlrWE5nMUhCc3FKbzBpcU51MmNoNndPTk9kVTZacHBLSHZlODg1TWxDb1NDMVk0TmJGaXFUbFVYa3UwSkp3dmVVcXZlNUYxcEZ3M1NZRi1LeXRPaVQyLWhQV2xwRWlvdGxqei12bW9SMHMzOUh5d2cwNV9HamYxSHA1bVlLcDRPZnNYSHNLX2w0LVpFVnZ2Mm5UOUlXbjVnTC04cHA3aWI2NE9nR1F0WGxp?oc=5",
-      "title": "EXCLUSIVE INTERVIEWS WITH SEN. TIM SCOTT, SEN. TINA SMITH AND REP. THOMAS MASSIE THIS SUNDAY ON “MEET THE PRESS WITH KRISTEN WELKER”",
-      "outlet": "NBCUniversal News Group",
-      "domain": "nbcuniversalnewsgroup.com",
-      "date": "2026-12-18T21:14:36Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMm14cnM5M3h3SWE1N0FEcHZDdkFYaVl5WE9oV2I5RW9OTHN2OW9uc2FRY3hIOGoyZW5iRUFKWk1uQ2FGUFVobzFHTnBSMHlMRWs2dHhiSkVOVDgzakRBS3c5Yl9faWp4czFZX2FaU2dLekhQeTVPZ1JWTVNnc09tcDd1NFB4RDF6SE0tQ0YwTEtka3EybU4zc1lQRm1vX002Rkl4WkloUm5RSVJTU3gtNld6Yy1WQXd5TFVvclBVUlF6Z2Fr?oc=5",
-      "title": "U.S. Senator Tina Smith Secures Over a Dozen Bipartisan Provisions in Farm Bill Set to Become Law",
-      "outlet": "Senator Tina Smith (.gov)",
-      "domain": "smith.senate.gov",
-      "date": "2026-12-18T20:54:55Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlF1bHQxdktzWndVbVYtenJ6MFotUnZjYTR4TDliRk9aLUFPLW83ZWRjZXJ4QzBKdUJNRW1ZTEU1c2RrX3NaNzh0UHhvU283MUxPbk5KN1RVY0xVRTRjTmJicnhtRk5KMlV4SFMtLS1Fc2JDUHdVLWJ2TklnclFIY1ZpUzR6WWlMUTY2SE9R?oc=5",
-      "title": "Senate passes five-year farm bill, sends measure to Trump",
-      "outlet": "The Mighty 790 KFGO",
-      "domain": "kfgo.com",
-      "date": "2026-12-18T19:39:26Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2V5aGxUS1NiQ1g2N1JMRHl4YVhOdlJuazlSWGktR09rdEF3MXZRZHp3RmlPUGgyUUJBTWdZREwyYjJMVzFhOHV6UlNlTGVOUlhGZ016NXY3WG45WFVyUlhVaFkyWDV0ZWZEUmtKQy1FVXo1ck9fd2wwaU1Bb05tbEFLV0FQU0ZRZzlCMGRQa1BGY1JONGtaOTNsZjZkcVdaZFlOdHI0TGNtanYzZ251dmVBVWlKTGpvMHFBXw?oc=5",
-      "title": "Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee",
-      "outlet": "Tech Policy Press",
-      "domain": "techpolicy.press",
-      "date": "2026-12-17T20:37:29Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOU3ExV0tOX3FZU3c2Y1JNRndNRHhYTThjMFhWeUw3UTVTbTU4NEdxd0tscmdXZGJiUzE4M3dZZ3gwX0VNbTJJVnhXZEZiU2Z0WFdQeGpiZlF6Q0diQndXSWtMUXltRzNUZFFwYkozdm9pd2JTNnhkRm9nNlc4Y1lYTTU2d05HZmc3UDA3WjBlVzVhSmFBNmNFUkJnbzJOVm5XT1VyaG1CMmZycFRWbEJTMjhEdEJVbzlUVGxvVGRuNVZReUNNR0FUcUxuUnk4T2l6Yl9uZkUxbmVOaUswc2ZJdWhxd0xRUWdSdzNPZXFBd0tJektSOWFiTG8yZzlMVExHaXhBVdIBigJBVV95cUxNWEpiLV9Wek13RVJwaHFIUEtHSDA1cVFvT2dJX1F3UUoxREVwZnNiM3JPcWVOSnJzeHJWTTJ2VVRLTVgydlpSNEktWWtNZDIzVFhCeHVnd2NHUlRlUU00M1BQQVk0VW5CQnM2WWtSNWlwbFZfVW01LVJkMDN2bDFITXpCbTBaOGxROUFJX2x0QW1RS3N1dTV0LWNEd0h3LUEyNkZUYTNsOElHdlJOVDdBejY0bGJiMW8tOUVRQUd1eFpGZnZQUVVVcE8tZ1JoeUE4UGg3WWZJQ1pVTTBxZFJzWGd6Tm5HbGp4bkRDRlZGc3c2MlR1UkRHYjJuUmdRWEZlY2JMeFRZeE95UQ?oc=5",
-      "title": "‘What happened to that money?’: Sen. Smith vs Lutnick clash explodes over NVIDIA’s 25% profit share",
-      "outlet": "The Economic Times",
-      "domain": "m.economictimes.com",
-      "date": "2026-12-17T20:09:41Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaGpTVWNOQnhjcnJ2YUNMRmNZLWljTnVmYzJtbndiaFUxUWtfaWNRZll4cnhFbXVEdXBSSDlGVTZBWGRrY3g5TkpJWm1ObXlKem1udjRUVlZpYlVIUmkzb1E3S2RubVJVNUNPM0wxNW5ETlhPdF9DMkpscUdtckVxMVJZU1NqSnZpbTZ5dFc4bnU?oc=5",
-      "title": "Appleton ICE detention facility: Lawmakers say detainees face 'concerning' conditions",
-      "outlet": "AOL.co.uk",
-      "domain": "aol.co.uk",
-      "date": "2026-12-17T00:04:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VVzVxYlNCVkNEXzFvbEpzMHo1R2NMcWF1RkZvS0lFc0FKWXBaMlpVaWFxQ2Zmdmd0eTVSNjgzckZFR0JGRHJOaWt5WFdjbXFCdXlCdkl5MHR5R29WMmxwbXlRbHRHcTI1UVhOdHBwVW1kY2l6MlhHYjVqdmQyQQ?oc=5",
-      "title": "Departing Sen. Tina Smith hands off candy duties",
-      "outlet": "Roll Call",
+      "url": "http://www.rollcall.com/2026/12/18/last-call-for-last-words-in-the-119th-congress",
+      "title": "Last call for last words in the 119th Congress",
+      "outlet": null,
       "domain": "rollcall.com",
-      "date": "2026-12-16T23:54:03Z",
+      "date": "2026-12-18T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUzlCUUdqem1ONGJqdThZWmtFVHNxSkhCOWVIcF94SWxQbVNPLUZUMXJQTlRXZ2dVc3hFQzVxTGVNQ1VHM19jRXdFa0dsekhCQmdqal9DMU93UlBnSTlPaTNMNUVBaF9IMFZjWnppM0Nfd2p6V0F6TG5HSDE0dUVBVElzMDh3d0ZYVENPei1paTlnbjdDSHVNN2VNV2pQSWt3b25qUmlaN0YwcGVlVlZUc21wRzRLOVBzOVhIRElLSlM?oc=5",
-      "title": "Senate Dems Applaud Minnesota Prosecutors for Pretti Charges — GOP Rep. Calls it a ‘Disgrace’",
-      "outlet": "Talking Points Memo",
+      "url": "https://www.agweek.com/news/policy/farm-bill-gets-passage-vote-in-senate-awaits-president-trumps-signature",
+      "title": "Farm bill gets passage vote in Senate, awaits President Trump's signature",
+      "outlet": null,
+      "domain": "agweek.com",
+      "date": "2026-12-18T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/us-politics/article-16378347/Twist-Ilhan-Omar-ethics-probe-bombshell-finding-lied-financial-disclosure-forms.html",
+      "title": "Twist in Ilhan Omar ethics probe with bombshell finding",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-17T20:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+      "title": "LIVE: Lutnick says Alice Huang will be indicted 'very soon' as Sen. Andy Kim calls on him to resign",
+      "outlet": null,
+      "domain": "fortune.com",
+      "date": "2026-12-17T16:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kfgo.com/2026/12/17/state-health-inspectors-denied-access-to-inspect-the-appleton-minn-ice-detention-facility/",
+      "title": "State health inspectors denied access to inspect the Appleton, Minn. ICE detention facility",
+      "outlet": null,
+      "domain": "kfgo.com",
+      "date": "2026-12-17T13:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/16/departing-sen-tina-smith-candy-duties",
+      "title": "Departing Sen. Tina Smith hands off candy duties",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-17T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.apr.org/news/2026-12-16/rural-obstetrics-support-bill-backed-by-senator-britt-heads-to-presidents-desk",
+      "title": "Rural obstetrics support bill, backed by Senator Britt, heads to President's desk",
+      "outlet": null,
+      "domain": "apr.org",
+      "date": "2026-12-16T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://talkingpointsmemo.com/news/senate-dems-applaud-minnesota-prosecutors-for-pretti-charges-gop-rep-calls-it-a-disgrace",
+      "title": "Senate Dems Applaud Minnesota Prosecutors for Pretti Charges — GOP Rep. Calls it a 'Disgrace'",
+      "outlet": null,
       "domain": "talkingpointsmemo.com",
       "date": "2026-12-16T14:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVVvU3V3cmhEWTBKOHRsYzVlSTlfNF9Ock4ybDBiM044a0dTWFktQnRWak9PekVhaDlmRDlvTTk4cl9aTWNtLWZlQmpBWkUzaGo3dmc1aGR2UkxJcHM5Um51YlBBRG5iODVJbnA0QXg0ZnJkclE?oc=5",
-      "title": "Goodbye, Farewell, Don’t Let the Door Hit You on the Way Out",
-      "outlet": "The Contrarian",
-      "domain": "contrariannews.org",
-      "date": "2026-12-16T12:45:39Z",
+      "url": "https://www.agri-pulse.com/articles/25672-critical-condition-healthcare-in-farm-country-part-3",
+      "title": "Critical Condition: Healthcare in Farm Country",
+      "outlet": null,
+      "domain": "agri-pulse.com",
+      "date": "2026-12-16T11:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXpRR1NlNlFQSnRldEVhUENMNWo5QmREajJTYjNGZUtxdmVGNlVySXVxUVZkSV9IOFlwTmoycm15LVRGbEN5cDVrQWJqaWFkck1McUpXRDk1X2dmLWV5ZV9fVF9HWEpJZC1BN3BMN3paWGd6MzlzTEhWbm1CZkJKVlZQMkh0ZGxidWdfV3Nkc0I0VXg5NWloZ01OU3E0anJrbnhsSG42Y0lodkdEaVR0c1R4MmI?oc=5",
-      "title": "Cornyn, Colleagues’ Provision to Ensure Excellence in Mental Health Passes House",
-      "outlet": "Senator Cornyn (.gov)",
-      "domain": "cornyn.senate.gov",
-      "date": "2026-12-16T08:00:00Z",
+      "url": "https://www.fox10tv.com/2026/12/15/rural-obstetrics-bill-backed-by-britt-passes-house-heads-president-trump/",
+      "title": "Rural obstetrics bill backed by Britt passes House, heads to President Trump",
+      "outlet": null,
+      "domain": "fox10tv.com",
+      "date": "2026-12-15T22:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ29VOTM1R0Q5V2RtWENRRDFjMDhfcF9pNlJmRHpuNmYxemdnVkUyelRjQ2xWR1ZScVF5M19zdkFYRlRUUEJfcFVYT1ctVS1jMkV4ZkdQdTE1bWdNbGd4bnN0bTE0Rk15VzU0d1QtRlhsdU1NREd4N1o2Q3BPVWRfVTFONktxNmNDbWNQS2ZYbw?oc=5",
-      "title": "Minnesota U.S. Senate Election 2026: Latest Polls",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-15T21:29:42Z",
+      "url": "https://www.thenation.com/article/politics/minnesota-fema-trump/",
+      "title": "The Next Front in Trump's War on Minnesota Is Here",
+      "outlet": null,
+      "domain": "thenation.com",
+      "date": "2026-12-15T18:55:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ScThBQXEwdWFrdGppZ3Bidm5paVJ0QkpxYkpRQldLU200aXR0ZmtHSmprZG5PV0lfV25tMlFvSDExSkNDUUU4dHE0cFVoQjNybVNnNC1EWTV4X2tqMW1ncG80ZHdILWpmeDFwRXBR?oc=5",
-      "title": "Abdul El-Sayed Is in a Hurry",
-      "outlet": "The American Prospect",
-      "domain": "prospect.org",
-      "date": "2026-12-15T10:30:00Z",
+      "url": "https://www.mesabitribune.com/news/local/buhl-city-council-provides-update-on-water-tower-project/article_41454ab7-ea94-4381-b5d5-7342483980e1.html",
+      "title": "Buhl City Council provides update on water tower project",
+      "outlet": null,
+      "domain": "mesabitribune.com",
+      "date": "2026-12-14T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWW1feUd6UTJWVDlNMnFoQnBrMXNRVU16dVFGM2VBS1dpZlZ1OExyRWRvZlVWWTVIZXRpR1Vfa0E5ZXJvN05hYmpWLXF3bDlyRXM2SGxqLWgxTXJua1Q4SGtLVHh3bVQ2SmtRU29ydzZRRWROYWo1bGd6YW1Zb24taEJXa0lvdXZvbWlBa2FhbEppQWx2WTZHX0xHM2FCS25kWXZJcWZ1bWV1RFFPRGZHaDdZMXRQSUh5MkgwRGl2MlNWaU5zR0lCNUZiTFFqQzRsa2xranRmYjl1QQ?oc=5",
-      "title": "Senate passes bill to allow Peace Corps logo on gravestones",
-      "outlet": "Insight News",
-      "domain": "insightnews.com",
-      "date": "2026-12-14T19:51:00Z",
+      "url": "https://urbanmilwaukee.com/2026/12/13/urban-reads-waymo-robotaxis-rack-up-miles-with-no-one-on-board/",
+      "title": "Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board",
+      "outlet": null,
+      "domain": "urbanmilwaukee.com",
+      "date": "2026-12-14T03:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDdvdGtCcWFJOTc1TXlEdkJZMGNYSVlQbXpFNEZIUXFYTHJZUkhDa041M3dXTl8wek04eVdMUmpYanpGVUdQcjFobllxSGJQT1hzZWpVYUlQU28wS1lWR290RGhsdmctaUJnVVI3YXM3YzhOazRrcEtOSTVEcU43YmRoYkJtWDZhQmdhNkctcmFhUEg3MnhPQkdtOXF0VlhBUnl3dFZOYUYxY19ibS12MkFhXzZ0elo5SlYwTWN6N3BtQjQ?oc=5",
-      "title": "LaHood, Rounds unveil bipartisan, bicameral Assist Act to thwart threats against American AI",
-      "outlet": "Ripon Advance",
-      "domain": "riponadvance.com",
-      "date": "2026-12-14T19:04:36Z",
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9914793",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-12T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFZxM1E1SXQ3Mk9pSm5FSjVKbzB6dDZ5UVV2aFJyZzRkZDZOYVlrdzVoOUNWUTA4U0RqZ2ZhSE84aVdrT19jOXQ0Q0d2c0V6MzEyOXpDX08yVXRRajkxdncwbEFxUWV4bkczT3g1S1g4Z0FveEJBNWhSV2JJZTRzdnJ4dVlQNko1OXJzZHVrTVhEWGc0SU1ZTm01dFJrWUZBbVZYaw?oc=5",
-      "title": "Tina Smith’s farewell speech is ‘love letter’ to Minnesota",
-      "outlet": "KAXE",
-      "domain": "kaxe.org",
-      "date": "2026-12-11T21:16:48Z",
+      "url": "https://www.themainewire.com/2026/12/senate-unanimously-approves-bipartisan-measure-to-support-emergency-maternity-care-in-rural-areas/",
+      "title": "Senate Unanimously Approves Bipartisan Measure to Support Emergency Maternity Care in Rural Areas",
+      "outlet": null,
+      "domain": "themainewire.com",
+      "date": "2026-12-12T16:31:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CU2hBNi1LaktwZFJBSEpzZ0RHak9UX21UMUk2WTF2MGktcnFQSUJLeTNwUXFuZWU4ajROWHpSVjZkeTl5S2t1clJZVkhNUEtGOFZLY2JFc01PeENtVkJZNWF6akRXUVdaSWdZQkYzN0hzTVUxaUdzWjd2UENpZw?oc=5",
-      "title": "‘My love letter to Minnesota’: U.S. Sen. Tina Smith gives farewell address to Senate",
-      "outlet": "Pioneer Press",
+      "url": "https://vermontbiz.com/news/2026/december/11/welch-urges-usda-use-existing-funds-support-school-meal-programs",
+      "title": "Welch urges USDA to use existing funds to support school meal programs",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-12T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://knoxradio.com/2026/12/11/klobuchar-smith-both-give-farewell-remarks-on-us-senate-floor/",
+      "title": "Klobuchar, Smith Both Give Farewell Remarks on US Senate Floor",
+      "outlet": null,
+      "domain": "knoxradio.com",
+      "date": "2026-12-11T14:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.twincities.com/2026/12/11/david-french-so-they-want-to-pack-the-court-lets-play-this-out/",
+      "title": "David French: So they want to pack the Court. Let's play this out.",
+      "outlet": "Twin Cities",
       "domain": "twincities.com",
-      "date": "2026-12-11T20:00:54Z",
+      "date": "2026-12-11T11:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE9fcHF5UkRfQ3liSkx1T0ZBUGlsaC1NVW9YT2lfaWVReUJzT0l6Tld1RlVYYzdTNUZMN2Qyc0RPR2J3QVhFR1RMWk1pNkJxcDZ1VHBDQW5PdmF1QTBaaXpjcEdLb2h2VXV6SE83dUxZNldWVmRzWGlLSFp2VENmNFpPTUTSAYoBQVVfeXFMUGdTX01oUjQtX2pYengwNnJObUFrUEVwdmhRNkRuU3pxQWFzcW1tSk9Cb2x6TzR5MndYZ25PdENsb0dhNEladUFZVDBvMTRNS1hLSnVDUFVmRWIxN2M1Ukw1Q1BfSU94WTgteUlCbEdsRGZOTDVvQnprWDJjVGZsMmo0MkZhMkVieEZB?oc=5",
+      "url": "https://www.fox9.com/news/tina-smith-thanks-minnesotans-farewell-senate-speech",
       "title": "Tina Smith thanks Minnesotans in farewell Senate speech",
-      "outlet": "FOX 9 Minneapolis-St. Paul",
+      "outlet": null,
       "domain": "fox9.com",
-      "date": "2026-12-11T03:14:37Z",
+      "date": "2026-12-11T03:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObE9MbmN5YXNWMDRrN3pYbjNiRGlCSDdkVmdiWDIxTktEOERtdjRkNE1VYmtOam91b1BMaUxyUlR5LTE2cFZ1dXZvejZ0N2ZSV0dCMUt6NVpkR2Z5dEF2NzJJZlFKUVliaWJCU2RzNlhuWlVRZ3dXdkFQeWdTVFFqUzBGZXFtZEpJejA0SUQ0NmxXWUVES3dRNmRpS1YwYlZtaURFemhkR0NxVTU0S3dBV1pidnd3VnRMcm1iRw?oc=5",
-      "title": "Senator Tina Smith gives farewell speech",
-      "outlet": "Yahoo",
-      "domain": "kare11.com",
-      "date": "2026-12-10T23:59:33Z",
+      "url": "https://www.rawstory.com/raw-investigates/mitch-mcconnell-farewell/",
+      "title": "Mitch McConnell's colleagues fight Senate age cap — yet skip his 'hard to watch' goodbye",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-11T00:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QSnBvU2tfNDd3dVZnUHZaSEY5RktSYjZuRFFQT1JmMkNQUk11bEF4SF94UEFKbmYtcjVLV0RZdU82RmJaY2MzeEk0LXB5YzhoLVRkQk1NSEt2blo4cjRJeDJCSnRjc1k2MG41N0JFV042UGh0MUEwM2sydWhIWGc?oc=5",
-      "title": "Tina Smith says goodbye to the Senate: \"a love letter to Minnesota\"",
-      "outlet": "Audacy",
-      "domain": "audacy.com",
-      "date": "2026-12-10T18:55:00Z",
+      "url": "http://www.minnpost.com/dc-memo/2026/12/latest-from-washington-dc-minnesota-news-analysis-ana-radelat/",
+      "title": "Tina Smith's farewell speech is 'love letter' to Minnesota",
+      "outlet": null,
+      "domain": "minnpost.com",
+      "date": "2026-12-10T21:10:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91WXJRd3dsdmk5QmtLZkFEYnoyWG4xemtFa3dBaDlxSDR5cXBSTGJfRnhyZGtRMEZMU0VPMnhXVzRpSXQweU9VdDNaOXQyNHl6TXhtOWdNRDkwMi00cXBwM0VORlZmeWVETW1XYjVueGlSZFlBajdIMDRWdw?oc=5",
-      "title": "FULL SPEECH: U.S. Sen Tina Smith delivers final floor speech",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-10T18:34:45Z",
+      "url": "https://y94.com/2026/12/10/1383977/",
+      "title": "Tina Smith gives final speech on Senate floor",
+      "outlet": null,
+      "domain": "y94.com",
+      "date": "2026-12-10T19:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnFOZGhFOEl5TnExNVlVcGNHbDJlNzZENVEtLU5nbEExay1QRHhuVXpkNGFXRWxiVWF2TW5vdzNJdmZIdkpUNmwtRG5fNFRLQi05c1JXV1phNmtQaVVDWklBeVBSR1ZKazJFb3FuVF9QQkVKTUJuOFJoUXZqQzRBRnNsMDgyUE9hVTlvMllFMA?oc=5",
-      "title": "Sen. Tina Smith delivers farewell address on Senate floor",
-      "outlet": "KEYC News Now",
-      "domain": "keyc.com",
-      "date": "2026-12-10T17:42:00Z",
+      "url": "https://www.willmarradio.com/news/klobuchar-is-no-stranger-to-willmar-kandiyohi-county/article_cef871b0-0807-4480-989e-36d607c69f4a.html",
+      "title": "Klobuchar is no stranger to Willmar, Kandiyohi County",
+      "outlet": null,
+      "domain": "willmarradio.com",
+      "date": "2026-12-10T13:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDduNVdGRWh2bzFOa0h4eUp1V0x0Rk83ajNWTzVfbHRoalBVRzVkSVB1OVUzempmVFcxcnRaWGxUaHg5R1VLWVhCSERQZDZHWVFqTjAwOTBVbzhsUmZCWHUtaFBwYmd5cWJSZHNjMDlsZmE0TTRldlZGSjlsZXRqQ0JCVnlHQ1lRS2g1R2ZjbFdTUTNtR3BXb3dYOWdkT0pzYTVoSjZKUlB6RldQc0pLSkp2LXk5ZV84cUZDekNKdjdKMTNlWWVJ?oc=5",
-      "title": "Minnesota Senator Tina Smith gives final speech",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-10T14:08:16Z",
+      "url": "https://www.willmarradio.com/news/corecivic-responds-to-criticism-of-appleton-detention-facility-by-senator-tina-smith/article_a7076127-c2bf-48d8-b20f-ff1eea9f8147.html",
+      "title": "CoreCivic responds to criticism of Appleton Detention Facility by Senator Tina Smith",
+      "outlet": null,
+      "domain": "willmarradio.com",
+      "date": "2026-12-09T13:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.legalnewsline.com/legislation-and-government/group-applauds-7-year-terrorism-risk-insurance-extension/article_f29ed07e-49dd-4b95-a1a6-03cd921f2a1a.html",
+      "title": "Group applauds 7-year terrorism risk insurance extension",
+      "outlet": null,
+      "domain": "legalnewsline.com",
+      "date": "2026-12-09T13:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdio.com/top-stories/klobuchar-bids-farewell-to-senate-says-minnesota-needs-her-home/",
+      "title": "Klobuchar bids farewell to Senate, says Minnesota needs her home",
+      "outlet": null,
+      "domain": "wdio.com",
+      "date": "2026-12-08T22:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sltrib.com/opinion/commentary/2026/12/08/opinion-last-thing-supreme-court/",
+      "title": "Opinion: The last thing the Supreme Court needs is a cold war",
+      "outlet": null,
+      "domain": "sltrib.com",
+      "date": "2026-12-08T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://theonefeather.com/2026/12/24/federal-legislative-updates-of-interest-to-ebci-citizens-dec-24/",
+      "title": "Federal legislative updates of interest to EBCI citizens (Dec. 24)",
+      "outlet": null,
+      "domain": "theonefeather.com",
+      "date": "2026-12-07T16:27:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.willmarradio.com/news/federal-lawmakers-inspected-appleton-detention-facility-friday-said-they-saw-brown-water/article_c70ac397-bb65-4b03-8d85-3aae08ef29ff.html",
+      "title": "Federal lawmakers inspected Appleton Detention Facility Friday, said they saw brown water",
+      "outlet": null,
+      "domain": "willmarradio.com",
+      "date": "2026-12-07T13:22:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.valleynewslive.com/2026/12/04/sen-tina-smith-delivers-final-minnesota-speech-senator-focusing-civic-faith/",
+      "title": "Sen. Tina Smith delivers final Minnesota speech as senator, focusing on 'civic faith'",
+      "outlet": null,
+      "domain": "valleynewslive.com",
+      "date": "2026-12-04T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.minnpost.com/national/washington/2026/12/she-may-be-retiring-but-she-stills-active-in-her-last-month-sen-tina-smith-wields-her-velvet-hammer-on-a-host-of-issues/",
+      "title": "In her last month, Sen. Tina Smith still wields her 'velvet hammer'",
+      "outlet": null,
+      "domain": "minnpost.com",
+      "date": "2026-12-04T17:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdio.com/top-stories/new-federal-permit-reform-draws-concern-from-fond-du-lac-band/",
+      "title": "New federal permit reform draws concern from Fond du Lac Band",
+      "outlet": null,
+      "domain": "wdio.com",
+      "date": "2026-12-04T15:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kimt.com/news/u-s-sen-tina-smith-delivers-final-farewell-speech-in-minneapolis/article_bf73e67a-c2bf-4d8f-a548-50a4b3b6b9b9.html",
+      "title": "U.S. Sen. Tina Smith delivers final farewell speech in Minneapolis",
+      "outlet": null,
+      "domain": "kimt.com",
+      "date": "2026-12-04T13:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.willmarradio.com/news/three-federal-lawmakers-to-inspect-appleton-detention-facility-friday/article_43a53209-0068-48ef-acb9-a2a6dcbd5b46.html",
+      "title": "Three federal lawmakers to inspect Appleton Detention Facility Friday",
+      "outlet": null,
+      "domain": "willmarradio.com",
+      "date": "2026-12-04T13:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://y94.com/2026/12/04/sen-tina-smith-to-hold-congressional-oversight-visit-at-dhs-detention-center-in-appleton-minn/",
+      "title": "Sen. Tina Smith to hold Congressional oversight visit at DHS detention center in Appleton, Minn.",
+      "outlet": null,
+      "domain": "y94.com",
+      "date": "2026-12-04T12:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdio.com/top-stories/tina-smith-delivers-farewell-address-as-senate-term-nears-end/",
+      "title": "Tina Smith delivers farewell address as Senate term nears end",
+      "outlet": null,
+      "domain": "wdio.com",
+      "date": "2026-12-04T03:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "title": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+      "outlet": null,
+      "domain": "cbsnews.com",
+      "date": "2026-12-04T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mankatofreepress.com/extra/tribal-nations-in-minnesota-object-to-permitting-reform-bill-headed-to-trump-s-desk/article_0f753b88-169a-4fa1-b7d4-ac66fe42b4c0.html",
+      "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump's desk",
+      "outlet": null,
+      "domain": "mankatofreepress.com",
+      "date": "2026-12-03T09:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.samoanews.com/local-news/bipartisan-bill-honor-deceased-peace-corps-volunteers-and-staff-introduced-us-house",
+      "title": "Bipartisan bill to honor deceased Peace Corps volunteers and staff introduced in U.S. House",
+      "outlet": null,
+      "domain": "samoanews.com",
+      "date": "2026-12-02T18:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://y94.com/2026/12/02/house-passes-the-american-affordability-and-jobs-act-to-speed-up-permitting/",
+      "title": "House passes the American Affordability and Jobs Act to speed up permitting",
+      "outlet": null,
+      "domain": "y94.com",
+      "date": "2026-12-02T12:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mprnews.org/story/2026/12/02/permitting-reform-bill-gets-pushback-from-tribal-nations-in-minnesota",
+      "title": "Permitting reform bill gets pushback from tribal nations in Minnesota ahead of Trump's signature",
+      "outlet": null,
+      "domain": "mprnews.org",
+      "date": "2026-12-02T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.pymnts.com/cryptocurrency/2026/senators-elizabeth-warren-chris-van-hollen-press-sec-drop-crypto-exemptions/",
+      "title": "PYMNTS | Warren and Van Hollen Press SEC to Drop Crypto Exemptions",
+      "outlet": null,
+      "domain": "pymnts.com",
+      "date": "2026-11-30T18:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://theonefeather.com/2026/11/30/federal-legislative-updates-of-interest-to-ebci-citizens-nov-30/",
+      "title": "Federal legislative updates of interest to EBCI citizens (Nov. 30)",
+      "outlet": null,
+      "domain": "theonefeather.com",
+      "date": "2026-11-30T13:52:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://afampointofview.com/warren-scanlon-pressley-46-lawmakers-renew-push-to-reduce-violence-against-individuals-with-mental-health-conditions-and-disabilities/",
+      "title": "Warren, Scanlon, Pressley, 46 Lawmakers Renew Push To Reduce Violence Against Individuals with Mental Health Conditions and Disabilities",
+      "outlet": null,
+      "domain": "afampointofview.com",
+      "date": "2026-11-29T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

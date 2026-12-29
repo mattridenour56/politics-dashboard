@@ -1,26 +1,16 @@
 {
   "id": "B001325",
   "name": "Sheri Biggs",
-  "generated": "2026-12-28T19:11:29Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Sheri Biggs",
-    "gdelt": "\"Sheri Biggs\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Sheri Biggs\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Sheri Biggs\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:11:29Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sheri+Biggs%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Sheri+Biggs%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Sheri+Biggs%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sheri+Biggs%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,72 +23,94 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001325.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001325.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1hRZlFyUmJ3T0pwcE9GTjRqYUNJQnljVGs3YzVEMmdFZnU0bF9uRDlWMExWbUVmeDBMQ25Zc0xNMGdlb3dEMUt2eXVZa1BGMDRLd1ZPa0JXQ2FFalR3LXk2bktDZGdxb19ZdE40VExoY09ZUks2XzhwVGlXMTlnT2wwMDM?oc=5",
-      "title": "Rep. Lucy McBath Disclosed More Than 3,000 Stock Trades",
-      "outlet": "NOTUS",
-      "domain": "washingtonsun.com",
-      "date": "2026-12-24T23:19:55Z",
+      "url": "https://www.foxcarolina.com/2026/12/28/rep-nancy-mace-demands-answers-after-us-strikes-cuba/",
+      "title": "Political leaders in the Carolinas react to U.S. strikes on Cuba",
+      "outlet": null,
+      "domain": "foxcarolina.com",
+      "date": "2026-12-28T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWjRHS0p3WXk0VEpoRWxCZHlFYXpLZFBOWEIzQXpHWTV5SzUyd2ZMcmZ3T3VMYVMzdVc3STNVN1VhRWRwLThyeHAtS3lyOGw3eFBaMEVYdTQ4YkdNaks4ckhObkVJRmg2dDktLTM5d0U0QnB4UDh2THJ6YWs1enhaaTRrckJlcnNybGpRN3UwdDRaRlc4eDFseldfcTh5V3pTVnZWRVJpV3hFdVBFQkpOSlZ3YXktTnhBaTlj?oc=5",
-      "title": "South Carolina sees a future in the F-35 fighter jet. It has plenty of competition.",
-      "outlet": "Post and Courier",
+      "url": "https://www.military.com/veterans-will-hold-16-percent-of-new-congress-as-record-13-women-who-served-take-office",
+      "title": "Veterans Will Hold 16% of New Congress as Record 13 Women Who Served Take Office",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-21T11:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.postandcourier.com/politics/sc-air-base-mcentire-f35-jets/article_131118b1-ac44-40be-a0a3-574742fca8a2.html",
+      "title": "SC's McEntire Air Base in running for F-35 jets in 2027",
+      "outlet": null,
       "domain": "postandcourier.com",
       "date": "2026-12-20T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORnJaeFRXWmFsZUxHUUdmWHRzNGZhcUNOVXRCd1locEQtNHlXVVR6YW5BNXZDOWdHM1BPZHdpZGpIc2NaRVFJemVyNjFjV2IybEV1VkpEVmxpZl94QnI0OEc2WEVKRlFpODdzeFRyWjJfeXh0SnY1cl92ZzdkT1pGeU1SVVF6em1zZ253NUVyTDZKeDhZbVJEZVFCZDZNbVRnY3YtLVRNMndQalRRSzNSenpuNWROcWF3RlZ6QnFvajV6Z043R0UwS0lzd3ZuR2pyWi1ialVR?oc=5",
+      "url": "https://www.southcarolinapublicradio.org/sc-news/2026-12-18/how-scs-congressional-delegation-responded-to-trumps-veto-of-epstein-files-bill",
       "title": "How SC's congressional delegation responded to Trump's veto of Epstein files bill",
-      "outlet": "South Carolina Public Radio",
+      "outlet": null,
       "domain": "southcarolinapublicradio.org",
-      "date": "2026-12-18T14:54:00Z",
+      "date": "2026-12-18T17:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWc3Uy1kbWJhRXZ0cUNjd1h6NWxTNm5KMndIaTVJVnAtcnN1WnRoUU9ob1cxUHhPaDQ2M0Z1elNZY0xQU2JOSG5NbVJPUzRBTEZscXY5am9reFFlZm16WmZmc2tLV25MNjBpOWJvNlVKSkR5ZkhPVVloUUh1WHZBbHlTcmVVN0NZNTQ1MG1ib3RhV2ZpWlItQi1vaERBdWlWUlhqQ3NIZk1PWFRfcEF6and4SEt3b3Z1N1lVUTJ6dkZuYnFXWkNhSWRKdVVJYzdzV256eXYwQ1Q?oc=5",
-      "title": "SC lawmakers vote to override Trump's veto of Epstein files bill",
-      "outlet": "Greenville Online",
-      "domain": "greenvilleonline.com",
-      "date": "2026-12-17T22:04:00Z",
+      "url": "https://talkers.com/2026/12/14/wcrs-greenwood-sc-celebrates-85-years-of-service/",
+      "title": "WCRS, Greenwood, SC Celebrates 85 Years of Service",
+      "outlet": null,
+      "domain": "talkers.com",
+      "date": "2026-12-14T15:46:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarín",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQanFoYkJwQTZYRFZRZTFESFVwX0VvNnV3ZHRLd0RsMlk5Zzh5eWotRXk5RVRGV2g4Wmxzdk8ydGZHSzZlYldCaHFwMGJ2b0NTYi1KU093bWIxY2R5djVIcy1lSlQ1aHkzRkEwV25MWWM0WHlVSFMtaTc3LXM5R3dNeVVmc0p4bU04TUN2ay1Zb0xTUEVxckliTEFTTlFhaXdoUFBtM2V3ajFJSUc2MzBBOU83YlBQUEt6Z3N4NlBuVU5VMTlRa2FQSHY0NWpLNEppbTFvSUxjYjFZaHpFbGRMOFk3U2VUOFZlZWZCLXdPbU5RYkU0N1IxWHlPazlMbWdNV1MtMVREeUZ3OHU5SDJJWUxhT3lidnRhR0xMX3FoNGdNZFhIV2hwR0xYVk1GWGQ3Ui1ScFMwcGIwZUlidjV1cUZKTDdHU2gxMEZsRENRVnJKUlNqXy1SR0h1NWp0bDducXFPRmxnRldxRWl6bVUyaWgtbnNKUVNuQ05QcnVqTQ?oc=5",
+      "url": "https://upnorthlive.com/news/nation-world/rep-sheri-biggs-says-last-minute-budgeting-in-washington-is-very-difficult-republicans-democrats-trump-administration-government-shutdown-funding-bill-senator-john-thune-house-of-representatives-mike-johnson",
       "title": "Rep. Sheri Biggs says last-minute budgeting in Washington is 'very difficult'",
-      "outlet": "KATU",
-      "domain": "katu.com",
-      "date": "2026-12-11T20:09:42Z",
+      "outlet": null,
+      "domain": "upnorthlive.com",
+      "date": "2026-12-11T20:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://townhall.com/news/amy-curtis/2026/12/01/gop-urges-rubio-to-veto-un-candidate-grynspan-responds-on-abortion-israel-and-un-reform-n2687249",
+      "title": "GOP Urges Rubio to Veto UN Candidate, Grynspan Responds on Abortion, Israel, and UN Reform",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-01T15:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/us-lawmaker-aims-to-stop-babies-being-flushed-down-toilets.html",
+      "title": "US lawmaker aims to stop babies being flushed down toilets",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-11-29T04:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

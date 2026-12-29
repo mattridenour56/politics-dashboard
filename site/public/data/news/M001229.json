@@ -1,26 +1,16 @@
 {
   "id": "M001229",
   "name": "LaMonica McIver",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "LaMonica McIver",
-    "gdelt": "\"LaMonica McIver\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"LaMonica McIver\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"LaMonica McIver\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:20:20Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22LaMonica+McIver%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22LaMonica+McIver%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22LaMonica+McIver%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22LaMonica+McIver%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,61 +23,171 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001229.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001229.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORTZrZVAtbFc1RnFWcDFaMWpxcnVMNVZhdDl3dUpVLTR2aGlWRnEwT1lKNm9ScWJVdGJKWm1fVHoxb3d6dWtOQUlyVkFSYjdvaUlTaTNvenlOT2ZxMkROWHhxaGdjMTZjTm5Zd3R2Vm1KRWpuaEhGeVUwYjM1Qi1fZDRBMk9qRm0yVWd6WHRyTURVOXByQUR2TkxfMTl6QVNVWEg3bWVNdG44UFVEZWZ6OFIyTDhvR0xGTDBYRkNnRUMwYWdIaHhBeHVRQlRQOUt5LVE?oc=5",
-      "title": "Watson Coleman: My last message to Congress is fight for working families, prove that votes matter.",
-      "outlet": "NJ.com",
-      "domain": "nj.com",
-      "date": "2026-12-20T13:00:00Z",
+      "url": "https://www.dailykos.com/stories/2026/12/26/800146860/community/evening-shade-resistance-rising-saturday-december-26th-2026-regional-edition/",
+      "title": "Evening Shade-Resistance Rising-Saturday, December 26th, 2026 (Regional edition)",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-27T00:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnBDbkFYZ3lGcVVWNFVZRmt1ZWF3c0RTWWVLc3BzTi1LYklsbnc0MjctcklBMXJwQXotdmtDYV9Ub1JLY1JyOGtUbTlTSmJ2SWM4UHhNaGo0NGFiRTYwS09fcGdmXzJlZHFtYWhYQTh0T1NLMWNUSGJRbmRzV3lNeTBTMmI0d09LRkxLUnVTWTdSeXd5WGc?oc=5",
-      "title": "Todd Blanche’s DOJ Squeals about an Immunity Appeal Delay",
-      "outlet": "emptywheel",
-      "domain": "emptywheel.net",
-      "date": "2026-12-20T11:23:08Z",
+      "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+      "title": "Jacky Liang subway beating hate crime question splits Democratic lawmakers",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-24T14:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTURMcUdpUjI0YV9LSS1IcllnV0JMMDlUV2lTNjc3WkFKYmJuQkZiQUEtT0Zqa2JGN0FfNnNSZWkwQXlmb0VScVhzMkFZZDBBTUZVRU9ib2VucVlpbE1jSWFRaVZBYUJaTG1qQWctMnhHSnZ0aC1zemZScmwwd1MxZ0hBZm5DcURhTWtmVnh3Smhod3Q5RS1mWG9MNVlMNXoxVUQzRDctckR6c0dMTE00WXpLd0RqZw?oc=5",
-      "title": "McIver, Menendez, Mejia Demand Answers About the Sale of Delaney Hall to DHS",
-      "outlet": "Insider NJ",
-      "domain": "insidernj.com",
-      "date": "2026-12-17T22:32:00Z",
+      "url": "https://savejersey.com/2026/12/matt-rooneys-2026-naughty-and-nice-list/",
+      "title": "Matt Rooney's 2026 Naughty and Nice List -",
+      "outlet": null,
+      "domain": "savejersey.com",
+      "date": "2026-12-24T14:35:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tdWx2NEtSVmtzQm8wRkFXYnEyaG9vcjlNMjBTQ2xORHBnbXB1TXAzWXVTYmJMT2hWRFRGUXdxdGQ5QmZ4NVlxUnhVNDJ6bGJoZy1DX1NiRjUxd2tRYjZ5Q28xNUxMNEdUNllRUE9n?oc=5",
-      "title": "Tracking retaliatory use of arrests, prosecutions, and investigations by the Trump administration",
-      "outlet": "Protect Democracy",
-      "domain": "protectdemocracy.org",
-      "date": "2026-12-16T08:00:00Z",
+      "url": "https://www.newsweek.com/trump-admin-wants-sell-red-cross-building-what-law-says-12850255",
+      "title": "Trump Admin Wants to Sell Red Cross Building: What the Law Says",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-22T09:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUVsS2VRbHZBZ2ttU2k0RmFsamxZbTVFOXJFa3lLbHFPNzZjUS1VNU1ZTm0tM05nczItX2dleXpSZ1ZWNEdLOGFWeWhjZjB2S3FvZDQ5ZWtEZ2VaYU5uYTNOUnVjS3hLOE42Tzd2TEkxTXpnOW5rei0ydXFhZHZhSVFfNVRESW1EWXItNHhrdi1nbWtFR0F3UzNIajJOU1liZ0JHVEdzbUFGTkY1bUhHYml2NGdzZWQ3MUt3?oc=5",
-      "title": "The district that ended Joe Minish’s career in 1984 has become decidedly Democratic",
-      "outlet": "New Jersey Globe",
-      "domain": "newjerseyglobe.com",
-      "date": "2026-12-11T05:11:11Z",
+      "url": "https://www.newsweek.com/ice-agent-accused-of-green-card-sex-deal-faces-more-claims-from-women-12834141",
+      "title": "ICE Agent Accused of Green Card Sex Deal Faces More Claims From Women",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-17T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/alternet-exclusives/trump-prosecutions/",
+      "title": "Top legal expert warns what Trump's prosecutions are really designed to do",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/haitian-ice-custudy-death-delaney-hall",
+      "title": "A year after a man died in ICE custody, his family is still fighting for answers",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-16T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/pregnancy-white-house-congress-alexandria-ocasio-cortez",
+      "title": "Bringing up baby … in the White House? AOC decided the US may not be ready",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-12T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/ayanna-pressley-touts-350-million-abortion-bill-as-love-letter.html",
+      "title": "Ayanna Pressley touts $350 million abortion bill as 'love letter'",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-12-09T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/ice-shares-delaney-hall-menu-as-it-denies-hunger-strike-taking-place-12808344",
+      "title": "ICE Shares Delaney Hall Menu, Denies Hunger Strike",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-09T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.esquire.com/news-politics/politics/a74641612/ice-social-media-monitoring-hunger-strikes/",
+      "title": "ICE Has Taken a Disturbing Step Toward Becoming the Real-Life Thought Police",
+      "outlet": null,
+      "domain": "esquire.com",
+      "date": "2026-12-08T18:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nj1015.com/delaney-hall-hunger-strike-retaliation/",
+      "title": "NJ ICE detention center hunger strike sparks lawmakers' concerns",
+      "outlet": null,
+      "domain": "nj1015.com",
+      "date": "2026-12-08T17:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.democracynow.org/2026/12/8/delaney_hall_jail_conditions_hunger_strike",
+      "title": "Hunger Strikes Launched at 8 ICE Jails; Detained Men & NJ Lawmakers Decry Conditions at Delaney Hall",
+      "outlet": null,
+      "domain": "democracynow.org",
+      "date": "2026-12-08T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/news/nation-world/delaney-hall-newark-detention-center-ice-purchase-homeland-security-geo-group-trump-20261206.html",
+      "title": "U.S. to buy Delaney Hall detention center in Newark, records show",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-07T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "title": "Democratic Lawmakers Demand Answers From VA on Understaffing, Diminished Care",
+      "outlet": "ProPublica",
+      "domain": "propublica.org",
+      "date": "2026-12-04T22:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

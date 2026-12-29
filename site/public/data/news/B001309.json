@@ -1,26 +1,16 @@
 {
   "id": "B001309",
   "name": "Tim Burchett",
-  "generated": "2026-12-26T15:34:25Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Tim Burchett",
-    "gdelt": "\"Tim Burchett\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Tim Burchett\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Tim Burchett\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:34:25Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Tim+Burchett%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Tim+Burchett%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Tim+Burchett%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Tim+Burchett%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,589 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001309.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001309.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nSS1ScFdfRmJodG55d3FUM2p3QUpqRUFRLUFJMGdqMXhTUGtRdUpMSE5zZm9OeHlzbVVuOUp5cGVKbXUtSWJwYmNldHpMQWFVUlA0TNIBZ0FVX3lxTE95RjZqeGZnM0kyQVBJTV9zY2pvdkxTMC1KWkJqZjhIRVlfeEdqS3pYZUF1ZDRQVW55aGgzMDJVMUk2YlBmM1M2dUdNMXlaLWxZNDZuNVZRYXhtcVpzenNWZl91QTNiZ2M?oc=5",
-      "title": "'We fumbled': Trump loyalist dismayed as GOP-controlled Congress comes to somber end",
-      "outlet": "Raw Story",
+      "url": "https://www.alternet.org/republican-party-cuba/",
+      "title": "Top Republicans 'want Trump gone'",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-28T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.chronline.com/stories/us-launches-strikes-against-cuba,414019",
+      "title": "US launches strikes against Cuba",
+      "outlet": null,
+      "domain": "chronline.com",
+      "date": "2026-12-28T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.arkansasonline.com/news/2026/dec/28/senator-sanctions-on-cuba-way-to-go/",
+      "title": "Senator: Sanctions on Cuba way to go",
+      "outlet": null,
+      "domain": "arkansasonline.com",
+      "date": "2026-12-28T04:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.yumasun.com/news/national_news/trump-cites-cuban-drones-missiles-as-threat-in-comments-to-fox-news/article_1ccabba9-0a62-5cb1-8f63-ed777d133c88.html",
+      "title": "Trump cites Cuban drones, missiles as threat in comments to Fox News",
+      "outlet": null,
+      "domain": "yumasun.com",
+      "date": "2026-12-27T22:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.spokesman.com/stories/2026/dec/27/gop-sen-eric-schmitt-makes-case-for-sanctions-on-c/",
+      "title": "GOP Sen. Eric Schmitt makes case for sanctions on Cuba, not war",
+      "outlet": null,
+      "domain": "spokesman.com",
+      "date": "2026-12-27T21:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/world-nation/story/2026-12-27/republican-senator-makes-case-for-sanctions-on-cuba-not-war",
+      "title": "Republican senator makes case for sanctions on Cuba, not war",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-27T19:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nzherald.co.nz/world/cuban-regime-is-shaky-says-mike-waltz-amid-fears-of-imminent-attack/T2LQ2TQECNGS7BRKF7XIMDTGF4/",
+      "title": "Cuban regime is shaky, says Mike Waltz amid fears of imminent attack",
+      "outlet": null,
+      "domain": "nzherald.co.nz",
+      "date": "2026-12-27T18:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nationalpost.com/news/republican-senator-cuba-economic-sanctions-not-war/",
+      "title": "Economic sanctions on Cuba better than war: U.S. senator",
+      "outlet": null,
+      "domain": "nationalpost.com",
+      "date": "2026-12-27T16:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/12/26/trump-aide-says-cuba-shaky/",
+      "title": "Mike Waltz says Cuba is shaky, isolated as pressure grows",
+      "outlet": null,
+      "domain": "chicagotribune.com",
+      "date": "2026-12-26T23:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theadvocate.com/baton_rouge/news/lawmakers-against-cuba-attack/article_560d1b8b-f725-50a2-9a76-c5bc85635cfb.html",
+      "title": "Cassidy, other Republicans don't want Trump to attack Cuba",
+      "outlet": null,
+      "domain": "theadvocate.com",
+      "date": "2026-12-26T22:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/politics/story/2026-12-26/waltz-describes-cuban-regime-shaky-isolated",
+      "title": "Waltz describes Cuban regime as 'shaky' and 'isolated'",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-26T21:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nationalpost.com/news/u-s-cuba-military-tension/",
+      "title": "Trump admin, U.S. military signaling possible action in Cuba",
+      "outlet": null,
+      "domain": "nationalpost.com",
+      "date": "2026-12-26T19:32:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
+      "title": "UFO transparency or political distraction? Critics doubt Trump's disclosure",
+      "outlet": null,
+      "domain": "aljazeera.com",
+      "date": "2026-12-24T22:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/24/republican-trifecta-closes-with-some-hits-a-few-misses-and-several-lost-opportunities",
+      "title": "Republican trifecta closes with some hits, a few misses and several lost opportunities",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-24T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://washingtonmonthly.com/2026/12/23/why-democrats-should-try-bipartisanship/",
+      "title": "Why Democrats Should Try Bipartisanship Now",
+      "outlet": null,
+      "domain": "washingtonmonthly.com",
+      "date": "2026-12-23T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/republicans-2678821000/",
+      "title": "GOP's power collapses as Republicans who deferred to Trump head for the exits: analysis",
+      "outlet": null,
       "domain": "rawstory.com",
-      "date": "2026-12-21T23:16:00Z",
+      "date": "2026-12-23T01:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON3hzcVY3WkJfc0VDX242V2thOWhIeGtyY1RWQVMxS29fcktRX2FvV0tuYnJpMGFFeXdkVjM4NmZiZGt1TUxlVXR6UWFCZjZrY1FyOGNUSGUzanBFTnZqY0dxYTVLQWJxU2ZJUVNlRHM2dDBKbjBqdjRJWVdZV3BNZzh6RHppcU1LaGtaVGc0SXRYYUJxMVBnOVlUQ250QWxudjJvUjdWWG4zVG1wZEU0clRNS3h2Vm1yaENiTnZCZU5WZlI1TXc?oc=5",
-      "title": "Tim Burchett is bound for the Senate, dadgummit | Opinion",
-      "outlet": "Knoxville News Sentinel",
-      "domain": "knoxnews.com",
-      "date": "2026-12-21T22:12:00Z",
+      "url": "https://www.rawstory.com/raw-investigates/trump-veto-2678805140/",
+      "title": "Sewer rat Trump has a last slice of moldy cheese gripped in his desperate jaw",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-22T11:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlNdjcxSmhSSkJfakx4dDRvQXVscTdIaFNzVWNQZWx4Qm9COEctT0poQjJNRnpkN0FJZnZnaTFOUl9SR0VWMGtGZ3dKc0JEU0xaR2h3dUdsOV9LTmlweGZmYlBsSDVmdVJTYk9nVzFtWmw4ck9IQXpWR1JUS1EzZm5NUzJldU91OXZJNjZIVTFOdGNiTWF0QXI0QWZWRVJaaVM4d29ET3ZrNHZLMnhrdG13anFOQlo5MUJPSQ?oc=5",
-      "title": "Rep. Lauren Boebert (R-CO) Speaks About Her Resignation From Congress",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-21T21:51:47Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObS1zVnlReG1Mdmc3RExaa3Q3TUx0WjVIVVNCVDFjckVUbDVlZUVDcTFkQmZ4YlRWWmhlT3laN3VuU1k4a1k5c3dRZ0VZQzAxV3hpODcycmU0RE01TjhmRTVRM044M25HcmFuUk9paWJPRVd1Um00djJmM3dIenJmanBiSjRSXzhjNldVUmRDd0J1ZmdHTkhaVkdQU3U5RGVSUkswQXY5T1plaWRka0E1dzRzZw?oc=5",
-      "title": "Rep. Don Bacon (R-NE) on Final Day of Voting of 119th Congress",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-21T21:45:29Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQm1pWE1VRHRIUUNQMkRkVnVBeGUzamoyaWVDN2JkWngtSVZHQ2RGRnRpT0hWNWl1YmNYZGJBeXM0ZERRQmx3bmNVLVJCR3BWTWxzRGdZZ2JhbE15YVM3dDdobFNLV0tYV3FUbEQ2XzcybTF1Y21LTVJHLTVsLWdrdkNNRzBNNmJTa0RoX2VzN3pxU09hODZybDRSY2JoZ3JQanN6b3JuVmt5c0M2SGozakNxdlVpTFE?oc=5",
-      "title": "Rep. Tim Burchett (R-TN) on Final Day of Voting of 119th Congress",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-21T21:13:35Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHVvRzdtekJDbFdBWVFUeWVBNnVqcUJaZ0RuQ3pBb2N4eEMxUEhrQ2w0OUdEUHQ3MUlOVGtiS0NMMlhnLXRVMWtMOHMwTGxQTlgtRWR2b241RHRoWmZDQUJkSWNsU1RKdC1fN1hRRDl2clNZd1h4T2pOM2VMWDJGLXp5bzM2aFVGZmNyaEFPTnF4bzJNeG5DdTk3bEFWTEM2N1ZKT3VobFN5akhRempZSVpxaGI?oc=5",
-      "title": "Tim Burchett, U.S. Representative, 2nd Congressional District, TN, visits 101.5 FM, 3 p.m., today",
-      "outlet": "Talk-N West TN",
-      "domain": "talknwesttn.com",
-      "date": "2026-12-21T20:52:53Z",
+      "url": "https://www.theamericanconservative.com/massies-populist-grand-finale/",
+      "title": "Massie's Populist Grand Finale",
+      "outlet": "The American Conservative",
+      "domain": "theamericanconservative.com",
+      "date": "2026-12-22T05:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMVE4aWtEdHUxVEMtTG8xaEVfZGdWSG05SDIyNU9YSF91c1pDUlFQdzZuM0RaeU1kQ2s3aTRjekNuY1ZLN04tT2MzT3NmNy1qZ085aU50Nk1XT3hxSWJWaTVJc3RseHM4b1JtX2FhNWJoeUdYdHNscm5RNWNaVy1mVUhIU0N3MFBPTHJfZDVTcDN5cW9qdHdSNHdYckNaZHp6Z01Icng0NHNuSlVVU1oxT0t5a0pIUVl4Ulk1czNhdGlnd3M5cU02VENsZmhjdk5UZVVzNzRtelVfaE9HdXV3bm1QaHQ4UkNaWDc4SHRWZkFZTmM3Skp1R1RzcmlLVHFJaWRYZG1uaDVSME00MXc?oc=5",
-      "title": "“You lost 415 to 5”: Thomas Massie trolls Donald Trump over losing Epstein bill veto as President mocks Massie’s seat loss",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-21T10:37:11Z",
+      "url": "https://www.rawstory.com/tim-burchett-gop/",
+      "title": "'We fumbled': Trump loyalist dismayed as GOP-controlled Congress comes to somber end",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-21T23:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRjlkQXZsNEx6X2pPWkVSZGxOZEZtWTZ4aVpueEM0Z3YwRFYyVXRGTnJMUkloRE0ydnhoRy1kb0RJZ2VmUUJUcDhub3M5VTNmcmNrd1FWU1RZclRPSDFzeE96dlA5TlN1Q1pjQUc2alpyYnczUHF6X2tISVNnXy1selVpMDBJd19nZHdMcFJxWU1oSDlTd3hFTjVXbFpDSzBtdEZJOFA5d0RtODFna3NKbmlYTGQ3dkJ0d2k0V19kRno?oc=5",
-      "title": "Rogue Republican Thomas Massie pours fuel on Melania Epstein fire",
-      "outlet": "Daily Mail",
+      "url": "https://newschannel9.com/news/local/burchett-warns-tennessee-could-turn-blue-says-gop-must-reach-younger-voters",
+      "title": "Burchett warns Tennessee could turn blue, says GOP must reach younger voters",
+      "outlet": null,
+      "domain": "newschannel9.com",
+      "date": "2026-12-21T19:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.odnako.org/trumps-veto-of-the-transparency-bill-in-the-epstein-case-congressmen-i-vote-to-cancel-it/",
+      "title": "Trump's veto of the transparency bill in the Epstein case. Congressmen: \"I vote to cancel it\"",
+      "outlet": null,
+      "domain": "odnako.org",
+      "date": "2026-12-21T17:08:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-16383877/Rogue-Republican-Thomas-Massie-speculating-Melania-Trump-Epstein-files.html",
+      "title": "Rogue Republican Thomas Massie says he's 'speculating' that there's a Melania Trump bombshell in Epstein files after first lady challenged him to find evidence to back up his 'baseless lies'",
+      "outlet": null,
       "domain": "dailymail.com",
-      "date": "2026-12-20T19:17:41Z",
+      "date": "2026-12-20T19:17:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdnpSX21VbzUxVlJ5TkdIaURNcS1sbHQ0bXROMHh2ZVk0ZGl1M3lnNzVPZnhGeFFfN2QwOTBvM2N3UVZORTdjRXRpM0tHSTBGQzB0RHJ5aWhHdHJSMzhvb0ZzbW1vU2ZqaXpCZGpzTHd0UmM0ZG11X1BqeUtCN1Zud0h2VmlfMXNfNk5ISjZFclVHaG9hU1EzeXduZnhMeGRTLWNWWWFFdWFYMENmMERRQVFHcm52WHVwYU9xeEZSQWRkWnoydnFyWUdtR2NOY0tOMWMzWDRKOA?oc=5",
-      "title": "GOP senators 'aching' to defy Trump as insider reveals rebellion now 'seems easy': WaPo",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-19T19:37:45Z",
+      "url": "https://joy.org.au/saturdaymagazine/2026/12/sat-19th-dec-2026-bruce-wolpe-non-res-senior-fellow-united-states-studies-centre-university-of-sydney/",
+      "title": "Sat, 19th Dec, 2026: Bruce Wolpe Non-Res. Senior Fellow, United States Studies Centre (University of Sydney)",
+      "outlet": null,
+      "domain": "joy.org.au",
+      "date": "2026-12-20T09:24:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWZFNDV2YjA1Rk14dXZrSS1nUVd4Y3pNMGZ6bXRuRkZhWThPaHZYc0lldHktTjVzV1VrRTNhVEJiNGF2aU5NREYtRDgyLTNzMnJyVnpMaS1SWW9CVXoxSkNGRFpvRW5SbFdGWFlZeDRuNS1WZVBNTjBYWkFPRzIxSnVjLXFKWjZkS2QzWkdvZw?oc=5",
-      "title": "‘Embarrassingly dumb’: Republicans rebuke Trump veto of Epstein files bill",
-      "outlet": "AOL.com",
-      "domain": "aol.com",
-      "date": "2026-12-19T17:43:08Z",
+      "url": "https://www.dailykos.com/stories/2026/12/19/800144359/community/magas-new-crash-out-the-epstein-veto-2-0/",
+      "title": "MAGAs new crash out: The Epstein Veto 2.0",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-19T17:11:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtbk55dlVDZTJiLXNaN00zYjFMRF9kQ3gzSUNpczlmTWw1VGMtejJVR2xzS2xUQnViMEpDUFJ2SE90Zk94MGh1YU1nZElqN3BqbGdySmdQSjAxSzZkUWtYVTVhZjMxMzFna3A5V1hJNDAxU3dtTEt0Sw?oc=5",
-      "title": "Tim Burchett Warns Tennessee Could Turn Blue, Blasts Redistricting",
-      "outlet": "The Mighty 990",
-      "domain": "mighty990.com",
-      "date": "2026-12-19T17:08:19Z",
+      "url": "https://www.dailykos.com/stories/2026/12/19/800143471/community/14-reasons-this-was-the-worst-week-for-trump-and-the-best-week-for-us-gnr/",
+      "title": "14 Reasons This Was the Worst Week for Trump (and the best week for us).. .. .. GNR",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-19T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlo4QW1tOXpVUkJQdjhxd3dBQm80aHF0b1NpazZtZjFMelFJanFGcUJQTHR6NFNEMlltRW9tdUUySXhOOXdEME5iTnNDZkhCN291ODJ5WGZaNlJoNnl3Q1pvay0xR2xwRXN0NHIyVkZRVExyNnVZOGswZXlqcWQyLVFHWm1uSVUxZndR?oc=5",
-      "title": "Even Republicans think Trump has 'lost his grip' on the party: 'Turning point'",
-      "outlet": "Indy100",
-      "domain": "indy100.com",
-      "date": "2026-12-19T12:37:10Z",
+      "url": "https://www.dailykos.com/stories/2026/12/19/800144258/community/abbreviated-pundit-roundup/",
+      "title": "Abbreviated Pundit Roundup: The mainstream press can't stop writing about how bad Trump's political position is",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-19T11:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTU56N0VxV0RaaThRMHBFOEZ1OUk0NFdYUTZaUVg3QWtrTnAzaHZRN3l4ZExTVHhOeS1GN2tWSnZfaS16a3dhM0tfQ1FGZEpiTnZoQ2ZsWE1LY0d3akNsY0p3ZGR1aUtTbWxPaFBoMGNubFBoU1lkMlJiVVFaeEdxeWpLUTJoQlV3TnFkZTFTNnJ1cThBNTZyMGxJVlNhLWJuU2tjM25WZFFzOTNWUXByb1lvZGU2dmV4Z3pjQ21n?oc=5",
-      "title": "House Republican Sounds Alarm: ‘No Question’ Tennessee Could Go Blue",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-19T01:38:00Z",
+      "url": "https://www.hindustantimes.com/world-news/donald-trump-s-epstein-problem-isn-t-going-away-101797647429613.html",
+      "title": "Donald Trump's Epstein problem isn't going away",
+      "outlet": null,
+      "domain": "hindustantimes.com",
+      "date": "2026-12-19T03:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPUV9mYmRSZnRPdTVXMm1LSlAtWDc2NnZEUW5zZTJjT21QSU1BVVRPZEJCRDRpNHJJNjY3T3RIQVFGVmN4UVpyNnpIR2VHUmRMdFRQR1pWN0tXXzl0Z3k5UEl1TGxReURndXpsRWk1cnNUclVoaWQ2aWwyS3BhYWFjeWFIcE42dGFNUDI0bmlIVGE0LXBrN1lKdi1XSTRiQTJ4QjBlMWR0N3VhczhaZFpHTWU1bzNCemVUTVc0TGlBVjNoRTMyMS04VDAweDA0d1dQZzhtUEtqT2c0TDJlcS1hN2FqeEZXWXZyZExTUlpGZjh5WXZESExQWF9RNVZEdGZ4U1NrQVF6Z2FfRi1TYWRYWTZac0JXT084Sk4tZFR6ZGllX0U0SmtMcFFWTFprT2w4T050djZQQklGc3VJV28yRGpUcDNlNF9HZGJiOEs3cm42SGJDbDJlcjRKdnA3dXRCcHVINzM1REZBZGdzTE15MUZSS0k1UXBzRzVTQ2sycFFRN1I1SnpjeGFNdFhEUQ?oc=5",
-      "title": "Elon Musk’s X suspends ‘The Young Turks’ host Ana Kasparian following an exchange with conservative radio host Sid Rosenberg, prompting former Republican congresswoman Marjorie Taylor Greene to defend her: ‘This is absurd’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T23:48:22Z",
+      "url": "https://www.thedailybeast.com/donald-trump-80-makes-stunning-claim-about-gops-jeffrey-epstein-files-revolt",
+      "title": "Donald Trump, 80, Makes Stunning Claim About GOP's Jeffrey Epstein Files Revolt",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-19T02:08:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFB4NElnRnlrcS1xOTNjT01PUHJJN1dzQWxNUlVjY1ZOUVdhMHlnLTNQYW5HSlpZTGM2ZzI4elFZVlJxYUV0UGFNU3o2WElQalFBTW1uNXdRaVVJVUs3XzZpOG5ZNENxUHZDTUdyREd5eWRlb3htamxTT2RWRTdCMTRCcGN2QjNHMHlERUlWVzB2QzRqSFVtVVdydWdoeWlrTUxlc2hUWTdDb0FOYnRWWUdtSDNjSGNMaDBTTEJYUQ?oc=5",
-      "title": "'Oh Ho Ho!' Morning Joe Cheers Trump Clash With GOP Over Epstein Veto",
-      "outlet": "NewsBusters",
-      "domain": "newsbusters.org",
-      "date": "2026-12-18T21:45:26Z",
+      "url": "https://newsroomamerica.com/a/8KwOB2UU7KVG4k6fvne0cZHwAbQ/the_house_voted_415_5_and_the_senate_98_1_to_enact_the_bill_without_trump_s_signature_the_first_veto_override_of_his_second_term.html",
+      "title": "Congress Overrides Trump Veto of Epstein Files Transparency Act II",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-18T23:27:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXRvMXcyVjlkNWQ2MmtUNzhaZkxlelVpZUF5Zml4WFU0UnlBNi1vcV9PTGNuYzVLYmNfM1JUX2JLa1RZaFlMeExpTUMzN3RlV1VObkpWVGFaNFZqbkRIWnlOSEM0bEhkTm5mWG1MajFGd3NnZDJsT1VkNTl1YnZnQUZESDZKLVRuUDE0RVF1cHBBMU0zN210UkJxb2FjZw?oc=5",
-      "title": "Congress Overrides Trump's Epstein Veto With 255 Republican Votes",
-      "outlet": "upday News",
-      "domain": "upday.com",
-      "date": "2026-12-18T21:20:19Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+      "title": "Republicans nearly united in condemning Trump's veto of second Epstein files bill",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-18T22:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKQlNQLUlOLThhLVlIOU8yaW5iaWE3WExFYkxjTDN4ZUZRdTBmOWFFRW5CZGxWM3k3QkZfbDd5c2NCYVVhR01OazI5MmI3Uno3?oc=5",
-      "title": "Republican Revolt Deals Three Blows to Trump in Congress",
-      "outlet": "شبكة يافا الإخبارية",
-      "domain": "yaffaps.com",
-      "date": "2026-12-18T19:05:42Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXY5LW9GS1JJMUwxeGhWMVB5dkFMb1RqWnBXaHpQcmNORWRUd1lpdGYyb1BJY1Q1VVZUZXFfNjEyakItckpRVDhtUHI0TjlvZE5rSkZ4dUxxS2FSdnR0Y3BwdHAxV0NqLUJzVzEtSW1IbXJxbHI4MUhkVDhiREc4SHIyeXBiTVFPOXdJ?oc=5",
-      "title": "EXCLUSIVE: Donald Trump 'Feels Crushed' by 'Never-Ending' Jeffrey Epstein Files Scandal",
-      "outlet": "RadarOnline",
+      "url": "https://radaronline.com/p/trump-aide-natalie-harp-tried-to-sway-gop-members-before-veto-override/",
+      "title": "Trump Aide Natalie Harp Tried to Sway GOP Members Before Veto Override",
+      "outlet": null,
       "domain": "radaronline.com",
-      "date": "2026-12-18T16:41:54Z",
+      "date": "2026-12-18T22:10:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2p5a3NLVWJJbGpGSE9tT0FWaFhkUTRzcUdBWDRkREZya2NnaXB6U2lzbU01QXlQaVZIMFFyckc4V21nNFUtQWx4UUtsYTFnWTV6UUZ5TXVCaWgxVzBobS1lTDVEd1djeTFkVHRuZ1hFOGI5amZ6Zi1JZS1aMG1PYWE3RGQtVkFlLWhwLXpfLWxXczFENTJJbmllR293QXFBU2gwcEpLekJyOWdPcWVURk1sUXpBTnJlcUE?oc=5",
-      "title": "GOP Rep Tim Burchett Admits New Epstein Law He Backed May Be ‘Unconstitutional’",
-      "outlet": "Mediaite",
-      "domain": "mediaite.com",
-      "date": "2026-12-18T16:03:00Z",
+      "url": "https://www.themainewire.com/2026/12/senate-passes-pork-filled-farm-bill-allowing-foreign-adversaries-to-buy-farmland/",
+      "title": "Senate Passes Pork-Filled Farm Bill Allowing Foreign Adversaries To Buy Farmland",
+      "outlet": null,
+      "domain": "themainewire.com",
+      "date": "2026-12-18T18:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONWFjVEVZQm1nQ3RPTGhNZ2t2VFZ3TTJDZEdkU2hDTUJxTDk5LUNFMUxDTGI5MjhJXzB6TTJFZmgwWXBGYW5hRHdBYWlJSWJ5TmNIOHc5U2JXbkVJbEFkVTNNRU1wSDZJVlNTN21uakt1eXVpdDUyWVVnakdIcUFmX21Eakc4N2xWRkVKVVRfYWVudHQ4R0JlVDlfX3RxR3M2dlNKSDlfaVNfOXVRejUxX2w2Qlp4VzJFTzlrbmNtMDJFN0t0Z0x4dWdpZjl0aVlWVmt0NGVwd1VsMEItV3FMbzRpNnhfdEctMGJIbG1LVnhEVEhpMjBOLUpwM244V0VsR3QyLVJuUXFGQXpvcGZ0aE5UQWtnZw?oc=5",
-      "title": "“It’s just beyond disgusting”: Republican Rep Tim Burchett slams Donald Trump for blaming survivors to justify Epstein Bill veto",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T12:30:11Z",
+      "url": "https://www.zerohedge.com/political/conservative-expert-claims-senate-republicans-would-convict-trump-if-impeached",
+      "title": "Conservative Expert Claims Senate Republicans Would Convict Trump If Impeached",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-17T23:40:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWxKNnluNnAzZXRKWHpYOHRvWDkzb0xZdUxCa2dLWWktem9vNzNUYXVrX1NpTWNtcWhLaWJtSEQ2ZkplQ00teWd0SVVQVVphTjhqU2F0ak10UzRvLVM3V3JnSExkb1BFSzRoSklwY3BmcV9Xd1ZTR1FZOWpvTS1iem5wdUxadVhxTnVqcG9acHJXMlI1WjUxbw?oc=5",
-      "title": "Republican Congressman Who Called Trump's Epstein Veto 'Sickening' Votes to Overturn It",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-18T08:15:02Z",
+      "url": "https://www.alternet.org/donald-trump-rubberstamp-gop/",
+      "title": "Trump's 'iron' grip on the GOP is dead: NYT reporter",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T23:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNREZZdXhTNnlDZjQ2UjMwdmVLYUZrRjNLSWpMVXFPdy1zb01mbXpTSE9uVjUzcTBhQ0xuTmdUbG9FWUZTdFZFcVNFNlYzcjNMR3hIYVF3V3pqbGp3SVhNemJQekE4ZjFjeHFQc1oyWGtqOVVoaWtRYUhhWG96M2ZMQ2dIOFdEaTFsd3NvdFRDaWVMdGx1TlZVYzc1ZUF5MHZsTHBKSHlTSnhfaTZvcnlpLV9XV3Z5ZmxmVEtaaU9lZ2FxYkU1?oc=5",
-      "title": "Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto",
-      "outlet": "TheWrap",
-      "domain": "thewrap.com",
-      "date": "2026-12-18T05:30:58Z",
+      "url": "https://kaieteurnewsonline.com/2026/12/18/congress-votes-to-override-trump-veto-of-epstein-files-bill-in-major-act-of-defiance/",
+      "title": "Congress votes to override Trump veto of Epstein files bill in major act of defiance",
+      "outlet": null,
+      "domain": "kaieteurnewsonline.com",
+      "date": "2026-12-17T15:47:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OZmxRWFRZVWE4cUoySFVXenBEazN2M3JpX1ZDc2NxdElPdFBZM1RMWF9USDhzalQwVTN0X0tJenBtbFNpWldkem9jcFdpa3FrYWNMRTNpRHNTQ1oyVDZyaWJpbDlQZVVNVjFoenl4Y29DRl82aGlkdXlOZHhWREU?oc=5",
-      "title": "Jimmy Kimmel Predicts End of 'MAGA Fever' After Congress Overrides Trump's Veto",
-      "outlet": "AOL.com",
-      "domain": "aol.com",
-      "date": "2026-12-18T05:23:00Z",
+      "url": "https://www.thedailybeast.com/maga-republican-tim-burchett-declares-trumps-grip-on-gop-dead",
+      "title": "MAGA Republican Tim Burchett Declares Trump's Grip on GOP Dead",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-17T12:24:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcElZaHRiODJaRl9mQ3V6T3ZLWjB5MFR6OTc1Wlc2cTBmNUtTLW5jWWhRUlh1TUV3TWN2WENNQXdhdm5SUXJRUXhGTzZRRlpwbUZ3amgwc1NmM055V09NNUFwVU1xbTlVTmstRFBKdE1oLUZlTlpndGtLbHVWT0VfMGNkc0x6MGxkOHhjTWtpczhSR2tQcmJaSnFIYS1OXzYtd0Y0TGlqTVlhX0E?oc=5",
-      "title": "Trump's political power over Republicans waning",
-      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "domain": "abc.net.au",
-      "date": "2026-12-18T03:36:41Z",
+      "url": "https://www.newsbusters.org/blogs/nb/mark-finkelstein/2026/12/18/oh-ho-ho-morning-joe-cheers-trump-clash-gop-over-epstein-veto",
+      "title": "'Oh-ho-ho!' Morning Joe Cheers Trump Clash With GOP Over Epstein Veto",
+      "outlet": null,
+      "domain": "newsbusters.org",
+      "date": "2026-12-17T09:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkhTRUhOaTU3TFZweVpaNGtlZHRIbjdrVGMwdC1aUDk5bU1QMUdTUzJhNHYxMXNnWGE4Sk1wWVFILW1wckx5STVtSVRLYzhDcHJlT2JtYW1FeXJLUlhRV0k2R2lsXzdkZWdaY2dSWHZwTDRmUjJQb0wwNEZQV2FNatIBiAFBVV95cUxOUU9qTnIxbHBkUWZqZUgwbVVoM1dwVzBpUUwwd09SUF9ZcHFsRW5uM2FqRmNMb0txTWpDemp6dXV4SUFTS3JpQ2o0MzZTRThSUzJIX01kSkFjaWxoSXFyRnRrSXdpY29MM0lzSnVfUHQ0el8zbGstNHdOdkl2ekE0MmNvWE82bzNW?oc=5",
-      "title": "Congress defies Trump on Epstein files",
-      "outlet": "The Express Tribune",
-      "domain": "tribune.com.pk",
-      "date": "2026-12-18T02:27:21Z",
+      "url": "https://www.fitsnews.com/2026/12/16/news-release-nancy-mace-delivers-farewell-address/",
+      "title": "Release: Nancy Mace Delivers Farewell Address",
+      "outlet": null,
+      "domain": "fitsnews.com",
+      "date": "2026-12-16T21:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRmRmS1V2WS0yTjZzaFhKbFkxbXNYQnk5RFJ3aEM0aGptZEdOcnBqM1Jldlh1RXowb05oWXBkQ0I5TjJRd0JXdVdwZXY3Y05vM2hMZmp5S0hfWUE?oc=5",
-      "title": "What happens with the Epstein files now that Congress overrode Trump's veto?",
-      "outlet": "BBC",
-      "domain": "bbc.com",
-      "date": "2026-12-17T22:41:23Z",
+      "url": "https://thenewamerican.com/us/politics/congress/defense-bill-stalls-as-four-republicans-cite-ukraine-imf-money/",
+      "title": "Defense Bill Stalls As Four Republicans Cite Ukraine, IMF Money",
+      "outlet": null,
+      "domain": "thenewamerican.com",
+      "date": "2026-12-16T19:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3dZd0c2dFJMbzZJZVdUV2JXekN1QmwyWEFsVlZRdTB5Nkp1OU9iNDZhU1VxeGJoTVozNXBQc3Bfdi05RnRDQzlxdmdOOHhhcWtMVFMzX1ZITmRmUFdHS041bHo4Q25EZjg1YkxpeF9lVTBGQUhEQjZUd3hfQUVxX0VMdGJKMHU2V2pYa085SnQ1NVplRlE?oc=5",
-      "title": "Rebuke After Rebuke of Trump Reveals a G.O.P. Rebellion in Washington",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T20:36:04Z",
+      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
+      "outlet": null,
+      "domain": "nakedcapitalism.com",
+      "date": "2026-12-16T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRQ05XVkYxQUpoMDhHaU1zd1VfbTViMW9wMUxjVk9uTWlBakx4TzFKc3NjZDM0MXB4UVZaT2RDZkFtcUM5SzZZR0pmOFRzRGc3VzdtNGoxbkZvNUZtLVpDMEhxVHYzRDRVc3JfOHdIZzFibEh5YWRN?oc=5",
-      "title": "MAGA Rep. Tim Burchett Turns On Trump In The Most Vicious Way Possible",
-      "outlet": "Yahoo News Singapore",
-      "domain": "sg.news.yahoo.com",
-      "date": "2026-12-17T19:26:38Z",
+      "url": "https://nuclear-news.net/2026/12/21/1-b1-1-15-trillion-pentagon-budget-without-restrictions-on-iran-war-fails-in-house/",
+      "title": "$1.15 Trillion Pentagon Budget Without Restrictions On Iran War Fails In House",
+      "outlet": null,
+      "domain": "nuclear-news.net",
+      "date": "2026-12-16T18:32:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSldDZ29zcENwVS1RQkFUclRLMVFQNm81ZlY0TG1jcHlqblV6ZGNGSUZoakUwRVExMEdMSkVjQW1CRERoc0ZDa0NXWERselRMaUVQWXBPUEQ4RXRHWWN4TUpJcVlKb3dYMjRjb09fMU5hTkZEWXJzNFp1TmF2TWs1eVdjRlNMQjl4RFA0SHZCTnM2UW9TdTRRaQ?oc=5",
-      "title": "‘Disgusting’: MAGA Rep. Calls Out Trump’s Blaming of Epstein Survivors",
-      "outlet": "MeidasTouch News",
-      "domain": "meidasnews.com",
-      "date": "2026-12-17T18:59:04Z",
+      "url": "https://www.washingtonexaminer.com/news/house/4835512/four-rebel-republicans-block-ndaa/",
+      "title": "Who are the four Republicans who joined Democrats in blocking the NDAA?",
+      "outlet": null,
+      "domain": "washingtonexaminer.com",
+      "date": "2026-12-15T23:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlFBX24zeFRtZGZGcmxNN2FiWWNSeGZzOUpiZkZEbHZWclNRa2hSRXlNRzMxelcyU190N19xRXhzczI3bHpvSDllTEhINHRJeXdNQlRnQmVsY2ZPbmZuTW5NNi1kU3RLYTVMMTFnaHhTYmNSbGFwN1Q3enFNdk9KVEx3MHp3QVgxLUk2ZVRRNjB0cVpCVGw4?oc=5",
-      "title": "Donald Trump’s Own Republican Ally Calls Out Epstein Veto — ‘Disgust’",
-      "outlet": "LittleThings.com",
-      "domain": "littlethings.com",
-      "date": "2026-12-17T18:37:53Z",
+      "url": "https://www.wyomingnewsnow.tv/news/national/u-s-house-fails-to-advance-defense-authorization-bill-for-second-time/article_3acc1703-c516-5b42-aac4-9583f05a947c.html",
+      "title": "U.S. House fails to advance defense authorization bill for second time",
+      "outlet": null,
+      "domain": "wyomingnewsnow.tv",
+      "date": "2026-12-15T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTEwOVo3T3Q0WV96dTE1emlWdlpVOXVHcmI2Wnctek1nLVdyZXlOSGpXVmhhUE9HQU1aT25LZ3E1N0VqbHFtRnVodV9NbjBFdTdsLVNWTFBtU3J0T1ZjOVpFZ0d1SkQtLW5MNzlEeDdFenVpTmdoaDhuSldfeHRCVjJEQWJCQ2RMV3ljdjhmd1ZlYnYtcVk0LWUzdFNPaGNHM002d1poNXpCQnBpWld4ZEJUY1RqbTM3djJNVDltVF9kQQ?oc=5",
-      "title": "‘Demonic activity’ | Tennessee congressman delivers passionate remarks ahead of Epstein files vote",
-      "outlet": "WSMV",
-      "domain": "wsmv.com",
-      "date": "2026-12-17T18:33:00Z",
+      "url": "https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html",
+      "title": "Once again, procedural vote on defense policy bill fails in House",
+      "outlet": null,
+      "domain": "stripes.com",
+      "date": "2026-12-15T22:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTFLM3BwZi0zZURDY2FEU3NBZkVicC1Ca0FfTExOMFJTS2dmN0kxLVdqejZmZllsX2MyamtneVJ6U3ozb29uUzVSUTFfbVE3OHZyeWplUElOVF84RmpiQnliRWdRWE5vU0JJaDNONTRlVW9lNmhMZ3cyY1FtaHR6NDRlZUNXbHM0Mkh1UnhfT3laNkItSkFTSTNnWDlyQWI4QlNIUmV3elpIcG9LRUVCYQ?oc=5",
-      "title": "Rep. Tim Burchett (R-TN) on Epstein Files Bill Veto Override",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-17T15:55:22Z",
+      "url": "https://www.newsweek.com/donald-trump-faces-revolt-from-key-conservative-allies-over-fisa-12827928",
+      "title": "Donald Trump Faces Revolt from Key Conservative Allies Over FISA",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-15T18:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thehayride.com/2026/12/crouere-gop-gave-away-the-farm-in-pork-barrel-bill/",
+      "title": "CROUERE: GOP Gave Away the Farm in Pork Barrel Bill",
+      "outlet": null,
+      "domain": "thehayride.com",
+      "date": "2026-12-14T14:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wisconsinagconnection.com/news/house-of-representatives-passes-farm-bill",
+      "title": "House of Representatives passes farm bill",
+      "outlet": "Wisconsin Ag Connection",
+      "domain": "wisconsinagconnection.com",
+      "date": "2026-12-14T14:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/11/senators-governor-appointments-klobuchar-blackburn-tuberville",
+      "title": "3 senators are headed to governor's mansions: What to know",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-12T00:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thefederalist.com/2026/12/11/the-farm-bill-is-republicans-last-act-of-cowardice-before-they-slink-out-the-door/",
+      "title": "Farm Bill Is GOP's Last Act Of Cowardice Before Slinking Out Door",
+      "outlet": null,
+      "domain": "thefederalist.com",
+      "date": "2026-12-11T18:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.irishtimes.com/world/us/2026/12/11/alexandria-ocasio-cortez-im-not-just-a-woman-im-a-woman-who-throws-punches/",
+      "title": "Alexandria Ocasio-Cortez: 'I'm not just a woman. I'm a woman who throws punches'",
+      "outlet": "The Irish Times",
+      "domain": "irishtimes.com",
+      "date": "2026-12-11T09:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/national-international/house-passes-bill-ban-stock-purchases-lawmakers-president-vice-president-supreme-court-justices/4194590/",
+      "title": "House passes bill to curb stock trading by government officials",
+      "outlet": null,
+      "domain": "nbcwashington.com",
+      "date": "2026-12-10T08:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/09/house-bryan-steil-stock-trading-restriction/",
+      "title": "House Passes Bill Restricting Lawmakers From Purchasing New Stock",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-10T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818",
+      "title": "House passes bill to ban stock purchases by lawmakers, the president, vice president and Supreme Court justices",
+      "outlet": null,
+      "domain": "nbcnews.com",
+      "date": "2026-12-09T23:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/09/business/republicans-try-to-pass-congressional-stock-trading-limits-before-democrats-take-over/",
+      "title": "Republicans try to pass congressional stock trading limits before Democrats take over",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-09T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/pelosi-gives-final-house-speech-hands-off-to-jeffries-and-a-new-generation-of-democrats-6134680",
+      "title": "Pelosi Gives Final House Speech, Hands Off to Jeffries and a New Generation of Democrats",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-09T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/i-am-proud-of-my-wounds-pelosi-bids-farewell-congress-nearly-40-years",
+      "title": "Nancy Pelosi delivers farewell address to House after nearly 40 years",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-09T04:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/07/bipartisan-group-lawmakers-oppose-adding-warrantless-spying-tool-to-must-pass-bills-ndaa/",
+      "title": "Bipartisan Group Of Lawmakers Oppose Adding Warrantless Spying Tool To Must-Pass Bill",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-07T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/article/fatal-subway-beating-supreme-court-weighs-parental-rights-6133661",
+      "title": "🎧 Fatal Subway Beating; Supreme Court Weighs Parental Rights",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-07T13:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/washington-rally-urges-house-to-pass-anti-organ-harvesting-bill-before-session-ends-6133394",
+      "title": "Washington Rally Urges House to Pass Anti-Organ Harvesting Bill Before Session Ends",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-06T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://redstate.com/beccalower/2026/12/05/tim-burchett-has-chilling-warning-that-highlights-reason-nidal-hasan-was-able-to-commit-murder-n2210172",
+      "title": "Tim Burchett Has Chilling Reminder of the Reason Nidal Hasan Could Commit Terror at Ft. Hood",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-06T00:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/trump-2678625417/",
+      "title": "'Rats fleeing the ship': GOP revolt against lame-duck Trump",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-05T03:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/04/house-gop-stock-trading-bill-bryan-steil-anna-paulina-luna/",
+      "title": "House GOP Introduce Tougher Stock Trading Bill After Holdouts Threatened To Strike Down First Legislation",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-04T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnd.com/2026/12/flock-new-bill-would-set-10-year-prison/",
+      "title": "'Flock Off': New bill would set 10-year prison term for misuse of license plate readers * WorldNetDaily * by Nicole Silverio, Daily Caller News Foundation",
+      "outlet": null,
+      "domain": "wnd.com",
+      "date": "2026-12-04T18:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/04/scott-peters-lauren-boebert-bill-flock-misuses-strict-punishments/",
+      "title": "Bipartisan Duo's New Bill Would Set 10-Year Prison Sentence For Flock Misuse",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-04T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://radaronline.com/p/gavin-newsom-sparks-anger-over-fort-hood-gunman-execution/",
+      "title": "Gavin Newsom Sparks Anger Over Fort Hood Gunman Execution Post",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-04T16:27:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/clips/2026/12/04/tim-burchett-people-dont-trust-congress-for-good-reason-it-is-infinitely-broken/",
+      "title": "Tim Burchett: 'People Don't Trust Congress for Good Reason — It Is Infinitely Broken'",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-04T16:21:00Z",
       "video": true,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSktyODByYUlGRDRWeFB5Q3NudDBleFZLY2FXMkFZaXN2VEdXYmNnbnROTGlqM1V2bWlTNUR1VzZpbllfcnluQUhWc2RyanpkcmQzZjJnVDJ3UEJNcmZTVXJhSmtBUG9zekNBSFUzS05YTFNPVzhIcVJsRTRNVnItY1BvRFRBX1ByNEJaYkRfWTY4SHBwNlZnSm1JQVFZbHBKSXBXcUxUSGpMMkt3MnIwa3ZnQ0RQTWFGSkFyd0ZXM3Q2OHAzSjVzVE4zUnBwNXNjWERuWmFTR0N5Q3MyN3BuaUNQRHF6UFplVUE?oc=5",
-      "title": "'Pedophile Protectors!' Marjorie Taylor Greene Rips Trump",
-      "outlet": "Mediaite",
-      "domain": "mediaite.com",
-      "date": "2026-12-17T15:09:00Z",
+      "url": "https://2paragraphs.com/2026/12/house-gop-rebels-secure-vote-on-stock-trading-ban-that-includes-trump-johnson-he-uses-a-blind-trust/",
+      "title": "House GOP Rebels Secure Vote on Stock Trading Ban That Includes Trump — Johnson: \"He Uses a Blind Trust\"",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-03T17:13:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeldZaS1lZ0h6Mnh3ZHdRel8wR01XMzk3MEllUE1YZHc4azdDWmtjTW04R0N1N3E0YXVzQmVidURuM0ZzT2o4SVh0WWw2SzJ0Q1p1aEt3bks2aGJmMlFocTN6eXBKMnNKOTAySmF1ZHhTZjROSUd6UmF0QTJWbEJaV0FUUHR4bF9XelhHcU9kOFNGMEFxTkE?oc=5",
-      "title": "MAGA Republican Declares Trump’s Grip on GOP Dead",
-      "outlet": "The Daily Beast",
-      "domain": "thedailybeast.com",
-      "date": "2026-12-17T15:02:59Z",
+      "url": "https://patriotpost.us/articles/1003247-thursday-executive-news-summary",
+      "title": "Thursday Executive News Summary",
+      "outlet": null,
+      "domain": "patriotpost.us",
+      "date": "2026-12-03T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHlpQ0pqcEpFX2ZudWlnUUN3eGpmaG9WdW93R3pVdG1FYkpKTXVOSU9GWTdzWGI5UjU1NDVIN2NXNE01ZUxDcV9tVjVVN2ZMWllnZF9jMlVJMndHZmhMeWRnWGZadHh4WFVTam1aMHJJaFFFLThRcnkzU0ZHb1U4VmZsaG5ZREI0NngxZ21OeVpfVmM?oc=5",
-      "title": "Trump Seems to Think He Can Veto the Epstein Bill Forever (He Can’t)",
-      "outlet": "The New Republic",
-      "domain": "newrepublic.com",
-      "date": "2026-12-17T14:30:34Z",
+      "url": "https://www.aol.com/articles/proposed-5-000-trump-check-120000000.html",
+      "title": "How a Proposed $5,000 'Trump Check' Could Impact Your Social Security Benefits",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-03T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMkd1eDdwR29SSWZiazBFYkFseU91amFaY3lSRFl0QjBNb1QyUkFMVm1VN01OQlRLTVJoYnVXS1diY1UzUExrTE1MMnZVRkFoak9kcDRKaF9nWkZwNkJQRENVeHh5X2dpT29XODRHeldnbGRxbERueDJuWlFmZWpqVDhWODIzSXpfcjJuVw?oc=5",
-      "title": "“Hang Those Sons of B*tches”: GOP Turns on Trump for Epstein Bill Veto",
-      "outlet": "The New Republic",
-      "domain": "newrepublic.com",
-      "date": "2026-12-17T14:04:58Z",
+      "url": "https://www.wzzm13.com/article/news/nation-world/joe-rogan-podcast-politicians-president-donald-trump-bobby-lee/507-55d74a95-0054-44fd-8eda-c13157511e4e",
+      "title": "Joe Rogan says he no longer wants politicians on his podcast: 'it's a dirty business'",
+      "outlet": null,
+      "domain": "wzzm13.com",
+      "date": "2026-12-03T11:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOd2JnaTJjejk4MFNoWFAzS0hnLVM0ajBNSEt1a253NTM3VHR0eDdmYU1ZMXJDMUNoTjBmWGU3WjhQQkxXTWRHbWVrTDUtallUUzREN1BnNm5fSWtVVnZ1NXRhUXpmX3lXR0ZGNnhfTWliVnYxTE4tUUJMYW1ESHRjR3J4RHFsZlVjeGVBbXp6SHpTdXV3SVFkblI4WDlXMFVKQm95YURHSWNfOHhLakpZNlFYRjRXWExSaDB0Rm5hUEhGcjJmcFZSOEpGSjhXMnlwc2ZHazJKS01jblc4bE5uYi1ZRVk3WGZCTVlCUHozNTRGVExacDhiWl9KbXBsZHoxbTVOVGtXZVV0dmxjWnRTQXBLN2xzM2FUdHViN242ci01MUtoSVFQQWV1WFdpcGM?oc=5",
-      "title": "WOW: Outgoing Rep. Nancy Mace used her House farewell speech to call Rep. Tim McBride a MAN, after McBride said she belonged in the dustbin of history",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T14:01:27Z",
+      "url": "https://www.nbcwashington.com/news/politics/new-stock-trading-restrictions-congress-president/4190774/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC4 Washington",
+      "outlet": null,
+      "domain": "nbcwashington.com",
+      "date": "2026-12-02T23:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tNmdLeHpyTkphUUpHN1V0UmpOalNBY3lSaEE1dGdrRDVmOS1HUjhCNHRWLUtDdVBGZnNMaTFHUWNad0ZSaFRKZ1czb1VBRHM?oc=5",
-      "title": "Epstein Files Back in the Spotlight",
-      "outlet": "MTV Lebanon",
-      "domain": "mtv.com.lb",
-      "date": "2026-12-17T12:31:45Z",
+      "url": "https://www.nbcsandiego.com/news/politics/new-stock-trading-restrictions-congress-president/4109246/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC 7 San Diego",
+      "outlet": null,
+      "domain": "nbcsandiego.com",
+      "date": "2026-12-02T23:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXlRLXM3ZDZoaEVWc3JILW1MWlBHYm8yV0VkdjhWQTVnVXVsVmw1Y3ZESnpmM1hTX0lpVVlESmdCWFJFbGZnUGk3X1pfb3d4RGhmOXJ6WUZ6WXk0clZCMks5Z0dQV0x1XzdjNUZvTjY1RlNTUUE3MldZU1k5OGlpQUo1anNtYm8?oc=5",
-      "title": "Poll of the Day: Will Donald Trump’s Epstein Veto End His Control of the GOP?",
-      "outlet": "Newsweek",
+      "url": "https://www.nbcphiladelphia.com/news/politics/new-stock-trading-restrictions-congress-president/4506514/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC10 Philadelphia",
+      "outlet": null,
+      "domain": "nbcphiladelphia.com",
+      "date": "2026-12-02T23:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicalwire.com/2026/12/01/another-floor-meltdown/",
+      "title": "Another Floor Meltdown",
+      "outlet": null,
+      "domain": "politicalwire.com",
+      "date": "2026-12-01T20:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wwmt.com/news/nation-world/faa-chief-faces-lawmakers-after-ground-stop-gets-grilled-on-50-billion-ask-rick-larsen",
+      "title": "FAA chief faces lawmakers after ground stop, gets grilled on $50 billion ask",
+      "outlet": null,
+      "domain": "wwmt.com",
+      "date": "2026-12-01T20:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://krcrtv.com/news/nation-world/republicans-democrats-vow-to-override-trump-veto-on-epstein-files-part-2-chuck-schumer-ro-khanna-tim-burchett-thomas-massie-nancy-mace-arkansas-california-rrt",
+      "title": "Redding Chico Eureka",
+      "outlet": null,
+      "domain": "krcrtv.com",
+      "date": "2026-12-01T20:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wwmt.com/news/nation-world/florida-congresswoman-collects-signatures-for-discharge-petition-for-term-limits-nancy-mace-lauren-boebert-tim-burchett-rrt",
+      "title": "Florida congresswoman collects signatures for discharge petition for term limits",
+      "outlet": null,
+      "domain": "wwmt.com",
+      "date": "2026-12-01T20:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://brobible.com/culture/article/congress-demands-pentagon-release-secret-ufo-files/",
+      "title": "Congress Demands Pentagon Release Secret Triangle UFO Files",
+      "outlet": null,
+      "domain": "brobible.com",
+      "date": "2026-11-30T20:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://blackamericaweb.com/2026/12/01/doj-ilhan-omar-misunderstanding-house-lawyer/",
+      "title": "DOJ 'Misunderstood' House Lawyer On Ilhan Omar Raid",
+      "outlet": null,
+      "domain": "blackamericaweb.com",
+      "date": "2026-11-30T16:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/ilhan-omar-raid-about-a-lot-more-than-immigration-oversight-republican-12778115",
+      "title": "Ilhan Omar Raid About 'A Lot More' Than Immigration: Oversight Republican",
+      "outlet": null,
       "domain": "newsweek.com",
-      "date": "2026-12-17T12:07:00Z",
+      "date": "2026-11-30T13:13:00Z",
       "video": false,
       "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNYThBWWpSS1Z2S1lpTGpNU2wtUkxwczJDdWNmeERrZHhSTlRDbmdockY1VG1RYVZsdFBvdlkyR295LUlQbXpLaHU0OVE4Rm95VFY5NWVjZ29ZaEFQNV80U1JkdmJpeTF6ZzVjcGpZYXMzVm85U05WWjEzR0VDbEJSWGN5eEF6ajZWaGE1cGdjX2VEQVQ1Nzl2aUFrakQ0Uy1ud04td3BTWjBnb0xTS1NYRDI2S1RBck9VZmZ4VWkzZVNyX05EM3Z6TXN0R0JsX19DcnRqZmt4X3JFTHRKTWREMDlXVXF2ZW82R3lwY1V0SVBhWF9oall4QlNoYXJjYTJRZ2JpXzJjU2ZiQ3JfMWh2Q1lIT2tHWnpERW1KbVBwSHROSzZvLUxHaVo2WFNZRFVGNWJLR3hGeDRWVmtaMlZMRHZ2UWxmNlNzRUhZdllWcFB1cGI0em5ndVpkTFM5bks4d2JMODJKWVoyOGFKVUlB?oc=5",
-      "title": "Republican congressman Tim Burchett has criticised Donald Trump’s veto of a bill seeking the release of additional Jeffrey Epstein files, describing the decision as “sickening and disheartening”.",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T10:15:17Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEN5RGFnNm1NdEtZRzVacTJRRk5vMGlfLTItd1JzVlBpVmZtX01ncGxLZy1EMjV3MjFqWUlRTGhKM3pWSkxOMDFiNUk4ZVJFWU5KdzFsa0JrcWllcHlNMlNsaDY1WDNaZmk1M00xUXNiVnhqZGV0YWxZR3VieFRaQ2IzY3RjMHNndDNobjlxVQ?oc=5",
-      "title": "Trump’s Epstein Veto: Full List of Republicans Voting to Block Override",
-      "outlet": "Newsweek",
-      "domain": "newsweek.com",
-      "date": "2026-12-17T09:50:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnhFZGtXZVYyR0lSTS0zNjZTbjc4cWRYcExiX3R0eTlpMHp6Tk1UNzJWYTJYdUQwLTZzMi1IRGp4d01zS0paYTVKc2pycENMTEtOQnFWX3F3T29FZlhCMVNqRkRQYkVmNFNhTXhaaGR6UHFoSFhXY2FvWENHNnlfYjdFVzZNQQ?oc=5",
-      "title": "Burchett Says Trump Has “Lost Control” of the Republican Party Over Epstein Files Veto",
-      "outlet": "SFG Media",
-      "domain": "sfg.media",
-      "date": "2026-12-17T08:52:46Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeDczTlotb2NBVjRtMFBMemJkZ2tfUl9oMVNEMDRuVHNRR0trME5abXRNS1M3WkE1QmNNUDBwLXNnaVdSZVRFeGg4VGZVRXhueVg4dFVMa0xOTUNEbThmS0VBRmNHanlmQ3YzLUlXbTdIVFc4WU1jX1UydUNVODU3ZDQ0cTZFdnU5d2FWSjFpcGFYcmZHT0prazQ0Ui1fLUM5ZFhnRC1xYVlkbWNqUmNkY05ZZlFZTUh0LUhUX3F5M0dXS2lBNVlWYk9YdjdoaUV3TzJ1a3BGeEFZRTZOZzJTd0dYZ1lIdUt4UGd6anZrX29JQTZn?oc=5",
-      "title": "\"Yeah, disgust, disgust\": Republican Rep. Tim Burchett reacts after Trump vetoes second Epstein files bill",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T08:22:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZOExNV1V6OUdyUFVubUh3cmFobkplWkc1QWxCZnhNNXl4ZUlQczNPSmtBLUUwWDk5ZWhZ?oc=5",
-      "title": "Burchett Tells MeidasTouch That Trump Has Lost His Grip on the Republican Party",
-      "outlet": "Howl.Link",
-      "domain": "t.co",
-      "date": "2026-12-17T07:17:16Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJamhQcEVsMlZhTGNJZlBDS2J0X1NJYkVoMWwyQmZ1aEF0cU5kTDhrZklLeHRaNDhibVpMX01WYU5GcF9xcUlEM3ptN3hraEZGTFdhcmxZWXNNaVY0ZGRQdjdKVXpTclpNN1lZ?oc=5",
-      "title": "Lawmakers Condemn Trump Veto of Epstein Files Bill",
-      "outlet": "cwibc.co.id",
-      "domain": "cwibc.co.id",
-      "date": "2026-12-17T07:10:57Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT3MyNGdvM01GbGNISmdpVllYUktzV3JEVUw1b1VVMHh6RnlNaWRRUE1yY0lULXprdy1OT21GcGtlVnhScUE3U0tVT3JQNnVqUU9JUjB2amp5TXRMMllfeF9VUzBSSU10OWxvZ1JWTUFjUXk1RWl5Y2loQmJPS1BUSlJwZjQ?oc=5",
-      "title": "Trump Veto of Epstein Files Bill 'Sickening,' Says Republican Congressman",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-17T06:57:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNenhnUDVjVnlPYnRPaEZOa1FkdFJTM2swYnBJOXJaZXR4LTVuOGVRSHBtSTdwUmRHQmhWLWtwbENFYVVFcjVUWVlLV3JQRDVINC1oaExSVk9NaEVIQzB0RHZPZzluZzN3NFdZNGJtNEdnck9GRHZ0ODV4WkpOUFhsNHlsdXZrTkJWSTdqd25n?oc=5",
-      "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T06:38:15Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xU0NfYzhSaXhWZklUMW5QaC1GVTJfWmk2UzBkSzhHWVBaWHlJY0pTVWZWYklYRklHcklJ?oc=5",
-      "title": "Burchett Calls Trump's Epstein Files Veto Sickening and Vows to Overturn It",
-      "outlet": "Howl.Link",
-      "domain": "t.co",
-      "date": "2026-12-17T05:40:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXFpZ2JVMnlVeHlUZVdBVDNGVFp6RW1QcGhoSFpSZlFMWnZPNFNmNTRBaFExYjQxaEZJUjhnMExreExlZFBNR3E1bzdSYVZ5ZjBQMWw3RGFFcUZTUXFoN0lGd09KUXdEUmJfaVJiOWtCYS12a3JrN3BKb2paY1gtYXVaQV9Ga2c1Q2NGaEJUVnUxcDhKMWFHSk1SNGNTR05jYmpoUFFVYzZ5a2k1X0RLYmk2a281S0F0QnowVThR?oc=5",
-      "title": "House Republican Accuses Trump of ‘Protecting Pedophiles’ for Vetoing Epstein Files Bill",
-      "outlet": "Mediaite",
-      "domain": "mediaite.com",
-      "date": "2026-12-17T05:32:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVGowNEJFamJxVlY0QlQ4X3BIN1BVRENQNVRETl9qWHpYd0t6OXVYNkdQc3B6WGQ0bGlFOVpJRC1weUtQR29VYnIxY2c5eUM2WjlqdXJXSjVRNEpvUVpxOUpYeXBmbURxSGc?oc=5",
-      "title": "House Republicans Block 2027 Defense Bill Again",
-      "outlet": "Limapagi",
-      "domain": "limapagi.id",
-      "date": "2026-12-15T23:51:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fS3RobWRIbVZoXzRGZ3JPdjNhZG1YNTB2UWFjSVhvVzFJNlNIZ1pEMUhqYjJPWGFkRFFYajd6RHJVUU5sMDRIR1V4ZEtsTHJzUTRHLXFNb210QVBobFE?oc=5",
-      "title": "House Republicans Block Defense Bill for Second Time",
-      "outlet": "Peradaban.id",
-      "domain": "peradaban.id",
-      "date": "2026-12-15T23:49:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3pqMUlSWk5QeHluV0dRX3h0QW1mNUhBUEgzdGU2enZZX1NIZ2otNU1BMXpzYzNHOXpQaTJ5YUtZRnFBNk9YQnBvaG9BenVWNmUyNEkyUE9FWlgxMXRNcDZUZjNTOV9HRGRIaGJjWHZkcGllYUNCVDhyMDl2NjdhZkctem9wb0w4b1VfYXoxX0JFMll5TW5LZzhWemNaa3hSdXZfUmJuLXBCQTVJMVRkVnZFc1N2QUFpSVJj?oc=5",
-      "title": "GOP Rep. Burchett Urges Trump to Veto Farm Bill: ‘Not What We Promised America’",
-      "outlet": "Breitbart",
-      "domain": "breitbart.com",
-      "date": "2026-12-12T23:57:58Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdVhlbm5LalgwNUpMam95RHdiTUhBTUgyVExfRzQ3YlhwR2ZYWXpRWk5wZm1pLVdCT3FkeDZGWXFGd2lELTFsNDQ4TFNKOWpnOWQydkI4dnBNMWtJUXNEYmsxNHhZTTNqVGZscEhsX3Y2VmVhMTV1WmRRZG5pYnpZbHlQV21yUHNRcXFLTkFkQzJlTDdoWFN1ZDVqdTRnVDZrLUlZaWY0WWpZS1JuWG4xTmpjak9naFBtVUZ5YjFJMjVaUjBlRUF0UlRWY2tTc0V1YTEzbS1B?oc=5",
-      "title": "Congressman hosts 15-minute Christmas party: '15 minutes is all I can take of this'",
-      "outlet": "9News",
-      "domain": "9news.com",
-      "date": "2026-12-11T05:28:00Z",
-      "video": false,
-      "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

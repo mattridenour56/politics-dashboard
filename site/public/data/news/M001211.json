@@ -1,26 +1,16 @@
 {
   "id": "M001211",
   "name": "Mary E. Miller",
-  "generated": "2026-12-26T15:31:04Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Mary Miller",
-    "gdelt": "\"Mary Miller\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Mary Miller\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Mary Miller\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:31:04Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mary+Miller%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Mary+Miller%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Mary+Miller%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mary+Miller%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,116 +23,171 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001211.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001211.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMGctbld4cERZTkVhNGt6eDFLZE9fVjBoc09wVmdqNVlRRXdSZzJJZHVvM3lIUk94RWV4dmVEc0JULVpLeFJMNkJIT3ZJMEhudmZzRWd5S3g4bGFRUVJFOHlnaS0zVERvRU5rOXMzZktnNEFHRk95WWxFcVlsejJQZW40V3RhUQ?oc=5",
-      "title": "'Sharia-Free America' caucus formed in U.S. Congress - News - news of Orthodoxy - the Union of Orthodox Journalists",
-      "outlet": "СПЖ",
-      "domain": "spzh.eu",
-      "date": "2026-12-19T15:41:51Z",
+      "url": "https://www.newsweek.com/snap-update-congress-looks-to-block-major-changes-requiring-states-to-pay-12828974",
+      "title": "SNAP Update: Congress Looks to Block Major Changes Requiring States to Pay",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-15T23:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTFZelFjMWlGcEtEZ1ZCUWFUMHAxV3g2TnlfRWZaQUdrTDA3d0Y5dUZzNWY1cC05TWxYdE03NTFlRzQwUWdIVlFWWHlkUm1kVndfZVZORGpTZFJ5NmdPUXVBSEFVUmx1cFRTajZvUlpCN0NaM2g3OF9NQnJPc0dxUElGZHdVbXpPdVo2SldVa1k5NnlwUkRDVWl5blY4YlM5MmtlTnJQZzlCZENXcUtMRjNjeEhBX1FNclJQTkFIa1VSNXpxeVE?oc=5",
-      "title": "Senate Passes 2026 Farm Bill Without Rescue Plan for Hemp THC Products",
-      "outlet": "Cannabis Business Times",
-      "domain": "cannabisbusinesstimes.com",
-      "date": "2026-12-18T18:14:47Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUh3aFBQQUt1NUt5cmtaV3NvUS1Gd0xKVFFsQkxBNXU5OXVFMnBKeEhqR2gyNlVvaGZVS211ZHdrcGdMWDJYRVQ2QTlQdGxYRVA1SUd1RGR1aEprZ1V1NGtTbEY1VnhNNlgwNWlQV2hsY3VCMHdQTER3ZWZPWVBTZGlMZXFsSEx6MkRLcmx2S28xS0RBTy1MWnNoTzc4cFpiMkRLZGtIU2xIUnZ3TEFkdTV0UmVBRHVsRFdrd1E5dmpTdlk?oc=5",
-      "title": "Anti-Legalization Congressman Recommends Regulated Cannabis Over Hemp",
-      "outlet": "Cannabis Business Times",
-      "domain": "cannabisbusinesstimes.com",
-      "date": "2026-12-16T17:59:17Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWnpuUnJmT09lNzZxLVpsNmFDZnBzZnVPZy10QjJILUxpdW15WHpUYmpBQ2ZPbkVRdzNBYUhFNDBTWE0wbGtJOHlDb19mSmR6SllkcEtiN1BOZUlpT3dCQlFjcTZxeGlrVjJXa2ZrX1h2bGs?oc=5",
-      "title": "Members of the 120th U.S. Congress | Senate, House of Representatives, Names, & Dates",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-15T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjRNTml6ZHZjM0VtRXdVcFpPZVg2YnJhdEoxaGRyVHdWX0oxZHdVRl9lWXBfNXdOb240MC1FeXFvLVBQTHJBZE41aU10dm8xTVQ1V3I3Z2hfcm1uNXMyR1pRUjhyMDJpd0U4d3ljdTBqY2NNaTZpb3hSQlhmdk01bE5QdjFKcXh4WDVUVldOMlpxanlF0gGaAUFVX3lxTE1lcXp0U01ETlpyT2d0aDNySnljaGptSWEwV1lfREZpR2w2V1ZmaDktOTlRZXFBUE5oNE5Md2laUHIteU5LREZ1emp4T0dxXzVmckhkbjRnQ1JhR0JJRE1ScUFhY1Z6NWZCMkhiVjFEWEdocC15YnRtS3J3Wi1Xd0s5V2pzRC1obmxGZkVONjM2cW45QkFMZVF6LUE?oc=5",
-      "title": "Congress’ delay of SNAP error-based state cost-sharing won’t impact Illinois",
-      "outlet": "The Center Square",
-      "domain": "thecentersquare.com",
+      "url": "https://www.vandaliaradio.com/2026/12/15/164760/",
+      "title": "Congress' delay of SNAP error-based state cost-sharing won't impact Illinois",
+      "outlet": null,
+      "domain": "vandaliaradio.com",
       "date": "2026-12-14T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORC1OakR3eXZYZkZnRFJTZTVPOFMyVlN2QUljcHVaMUdTeWxzUnprRDFsbW1IZDFlWUFMenhkWTRGa01OcUhMTDByUkdDMHBfUzVwZ2QwdHpHcXlyaWQ0ZVlha09jM001RWJUQm5fdF9nLWlCM3YzNHhyR0FVS3lBcFg3ZXBCV1VwaExYTE85SVNSNFFVQ2xOOHdKaW4zWVhOQ0RFVHBaNmtzMFBtNUtvcE5RSHctS2JQOUx1OWxQdFh6YXU4a0ktdXAzZ0dvNk1hZmpFWi1tc1FPRW5uU2NPTGUxUmdDNXNNc1IyalBKRGNWeTlMbElUM19iYmJOQkNyempTVGJLMWM0WFdf?oc=5",
-      "title": "Edibles.com Issues Statement on Federal Hemp Ban, Condemns Return to Prohibition",
-      "outlet": "Cannabis Business Times",
-      "domain": "cannabisbusinesstimes.com",
-      "date": "2026-12-14T08:00:00Z",
+      "url": "http://www.thejournal-news.net/stories/letter-to-the-editor,257083",
+      "title": "Letter To The Editor",
+      "outlet": "The Journal-News",
+      "domain": "thejournal-news.net",
+      "date": "2026-12-14T07:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbksxUUpRUTJEMDFSX096YnJsc0FhLU1ZZ094aHAydW8yc2dpSjhTelVMNXhoMExVaWZzX3QwSVlrbXVucThLSjJxZk15dDhxaUNxSnZJSE5kQll6UTlwbEwtOU9qNUFjZ1dYd1ZVSUxnLVk0UUJ5aU5XbGUwcV9neGk4dkUzTlhjSkRnV3luNlE5SHZyeXB2ckhRRHFCbWpFR3hEUnctOGJXd1JIRVB4Rm93Q2U5M0RmbjQ5dk8waWhfUF9vYUFlZzBDYVlncDZPNWVfcnR3aTlqQklLOTJfM1lnQWJRWXJ0emVJY0JQeWg0X2FjdzlrNU9pTktuZlQ5QXZ3QnVHMjNTdTJYcEplOUNLd2RGbGpIbEVZWktiMy1BQQ?oc=5",
-      "title": "‘A Former Illinois Governor Went to Prison Over This Same Issue’: Illinois Rep. Mary Miller’s Claims That Gov. JB Pritzker Illegally Issued Licenses to Foreign Drivers Spark Calls for Arrests",
-      "outlet": "The Nerd Stash",
-      "domain": "thenerdstash.com",
-      "date": "2026-12-13T18:45:00Z",
+      "url": "http://www.farmers-exchange.net/detailPage.aspx?articleID=25771",
+      "title": "The Farmer's Exchange Online Farm Bill Deal Reached in Congress",
+      "outlet": null,
+      "domain": "farmers-exchange.net",
+      "date": "2026-12-11T15:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcXk0M0YyTldVclA1VlIxTXI2NTROUXg2WGw1eUlWLTJXSFJPTmluQjhVWmNNUDJrRHdOek5HNG9QWmtvVmJ0UE5OUVcza3VkWU14ZFAwZi1LMHQycVZMUmVJSDRKbm93cWRQOTdrcEpFUEdJTUdabTRvdkx6YVFfRG5NX3pWaGNrREFjS2RXM2MxcjlpWGJnUG5IbEswNmNfb2ZMc3pNWGJWbHJfSUxsaHJibE5RdHNMR2d3YlE5RXF2NXdNbWpEOWJtZjNsalBqTEFEY0tCS2pNUVhsbXNMMTZpdTdLN29hZ3RrdXV1TFV5bzM5?oc=5",
-      "title": "US House Passes 2026 Farm Bill With Total THC Hemp Definition",
-      "outlet": "Cannabis Business Times",
-      "domain": "cannabisbusinesstimes.com",
-      "date": "2026-12-11T19:36:21Z",
+      "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-10-2026",
+      "title": "Drug War Chronicle Daily Digest, December 10, 2026",
+      "outlet": null,
+      "domain": "stopthedrugwar.org",
+      "date": "2026-12-11T08:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miamitimesonline.com/lifestyles/health_wellness/it-s-last-call-for-most-hemp-thc-products-as-federal-ban-approaches-on-friday/article_de37fd87-97b1-40ec-a109-72e32b49f25d.html",
+      "title": "It's last call for most hemp THC products as federal ban approaches on Friday",
+      "outlet": null,
+      "domain": "miamitimesonline.com",
+      "date": "2026-12-10T21:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cltampa.com/news/as-federal-ban-approaches-its-last-call-for-most-of-floridas-hemp-thc-products/",
+      "title": "As federal ban approaches, it's last call for most of Florida's hemp THC products",
+      "outlet": null,
+      "domain": "cltampa.com",
+      "date": "2026-12-10T17:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/thc-ban-update-businesses-delay-12807763",
+      "title": "THC Ban Nears as Hopes of Delay Fade",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-09T18:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://baptistnews.com/article/pro-family-group-ends-summit-shifts-to-nationwide-chapters/",
+      "title": "'Pro-family' group ends summit, shifts to nationwide chapters – Baptist News Global",
+      "outlet": null,
+      "domain": "baptistnews.com",
+      "date": "2026-12-08T18:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/supreme-court-rejects-appeal-from-imprisoned-former-illinois-house-speaker-6133764",
+      "title": "Supreme Court Rejects Appeal From Imprisoned Former Illinois House Speaker",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-07T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thefencepost.com/news/house-and-senate-ag-leaders-release-farm-bill-two-year-snap-delay-and-e15-no-save-our-bacon-act-hemp-fix/",
+      "title": "House and Senate Ag leaders release farm bill: Two-year SNAP delay and E15; no Save Our Bacon Act, hemp fix",
+      "outlet": null,
+      "domain": "thefencepost.com",
+      "date": "2026-12-07T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/02/bernie-sanders-is-disappointed-schumers-election-calls-for-prioritization-universal-health-care-unions/",
+      "title": "Bernie Sanders 'Disappointed' in Schumer's Election",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-02T19:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ketv.com/article/iowa-lead-azide-detonation-army-investigation/74582352",
+      "title": "Army confirms investigation into lead azide detonation lead-up",
+      "outlet": null,
+      "domain": "ketv.com",
+      "date": "2026-12-02T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.spencerdailyreporter.com/articles/news-spencerreporter-2/lawmakers-call-for-investigation-of-army-regarding-lead-azide-detonation/",
+      "title": "Lawmakers call for investigation of Army regarding lead azide detonation",
+      "outlet": null,
+      "domain": "spencerdailyreporter.com",
+      "date": "2026-12-01T22:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/11/30/rep-mary-miller-democrats-will-work-affordability-abolishing-ice-restarting-usaid-expanding-abortion/",
+      "title": "Rep. Mary Miller: Dems Will Work on 'Affordability' by Abolishing ICE, Restarting USAID, Expanding Abortion",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-11-30T18:18:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

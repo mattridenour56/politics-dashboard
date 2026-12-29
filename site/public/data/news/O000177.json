@@ -1,31 +1,21 @@
 {
   "id": "O000177",
   "name": "Robert F. Onder, Jr.",
-  "generated": "2026-12-26T15:32:43Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
-    "name": "Robert Onder",
-    "gdelt": "\"Robert Onder\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Robert Onder\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "name": "Bob Onder",
+    "words": "\"Bob Onder\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:32:43Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Robert+Onder%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Robert+Onder%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Robert+Onder%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bob+Onder%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
     "cspanPerson": null,
-    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=Robert+Onder",
+    "cspanSearch": "https://www.c-span.org/search/?searchtype=Videos&query=Bob+Onder",
     "floorVideo": {
       "label": "House floor video (Office of the Clerk)",
       "url": "https://live.house.gov/"
@@ -33,17 +23,72 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/O000177.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/O000177.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.newsweek.com/pope-leo-us-bishops-maga-backlash-somali-deportations-12870910",
+      "title": "US Bishops Face MAGA Backlash Over Somali Deportation Plan",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-24T19:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newstribune.com/news/2026/dec/22/missouri-farmers-politicians-react-to-passage-of/",
+      "title": "Missouri farmers, politicians react to passage of latest Farm Bill",
+      "outlet": null,
+      "domain": "newstribune.com",
+      "date": "2026-12-22T04:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.komu.com/news/state/missouri-republicans-in-congress-evaluate-diminished-influence/article_8167eb48-5e68-5023-b184-4d0b92bbf905.html",
+      "title": "Missouri Republicans in Congress evaluate diminished influence",
+      "outlet": null,
+      "domain": "komu.com",
+      "date": "2026-12-20T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://energy.agwired.com/2026/12/17/bill-to-end-rfs-defeated/",
+      "title": "Bill to End RFS Defeated",
+      "outlet": null,
+      "domain": "energy.agwired.com",
+      "date": "2026-12-17T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://townhall.com/columnists/missouri-sheriff-scott-munsterman/2026/12/09/congress-should-close-intoxicating-hemp-loophole-for-good-again-n2687796",
+      "title": "Congress Should Close Intoxicating Hemp Loophole for Good Again",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-09T17:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.mexicoledger.com/stories/president-trump-signs-law-designating-americas-national-churchill-museum-a-national-historic,187829",
+      "title": "President Trump signs law designating America's National Churchill Museum a National Historic Landmark",
+      "outlet": null,
+      "domain": "mexicoledger.com",
+      "date": "2026-12-06T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

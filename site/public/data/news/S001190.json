@@ -1,26 +1,16 @@
 {
   "id": "S001190",
   "name": "Bradley Scott Schneider",
-  "generated": "2026-12-26T15:30:55Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Brad Schneider",
-    "gdelt": "\"Brad Schneider\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Brad Schneider\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Brad Schneider\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:30:55Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brad+Schneider%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Brad+Schneider%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Brad+Schneider%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brad+Schneider%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,215 +23,358 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/S001190.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/S001190.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYlIwM1ZtUWJ5RzlsWVJOODZYVS1sZEdRd3p3ZGZ0aWRDdXhoQU9Dd3RKM1RfLTVSMWhQNlh6UlJfTmxXT3lqZS12RGlwUUpYYnljMGpENGZrRTJ0a1ZjZkNUQXFqbGpkT2NOUkFFbHFBbVJKZ0dTYXNSZ0tEVUhGN1lRXy01TWxUZkJZWHZ2bmY1Y2lVQ2gzYk4wc1NXMjY2ZE5peHhkZ3dodmZ1enlZNkNMQXd1VDdiREZfMDJKSFdZclRraHR4dDV1OVR0cllNOUxUUnhXN01KWHM?oc=5",
-      "title": "Dem Rep. Schneider: 'You've Seen Ro Khanna Move from One Position to Another, Put His Finger to the Wind'",
-      "outlet": "Breitbart",
-      "domain": "breitbart.com",
-      "date": "2026-12-24T02:58:06Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1N3eFZVSDFLaktBRFh0ekF1M0lfLXo1aDZwalh6YkV5NmJkX0JpaXhHN1lxNEdLbWU1dU9abUdnY1RLRnhxWllXX0hRUnN0MWdxYmd0MFBVWXFpeVJUSnYtN3RnSUMwcXVJdC1VVHNVRjRIR3BUQVEwam5Vb3hPendKTHlTaEJaZ2xNaFhvbU1kYU9FVjg3SWU1TzRxYUZjY0FhOUFOVG1xZ3Y3TE1SNlYtMVJaQ0h5VFh4NUxYTk0?oc=5",
-      "title": "ICYMI: SCHNEIDER CALLS FOR THE PASSAGE OF THE BIPARTISAN EASTERN MEDITERRANEAN GATEWAY ACT",
-      "outlet": "Congressman Brad Schneider (.gov)",
-      "domain": "schneider.house.gov",
-      "date": "2026-12-22T20:46:07Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGljcmpybzkzcmJxMWxjWC1GQTVzSTBSWkhUTURJSkdwQzdndURSelExdDJfN2tJS0Noa2RKRTl5NWtNYVctY3otX0lwNHppdFR1WmQ0aEhZVVVLampHZnRNYS1qWWduQmdMSkhXNG5sRlQ2cnN4WlBMOVF1ZEgtRFJPV09FVHlOUlc3eFkxVC0?oc=5",
-      "title": "Congress Backs India-Europe Corridor To Counter China’s Influence",
-      "outlet": "IndiaWest",
+      "url": "https://indiawest.com/congress-backs-india-europe-corridor-to-counter-chinas-influence/",
+      "title": "US Congress Passes Bill Backing India-Europe Trade Corridor",
+      "outlet": null,
       "domain": "indiawest.com",
-      "date": "2026-12-22T18:11:33Z",
+      "date": "2026-12-22T18:11:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SNUZBM0RTV045eEhBOV95My04V2Z1ZGJnUnYycHFlMnFsY1lhNktFMjdSMHlNYzBXVlZWSXZrYkhKYVhrOFVKTVNvbGgxRWE5Yk9BS1JzazdGdGpjN2YwQzJMN2pyZVczOGN4cTdEcnJ1S0JHbnU4Zg?oc=5",
-      "title": "US Congress backs India-Europe trade corridor",
-      "outlet": "The Rahnuma Daily",
-      "domain": "therahnuma.com",
-      "date": "2026-12-22T18:04:25Z",
+      "url": "https://www.dailykos.com/stories/2026/12/22/800143089/community/gnr-for-tuesday-december-22-2026/",
+      "title": "GNR for Tuesday, December 22, 2026 — Light is returning",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-22T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVllWlFSUkd6Vzhwek8xdndDTC1qcE1LTXN5VGpERFpBMnZPUERWRG45eGQxb29NM2oxcENlVEVNQVNVeXgwQW1BbXZYV1VWaTVLYk9UNDIwRVhqWFpPOG9IdVFOYVlfa09LX09nYzRwVlVvWEd6bV91NkoxNDJCMDlkSHM3UTdkZmJqZVNPSXBxbzZNWnB6aDI3SmVUNGQzazdKZURnLVZ1QQ?oc=5",
-      "title": "Rep. Brad Schneider recognizes Sewa Diwali food drive in Illinois",
-      "outlet": "New India Abroad",
-      "domain": "newindiaabroad.com",
-      "date": "2026-12-22T01:12:13Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPRDM3YnNMNk1ucXhKbHoyeFdWZTZwZlhxSU1fNFRDVW9FNW5EcmVkNW84VzVMUWQtSkQtcG9uLURNN1BSY0NBb3RVRXlrWS1RU2dBWjA4bWpBckQzR0Z5dWVFNi04Y291bjMxV0NEaW5PeERrU2libmNrb0N1SnRFa3Y2ajRoTmh1UERxaU80MEc0eW9LZzR4bjN0eXN3OWJCN2YtalQ1YmVTX3JMeFZlX3ZQMkJuRjA1V1hUNlR0RUZSZFhkYk9KVUF1NEdKdTdOTm9GOUp2NkZEbTBQRGVxaEJwV2w2bHlUYk9xRXR4ZG0zOTBZWU9LakpDX2lLTTVQZnh6Q0dDM3l4WE9obVlkamZQRlNqYTdWb044UzZpZmUxQ2M?oc=5",
+      "url": "https://www.prnewswire.com/news-releases/apha-and-illinois-pharmacists-association-ipha-applaud-rep-brad-schneider-as-the-main-street-pharmacy-access-act-heads-to-the-presidents-desk-302972969.html",
       "title": "APhA and Illinois Pharmacists Association (IPhA) Applaud Rep. Brad Schneider as the Main Street Pharmacy Access Act Heads to the President's Desk",
-      "outlet": "PR Newswire",
+      "outlet": null,
       "domain": "prnewswire.com",
-      "date": "2026-12-21T16:57:00Z",
+      "date": "2026-12-21T17:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdllfZHpBZUpXYWJrbkl4bUMyRmpGbllrbHQtbm9rQjZ5LUY0dVNjUDZSVVJvNzRsNzJjVDBZOXU3QjFkRDhqbUtvSzdCc1VzTGcxTHJBLW1NVlktbVd6aVVLc3c3cGZ0MVNadjZ4SV9kanM2bG5NaG5WWFdqZTk5Szh6V1NpSjVTOVVIc0c4RGY0NFpwTG00RnhONmtOU0t3TzJDSTE5QzNFc3ZRY1NsTEpWYjdpMmdXRnl4MXJJRQ?oc=5",
+      "url": "https://indianewengland.com/u-s-congress-passes-bipartisan-legislation-backing-india-middle-east-europe-economic-corridor/",
       "title": "U.S. Congress Passes Bipartisan Legislation Backing India-Middle East-Europe Economic Corridor",
-      "outlet": "INDIA New England News",
+      "outlet": null,
       "domain": "indianewengland.com",
-      "date": "2026-12-21T16:18:02Z",
+      "date": "2026-12-21T16:08:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeW5EcE1qMTFIUlQ5TkUxZ0FWc3NRLVV1ZmxsSUhQbkdmOFl5cDdDdGRLSTVKWnFCMDlJLTlGRzJSSHJHVXpoUGtyVzJ5aC1WU2R1RWU4OTZ4XzdLaTQwZjVicVVtekhVS01EZ1NkUjNJTzlXajJTakVFZnU1Z2k4a3pvR2VqTUxQZmdKUUlwMDdZVFdjNmdOUF9BQ3I4aTlmNjE0aXRYbV9EWDBtZUdfMzNRZFpUdkxXNklLNUtqQTYxRXFMWEd2ZWI3eWh2SWJEV1JSVw?oc=5",
-      "title": "US House passes Eastern Mediterranean Gateway Act, leaving Turkey out of list of regional partners",
-      "outlet": "The Maltese Herald",
-      "domain": "themalteseherald.com",
-      "date": "2026-12-20T21:24:52Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU0JuZXVRdER3X1huWXpyV0dxQVpvbWZYazN0V1E3ZW9ESzY0UW4xN3hFdUhVUEJYU2FOTlpTN0h1NDdSU1dUQ0Q4d08tYkxLVUliY3d3YkxNay01bDEtQ290Sl9ZYmcyUVZpbjgzYUNtNmkxaDQxd180MTE3U0hQczhiQjlyaldjYVN6dkE5MWlsM3p5TEFmd0RXMTZuRFRzRW44N1BGRnNiaWgzejFBeDRwbkV5TzVITVVJaUszcUZ1T2lIU3g0eFo4d1k3dElrV0tHeWNzNlJsR3E0WHpXWEcwNHNLUm9YX3dDTWcxTlFJZllKb2o0?oc=5",
-      "title": "US backs Vertical Corridor and Eastern Mediterranean Gateway Act, bypassing Turkey",
-      "outlet": "Bankingnews",
-      "domain": "bankingnews.gr",
-      "date": "2026-12-20T03:31:13Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc1Z5cUZieFhnb0VBd1N0a3FnYUh4OUdDMi1XTTVJR253Vm9EX1pGcnNnZDJoWXJMRkt0RGJNZ1FyejFqanA2UEJxTkdMejhKZFVDME4xUk00THh1QzZnd2xRNG5IQnp3amRTTnl4T3cwSlBjcmZ2VU5QY0hSdm54b1FabHlRMTNfdG45OWFobUs3dw?oc=5",
-      "title": "‘Stronger eastern Mediterranean means stronger America’",
-      "outlet": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/21/ajc-and-halc-urge-trump-to-sign-eastern-mediterranean-gateway-act",
+      "title": "AJC and HALC urge Trump to sign Eastern Mediterranean Gateway Act",
+      "outlet": null,
       "domain": "cyprus-mail.com",
-      "date": "2026-12-17T15:40:59Z",
+      "date": "2026-12-21T06:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdldaZ1RGcDFuS2tBQzA1aWlDeUl6XzJ1ckwxTVFlRHlXQTU5TGhoM0gzdkxtb25NQUo0aTlGRFpCS3BVc29HcnBzWTVNbDgtdVZtLXdZTzM1dTJxeGI0QlJyTUJQYy1lLVpvMFN6R0RPcXVKVVVkb1dZUjhDNWVYUkJYSUZSckFWQVV5anc4UkdNUVJrdkluU2lRSHR6VldRTEJYcmtfdFpMWTAtcUlSaW1zTEJXUFA2NDlnWE5aYXd3NEVYelI3Qzktb2thQzJwU2hmb1FFbnl1UVZVS2F1aHg3aURKN3JnaVpJ?oc=5",
-      "title": "Bilirakis Hails House Passage of Eastern Mediterranean Gateway Act, Strengthening U.S. Partnerships with Greece and Cyprus",
-      "outlet": "Hellasjournal.com",
-      "domain": "hellasjournal.com",
-      "date": "2026-12-17T10:57:24Z",
+      "url": "https://theshillongtimes.com/2026/12/21/us-congress-backs-india-europe-trade-corridor/",
+      "title": "US Congress backs India-Europe trade corridor",
+      "outlet": "The Shillong Times",
+      "domain": "theshillongtimes.com",
+      "date": "2026-12-21T05:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNHV2OFo4LUZTSlQxSWJWS0g4bWxudXU0ZjdtYzhJZ3hCTjRjS1FDSElfMlYzdGJZejNVMS1wLU1PTk9BSXVUNFJOTWVHUHFiUkU3MmMyaGpBV2dTNnhGcTdWVjZiZFZjMmJtR2tVYjhlS1NONWVmdzNwUE5hcXV3R19RNkpYSWRDaWlsSjBnSzZJTklfREYtRzVaNm4za3AxdkRtZXVXODdtSzRwc1pqUlpHUUVDbUlsY0hWOQ?oc=5",
-      "title": "Press Release: Gus Bilirakis Hails House Passage of Eastern Mediterranean Gateway Act",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T10:19:00Z",
+      "url": "https://www.sdjewishworld.com/2026/12/20/jews-and-greeks-urged-trump-to-sign-legislation-building-alliance-in-the-eastern-mediterranean/",
+      "title": "Jews and Greeks urge Trump to sign legislation building alliance in the Eastern Mediterranean – San Diego Jewish World",
+      "outlet": null,
+      "domain": "sdjewishworld.com",
+      "date": "2026-12-21T01:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnJRMy1CTmhBT2lzSUU0WGZzaHlEVFNzWTJXVmVheEItV3J4OHN6QWViS1RzaFBpV1d2V3BXMUFRZ29EdTRQM1RqUi1HOFRrVkZEVWNUTjhHcWhSTTJ5cVFHQXJvcGJUR1JVLUV3bkN4Q3FTYzJNV2s1ZDM5RjR1MTBXcEdKVXdYcFB6bWxsbGl3c0YtTVhqdWJYblI?oc=5",
-      "title": "US House Approves Eastern Mediterranean Gateway Act",
-      "outlet": "POLITIS - To the point",
-      "domain": "en.politis.com.cy",
-      "date": "2026-12-17T04:54:06Z",
+      "url": "https://www.prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html",
+      "title": "Historic victory for pharmacists and seniors! Congress passes landmark Medicare coverage for pharmacist-provided care",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-20T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnVxanVHRlZoR0ZuNm01QmhjczZJMXNrcnkzOFZBVGYwbE95VERNYS1wNGtvM1B3MS1jY1pZeWZzcUJPUXhIeFA0N3lCTWVBcGh1NUZfX1BaQ2xOQUIzb0FWUXNXcnNIZXBmWmlvejhhRjRUTnIxZVdTbWlQSWFzZ1VOMXJ2ZzNlZk1NS2xqcU1vQQ?oc=5",
-      "title": "US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus",
-      "outlet": "Greek City Times",
-      "domain": "greekcitytimes.com",
-      "date": "2026-12-17T00:53:54Z",
+      "url": "https://www.bankingnews.gr/amyna-diplomatia/articles/918155/us-backs-vertical-corridor-and-eastern-mediterranean-gateway-act-bypassing-turkey",
+      "title": "US backs Vertical Corridor and Eastern Mediterranean Gateway Act, bypassing Turkey",
+      "outlet": null,
+      "domain": "bankingnews.gr",
+      "date": "2026-12-19T16:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FLXJnQ002YmhBX0liUTlyQkxfZXJrbF9wVU1qLVh5VHVrbmVaQ2hoMmRweVhkTGJEaXM3LWd2RVhteFBGODlWQ0JlQm1GWnBqMWpsQ0NNTl9NZ1hLdlFsTFVYNnBrMFAyR0F4VlloclFNT2oxU080YndPcw?oc=5",
+      "url": "https://www.theepochtimes.com/article/congress-passes-anti-forced-organ-harvesting-bill-6138151",
+      "title": "Congress Passes Anti-Forced Organ Harvesting Bill",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-19T15:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cpapracticeadvisor.com/2026/12/18/warren-pushes-for-federal-tax-on-data-centers/196370/",
+      "title": "Warren Pushes for Federal Tax on Data Centers",
+      "outlet": null,
+      "domain": "cpapracticeadvisor.com",
+      "date": "2026-12-18T15:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cyprus-mail.com/2026/12/18/bilirakis-eyes-deeper-us-cyprus-defence-and-intelligence-cooperation",
+      "title": "Bilirakis eyes deeper US-Cyprus defence and intelligence cooperation",
+      "outlet": null,
+      "domain": "cyprus-mail.com",
+      "date": "2026-12-18T12:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hurriyetdailynews.com/us-house-leaves-turkiye-off-list-of-eastern-mediterranean-partners-230704",
+      "title": "US House leaves Türkiye off list of Eastern Mediterranean partners",
+      "outlet": null,
+      "domain": "hurriyetdailynews.com",
+      "date": "2026-12-18T07:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/elizabeth-warren-wants-tax-ais-162500000.html",
+      "title": "Elizabeth Warren wants to tax AI's energy consumption to generate $440 billion for families and workers",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-17T16:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cyprus-mail.com/2026/12/17/stronger-eastern-mediterranean-means-stronger-america",
+      "title": "'Stronger eastern Mediterranean means stronger America'",
+      "outlet": null,
+      "domain": "cyprus-mail.com",
+      "date": "2026-12-17T15:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+      "title": "Democrats want AI datacenters to pay for their power habit",
+      "outlet": null,
+      "domain": "theregister.com",
+      "date": "2026-12-16T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9931597",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-16T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/",
+      "title": "Democrats want to tax AI data centers' power use as household utility bills rise",
+      "outlet": null,
+      "domain": "cbsnews.com",
+      "date": "2026-12-16T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.accountingtoday.com/external-article/ai-data-center-tax-pushed-by-progressive-moderate-democrats",
+      "title": "AI data center tax pushed by progressive, moderate Democrats",
+      "outlet": null,
+      "domain": "accountingtoday.com",
+      "date": "2026-12-16T15:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://bravenewcoin.com/insights/warren-ai-data-center-electricity-tax",
       "title": "The AI Boom Has a New Enemy. Your Electricity Bill.",
-      "outlet": "Brave New Coin",
+      "outlet": null,
       "domain": "bravenewcoin.com",
-      "date": "2026-12-16T06:06:39Z",
+      "date": "2026-12-16T06:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGxmclhxZU9wUUxIM19oY3VLcEh3dWhOWUZSc1JqamJ5MnFoeHJMQ3N0a3BVQkMzdThycFZPSC1BMzYtSVVsTGs5d0tQZUVUSTdraGpYMHF1WW14aUdNcHU1UDNScldhYzlvdHFYZEZqM0wwV1ZHTUF1QkwzQXFKSDM2V2IydmJfcWJoUDJBYmVXYzRla2ZUVDE3bnFmbFVWbWhqSkFibFkxYnRQY2RabXdCZ3FCRjc0NFpsSm5aR2JPNldXUVRaZjM3Zi0?oc=5",
-      "title": "Press Release: Brad Schneider, Warren and Blunt Rochester Introduce Bill to Tax AI Data Centers",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-15T22:20:00Z",
+      "url": "https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/",
+      "title": "Warren to File Bill Creating New Tax on Data Centers",
+      "outlet": null,
+      "domain": "time.com",
+      "date": "2026-12-15T17:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNckZRNHcyZWk5cjJ0YVhyYjZJZV8taU1QNzZnNkxxREl4T2M1VkU1RkJzN0R5dmFJTmhnV0E4THFwbXdhc0RJc2RkTUhqUEJYVFh2VFROWW1IWkdTWGNLQ3BxV3dNaG9HTmNCN19NRENfbmZTTWJWblV6a3FqUXF3Y0NxQUJ0ZXZ0M29QcjNSWkZNbU1kSlM5Q2lTZU9jd2J6bDJCakJMN3dtenhWQ3JMbnFZa3ROa2ZNdDdOLWJfSzB0Slh2UjBaRlFkTGd0NXVi?oc=5",
-      "title": "Delegation for 12.11.26 — House in revolt — Lame-duck drama — Stock trades — Fraud watch — Lee rises",
-      "outlet": "Florida Politics",
-      "domain": "floridapolitics.com",
-      "date": "2026-12-11T20:16:10Z",
+      "url": "https://riponadvance.com/stories/house-advances-yakyms-bill-to-digitize-irs-processing/",
+      "title": "House advances Yakym's bill to digitize IRS processing",
+      "outlet": null,
+      "domain": "riponadvance.com",
+      "date": "2026-12-15T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQamkzUjVrU25LSmYxNXdrRUgyNnUxZGVWRXU4SWwxMWhyRW9oVUg1VDB2dEl3N3dHMzFmZXpxSFFPQzJQVXI4TE8tR1dEUXhVRkhwVklJb0pfQ3llSnFuMHBJVmJwN0J4LWhkb3NUX2tZRjVKZGJaMEdBMF80OGZmQzA5bmRDbk9UMUE?oc=5",
-      "title": "US lawmakers warn of fallout from Libya–Turkey pact",
-      "outlet": "Libyan Express",
-      "domain": "libyanexpress.com",
-      "date": "2026-12-11T01:33:19Z",
+      "url": "https://medcitynews.com/2026/12/the-high-patient-price-of-medicares-push-to-cut-costs/",
+      "title": "The High Patient Price of Medicare's Push to Cut Costs",
+      "outlet": null,
+      "domain": "medcitynews.com",
+      "date": "2026-12-13T14:10:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbExhX0wyTzFDTHF0T2tvNVpGd0JVWUNFS3NyWTNRbHlaX3FaTy1QUkhIaWF1d0RqZUV4WVFCRTg3REg2dnhvUjlUbHJGSVhlY3BCZUhPdkdkSXNuTmFSbGJQQV9tbVpzSnN3MVVCMERVdk9aZ3Y4U29aN1R5TExFSENROUtzYkNybWR0ZUZ2SklBQ1pLQWFBT2lwUUNEcUtmX3lncmpJeFhUR2dIVDVYQ1JldnRNZGxPS282N0k4N24?oc=5",
-      "title": "Press Release: Brad Schneider statement on formation of Eisenkot-led coalition in Israel",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-11T00:23:00Z",
+      "url": "https://www.jns.org/news/u-s-news/keep-turkey-out-of-f-35-program-illinois-democrat-says",
+      "title": "Keep Turkey out of F-35 program, Illinois Democrat says",
+      "outlet": null,
+      "domain": "jns.org",
+      "date": "2026-12-11T15:11:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jns.org/news/u-s-news/dems-congratulate-eisenkot-make-demands-on-gaza-settler-violence",
+      "title": "Dems congratulate Eisenkot, make demands on Gaza, 'settler violence' - Israel & Jewish News",
+      "outlet": null,
+      "domain": "jns.org",
+      "date": "2026-12-11T15:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://jewishworldreview.com/1226/pols_stock_ban.php",
+      "title": "House votes to ban lawmakers and top federal officials from buying stocks while in office",
+      "outlet": null,
+      "domain": "jewishworldreview.com",
+      "date": "2026-12-10T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timeslive.co.za/news/world/2026-12-10-us-democrats-vowed-to-end-the-iran-war-is-now-their-time/",
+      "title": "US Democrats vowed to end the Iran war. Is now their time?",
+      "outlet": null,
+      "domain": "timeslive.co.za",
+      "date": "2026-12-10T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.uae-embassy.org/news/uae-embassy-washington-dc-celebrates-55th-national-day-and-year-ambition-and-progress",
+      "title": "UAE Embassy in Washington, DC Celebrates 55th National Day and a Year of Ambition and Progress",
+      "outlet": "UAE Embassy",
+      "domain": "uae-embassy.org",
+      "date": "2026-12-04T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jns.org/news/u-s-news/house-democrats-israel-focus-to-center-on-peace-two-state-solution-rather-than-genocide-congress-members-say",
+      "title": "House Democrats' Israel focus to center on peace, two-state solution rather than 'genocide,' Congress members say - Israel & Jewish News",
+      "outlet": null,
+      "domain": "jns.org",
+      "date": "2026-12-03T22:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.firstalert4.com/2026/12/01/idph-suspends-license-vista-medical-center-east-waukegan/",
+      "title": "IDPH suspends license of Vista Medical Center – East in Waukegan",
+      "outlet": null,
+      "domain": "firstalert4.com",
+      "date": "2026-12-02T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
+      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
+      "outlet": null,
+      "domain": "theverge.com",
+      "date": "2026-11-30T14:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.just-style.com/news/aafa-us-counterfiet-law/",
+      "title": "AFFA welcomes new anti-counterfeiting law",
+      "outlet": null,
+      "domain": "just-style.com",
+      "date": "2026-11-30T10:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

@@ -1,26 +1,16 @@
 {
   "id": "M001223",
   "name": "Seth Magaziner",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Seth Magaziner",
-    "gdelt": "\"Seth Magaziner\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Seth Magaziner\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Seth Magaziner\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:21:32Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Seth+Magaziner%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Seth+Magaziner%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Seth+Magaziner%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Seth+Magaziner%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,369 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001223.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001223.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1lxZ3JWYk0yWFdIX1BRcXdYaU14eHI0WXV4eWpzVnFSYkVsRDI2LUxCWHdQVGdPdlpXTEhvMDNQbDFQb21LcVIyRkRkaFBndk1Yb0JFWE5qWWJMRDh3cFcwRnZvNW9RdGRrTlBhV2ZXQkJaUHc4T3I3ZTFSMFJFWnRRRElGYWZfNHYw?oc=5",
+      "url": "https://www.irishtimes.com/world/us/2026/12/27/backlash-from-us-lawmakers-after-trump-hints-at-imminent-attack-on-cuba/",
+      "title": "Backlash from US lawmakers after Trump hints at imminent attack on Cuba",
+      "outlet": null,
+      "domain": "irishtimes.com",
+      "date": "2026-12-27T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kosovarja-ks.com/en/2026/12/lawmakers-warn-trumps-cuba-remarks-military-concerns-grow/",
+      "title": "US lawmakers warn over Trump's Cuba remarks as military concerns grow",
+      "outlet": null,
+      "domain": "kosovarja-ks.com",
+      "date": "2026-12-27T01:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-26T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.opednews.com/populum/page.php?f=House-Speaker-Designate-Je-Aging_House-Of-Represenatives-261225-204.html",
+      "title": "Article: House Speaker-Designate Jeffries: Restore House Aging Committee",
+      "outlet": null,
+      "domain": "opednews.com",
+      "date": "2026-12-25T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bostonglobe.com/2026/12/20/opinion/mike-johnson-speaker-trump-jeffries/",
       "title": "Good riddance, Mike Johnson",
-      "outlet": "The Boston Globe",
+      "outlet": null,
       "domain": "bostonglobe.com",
-      "date": "2026-12-20T03:00:00Z",
+      "date": "2026-12-20T08:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGhpczN4ZExvTnNUVXIzb3JRWHZ0dHRrcnNjUjJqV3pCSjhMUVkxZmhQT0g4U0x6aFJVUlZzaXNuYjlXZ21Zc1EwakZxRjFLc0QwQlpUVXRQSUI1X0tHbE9JYWJ0S2VPOXFDYVJKRVZRUWJRdEtRRkFMa0dlcG1TbEVOQWxNT2xabjJDbjZsWDhSRHNSUkc3cE8tN013NHhsUUotZnZUWFg0LTU5ZGptMVYwd0xud0dJZmc?oc=5",
-      "title": "Press Release: Seth Magaziner Statement on ICE Misconduct Complaint Tracking Report",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-16T00:21:00Z",
+      "url": "https://www.ibtimes.co.uk/mullin-ice-training-testimony-congressional-scrutiny-1839642",
+      "title": "Markwayne Mullin's ICE Training Testimony Faces Fresh Questions as Four House Committees Plan Reviews",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-18T18:26:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQzhCVkstMEcya0FId1Jta2NmNzVhckdENGxaY3d3ck1KSHp5TkNmbUU4RFgzYlRPbWRkMDdrZmRSMFhuamhGS2R5RlZBWHp3dHMzUE5FMHpLM2FBWV80eWk1dWJsZmtGMnFWNC1XWU5xaXVBRFU3al93Uk1KTHFXQUhCTklqRzFGUExnTUV2TFNWUmx5c052MzVXejdHLTJUWDdRSGM5TzFGXzFQUThCMXhncEo?oc=5",
-      "title": "ICE Officials Contradict Mullin’s Congressional Testimony About Training of New Officers",
-      "outlet": "Tickle The Wire",
-      "domain": "ticklethewire.com",
-      "date": "2026-12-14T13:02:04Z",
+      "url": "https://turnto10.com/news/local/barrington-man-urges-congress-to-pass-aviation-safety-bill-after-losing-wife-son-in-crash-dec-16-2026",
+      "title": "Barrington man urges Congress to pass aviation safety bill after losing wife, son in crash",
+      "outlet": null,
+      "domain": "turnto10.com",
+      "date": "2026-12-16T22:21:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUpCa2RkNzQ5ZVlqUGVTOUxrelVWWXN0dFNEUjB2c2ZmU0xleUlNaFc5cWNxYTRQd1hqbGxZcml2QlJWZWlodHBHWjhmVW13SDRMWnNxcGRCQVVydUtPcFVZZlZid20xNWFyZDBiZDNkLWF2YmJfa085OWt3R2hwVjhraGJmbHVKMTFCdml5aUNaLU5jVnhxemxHNFpFZEdCWEY1ZlZWTTJFb25vY3JiVzNZTEhueFQ3Q2c?oc=5",
-      "title": "Arizona’s Republican Congressmen Vote For Stop Insider Trading Act; Two Democrats Oppose",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-13T07:34:17Z",
+      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
+      "title": "ICE Officials: DHS Chief Mullin Gave False Testimony Under Oath",
+      "outlet": null,
+      "domain": "theintercept.com",
+      "date": "2026-12-14T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/ai-accelerates-encryption-deadlines-as-us-lawmakers-warn-of-chinese-cyber-threats",
+      "title": "AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats",
+      "outlet": null,
+      "domain": "thestar.com.my",
+      "date": "2026-12-13T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hngn.com/articles/274100/20261210/house-passes-stock-buying-ban-covering-president-justices.htm",
+      "title": "House Passes Stock Buying Ban Covering President and Justices",
+      "outlet": null,
+      "domain": "hngn.com",
+      "date": "2026-12-10T18:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://jewishworldreview.com/1226/pols_stock_ban.php",
+      "title": "House votes to ban lawmakers and top federal officials from buying stocks while in office",
+      "outlet": null,
+      "domain": "jewishworldreview.com",
+      "date": "2026-12-10T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/nation/house-passes-stock-trading-limits-20261210.html",
+      "title": "House passes bill limiting stock trades across the government",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-10T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/national-international/house-passes-bill-ban-stock-purchases-lawmakers-president-vice-president-supreme-court-justices/4194590/",
+      "title": "House passes bill to curb stock trading by government officials",
+      "outlet": null,
+      "domain": "nbcwashington.com",
+      "date": "2026-12-10T08:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/09/house-passes-stock-buying-ban-covering-the-president-and-supreme-court/",
+      "title": "House Passes Stock Buying Ban Covering the President and SCOTUS",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-10T03:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818",
+      "title": "House passes bill to ban stock purchases by lawmakers, the president, vice president and Supreme Court justices",
+      "outlet": null,
+      "domain": "nbcnews.com",
+      "date": "2026-12-09T23:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/09/multiple-stock-trading-bills-republicans-lame-duck",
+      "title": "Multiple stock trading bills teed up as House Republicans look for lame-duck win",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-09T18:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latintimes.com/house-democrats-demand-ice-officers-leave-training-602406",
+      "title": "Mullin Told Congress Untrained ICE Officers Were Off Duty. Democrats Say They Are Still Working",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-08T17:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://indianewengland.com/indian-american-congressman-shri-thanedar-calls-for-removal-of-inadequately-trained-ice-officers-from-active-duty/",
+      "title": "Indian American Congressman Shri Thanedar Calls for Removal of Inadequately Trained ICE Officers From Active Duty",
+      "outlet": null,
+      "domain": "indianewengland.com",
+      "date": "2026-12-08T15:52:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wokv.com/news/business/house-republicans/HGRLAOVWOIYXHKZH2KSQ6OWIAQ/",
+      "title": "House Republicans try again to curb stock trading by US lawmakers",
+      "outlet": null,
+      "domain": "wokv.com",
+      "date": "2026-12-04T23:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.themarysue.com/dhs-secretary-markwayne-mullin-says-some-undertrained-ice-agents-are-still-in-the-field-then-a-top-democrat-says-that-contradicts-his-sworn-testimony/",
+      "title": "Did Markwayne Mullin lie to Congress about ICE agent training?",
+      "outlet": null,
+      "domain": "themarysue.com",
+      "date": "2026-12-04T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ukiahdailyjournal.com/2026/12/04/congress-stock-trading-restrictions/",
+      "title": "House looks to extend stock trading restrictions to president, SCOTUS",
+      "outlet": null,
+      "domain": "ukiahdailyjournal.com",
+      "date": "2026-12-04T20:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wfmj.com/news/political/house-republicans-look-to-extend-stock-trading-restrictions-to-president-supreme-court/article_82719ffc-6a3b-559d-be4f-3ad84865c73f.html",
+      "title": "House Republicans look to extend stock trading restrictions to president, Supreme Court",
+      "outlet": null,
+      "domain": "wfmj.com",
+      "date": "2026-12-04T19:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/politics/new-stock-trading-restrictions-congress-president/4190774/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC4 Washington",
+      "outlet": "NBC New York",
+      "domain": "nbcwashington.com",
+      "date": "2026-12-02T23:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcsandiego.com/news/politics/new-stock-trading-restrictions-congress-president/4109246/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC 7 San Diego",
+      "outlet": null,
+      "domain": "nbcsandiego.com",
+      "date": "2026-12-02T23:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcphiladelphia.com/news/politics/new-stock-trading-restrictions-congress-president/4506514/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC10 Philadelphia",
+      "outlet": null,
+      "domain": "nbcphiladelphia.com",
+      "date": "2026-12-02T23:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcdfw.com/news/politics/new-stock-trading-restrictions-congress-president/4113500/",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC 5 Dallas-Fort Worth",
+      "outlet": null,
+      "domain": "nbcdfw.com",
+      "date": "2026-12-02T23:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/congress/new-stock-trading-restrictions-congress-president-show-signs-life-rcna612248",
+      "title": "New stock trading restrictions for Congress and the president show signs of life",
+      "outlet": null,
+      "domain": "nbcnews.com",
+      "date": "2026-12-02T22:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9883226",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-02T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://2paragraphs.com/2026/12/house-gop-pulls-its-own-stock-trading-bill-after-republican-revolt-nancy-mace-thats-not-a-ban/",
+      "title": "House GOP Pulls Its Own Stock Trading Bill After Republican Revolt — Nancy Mace: \"That's Not a Ban\"",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-02T17:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/widely-criticized-industry-backed-permitting-reform-bill-heads-to-trumps-desk/",
+      "title": "Widely Criticized Industry-Backed Permitting Reform Bill Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-02T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://legalinsurrection.com/2026/12/house-passes-permitting-reform-bill-with-46-democrats-joining-republicans/",
+      "title": "House Passes Permitting Reform Bill With 46 Democrats Joining Republicans",
+      "outlet": null,
+      "domain": "legalinsurrection.com",
+      "date": "2026-12-02T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.progressive-charlestown.com/2026/12/tribal-elders-speak-out-against-sen.html",
+      "title": "Progressive Charlestown: Tribal elders speak out against Sen. Whitehouse's bill to fast track permitting",
+      "outlet": null,
+      "domain": "progressive-charlestown.com",
+      "date": "2026-12-02T05:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/01/house-stock-ban-effort-stalls-in-latest-lame-duck-setback-for-gop",
+      "title": "House stock ban effort stalls in latest lame duck setback for GOP",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-02T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

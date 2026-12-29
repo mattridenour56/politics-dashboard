@@ -1,26 +1,16 @@
 {
   "id": "S001221",
   "name": "Hillary J. Scholten",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Hillary Scholten",
-    "gdelt": "\"Hillary Scholten\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Hillary Scholten\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Hillary Scholten\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:19:11Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Hillary+Scholten%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Hillary+Scholten%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Hillary+Scholten%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Hillary+Scholten%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,138 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/S001221.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/S001221.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTJDZ0VLUlZMaDJCeWo1OS1FajhONTN0Z2FtM3dJVlp0ZFVrbWVPdlNIMjlnRWtxVGRkQW42Tzc1QUNJd3hRS1B0eDZ2NzdibV9tcTN1Wjc3R1MxVEVnU2R4bTBrVm5vcmQzcWhTbkhVM2hzM2hqR0NFSHo1ZnVQMjlUandFMmxlbC16Qm1kLWc0THpiOUw0LXJidDZUVVVDeFBaTE1JY1RETGxRZ2JDZUlWZ2QtSkxBdUJMa0FvbU1OZWdLSlpPc3RkcnZTNWJPR1JtN253?oc=5",
-      "title": "Press Release: Scholten Introduces Bill to Assess U.S. Tool and Die Manufacturing for Military Readiness",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T22:21:00Z",
+      "url": "https://www.jns.org/news/u-s-news/dems-congratulate-eisenkot-make-demands-on-gaza-settler-violence",
+      "title": "Dems congratulate Eisenkot, make demands on Gaza, 'settler violence' - Israel & Jewish News",
+      "outlet": null,
+      "domain": "jns.org",
+      "date": "2026-12-11T15:02:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGRsRDB1Q29mZkVPOEdRNmJ1b0Jfc0dnZ3FRZ082cUxGRno3WDNhYUlxOWlidFR6MFMyY2EyNEFtVDZmUjh0SDBmUTktWVVtcVp1cHo4djVSRGVleWZvZnBLd2dCamt6MXcyeUpqdnI1TDVuX3JsRUV5NEh3aVBjakFodkVfbExOWlN3emREakJpWVRCU3J1bjlQeVdWQVRNcGZINlNCZmZ0aTJYMWcyX0lpUEFKcTdOMDY1SU5jLWFPMFEtQ29VaElMSVlkUWNaNUhnbWJiM2k?oc=5",
-      "title": "Press Release: Hillary Scholten Announces Lowering Costs Caucus Affordability Framework for 120th Congress",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-12T20:20:00Z",
+      "url": "https://www.jpost.com/international/article-917833",
+      "title": "World leaders congratulate Gadi Eisenkot on becoming prime minister",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-10T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemxKNkRlVS1IR040UVgtdHpOVjQ2UGZPRHFpa2dITkY4Znllbi04TExLVUk5T1VOejljRm5JX0tRT0NSQXFNN3BJekFYWUdtNFNqSW1RZS1zanI3VzBxQVE2NGFJVDFjc3drUi11Q3FNd2lWaGhEMnc4bFQ0aE9YTGo3UG5tUUp6RHN3bFUzTW1ydzdPWFoxZw?oc=5",
-      "title": "Scholten lands key House leadership seat ahead of new term",
-      "outlet": "Ottawa News Network",
-      "domain": "ottawanewsnetwork.org",
-      "date": "2026-12-10T21:01:28Z",
+      "url": "https://www.grandhaventribune.com/news/local/grand-haven-post-office-to-be-named-after-wwii-vet/article_5c4833ac-0d54-5c15-b93c-06e9e9635695.html",
+      "title": "Grand Haven Post Office to be named after WWII vet",
+      "outlet": null,
+      "domain": "grandhaventribune.com",
+      "date": "2026-12-10T17:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWU5QLUp6SGVlRG5pVTdoMHdERWlwYUY5bjZFZGxjRU5FQmpqYTNNT3Y3NmtqV3pWc2tpQzdsWmpHYUhGLUFDOEpYUWc3NXNlcVFZY2Q0LWp2Nlg0T2M4MF9BcjJKXzFYelNJd1BIbENwZXFSaWNCS0x5MUFGZXc?oc=5",
-      "title": "Haley Stevens’ bizarre final days in Congress",
-      "outlet": "Detroit Metro Times",
-      "domain": "metrotimes.com",
-      "date": "2026-12-10T19:01:06Z",
+      "url": "https://www.newsweek.com/top-democrats-abstain-on-trump-impeachment-vote-over-iran-war-12809196",
+      "title": "Top Democrats Abstain on Trump Impeachment Vote Over Iran War",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-10T00:41:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/03/at-the-races-unfinished-business",
+      "title": "At the Races: Unfinished business",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-03T22:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.youralaskalink.com/news/national/faa-blames-router-failure-and-network-upgrade-for-nationwide-ground-stop/article_cbf1640b-f32a-531e-a229-a639f4dff9f6.html",
+      "title": "FAA blames router failure and network upgrade for nationwide ground stop",
+      "outlet": null,
+      "domain": "youralaskalink.com",
+      "date": "2026-12-03T18:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/widely-criticized-industry-backed-permitting-reform-bill-heads-to-trumps-desk/",
+      "title": "Widely Criticized Industry-Backed Permitting Reform Bill Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-02T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://legalinsurrection.com/2026/12/house-passes-permitting-reform-bill-with-46-democrats-joining-republicans/",
+      "title": "House Passes Permitting Reform Bill With 46 Democrats Joining Republicans",
+      "outlet": null,
+      "domain": "legalinsurrection.com",
+      "date": "2026-12-02T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/01/aviation-package-could-be-funded-on-installment-plan-faa-says",
+      "title": "Aviation package could be funded on installment plan, FAA says",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-01T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wyomingnewsnow.tv/news/national/faa-chief-forced-router-install-caused-2b-ground-stop/article_425c6345-a910-5fca-b9fb-39a7ce1d6e64.html",
+      "title": "FAA chief: forced router install caused $2B ground stop",
+      "outlet": null,
+      "domain": "wyomingnewsnow.tv",
+      "date": "2026-12-01T21:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/218471/faa-chief-shrugs-off-responsibility-reimbursement-grounded-flights",
+      "title": "FAA Chief Blows Off Responsibility for Grounded Flight Losses",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-01T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/faa-hearing-explodes-ground-stop/",
+      "title": "'You have no answers!' Hearing explodes as Sean Duffy deputy enrages lawmaker",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-01T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

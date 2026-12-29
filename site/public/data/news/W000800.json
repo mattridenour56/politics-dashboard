@@ -1,26 +1,16 @@
 {
   "id": "W000800",
   "name": "Peter Welch",
-  "generated": "2026-12-26T15:29:01Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Peter Welch",
-    "gdelt": "\"Peter Welch\" Senator sourcelang:english",
-    "google": "\"Peter Welch\" (Senator OR Sen.)"
+    "words": "\"Peter Welch\" Senator"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:29:01Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Peter+Welch%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Peter+Welch%22+%28Senator+OR+Sen.%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Peter+Welch%22+%28Senator+OR+Sen.%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Peter+Welch%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,369 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/W000800.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/W000800.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJWVR2c1FlQms5Y0c4OXVBMlNtWWY5cnVkdWtmUWVUQWR3UUw5aldOOXdzNmlXMHg4dnVtVFh1czZZMGppY1A1NEw1N3BITFdZLXFpQkFXNXI3Zkxqc0pPZWhBYnNTc0RFaGlUamFMak9ZV0FL?oc=5",
-      "title": "US Senators Urge Israeli PM To Lift Ban On Medical Evacuations For Palestinians",
-      "outlet": "WE News English",
-      "domain": "wenewsenglish.com",
-      "date": "2026-12-25T17:02:37Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjFxVC1ZdHNubGFienFwX3JONHMtaWZsVlFSdUlReEIzQ2FwT1FMYVN1OGpLX3ZCN3l1T3k0YnFpdEFtemtVYjNRNXkzMGdkVzk1S1dCaExJVUVEQ3dRT3pneU9oWldLV3d2WjROZzZRYS1MMXFkZkl1OTFoYjR1NF8yNUE5Rk11VFhkbnh3QkJjZFVBY2VPU0VzNFVRVkl1d1FSYkEtbE9EZGpqM2xqdVlFMXZ3YW1OMnZ0VzF2djBMbFY4SDFPNHhvYm8?oc=5",
-      "title": "Here’s list of miscellaneous bills Congress passed in 2026 you probably didn’t notice",
-      "outlet": "BizPac Review",
-      "domain": "bizpacreview.com",
-      "date": "2026-12-24T14:27:04Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EWExPMExzSHl5VlJaeEhCbXItMUg1SERBWU91UUJqMnVVenNMalR2U1FENE1EWDN6clUwb3l1aW53aWRicTRKYXZuS2x1Z3kxUzFrMThMVjZ4ZGxoLTR0Qlg0cnFpbGJMYmlMNmpJcEZZMzBzNXJKag?oc=5",
-      "title": "Alsobrooks named as a deputy whip on Senate Democratic leadership team",
-      "outlet": "Baltimore Sun",
-      "domain": "baltimoresun.com",
-      "date": "2026-12-23T19:48:15Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMW9FOEozekx2aEhiM3k5THlVVHR3cXVVbGJobVRIajRqallxU1J1UFR2b3BURkVqLURTYzZSWkdpdzZ1LXlCbDhnMkt0YTR4VWNjWjczTEZDUDlrVDB6aWkwNkNmb3RZV0psUjJ5U3NOU0Vyc0dxV1NKemJPalhRQ1pCR0MtY2ttU0gzdjBoZlN3dkpjOEg5WjFYaF9xX0gwY1MxTGlBNHh6OV9ScGVsdE96aXZRRUxsN0t5UFFqQ19ST0UyWWlvQWFNV20xZUlTMU41d3BEMTdxcE93UmdkZVh2VmRVa0xBbGFqZG1RUUxCa0JGZllNUmxkTHdSb3A1NHB2anUzMEQ?oc=5",
-      "title": "U.S. Senator Katie Britt's bipartisan Water Research Optimization Act passes house, heads to President’s desk",
-      "outlet": "WVUA 23",
-      "domain": "wvua23.com",
-      "date": "2026-12-22T18:57:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaW1jM1VuYjlpYk1FQ0J6akpmTnEwTnpRSmU5RmNqS05xczQ4elFuQVIxaU5QdWt3cmdXR3VaVnkxTkR6X01WdE45dWpnZldVejgtekNNbDRBRkQxSTdLWlZnTjBJZVBGTzZ2OXljM2ljWkZUQU1qd2JTSDgzeENjNGt5SnRIZmd6bTlUWm1JZHNQYXlNYURKTEJqVVd0M3ROUVJYUHlGNS1HQQ?oc=5",
-      "title": "Sawyer Luce of Swanton nominated to attend U.S. service academies",
-      "outlet": "St. Albans Messenger",
-      "domain": "samessenger.com",
-      "date": "2026-12-22T15:30:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWFMbzdodS13STVhVUktLWh3RGYwVU1Kbi15V3FQSG10eWxLWFNKSklYZWhvVUlCWllnTmo2M3JvX01ZWGRYbmQ0VmtETHBfU3VzYWRuYklRSlM3NnFmTk9pZnM4WEMwYmpZbWJxYkRkTm1uV2NfcFU0bmtFbHNuaWxYSHh0em9sUzMwSFhiTDZFYXpuNnJva3BqZmM?oc=5",
-      "title": "Senate passes bill to require baby changing stations on Amtrak trains",
-      "outlet": "WCAX",
-      "domain": "wcax.com",
-      "date": "2026-12-21T23:42:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW9ZODRWcHpvWjBJRlNOVGRqVm83VjF6VGN4NzUwQWYtT19aVHF0Z1hKZUxUTzRsREE1MWlYNno5QUxnQkFrRnVqeFQ1clZyd2pQX1RJNkVvZi1fWEZxM0IwVFdmcHpxNjVrT0l3SlBmM1pBa0JJSlVFdmNWd19jNmpBWXpKVjRmOWtTQmNLVk9jNEdjMnVzZ0FFRjVNRVBNX1F3TkgzOVBoWVFGUXkyRDd4TGVoUQ?oc=5",
-      "title": "Recognizing 28 Young Vermonters Nominated to the U.S. Military Academies",
-      "outlet": "U.S. Senate (.gov)",
-      "domain": "sanders.senate.gov",
-      "date": "2026-12-21T18:01:02Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3RMU1JUV3VWQ2FIU3A3YXR2V3VoSUlMY1NjemRFbkRhLVNaakRzWnV2UmMtaV9GNmVmTHllZ082TU9NTC1KQkNERkVlMmpNUzlWajlRck1jekpsWmRjYnhzZ1VaMG9YMUJKV3lUVU1VOTVFNkd3RHA5SU9lREpzRzJHU2lBZlltX0JuNEl2bjNidXZJMm1ac1lqeU9weE0?oc=5",
-      "title": "Welch announces $4.3 million in new FEMA funding to support flood mitigation and recovery efforts",
-      "outlet": "Bennington banner",
-      "domain": "benningtonbanner.com",
-      "date": "2026-12-21T15:39:39Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFBLU0F4NzdiVzJ0Z3NyYjRWT0Q4M0ZQZGtsT29Fa3hBSkdwZ3g5cHdodi1rLUJlUUwzTUZZZV9LeUdKaGpqSnRDaWdmUW9qRVFXaWNaVFYyZC04ODV5c1N3N3d0SE1DbDVlUEZQclI0akk5b2FZWnpBTmN6MmtjTVBMbWk4dEJkRENNVEpENERjNTBFeDlPaA?oc=5",
-      "title": "In Defense of Christians: Advance Bipartisan Senate Resolution Condemning Persecution of Christians",
-      "outlet": "Juicy Ecumenism",
-      "domain": "juicyecumenism.com",
-      "date": "2026-12-21T06:10:13Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Rbkl2Y0M3a2ZtX2tfQnpndUN4bFhfVjhWUmhldXN1YnlYSDZDcktaQWY3a2g3eVFCS3dJc0hScE5Jeng5anMydUpSNlZKYW9oWFdCTVFvb1BJX1A2eHdyeENEMThYQkZYV2pzeGRiT2hIUy1NT19wajJiNNIBjwFBVV95cUxNb1d6QUhsR2txY2dHdEFNY3drbWRFd0FzTzl5eGJfSUQ4NUFJcTE3UHdxTlJvbWloeUwweEpqelc1a21famZpNEt1SG5WOW03NG43U3E2NnhwaWlWRVl0ZEYzdEkteEFWTmkzT3NiS3lFS3YydXlrWkI3SDhrWXk3bWhYWG9IOXZhM1dobkFkSQ?oc=5",
-      "title": "Sen. Welch calls Supreme Court ‘reckless’",
-      "outlet": "WCAX",
-      "domain": "wcax.com",
-      "date": "2026-12-21T01:51:54Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ21pSW9iQVk5NW85NEVLNXVZeE1VM1VyelNRMXhBeTFqdGN4ZVpQWnBQbHo0d0g4Ny1vNndSdXpNbzYzblVlcEItWWZWS09ZeXQzMDdtamQxVkVmZWJ1WXdUZmxYNFItcTFaYml6T0NmaEZDMkh4Y1paLXhaaU9JSGxWYXdXdllGY1NfZGpDYmFJZEZMbHRyOGZKLXE0dkNHM19HcVFFM2p1Vkp0RmRHTmo3SjI5WFQwZjE4N2psOENQclRTZHJNODZoRGdfbHNGREE?oc=5",
-      "title": "Welch-LED Bills To Support Vermont Farmers, Rural Communities Included In The Bipartisan Farm Bill",
-      "outlet": "Farms.com",
-      "domain": "farms.com",
-      "date": "2026-12-19T09:14:37Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFpYVDlnMGV0T1hReFJzb1B6SjRNRUsycFgzcW9MdkllbVoxdUZjMmtaZDNyYXJvRVY2NWI5c1JYNWR3clFwQ0ROOVRMYUxkb29HQjE1YTMzTzI4SFNDekgwUTJ3QUV4NS0wUWx3ZFRXN1BXa2JXWTdENWVSVkhsQlJyUlRhUHZXUHdiOEdyeW9LZFFpQXc?oc=5",
-      "title": "Sen. Peter Welch intends to seek another term in 2028",
-      "outlet": "Magic 96.7",
-      "domain": "magic967.com",
-      "date": "2026-12-19T07:11:33Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVE1rNFBlN2dMVGY2RFB4WlFueURfb1Rab2FodWQ1ckcyX0hza1FKZlo2VHVwVnBPU3FTOE9XTktaa1B0SzBUWWJuT1dYdDJ6WDJDeFhZUFY0dlhPWTNBaHNrTmlnak1VQ3pURmVZZlh5eGJfbXIzUll2bTctYVFveUoxeUtGUHlXUWdpMmp3ZEdYQQ?oc=5",
-      "title": "Senator Welch plans to run for re-election in '28",
-      "outlet": "WPTZ",
-      "domain": "mynbc5.com",
-      "date": "2026-12-19T05:46:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWk9Md0QwWkdYWFdKbTJnbi0yZnZZM0syOW43YUhVMnlhVjRCUkxrcEd0Yk4zV2Exc0kzM3FkNzd5VExiYWNoaC1uV0t3V19XSHoxbVd0aDJsaHNfUUx2Um5WZFpoOThFcTg1X3pySzlfeTRnbWVuSnd6am1QdFRzRndvSF9UTmNlYnZaUm5Icjk5OGlzR0JmZWd1VzU0TVRNcWQw?oc=5",
-      "title": "Sen. Peter Welch plans to seek reelection in 2028",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T22:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnhpeTFUaGlsdFY2b1FNOGJZT043SUEweEQ1bjBLOVZxV00wNElwLUdwQ0YxRVUtN3dIM2lqNHozWVR4RVNuQTc0V0hBT1E5UmYza2dHeEdYSTJma09seWItUllKNEFyTDJNUHlrb3NZbnl1X1lrN0NIemUybGdyN2RVQ2dhTmdEZEtqeFU2akIzc3RLU0lj?oc=5",
-      "title": "Peter Welch will seek reelection in 2028",
-      "outlet": "Manchester journal",
+      "url": "https://www.manchesterjournal.com/statenews/vt-delegation-condemns-bombing-of-cuba/5708949",
+      "title": "Vt. delegation condemns bombing of Cuba",
+      "outlet": null,
       "domain": "manchesterjournal.com",
-      "date": "2026-12-18T20:53:11Z",
+      "date": "2026-12-28T20:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMVNzc1NYT2ExZGZxcXNkOE9DM01kSmF0Z2h3aVZYUHVyenhhbG5wUzRMN1NQX3JQX1dRa3N2VEZIeEZBUWUweTJtUzB3bnBMSXZUMl82cmdUVzlJNFZBZDAwOHJuVFVEa0dhQUhTVGZTVUl4dF9Bakt0Y3QtUkpUa0RLVlFlajhkU0VDZmtxTHF2bUV2ZFhLdXpfYW1ZSkZVNVNKWFlxYw?oc=5",
+      "url": "https://www.bostonglobe.com/2026/12/28/metro/mass-lawmakers-react-to-cuban-strikes/",
+      "title": "Here's what Mass. lawmakers said about US airstrikes in Cuba",
+      "outlet": null,
+      "domain": "bostonglobe.com",
+      "date": "2026-12-28T17:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnd.com/2026/12/heres-list-miscellaneous-bills-congress-passed-2026-you/",
+      "title": "Here's a list of miscellaneous bills Congress passed in 2026 you probably didn't notice * WorldNetDaily * by Nicole Silverio, Daily Caller News Foundation",
+      "outlet": null,
+      "domain": "wnd.com",
+      "date": "2026-12-26T23:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thegardenisland.com/2026/12/26/hawaii-news/schatz-announces-senate-democratic-whip-team-for-120th-congress/",
+      "title": "Schatz announces Senate Democratic Whip team for 120th Congress",
+      "outlet": null,
+      "domain": "thegardenisland.com",
+      "date": "2026-12-26T10:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://el-balad.com/17079344",
+      "title": "Democratic Student Loan Borrower Aid: Democrats eye 2026-27 loan cuts",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-25T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.themainewire.com/2026/12/heres-list-of-miscellaneous-bills-congress-passed-in-2026-you-probably-didnt-notice/",
+      "title": "Here's List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn't Notice",
+      "outlet": null,
+      "domain": "themainewire.com",
+      "date": "2026-12-25T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.middleeasteye.net/news/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
+      "title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
+      "outlet": null,
+      "domain": "middleeasteye.net",
+      "date": "2026-12-25T18:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
+      "title": "Arab News | US senators urge Israeli PM to lift medical evacuation ban on Palestinians",
+      "outlet": null,
+      "domain": "arabnews.com",
+      "date": "2026-12-25T13:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
+      "title": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
+      "outlet": null,
+      "domain": "middleeasteye.net",
+      "date": "2026-12-24T20:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thenextweb.com/news/doordash-instacart-deal-second-request-antitrust-review",
+      "title": "US opens deeper antitrust review of DoorDash's $17bn Instacart deal",
+      "outlet": null,
+      "domain": "thenextweb.com",
+      "date": "2026-12-24T15:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://en.shafaqna.com/501993/gaza-medical-evacuations-ban/",
+      "title": "Calls to lift restrictions on Gaza medical evacuations mounting - Shafaqna English",
+      "outlet": null,
+      "domain": "en.shafaqna.com",
+      "date": "2026-12-24T08:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-23T21:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/student-loan-democrats-plan-major-190029000.html",
+      "title": "Student loan update: Democrats plan for major changes when they take power",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-23T18:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332914/20261223/senators-say-doordash-instacart-deal-would-give-77-delivery-app-share-grocery-data-says-19-share.htm",
+      "title": "Senators Say DoorDash-Instacart Deal Would Give 77% Delivery-App Share; Grocery Data Says 19% Share",
+      "outlet": null,
+      "domain": "techtimes.com",
+      "date": "2026-12-23T12:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/22/welch-support-vermonts-rural-hospitals-become-law",
+      "title": "Welch: Support for Vermont's rural hospitals to become law",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-22T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/business/doj-takes-closer-look-at-17-billion-doordash-instacart-merger-6140046",
+      "title": "DOJ Takes Closer Look at $17 Billion DoorDash–Instacart Merger",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-22T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/democrats-say-rubio-must-pressure-eisenkot-to-stop-illegal-settlement-expansion/",
+      "title": "Democrats Say Rubio Must Pressure Eisenkot to Stop Illegal Settlement Expansion",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-22T18:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miamitimesonline.com/news/world_national/democrats-2027-democracy-agenda-in-congress-heads-for-collision-with-resistant-gop/article_8d672025-e63b-46dc-a525-220e02512259.html",
+      "title": "Democrats' 2027 democracy agenda in Congress heads for collision with resistant GOP",
+      "outlet": null,
+      "domain": "miamitimesonline.com",
+      "date": "2026-12-22T15:08:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.scoop.co.nz/stories/WO2612/S00233/report-from-cuba-humanitarian-crisis-has-never-been-worse-as-us-escalates-military-threats.htm",
+      "title": "Report From Cuba: Humanitarian Crisis Has \"Never Been Worse\" As U.S. Escalates Military Threats",
+      "outlet": null,
+      "domain": "scoop.co.nz",
+      "date": "2026-12-22T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/21/welch-bills-reform-irs-support-low-income-taxpayers-head-presidents-desk",
+      "title": "Welch bills to reform IRS, support low-income taxpayers head to president's desk",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-21T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.manchesterjournal.com/statenews/vermont-receives-438-million-for-flood-recovery/5706024",
+      "title": "Vermont receives $4.38 million in FEMA flood recovery, mitigation funding",
+      "outlet": null,
+      "domain": "manchesterjournal.com",
+      "date": "2026-12-21T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://zehabesha.com/ethiopia-at-a-crossroads-diaspora-mobilization-and-constitutional-reform-concerns/",
+      "title": "Ethiopia at a Crossroads: Diaspora Mobilization and Constitutional Reform Concerns – Ethiopian News, Politics & In-Depth Analysis",
+      "outlet": null,
+      "domain": "zehabesha.com",
+      "date": "2026-12-19T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1851141.html",
+      "title": "US plans to send Marines to Guantanamo Bay",
+      "outlet": null,
+      "domain": "prokerala.com",
+      "date": "2026-12-19T15:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mynbc5.com/article/senator-welch-plans-to-run-for-re-election-in-28/74748705",
+      "title": "Senator Welch plans to run for re-election in '28",
+      "outlet": null,
+      "domain": "mynbc5.com",
+      "date": "2026-12-19T13:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/sen-peter-welch-plans-seek-reelection-2028/",
+      "title": "Sen. Peter Welch plans to seek reelection in 2028",
+      "outlet": null,
+      "domain": "wcax.com",
+      "date": "2026-12-19T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mynbc5.com/article/vermont-new-york-farm-bill-reaction/74746717",
+      "title": "Farm bill passage praised by Vermont, New York leaders",
+      "outlet": null,
+      "domain": "mynbc5.com",
+      "date": "2026-12-18T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vnews.com/2026/12/21/peter-welch-reelection-2028/",
+      "title": "Peter Welch will seek reelection in 2028",
+      "outlet": null,
+      "domain": "vnews.com",
+      "date": "2026-12-18T20:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/democratic-senator-escalates-feud-with-top-trump-ally-in-latin-america-12840502",
       "title": "Democratic Senator Escalates Feud with Top Trump Ally in Latin America",
-      "outlet": "Newsweek",
+      "outlet": null,
       "domain": "newsweek.com",
       "date": "2026-12-18T19:23:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM015SEJaaGdERTdQRUg3bUpEaUREdlJJc0l1Y0tBX21MdnNhampWTmc3NGRLVU1aU3RRVVdON1ozY2k3WnQ1cVdDZF9KV0h2NmpaRWFfSGJ6TlhSNDVFNFU3Y3ZZTlBoNGRrLUtMZ1Q0R19takpBU2xUa05TS3lzT2JHNGJmSDZHdkc5SlBFRWtxaFRW?oc=5",
-      "title": "Peter Welch to seek reelection to US Senate",
-      "outlet": "Vermont Public",
-      "domain": "vermontpublic.org",
-      "date": "2026-12-18T17:35:00Z",
+      "url": "https://www.rawstory.com/roger-marshall-2678778073/",
+      "title": "Roger Marshall reveals Senate GOP's 'fetish' in tearful swan song after shock defeat",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-18T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jandXX1ZMR0VpZFVZWDhSZ3FNd24xRWk3Unc5ZnhZRnZiWFVxRTZ1c0FWc1Q2bUhCcFRSTVpPbEMxUFVEX2VhYW9vX2JVeEk0ZEd0Z3F1eG8?oc=5",
-      "title": "U.S. Senator Cautions Trump and Rubio on Potential Cuba Intervention: \"Outcomes Could Be Drastically Different\"",
-      "outlet": "CubaHeadlines",
-      "domain": "cubaheadlines.com",
-      "date": "2026-12-18T09:01:25Z",
+      "url": "https://vermontbiz.com/news/2026/december/18/welch-hails-passage-farm-bill",
+      "title": "Welch hails passage of the Farm Bill",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-18T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2ZYcVZmYmJRaHFRZzVUVWJCbmlmTHNCT2NvQkNxWW5vZEFkeEwyejh6ZW1oUlA2RUx4NzhCNW5hNWV1TXlZWUNNRV81YVNGYU9wZ0thczBEalJsYUU2SGU1VTF5b2g1aFB4X2NRcC15c0FKNFRSM1RTN3JaS1JzSE44Qlg4NG1fcTkwOUV6SklENUY0ZS1fTGNnakRXVEdUcWc1RzdFWHdLdmNXem9vUmI5cVgyRFJBTUVNWTRhRjBMUQ?oc=5",
-      "title": "U.S. Senator warns Trump and Rubio about an intervention in Cuba: \"Things could turn out very differently\"",
-      "outlet": "CiberCuba",
-      "domain": "en.cibercuba.com",
-      "date": "2026-12-18T00:21:10Z",
+      "url": "https://www.abc57.com/news/Wi3sc7DLe1n2fABP",
+      "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+      "outlet": null,
+      "domain": "abc57.com",
+      "date": "2026-12-18T15:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSVE1Ym85V1dLN0FPMnRHRlJ0NlFGenMyR2xsYzV0eVBoc0N0emV6eVdualNjZGdxN0pScDFLcy1SSjZwQkpIXzdiQUxsbXpMZjNocWlITllOQy1NWEN3WWRITlZvZlZ2bGVfeFdFYw?oc=5",
-      "title": "President Trump commuted her sentence. 42 days later, she began committing another crime. https://t.co/d1pQLdP6iQ",
-      "outlet": "Forth.News",
-      "domain": "forth.news",
-      "date": "2026-12-18T00:17:22Z",
+      "url": "https://www.bostonglobe.com/2026/12/17/nation/congress-year-end-sprint/",
+      "title": "Congress barrels toward a fittingly chaotic close",
+      "outlet": null,
+      "domain": "bostonglobe.com",
+      "date": "2026-12-17T22:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kTi1WT29ZQTlmYmZobEcxd3ViWkZFWWd3WHpZMG9xaVAtczQxNlJDNXlleC0wQUJZQ0sxRVJhVFlXNkxOcGpTY0cyQkhuY2F6cTkyd0YtM3Fzc2tLS2xhVmhzZWNkak9MVWhGVzNUU2dFQXB1SlVydjNaYUw?oc=5",
-      "title": "No Vote Planned As Veterans Health Records Bill Awaits Senate Floor",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-17T15:25:02Z",
+      "url": "http://www.stardem.com/news/state_news/van-hollen-colleagues-introduce-bill-to-shine-a-light-on-private-prisons-immigration-detention-facilities/article_63078680-2c7d-4f35-a674-bc8be6af2684.html",
+      "title": "Van Hollen, colleagues introduce bill to shine a light on private prisons, immigration detention facilities",
+      "outlet": null,
+      "domain": "stardem.com",
+      "date": "2026-12-17T20:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IaTlTbjE5M3NlSGZwUTVZWU0tMFJoX3doelVCX2hjRmNsX3pVYUctanFaOGlTal9OMHR1VXhNa0NSLWctUkRRdV9YeV9IZWNBcGVUcGZRc2k5SVE3OG130gFcQVVfeXFMUE1sdzZvM0MtSkZTSU5HbGNjMDNBdHBoTkZWZDVGSDVURTBFYU1OYklGR3hmTzRQMTI3aU9UeFFCMWtud0xJM3lxZzNBclQ0clVZX1pfRXpOcTNVUTA?oc=5",
-      "title": "Sen. Peter Welch on NVIDIA latest and Trump admin sending troops to Cuba",
-      "outlet": "Modern Ghana",
-      "domain": "modernghana.com",
-      "date": "2026-12-17T02:51:05Z",
+      "url": "https://vermontbiz.com/news/2026/december/17/welch-urges-openai-support-landmark-bill-create-big-tech-regulating-agency",
+      "title": "Welch urges OpenAI to support landmark bill to create Big Tech regulating agency",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-17T19:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMjNjWTdmZnU3QTVxNEVDRElBSlN5TmdHMnNlcHg3S1N3TTJ5N0kybkZtb2F6S2MtRmJrWVYyQ3dhTlZLXzdPOTJMbFNhU1NXNDB4TG82UEp4TVgwX3NzR0RLMTB5dWFBZWVZRm1XTWlLLS1odm1uY3ktXzVEYU5WaVRzRGc?oc=5",
-      "title": "Peter Welch Says It Would Take a ‘Miracle’ to Confirm a Trump Supreme Court Nominee",
-      "outlet": "NOTUS",
-      "domain": "washingtonsun.com",
-      "date": "2026-12-16T10:01:34Z",
+      "url": "https://newrepublic.com/post/219148/baldwin-democrats-filibuster-reform",
+      "title": "How to Get Dems to Support Filibuster Reform",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-17T17:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWllYldtelRTU29waE9iU3FlMERWdjhVUGhhemozZUNCS0U0VnZBR1RFaEVPTUlQLXVfc21lcGhZdC0tX0VNcWQ4RWRKRDRUZ0VjMDlYSmVPMVRrQUt6M3ZkUmU4ckxpZm1NdzFnWmNIcWQtMTlJV28teUV1cEc0ODFWYUxsV1RZQjhJbHZ6MU9aZnVnaDA5V3gxNlQzWnNjTlVtR0M4eWU4ZFpDbmVIdUM3dFNISVcxU2dONGpxa2JBRnN2QVHSAdoBQVVfeXFMTUJqVktNWkNqUEFWN2Q3MUlBd3FwUk9UM255b05HbW1DYVYwT3pEc29iUm5aLVhpQU1sOEl2dkR2bjBCdjZNYUo2RWJSVjF3bzVpV1NzX1FuU1JMVHh5eld1NmRkODZGOGFoUXZmMEhfNXVkUms3UkJUWENDVWh4WldBU1JKazZCWUlrb1VqcmVuYzBnTFcycUdxU1dicEF0MWxsMmdudE82WHNzd3poaEpnVkdNdU9JWVJyQkgxejJFN1RGSk1iVkhjalVyYTV1amZBNFpPZEhDSEE?oc=5",
-      "title": "Welch joins event on Islamophobic hate after fatal shooting at Wisconsin Islamic center",
-      "outlet": "WCAX",
-      "domain": "wcax.com",
-      "date": "2026-12-16T00:16:00Z",
+      "url": "https://www.tamilguardian.com/content/durbin-bill-would-let-us-prosecute-crimes-against-humanity",
+      "title": "Durbin bill would let US prosecute crimes against humanity",
+      "outlet": null,
+      "domain": "tamilguardian.com",
+      "date": "2026-12-17T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW5Lclp5ZU50bU03cS1obWVsM2FvSVpzMVpHTjlTNEd2Z21qdDh5NzBwZU1XVXVqWnJPWXhXVlo0azd5OWJmME5zZEtUZDJvdHJMaGdCdko0QlFjZHZwaVM2RTRzMXNpU00tbHREZUNncG5Na1V4azJDZ001b1BabzA3VV9lRE55TU80THN2MHFJMkxWZG5jYWd0NUZkb1FPUWdJ?oc=5",
-      "title": "Democrat Peter Welch sides with cartels over America",
-      "outlet": "BizPac Review",
-      "domain": "bizpacreview.com",
-      "date": "2026-12-15T12:42:32Z",
+      "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-16T11:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWF9hSWRLZE5OWWotUmVWTGJlZlgwLTF2RlJYNEtjblVzRE5MdFdPbHFNODBwYnk5dEQ3ODBTS1VfU0hXTk4yeTBRdXVCSk1RVWMxSUFkenA3Z3JhNWJRdU5obV81SnNDck9Xa3pzb3A4VXlNWjhVWWZQaGlwTEQxYWd6RFZuZFJPd1I0NWRwdmRUd1NWeXNDc3h1bS1sTVp0TnhhcFZXdGNBVFFLTWhKQWRB?oc=5",
-      "title": "Budd, Welch Bipartisan Bill Eliminating Foreign Robocalls from Targeting and Defrauding Innocent Americans Passes Congress",
-      "outlet": "U.S. Senator Ted Budd (.gov)",
-      "domain": "budd.senate.gov",
-      "date": "2026-12-15T05:32:50Z",
+      "url": "https://vermontbiz.com/news/2026/december/15/welch-budd-bill-eliminate-foreign-robocalls-passes-congress",
+      "title": "Welch-Budd bill to eliminate foreign robocalls passes Congress",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-15T23:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3ZrR19xRDlSTnc0QWM1aEJKUER5eURiZnhTT3R0cGpXdkp0QzNQbU80bG9meUNxT0tPTXZZVy1tM3ZsTUx6bHJxMkRMeXgxMkM0SEZkb2ZZNWRiZDJsbGJCOHFEb3l1Qmg3dVEySTNta3J2c212Q3FPYTRrZmVrVnpfX0pFU01WSEhNRERaOENSam1KdHZWSWNZclE?oc=5",
-      "title": "Sen. Peter Welch (D-VT) on Legislative Agenda",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-14T22:47:03Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YLXBHNWdCbEd5Z0h0THBGVEN5VWg3WnNVSFUxbTFURGZpUWR4Yl9Ya2lzWllYVVpRaW5vVWtKXzNyaHNxNHR4dE5kLUhvMG9ETlk2VW1LSzk3VFotUFRBZGFsUmdnWmRMTG5WVE5zSklyUQ?oc=5",
-      "title": "RT @SenPeterWelch: The fact that Secretary Hegseth concealed how many of our soldiers have been seriously injured in the Iran War is unforg…",
-      "outlet": "Forth.News",
-      "domain": "forth.news",
-      "date": "2026-12-14T21:00:29Z",
+      "url": "https://www.robesonian.com/news/430771/from-the-legislature-108",
+      "title": "From the Legislature",
+      "outlet": null,
+      "domain": "robesonian.com",
+      "date": "2026-12-15T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55YmFBdmNILUNUQW1fNldTMHJiUGdNVnl3bWV6WHlwNGt6UDE0U0NaSUd4OF9nbkJGZkFzMmxCVzI5a09RMnloS1ZxbG5Cc2dLd2h0VVJiZ18zSEhSQk56OEVmWnFud1lOSXM2NVV0MnA?oc=5",
-      "title": "NAZA screens on Capitol Hill in screening co-hosted by Senator Peter Welch, Representative Pramila Jayapal, Representative Becca Balint, Representative Jim McGovern and Senator Bernie Sanders.",
-      "outlet": "Together Films",
-      "domain": "togetherfilms.org",
-      "date": "2026-12-11T23:23:45Z",
+      "url": "https://www.timesargus.com/news/local/capitol-beat-school-safety-grant-awarded-to-vt/article_8dfd3312-77f8-5b24-b4b2-41ff6ae378e1.html",
+      "title": "Capitol Beat: School safety grant awarded to Vt.",
+      "outlet": null,
+      "domain": "timesargus.com",
+      "date": "2026-12-15T05:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nVFl4VE1McUNsY2NhY0ZQdE1kYzhZdEQ5SnV4Mk5wTWZTaElrNGxzNXNiam0zMWZGYkhHM005dGNUTDFqY2k4SEZlb1hxR1dHMmpyV1pEY3d0NHdDTGJjQndIMVduYXFTeGZDekJmLWdXaXZIU1ZUb1h3?oc=5",
-      "title": "Senate Will Hear Questions on Potential Court Expansion",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-11T16:30:08Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+      "title": "'Bigger than one man': Democrats on what new Israeli government means for Gaza",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-14T12:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJYl9QUDBwbmo5U1kxczBWeUhtcFVFUXluRXh0ZGZSUFY4WkF4UTY5SFI0ZWNfelNUSVR6VXh0OW9QRkU3dzZnaW1jRnlUZXFocjF6andjQnVxUDJnUllINmFoNzFVTGlIMWNzeFRydS1RcmNhMmE2TTNkRnR3Zms?oc=5",
+      "url": "https://jewishworldreview.com/1226/merica121426.php",
+      "title": "Too early to think about the 2028 Senate map? No!",
+      "outlet": null,
+      "domain": "jewishworldreview.com",
+      "date": "2026-12-14T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.manchesterjournal.com/local-news/sanders-brings-cookies-carols-and-conversation-to-putney/5698907",
+      "title": "Sanders brings cookies, carols and conversation to Putney",
+      "outlet": null,
+      "domain": "manchesterjournal.com",
+      "date": "2026-12-13T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.reformer.com/statenews/welch-announces-93-million-in-new-fema-funding/5683774",
+      "title": "Welch announces $9.3 million in new FEMA funding",
+      "outlet": null,
+      "domain": "reformer.com",
+      "date": "2026-12-13T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/us-closes-historic-canada-border-crossing-blow-thousands-americans-12819087",
+      "title": "US Closes Historic Canada Border Crossing in Blow to Thousands of Americans",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-12T14:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/11/welch-urges-usda-use-existing-funds-support-school-meal-programs",
+      "title": "Welch urges USDA to use existing funds to support school meal programs",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-12T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thenewsguard.com/news/merkley-pushes-to-end-postal-service-ban-on-shipping-alcohol/article_6ee4c16c-61ab-4d1d-88b7-1bf4083a70d0.html",
+      "title": "Merkley pushes to end Postal Service ban on shipping alcohol",
+      "outlet": null,
+      "domain": "thenewsguard.com",
+      "date": "2026-12-11T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vtdigger.org/2026/12/11/bennington-community-market-to-close-again-no-plans-to-reopen/",
+      "title": "Bennington Community Market to close again; no plans to reopen",
+      "outlet": null,
+      "domain": "vtdigger.org",
+      "date": "2026-12-11T18:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.flyingmag.com/senate-advances-aam-aircraft-certification-bill/",
       "title": "Senate Advances Novel Aircraft Certification Bill",
-      "outlet": "FLYING Magazine",
+      "outlet": null,
       "domain": "flyingmag.com",
       "date": "2026-12-11T14:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGVuSEJsLUl3MkpnN3pSVWVockt1VjFicXV4dGlycnVxRWVyM193NEx6OU42enZCRUlQTFlhQ1cwczh4bmNGcEo0Qy1qeDUwdGhjS1lUMFVGX0x5c2lhTS1qRUpaZ3VxS2xHYjMzWUJKSTRnVU9qNHo1NWVDdkpDR0U3LWtHdTNlV0VkWDNkUmJhbHdFcE1Sc1p6MzRtNWpsY2FXS3FFM1prWjdhQUNYZmNMamVxTHFfNFh4M1N1UjItVlA0dTlyMTlPNmw?oc=5",
-      "title": "Budd, Welch Bipartisan Bill to Advance American Aviation Innovation Unanimously Passes Senate",
-      "outlet": "U.S. Senator Ted Budd (.gov)",
-      "domain": "budd.senate.gov",
-      "date": "2026-12-10T20:45:45Z",
+      "url": "http://www.rollcall.com/2026/12/10/at-the-races-pushing-the-limits",
+      "title": "At the Races: Pushing the limits",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-10T21:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOallEQlRveGFzLXl5NlhUdFlZdndHTDRFcU01UHkyTnQ4VXoxWXJPZ0xPVGRabnV4c0VON3E4MG15dWx0MTBqSFN6eXpSanlNVDFVUWE3cXd2MVo1aGJNcUk4N2hfeGhSeUxia3dGX1ZuVWsxQXZFSlVsU0g1Z1VwdEQ4bVpkZkJfYS01dnVFRVRRMU43YzZMVTlDTVd1MFpndUJIbTZUNmVITlR1NUlTSWxOeDluS0VFTHQ5TVZadzhUXzMta1ZSTFpEZlBVeWM?oc=5",
+      "url": "https://www.wamc.org/news/2026-12-10/vermont-senator-bernie-sanders-outlines-plan-for-national-medicare-for-all",
+      "title": "Vermont Senator Bernie Sanders outlines plan for national Medicare for All",
+      "outlet": null,
+      "domain": "wamc.org",
+      "date": "2026-12-10T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.reformer.com/statenews/sen-welch-welcomes-vermont-farmer-at-food-tank-event-on-supporting-women-in-farming/5697995",
       "title": "Sen. Welch welcomes Vermont farmer at Food Tank event on supporting women in farming",
-      "outlet": "Bennington banner",
-      "domain": "benningtonbanner.com",
-      "date": "2026-12-10T18:35:26Z",
+      "outlet": null,
+      "domain": "reformer.com",
+      "date": "2026-12-10T19:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcsandiego.com/news/national-international/trump-fbi-jensen-huang-congress-government-shutdown-live-updates/4112841/",
+      "title": "Live updates: Nvidia CEO Jensen Huang faces questions from House Intelligence Committee",
+      "outlet": null,
+      "domain": "nbcsandiego.com",
+      "date": "2026-12-10T18:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcrightnow.com/news/oregon-senator-wants-to-end-usps-ban-on-shipping-alcohol/article_654e66d2-662c-4852-850e-407fe54a11c1.html",
+      "title": "Oregon Senator wants to end USPS ban on shipping alcohol",
+      "outlet": null,
+      "domain": "nbcrightnow.com",
+      "date": "2026-12-09T20:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+      "title": "Lawmakers urge Congress to 'cut off all funding' to Israel at NAZA screening",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-09T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sevendaysvt.com/news/politics/vermonts-congressional-delegation-is-laying-plans-for-january/",
+      "title": "Vermont's Congressional Delegation Is Laying Plans for January",
+      "outlet": null,
+      "domain": "sevendaysvt.com",
+      "date": "2026-12-09T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/08/senate-passes-welchs-bipartisan-bill-support-next-gen-aviation",
+      "title": "Senate passes Welch's bipartisan bill to support next gen aviation",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-08T21:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/opinion/the-tax-scheme-to-bail-out-social-security-6134191",
+      "title": "The Tax Scheme to Bail Out Social Security",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-08T17:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.samaa.tv/2087361745-us-govt-shutdown-risk-grows-as-iran-war-funding-dispute-deepens",
+      "title": "US shutdown risk grows over Iran war funding dispute",
+      "outlet": null,
+      "domain": "samaa.tv",
+      "date": "2026-12-08T10:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thefiscaltimes.com:443/newsletter/20261207-Republicans-Clash-Over-Plans-Avert-Shutdown",
+      "title": "Republicans Clash Over Plans to Avert a Shutdown",
+      "outlet": null,
+      "domain": "thefiscaltimes.com",
+      "date": "2026-12-08T00:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-gives-shutdown-warning-as-ex-allies-say-maga-cheering-for-democrats-12802099",
+      "title": "Trump Gives Shutdown Warning as Ex-Allies Say MAGA 'Cheering' for Democrats",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-07T23:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/07/vermont-gets-79-million-nbrc-catalyst-grants",
+      "title": "Vermont gets $7.9 million in NBRC Catalyst grants",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-07T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://finchannel.com/government-shutdown-deadline-nears-as-congress-ties-funding-talks-to-iran-war-limits/144355/americas/white-house-en/2026/12/",
+      "title": "Government shutdown deadline nears as Congress ties funding talks to Iran war limits",
+      "outlet": null,
+      "domain": "finchannel.com",
+      "date": "2026-12-07T11:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/chuck-schumer-retirement-chances-next-senate-leader-election-odds-12797973",
+      "title": "Chuck Schumer's Retirement Sets Up Senate Leadership Battle",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-06T10:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.siasat.com/democrats-push-to-restrict-trumps-iran-war-in-funding-talks-3594176/",
+      "title": "Democrats push to restrict Trump's Iran war in funding talks",
+      "outlet": null,
+      "domain": "siasat.com",
+      "date": "2026-12-05T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/04/welch-demands-doj-scrutinize-doordashs-plan-acquire-instacart",
+      "title": "Welch demands DOJ scrutinize DoorDash's plan to acquire Instacart",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-04T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/04/vermont-gets-43-million-more-fema-flood-mitigation-and-recovery",
+      "title": "Vermont gets $4.3 million more from FEMA for flood mitigation and recovery",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-04T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.supermarketnews.com/mergers-acquisitions/senators-question-doordash-instacart-merger",
+      "title": "Senators question DoorDash-Instacart merger",
+      "outlet": null,
+      "domain": "supermarketnews.com",
+      "date": "2026-12-04T17:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680/",
+      "title": "Delivery is Becoming a Sales Driver for Dollar General",
+      "outlet": null,
+      "domain": "wwd.com",
+      "date": "2026-12-04T17:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.pymnts.com/news/delivery/2026/senators-urge-justice-department-to-review-doordash-acquisition-of-instacart/",
+      "title": "PYMNTS | Senators Urge DOJ to Review DoorDash-Instacart Acquisition",
+      "outlet": null,
+      "domain": "pymnts.com",
+      "date": "2026-12-03T23:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/chuck-schumer-reveals-senate-democratic-leadership-team-whos-doing-what-12792286",
+      "title": "Chuck Schumer Reveals Senate Democratic Leadership Team: Who's Doing What",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-03T23:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latintimes.com/warren-wyden-venezuela-custody-account-banks-602189",
+      "title": "Warren and Wyden Press Banks, New York Fed Over $12.26 Billion Venezuela Fund",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-03T22:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html",
+      "title": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding",
+      "outlet": null,
+      "domain": "yahoo.com",
+      "date": "2026-12-02T22:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://2paragraphs.com/2026/12/schumer-wins-without-ossoffs-vote-leaves-door-open-to-sixth-senate-term/",
+      "title": "Schumer Wins Without Ossoff's Vote, Leaves Door Open to Sixth Senate Term",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-02T12:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/01/sanders-disappointed-schumer-wins-senate-leadership-race/",
+      "title": "Sanders disappointed as Schumer wins Senate leadership race",
+      "outlet": null,
+      "domain": "wcax.com",
+      "date": "2026-12-01T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://salinapost.com/posts/cf7608f5-59df-4820-9733-1134f2804f52",
+      "title": "Kansas U.S. Senator-elect explains his vote on Senate leadership",
+      "outlet": null,
+      "domain": "salinapost.com",
+      "date": "2026-12-01T21:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/01/welch-supports-van-hollen-senate-leader-schumer-wins",
+      "title": "Welch supports Van Hollen for Senate leader, Schumer wins",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-01T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.decaturdaily.com/news/other_news/national/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen/article_e028b26b-f825-4dfd-88fa-c66d30a8fa4c.html",
+      "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+      "outlet": null,
+      "domain": "decaturdaily.com",
+      "date": "2026-12-01T05:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.reformer.com/statenews/vermont-receives-43m-for-healthier-warmer-homes/5683101",
+      "title": "Vermont receives $4.3 million for housing remediation and weatherization",
+      "outlet": null,
+      "domain": "reformer.com",
+      "date": "2026-11-30T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/government/cornyn-colleagues-introduce-bill-increase-government-transparency-0017269",
+      "title": "Cornyn, Colleagues Introduce Bill to Increase Government Transparency",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-11-30T19:18:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

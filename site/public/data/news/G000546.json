@@ -1,26 +1,16 @@
 {
   "id": "G000546",
   "name": "Sam Graves",
-  "generated": "2026-12-28T19:08:47Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Sam Graves",
-    "gdelt": "\"Sam Graves\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Sam Graves\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Sam Graves\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:08:47Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sam+Graves%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Sam+Graves%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Sam+Graves%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sam+Graves%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,193 +23,237 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/G000546.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/G000546.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV1lCbnBwUUJmZmtjNzZ1UlBoZ3ZaR3IxejhNYkZiUmVZSU5kakRVWXViNzZaTnVGM0VMQkVVa19oeVJZVGcydC1KNWU2UVVJVHZiRkJ5dGR5QUd1U1FoRk04bTBjYUt2T2lQZVgzVlVQVEp2WF9kcGJhaGRmR0ZRQ3V5WERSRFRZa1FVaGx4M3VHTnp0NDZ4YVZ4eDE3QTA3T3ZWbDNFdDVCdkRMYmxRSHpqM1NrZUpCMVVpM09sSFZoS29NM09PTUlmLTNLb0tuMGJMcVNjRQ?oc=5",
-      "title": "Graves: Thank you for the opportunity to serve",
-      "outlet": "News-Press NOW",
-      "domain": "newspressnow.com",
-      "date": "2026-12-24T21:25:00Z",
+      "url": "https://www.kmaland.com/news/kma-news-flashback-26-elections-part-ii--local-races/article_1c909da4-106b-48fa-b7c8-72b534208598.html",
+      "title": "KMA News Flashback '26: Elections part II--local races",
+      "outlet": null,
+      "domain": "kmaland.com",
+      "date": "2026-12-23T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSC1IOFU2d3BmSzc3VDcxeldTY18zSDFhV1hWWlZUSVBXMUs1T01IV25MbkhrbFZxc1FtR3hiWTZpTktvNFpFQzNfcWlING04UHRKdnJZTk5SN1l5OGd3TVAzN0VKSkhUSXpHSTNxNko0N3Z1cTVLejgxdk9XUUpZUUtwcXd5dlNFTmxxdVFEUUF4U1hfb3lGc1g1SDBEYXJ3QmJzV3FFSlpmNXl0YmF5Ui1uUTV4bW8?oc=5",
-      "title": "Post-Permitting Bill, EPA Can Continue Pushing Deregulatory Actions",
-      "outlet": "Breitbart",
+      "url": "https://www.breitbart.com/environment/2026/12/22/permitting-bill-lessens-epa-s-power-slow-down-or-stop-american-energy-production/",
+      "title": "Permitting Bill Lessens EPA's Power to Hinder American Energy Production",
+      "outlet": null,
       "domain": "breitbart.com",
-      "date": "2026-12-22T21:06:44Z",
+      "date": "2026-12-22T21:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeXdxS0pCbFlkMTVVb1hWano5b0xSOTdPWFpKU2Q1djV5a3JicmMybUhVM3ZFT0xiQW84TVVGWVAwclhKOEVzcEJFOGpESS1WTFEyMmxTb29iZjJwUjZ0aGFHVzJWWXFIa0xNSlBZRE1wR2FmNE53YktpMVJwdWIwckZPbzlwazBzeU1EWTEya1c5LUV3V2pBTVpTeDhubVFsbnBQX3NfSXlRbm5lSUdkb2NVS0g2dW1LVXRPOHB0enZrWk1wb3lqUjNMaUJFQQ?oc=5",
-      "title": "U.S. House of Representatives approves the Sam Graves Water Resources Development Act",
-      "outlet": "KQ2",
-      "domain": "kq2.com",
-      "date": "2026-12-22T00:00:15Z",
+      "url": "https://www.mvariety.com/news/local/bill-to-speed-up-work-on-garapan-beach-erosion-heads-to-trump/article_c3aa99e9-8103-4598-9b38-db6ed3460df8.html",
+      "title": "Bill to speed up work on Garapan beach erosion heads to Trump",
+      "outlet": null,
+      "domain": "mvariety.com",
+      "date": "2026-12-22T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzVUY2JSVnBDTWl3MElsWkhaS3hZRnF0b1JYOTV1R3FOSHJKQTJ6RkRHeElYNUpJb24tYXpyOGlLNDdNVHRzLTQ2UkpGRHIybUtJcV9rdkJ2cTZQODZXdGRxSlJuRDRTamNpOURlTlFzVXFER2oxNE1pRWVOclJSdWFPdUhOOWFBM3VzRXVOYTlFU05BZ01ydUpYLTliZzlMMzg2ZkFENHNWNFJrSUdhTWFFUHFmckM1cGdQSm5TbE5SZw?oc=5",
-      "title": "House Passes Bipartisan Water Resources Development Act Including Obernolte-Backed Provisions",
-      "outlet": "Representative Jay Obernolte | (.gov)",
-      "domain": "obernolte.house.gov",
-      "date": "2026-12-20T17:50:46Z",
+      "url": "https://washingtonian.com/2026/12/22/a-guide-to-dcs-steakhouse-boom/",
+      "title": "A Guide to DC's Steakhouse Boom",
+      "outlet": null,
+      "domain": "washingtonian.com",
+      "date": "2026-12-22T14:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHJxYS1xVXd5bE9WaW1yd2k2SEkwN3JZOWVOUE5wZzh5Q0V6clRnNGkzbzJCSG1wQVBpeVNwd0xTSmhZVnJkbEtlUE1QQXBseURSWV9lek1wMGZTN2M3aVotUVhaVE1qb2lYdm9YOUVQZVVaaHJ3RHFzT1dqZ3hnbWZHc0VHZVdsQWVHXzVxc2tkYjBYeUZzVWtuWGdtU1pkSnBpU1N1S280bTNmN0hUQ2lQbXFRQndVdFc0WFZKN0w?oc=5",
-      "title": "Water commission conditionally approves contract for Roy Blunt Reservoir dam",
-      "outlet": "Kirksville Daily Express",
-      "domain": "kirksvilledailyexpress.com",
-      "date": "2026-12-20T16:11:02Z",
+      "url": "http://www.mexicoledger.com/stories/survey-work-scheduled-to-begin-on-future-us-route-54-shared-four-lane-improvement-project,189178",
+      "title": "MoDOT survey work scheduled to begin on future U.S. Route 54 shared four-lane improvement project",
+      "outlet": null,
+      "domain": "mexicoledger.com",
+      "date": "2026-12-21T14:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOamhGMjV6OWR3Y3RpakxCTkI0ZlNNTzJGbU1URjlaZ2hPNjRDRUppdEluakIwSWZScGxFNWhuS2VEWHAya3RmYkJMQmJtdEw3Ukd5VnlybUxyUzFxbUM4M3Rya3Y4UFZJY2o2Wk5za19UMl9BWm95WnZiQ3kwYWNEclloQnduWnpLY1BPU2JxM0l2dGxiR1Jzc1N4Zk1jbFZWZWpTbk03SE1wZ01mVGZDVTVuOTRzMmRPRTYzVU5CN203X0JLS1hzcE42bFhHaXNlMUZUdnVqaUFvTWJYdmw3UEc5YXYxa1ZpdWZMcVBRdEZGOUFaYjRXbV9Sc0ZpNUhiREoxM2M1Z0k?oc=5",
-      "title": "Congressman Begich Applauds House Passage of WRDA, Advancing $1.4 Billion Port of Nome Authorization and Key Alaska Infrastructure Priorities",
-      "outlet": "Alaska Native News",
-      "domain": "alaska-native-news.com",
-      "date": "2026-12-19T19:26:11Z",
+      "url": "https://www.prnewswire.com/news-releases/awwa-celebrates-passage-of-wrda-bill-reauthorizing-critical-water-infrastructure-programs-302972371.html",
+      "title": "AWWA celebrates passage of WRDA bill reauthorizing critical water infrastructure programs",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-20T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1hEX0libURMZ2diTlBUM1E5M3BmemNfZkdtUG0yOF9wNXdha2lsejNuOUctV2ptMHZ0RmJRS0dGRHJiVWg3NERCVC1PMDl1bTFiLW1EbDhWakJFal91T0t5Y3JWWUVVaVN1bHZnVjdNQmVLZmMyeF94aGxVcld4ekNLM2czdUtScVNEZ3BoOVBxd2dQTDM3MmxZYlBZY2U2OVpKUklFQnFYZTBvR2ota3hOU0kyeW9scGdUcmlR?oc=5",
-      "title": "Mario Diaz-Balart Celebrates The Passage of Critical Water Infrastructure Legislation",
-      "outlet": "Floridian Press",
-      "domain": "floridianpress.com",
-      "date": "2026-12-18T13:42:16Z",
+      "url": "https://aero-news.net:443/index.cfm?do=main.textpost&id=E9CD499D-B873-4B1E-816B-B1822639AB13",
+      "title": "ROTOR Act Prohibits Use Of ADS-B Data For Landing Fee Collection Through 2029",
+      "outlet": null,
+      "domain": "aero-news.net",
+      "date": "2026-12-19T06:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEJqX1dIVzFrb213YnY3ZnFFOUV3cFNLSzVxbE5WQkVnVzZXdWxlcW14bUtBb29ZQ3ZHa0dqd08zTVctb2VSOEU5RjFVXzNCTElVYmJJcUg3WUJ0QzNTYUdzTkMwMkEyaVZKYy1kOUNrendHSzJQam51QXRVaEwyRGhwNHRSaHVSN21TRUExMWFmOC1wRk1GNllYYUI1SkkxZ04yZjdOYkhxNGliQnNYNWRCM0lXOFNURlVCdVl3?oc=5",
-      "title": "Press Release: Mario Díaz-Balart Says WRDA 2026 Includes South Florida Priorities",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T18:22:00Z",
+      "url": "https://www.latintimes.com/house-passes-rotor-act-aviation-safety-bill-603004",
+      "title": "House Passes ROTOR Act 413-9, Sending Safety Overhaul to Trump",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-18T16:47:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XNW5oaTNiSE55WUdHQmdxczg1QUI0TlVPQm9zcm5acWpRanQ3b282WTY5dEtvOEZLcUZfOXZsMDVfemMxSWlrWmxCTXdhV00zQ2c2MkkyVFhvQXgtU2tKbEhwbWktZ0t2VnhsLTVJTUVkUQ?oc=5",
-      "title": "Tonko Cheers Safe Drinking Water & Environmental Wins in End-of-Year Bill",
-      "outlet": "Congressman Paul Tonko (.gov)",
-      "domain": "tonko.house.gov",
-      "date": "2026-12-17T18:20:46Z",
+      "url": "https://www.flightglobal.com/ops-safety/2026/12/us-congress-passes-sweeping-aviation-safety-bill-requiring-ads-b-in-on-most-aircraft/",
+      "title": "US Congress passes sweeping aviation safety bill requiring ADS-B In on most aircraft",
+      "outlet": null,
+      "domain": "flightglobal.com",
+      "date": "2026-12-17T21:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFUzVW1PWUV0VkZNUW8wUFpHdldfbERPTW5HdDBackRsdXZWUkVxMkxyQnRWaWlHRHJpaG80ZTI2cE92QU9kZ0I3dGFNSmFnQVNLbXZSSnJVaXdweWdRLTk5RGQ2UVRlYWRzelFRTWxqZlhYbUZieUdjQ2FCVGkyS3VLSVpyYmx0dGtUWnNjenRDeHVWdGNqQ1NQdHZpU2lPYXp4bFNUMjRaME1mQTFUZTN2dHBrQ0tobm1CTUVYZUdCbGhDOWl2RnRSUklqV3JfbTVPZjZzLUN4ejA?oc=5",
-      "title": "Lutnick Disputes Bessent's Claim of Wanting to Put Megaspeed on Trade Restriction List",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T17:58:22Z",
+      "url": "https://avweb.com/aviation-news/congress-passes-rotor-act/",
+      "title": "Congress Passes ROTOR Act",
+      "outlet": null,
+      "domain": "avweb.com",
+      "date": "2026-12-17T14:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FblZscEVwaXpIRnVqTExRUUVscXk4VlF5UEhrSmlOeEpQN0l1Si1Uc2hZNm5ja2RZQ3JoM1FfR210OUx4dktLSzRqWUl5eklDcGdXeUhheDJpSksxWGloZ1ZJZFBzdm9MdlE3SkwzN29idVNlZGdV?oc=5",
-      "title": "Guthrie Votes in Favor of Legislation to Authorize Projects to Improve Kentucky Water Infrastructure",
-      "outlet": "Congressman Brett Guthrie (.gov)",
-      "domain": "guthrie.house.gov",
-      "date": "2026-12-17T14:52:56Z",
+      "url": "https://www.rttnews.com/story.aspx?Id=3724072",
+      "title": "Congress Passes Aviation Safety Bill",
+      "outlet": null,
+      "domain": "rttnews.com",
+      "date": "2026-12-17T12:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOW94R1ZMVDBTclZLQjR4NW9zUUJLem9EZGNiODRfYnA1aGkzSExSQ1NQOXhROURHYTJPWllmbXJ2ZUtYdkhMd0ZkbnZ0bWRlNWo0NGZvOEo2TVp0end3cmJKNTQyQzAyeDM1Nlpma1hxV3NLRTQwU24wU2hPMXVrbTBYbGNxUmxmUVlrMzVocGhTZUt5bk5CS1ljWEthZ0Q3Q2tTd0F5dEs5YTl5VWhuc1ZMb2ZyWkI1YUU5d2tTRFhPTmprTmZMMTFlV0RXdmRjZnplZUJrMVFoZndEQzd2bG5pb1lSQWtJOFE?oc=5",
-      "title": "Rep. Harrigan helps secure $16 million increase in funding for Mooresville water infrastructure projects",
-      "outlet": "Iredell Free News",
-      "domain": "iredellfreenews.com",
-      "date": "2026-12-17T13:43:51Z",
+      "url": "https://www.columbian.com/news/2026/dec/17/congress-passes-sweeping-bill-to-prevent-midair-collisions/",
+      "title": "Congress passes sweeping bill to prevent midair collisions",
+      "outlet": null,
+      "domain": "columbian.com",
+      "date": "2026-12-17T10:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVlRlZWttbTBlUmVnMk56WlpBdVF6X3dBZFhqZXZWRVdoWVVwYUV4blJaMWpfQVY4dVZ1SVJjbE5jcTFmNkpCRTluQWVORkpVN0JyU2JTVW1TRTRBXzRUZDVUaGpFMGJKc292QUhJbDNLMVZqTEg5TXAzX1dGVFNuVEJR?oc=5",
-      "title": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T07:37:00Z",
+      "url": "https://www.enr.com/articles/64550-update-house-rejects-defense-bill-on-third-try-leaving-286b-in-construction-authorizations-in-limbo",
+      "title": "UPDATE: House Rejects Defense Bill on Third Try, Leaving $28.6B in Construction Authorizations in Limbo",
+      "outlet": null,
+      "domain": "enr.com",
+      "date": "2026-12-17T05:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVzBLVDVhdDY4bVlNWlpLal9zU0V3MHpGajY0QmpGWDdkX1FzcmliT3RqN3otbW1YOTJmZnROZVd0LVc2VnBGT01LU3FaSE9RQkpwQl9TSjZvdW15dmpJY0oxUFlHYW9KaTl5N09lSEN6MU5PWVNVeU93QTlfRTNyeXhtZ1d5OExTOS1XZjg3cVBDTGxsMG9TOExmSzI0djVaYWZuektDbmZyWjRXVmtja0JkbF9yU09VX3lHVWJjcVVTaHdMOER1WVZib3hjOHc?oc=5",
-      "title": "Representative Sam Graves introduces H.R. 11424: Sam Graves Water Resources Development Act of 2026",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T06:04:00Z",
+      "url": "https://www.enr.com/articles/64550-house-takes-third-try-at-passing-defense-bill-with-286b-in-construction-funding",
+      "title": "House Takes Third Try at Passing Defense Bill, With $28.6B in Construction Funding",
+      "outlet": null,
+      "domain": "enr.com",
+      "date": "2026-12-16T19:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeE1vSUdKRUVRS0xSUWplZGRLaGdpNEthOW1jWVlLLUNQQ1JWSFdVX1BScGVxYmhqS0ZYQ21EZzRTQVhjUlZUaWxUQXZaRFFNMWQ4SkJGUlVrVGNXYlp4WTlGUEpPd0pyY2dzTmV2R2IwV3JaQTN0cTc4cVZaam1sR09ZUWctM3FrSkF1NFhiTGdEMTMtdU1NSDBYc18weGJHQU5mejBMRHVlXy03cGVySlNkbkczcXR5Yzd0UA?oc=5",
-      "title": "Two years after deadly Potomac plane crash, Congress passes major air safety bill",
-      "outlet": "USA Today",
-      "domain": "usatoday.com",
-      "date": "2026-12-17T04:06:00Z",
+      "url": "https://www.inquirer.com/politics/nation/congress-legalizes-supersonic-flight-20261215.html",
+      "title": "Congress votes to legalize supersonic flight over U.S.",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-15T17:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMG4yT0EzYlFJVTlXOGc3Wmt6N0txQ3BZV3cwWHFRSk54dmR5Zy1ReGlYS2E3WnlCdXctOElJMHBHYTZOcXJxU1NodTB5bVFYUlhoWFduWEpRdDBtWGR3RkRTc3VlYnJ5TlEwVGRyOTN4al9LY3FoeDlLZFQ1Y3c0bkRWdkVZcjl4czhiZ3djSVBYVDkzeXBsbENrVjJVQmVkWmdReE03OWg5SkNpdDRqRkpjYTU0V19WSGMw?oc=5",
-      "title": "Rep. Haley Stevens (D-MI) Delivers Farewell Speech on House Floor",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T13:45:42Z",
+      "url": "https://aero-news.net:443/FullsizeImage.cfm?do=main.textpost&id=4798AE58-F703-4F0C-8349-5BACBF0D5F0B",
+      "title": "NATA Thanks Congress For Agreement On The ROTOR Act",
+      "outlet": null,
+      "domain": "aero-news.net",
+      "date": "2026-12-12T06:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmhOeU9FRm14MUFiZERybnIzZXMzTUM0ZEF3Sko3OExYc2RoMS1nLXJyRXdOWERxWmVvaXctWmtKMmFZYV9hOFFXT09BVTRWT2J1MS1pN21ObVFNSjA4T2tpUEVuZG1UM1dsa0pOel9PbXYtcWs4ZzFHUDlMSFhYSk5Yd1draTZyNGdIUmNsZ0ZLVk1ELWFtSC1JaElmZjBmMlZyYjBUb3hiQmtUbFBaMUFZOW5Zc08wSm5URWwwV1dCSVJ1dHJ2VjhhV09Sc3VSdjlwWTUzeUlKS1k?oc=5",
-      "title": "After years waiting in the wings, Rep. Aaron Michlewitz is officially poised to take center stage as speaker of the House of Representatives.",
-      "outlet": "Facebook",
-      "domain": "facebook.com",
-      "date": "2026-12-15T17:33:41Z",
+      "url": "https://dentonrc.com/news/state/texas-veterans-air-travelers-could-take-a-hit-if-federal-government-shuts-down/article_d7a69570-87bb-4d98-800a-de29dd7fac10.html",
+      "title": "Texas veterans, air travelers could take a hit if federal government shuts down",
+      "outlet": null,
+      "domain": "dentonrc.com",
+      "date": "2026-12-10T15:13:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox5dc.com/news/congress-aviation-safety-deal-rotor-act-reagan-airport-crash",
+      "title": "Congress reaches aviation safety deal after deadly Reagan Airport crash",
+      "outlet": null,
+      "domain": "fox5dc.com",
+      "date": "2026-12-07T19:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://aero-news.net:443/index.cfm?do=main.textpost&id=69447BF9-3B49-47E7-B099-A5195AEAF1A6",
+      "title": "Army Agrees To Delay Resumption Of Helicopter Flights Near National Airport",
+      "outlet": null,
+      "domain": "aero-news.net",
+      "date": "2026-12-03T07:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.chronline.com/stories/nationwide-ground-stop-triggered-by-bad-installation-faulty-wire-faa-says,412633",
+      "title": "Nationwide ground stop triggered by bad installation, faulty wire, FAA says",
+      "outlet": null,
+      "domain": "chronline.com",
+      "date": "2026-12-02T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.militarytimes.com/news/your-military/2026/12/01/army-agrees-to-delay-resumption-of-washington-area-helicopter-flights/",
+      "title": "Army agrees to delay resumption of Washington-area helicopter flights",
+      "outlet": null,
+      "domain": "militarytimes.com",
+      "date": "2026-12-01T18:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

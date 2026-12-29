@@ -1,26 +1,16 @@
 {
   "id": "R000621",
   "name": "Emily Randall",
-  "generated": "2026-12-26T15:35:40Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Emily Randall",
-    "gdelt": "\"Emily Randall\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Emily Randall\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Emily Randall\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:35:40Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Emily+Randall%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Emily+Randall%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Emily+Randall%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Emily+Randall%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,94 +23,204 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/R000621.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/R000621.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVpUbnZENU4taV9WcnNacE90UGtJb0dKZ2NoTl9YdU95cU9XN2lYOTlScjlkaUtnQlllZ29nU0RMeU9yNFd5WkdwTnRYVUI2NFlPMDdyX2w4VjJZMEN2Qm14OWJSNm1nUm8zWl9aSS16QlNaSDF5SlpMTWtyNmZ3bVZIVU5IX0lYcWdEZi0tbGxBTnRoeFN0Q2pkQnVyYjRjN0FB?oc=5",
+      "url": "http://www.jpost.com/american-politics/article-919424",
+      "title": "New US Congress is still far more religious than its voters",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-27T00:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.pilotonline.com/2026/12/28/losing-faith-the-new-congress-will-count-more-nonreligious-members/",
       "title": "Losing faith? The new Congress will count more nonreligious members",
-      "outlet": "Roll Call",
-      "domain": "rollcall.com",
-      "date": "2026-12-24T18:47:53Z",
+      "outlet": null,
+      "domain": "pilotonline.com",
+      "date": "2026-12-24T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzZ1dE1wd3dkREUtYWR4dVg4UHFGZkJ5WENUdGRHeFNVbk5zX2h0WFo3YW9kR3p4YkIwWnh6dUVjRXpwUEhESExMLUhlRER2NGstLTc1cHpGckRJSUtxWVp4S2x1dktFVDFzLWdxa1JyYzRnR0swN0FSNS1NVlNkWXRrallZR1doNzNvTFBzMTd2emo2NkZicVZYRFNSdWpoMG0zalFvdFJLUU56LVFKTTBMTXNyWEllVm5PX3haWlc?oc=5",
-      "title": "Florida Congressman Demands Answers After ICE Pays $453 Million For Property Assessed At $72 Million",
-      "outlet": "Tampa Free Press",
-      "domain": "tampafp.com",
-      "date": "2026-12-22T15:31:41Z",
+      "url": "https://www.dailykos.com/stories/2026/12/20/800144530/community/chc-rundup/",
+      "title": "CHC Roundup: From Dolores to Villegas… Si Se Puede",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-20T13:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM2hWNTR1M29WYlhMUTFQRnBiY014QmJ6MXVIeXZqb0doZVIzLVF1ZTBZeU9sZDl0Zk15a1NFMHFmbGJlVVdYb0QzTVM0Uzg2YUh2RlI2ZU5YWDgwcTN5Y2FGaElyMFRtV1k0S2xycWRfN0p6TFlMZ0JZZERTcGxJZlRSMXVWZ0xGYy1EMHlqbE5IOEZEU3lySkdiQXJERy1HNk5GLVhGSm1xNVh0QTRWdHdYY1NkSG4tVmdBbDFqVVlUaVVMXzc3dVN5a1g?oc=5",
-      "title": "Press Release: Emily Randall Leads Lawmakers Seeking Tacoma ICE Detention Center Contract Details",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-21T22:21:00Z",
+      "url": "https://www.washingtonblade.com/2026/12/18/congress-overrides-trumps-veto-of-epstein-transparency-law/",
+      "title": "Congress overrides Trump's veto of Epstein transparency law",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-18T20:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEhnNXRkYjQ5eXk3bk14QVJBTzJxaEw1cnRxa3NEMzR0SnEwVHhRSnJra3VIUjBIdF9UZm9VNUFVOVEzUnEtaThIZ1JWVDBzNFZSbjBRZi1FOW5hdWJ6Ul93eGhSb2k3cXRMdFhqdEJPOF9YbXZ4YXZHYndwVDlhUEUzTUJ6M0tQdG9VTGkwb3lNdHlRdWhOXzRYLW1sM096YW5Qb0Z0RzdrMzdreHFLaGFVSV9CTWFWN1d5aE9TUEo0dw?oc=5",
-      "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 14th-18th)",
-      "outlet": "Northwest Progressive Institute",
-      "domain": "nwprogressive.org",
-      "date": "2026-12-20T15:30:00Z",
+      "url": "https://www.flcourier.com/health/affordable-care-act-enrollment-deadline-extended-to-dec-22/article_f263aea6-a28b-458b-9a93-54004999a54e.html",
+      "title": "Affordable Care Act enrollment deadline extended to Dec. 22",
+      "outlet": null,
+      "domain": "flcourier.com",
+      "date": "2026-12-18T17:32:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTEVNUHBmT05fRFVLY2kydFkxd0tjZjlET2lyYkxyV3lJWDVrV2tnai01a253UzhyT1lXSE9YTG81WlNYMzdFTmM2R1pjRTJEdzAxaDRSdDJJMno5UFN0bHlsU0hjV0d6dUVLWUVwUjh0UENpZ3c?oc=5",
-      "title": "Houlahan, Deluzio, Rutinel Urge Creation of AI Select Committee",
-      "outlet": "U.S. Representative Chrissy Houlahan (.gov)",
-      "domain": "houlahan.house.gov",
-      "date": "2026-12-15T23:37:56Z",
+      "url": "https://www.yahoo.com/news/politics/articles/epstein-law-immediately-tests-doj-094500417.html",
+      "title": "New Epstein law immediately tests DOJ",
+      "outlet": null,
+      "domain": "yahoo.com",
+      "date": "2026-12-18T09:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40WWpZak5pZ2hiUm5rdTFCR1BWeFhaNlhJRXc2NlJ3Rk5tWkRDZ3dLR1h4VldWZ18yWWFaWmJRbktxVndnSUtycDZ0TWxSWHpkb2VDa3R4TmtBaV92aV9kN3ZubjFqdlNEdnY3MXRUOA?oc=5",
-      "title": "Pramila Jayapal gets roasted on X after demanding a stock trading ban she voted against on the House floor",
-      "outlet": "Seattle Red",
-      "domain": "seattlered.com",
-      "date": "2026-12-15T13:10:28Z",
+      "url": "https://www.peoplesworld.org/article/angry-demands-grow-in-evergreen-state-abolish-ice/",
+      "title": "Angry demands grow in Evergreen state: 'Abolish ICE!'",
+      "outlet": "People's World",
+      "domain": "peoplesworld.org",
+      "date": "2026-12-17T19:18:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSC11YmV5T0NPbTc5TTVyYS1WMU52NXdhWTh2ZXV0VGhYa0dSVDlyMjAwa19DbWN2RGFjVTZtR0xsSlh5aUQ4T25mbHo3RG1qLXhkOThsdHl5VHZ6VkFJVlNmMVg1eXE5cGE1ZDVVZzRKSTJFQ19BRDVKM3VXTW1JY2I0czFXOFk2T3BtNkxYd1JxbGp2SERlajZ3UXRhZXhxN0Z1ck1RUFZHMXZySU1feDFEcjhmeE9OTGdOTnVTcm9Qbm8?oc=5",
-      "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 7th-11th)",
-      "outlet": "Northwest Progressive Institute",
-      "domain": "nwprogressive.org",
-      "date": "2026-12-13T15:30:00Z",
+      "url": "https://www.wlrn.org/health/2026-12-16/aca-enrollment-deadline-extended-to-dec-22-for-coverage-beginning-jan-1",
+      "title": "ACA enrollment deadline extended to Dec. 22 for coverage beginning Jan. 1",
+      "outlet": null,
+      "domain": "wlrn.org",
+      "date": "2026-12-16T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNENaU3h3em1yNkRiN2lESGJpS1FLMjFreFlJU3E4amN1Tk5LT1lfMTZBMWZkRk91VEd6TjNuZ0ZOdjFYYXpBNFBuNEdZRGdBNlFhNjZ6VFdKOFRZT1lqY2VBaFFRRG9mZjBtUjlLTWFsblJzcXc?oc=5",
-      "title": "Castor, Randall Urge CMS to Extend ACA Enrollment Deadlines to Prevent Gaps in Health Coverage",
-      "outlet": "U.S. Representative Kathy Castor (.gov)",
-      "domain": "castor.house.gov",
-      "date": "2026-12-10T18:34:44Z",
+      "url": "https://www.theblaze.com/columns/opinion/the-democrats-subpoena-party-has-a-very-expensive-cover-charge",
+      "title": "The Democrats' subpoena party has a very expensive cover charge",
+      "outlet": null,
+      "domain": "theblaze.com",
+      "date": "2026-12-09T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ptleader.com/articles/columns/seals-eat-salmon-but-will-killing-them-save-the-fish/",
+      "title": "Seals eat salmon, but will killing them save the fish? - Port Townsend & Jefferson County Leader",
+      "outlet": null,
+      "domain": "ptleader.com",
+      "date": "2026-12-09T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://townhall.com/columnists/ashley-hayek/2026/12/09/trump-just-delivered-a-major-victory-on-affordability-can-the-next-congress-do-the-same-n2687728",
+      "title": "Trump Just Delivered a Major Victory on Affordability. Can the Next Congress Do the Same?",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-09T05:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/6/800138148/community/rep-delia-ramirez-raise-the-alarm-about-tech-companies-contracts-with-dhs/",
+      "title": "Reps. Ramirez & Simon along with 25 others raise the alarm about tech companies' contracts with DHS; today's edition of Democrats working for us!",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-06T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kuow.org/governing/2026-12-02/bipartisan-permitting-bill-splits-washington-democrats",
+      "title": "Bipartisan permitting bill splits Washington Democrats",
+      "outlet": null,
+      "domain": "kuow.org",
+      "date": "2026-12-02T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-reveals-new-addition-to-his-controversial-white-house-ballroom-12787365",
+      "title": "Trump Reveals New Addition to His Controversial White House Ballroom",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-02T17:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.chronline.com/stories/opinion-nations-top-trump-fighters-this-ranking-says-one-is-in-seattle,412623",
+      "title": "Opinion: Nation's top Trump fighters? This ranking says one is in Seattle",
+      "outlet": null,
+      "domain": "chronline.com",
+      "date": "2026-12-02T17:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://redstate.com/streiff/2026/12/01/fred-wellman-vows-to-weaponize-subpoenas-against-infantry-officer-who-criticized-democrat-senator-n2209993",
+      "title": "Fred Wellman Vows to Weaponize Subpoenas Against Infantry Officer Who Criticized Democrat Senator",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-01T15:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/11/30/tenn-democrat-makes-history-as-first-pansexual-house-member/",
+      "title": "Tenn. Democrat makes history as first pansexual House member",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-11-30T21:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.columbian.com/news/2026/nov/30/passage-of-bill-would-be-boon-to-industry-bane-to-environment/",
+      "title": "Passage of bill would be boon to industry, bane to environment",
+      "outlet": null,
+      "domain": "columbian.com",
+      "date": "2026-11-30T13:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

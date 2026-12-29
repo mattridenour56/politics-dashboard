@@ -1,26 +1,16 @@
 {
   "id": "P000620",
   "name": "Brittany Pettersen",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Brittany Pettersen",
-    "gdelt": "\"Brittany Pettersen\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Brittany Pettersen\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Brittany Pettersen\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:16:55Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brittany+Pettersen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Brittany+Pettersen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Brittany+Pettersen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brittany+Pettersen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,39 +23,358 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/P000620.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/P000620.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbnlNdDNNRjFoeDh3MUVWVDRhUk9neEY4VllTR0xTeS1CNUxENWJiUkNoS1dXNXF5TmVNY18xcEFWb3g4ZGFoYUZwN285aXkxN1N1SWNxQ2ZycUNNN09zeGhFNGFHamYtZ0J5QUE1RlRydUFiWGVQRmJwbnlDVzF1dV92RmdwXzRLaTZ3?oc=5",
-      "title": "Sam Liccardo to lead New Dem campaign arm",
-      "outlet": "Punchbowl News",
-      "domain": "punchbowl.news",
-      "date": "2026-12-18T12:44:53Z",
+      "url": "https://www.kunc.org/politics/2026-12-28/colorados-congressional-democrats-denounce-attack-on-cuba",
+      "title": "Colorado's congressional Democrats denounce attack on Cuba",
+      "outlet": null,
+      "domain": "kunc.org",
+      "date": "2026-12-28T14:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQczJzWnhuM0E5SlZYM2lkc3VDeDhZYUhINEE0Q0ZIU2dGMjJDZG1sZDhYUEZiTTE1a0RZTEJhRG5QeW93SmxxaGxNZERadTZOX3ZEcm5qR1k5b3FranBZb20yLUZzdTkyN3JfSXlZRnAwbC1RSEJzT0w3a3d3VFIycEVfdUZDWVRFOGM1LWxhSDIzSmdadFc3TFc0N21lSXVJdDlpSEpR?oc=5",
+      "url": "https://www.newsweek.com/pete-hegseth-leads-troops-in-prayer-vows-to-hunt-down-and-kill-smugglers-12864412",
+      "title": "Pete Hegseth Leads Troops in Prayer, Vows to 'Hunt Down and Kill' Smugglers",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-23T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thefencepost.com/news/def-changes-on-tap-for-2027/",
+      "title": "DEF changes on tap for 2027",
+      "outlet": null,
+      "domain": "thefencepost.com",
+      "date": "2026-12-23T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/pete-hegseth-impeachment-odds-republican-joni-ernst-demands-replacement-12854085",
+      "title": "Pete Hegseth Impeachment Odds as Republican Joni Ernst Demands Replacement",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-22T17:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.koco.com/article/major-changes-congress-parents/74752302",
+      "title": "Major changes coming to how Congress operates when it returns",
+      "outlet": null,
+      "domain": "koco.com",
+      "date": "2026-12-20T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kten.com/news/politics/democrats-plan-major-changes-to-how-congress-operates-when-they-take-power/article_b6c7ee59-565c-5423-b363-4bd0de489c3b.html",
+      "title": "Democrats plan major changes to how Congress operates when they take power",
+      "outlet": null,
+      "domain": "kten.com",
+      "date": "2026-12-20T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.komu.com/news/nationworld/democrats-plan-major-changes-for-congress-when-they-take-power/article_20a4c76a-898a-5db9-89bd-39084a9234fd.html",
+      "title": "Democrats plan major changes for Congress when they take power",
+      "outlet": null,
+      "domain": "komu.com",
+      "date": "2026-12-20T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kunc.org/politics/2026-12-18/boebert-heads-to-the-exit-disappointed-but-with-no-regrets",
+      "title": "Boebert heads to the exit, disappointed but with no regrets",
+      "outlet": null,
+      "domain": "kunc.org",
+      "date": "2026-12-18T17:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksut.org/news/2026-12-17/farm-bill-heads-to-the-finish-line-years-late",
+      "title": "Farm Bill heads to the finish line, years late",
+      "outlet": null,
+      "domain": "ksut.org",
+      "date": "2026-12-18T06:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kunc.org/politics/2026-12-15/from-legislative-highs-to-partisan-lows-diana-degette-reflects-on-congressional-career",
+      "title": "From legislative highs to partisan lows, Diana DeGette reflects on Congressional career",
+      "outlet": null,
+      "domain": "kunc.org",
+      "date": "2026-12-15T08:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/12/14/michael-bennet-has-defied-the-odds-all-along-dick-wadhams/",
+      "title": "Michael Bennet has defied the odds all along",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-14T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/pregnancy-white-house-congress-alexandria-ocasio-cortez",
       "title": "Bringing up baby … in the White House? AOC decided the US may not be ready",
-      "outlet": "The Guardian",
+      "outlet": null,
       "domain": "theguardian.com",
       "date": "2026-12-12T13:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOd01iWW14TWdHQktDWXM5SkFIdE4tVmY5Ml9EVWRKT1doc1d4V054U1U2SUpiRjlOeUNpaUFYWFlwanRiNWZVRVVuS3FaenhBYjFqR1ZWbW1iYTV1YjEzcXhPOFpQQlBqNkZESW84eHlFaFdKZWRBLUtlV0M2dlVLNDhHemo1OGt2V2h2cGlIWXh6Qk9OTWlrcVpHQnBFdFE2ckQtQ0xaZFFKem5iT0szMzZzRHdjSkIwQVh0ZTdMLVJBNlpOVzBmZ1JuX2FNcHJVc1FuV1BNNTktdElZRGxpZDJTd3Y2WlJNbHZQczlvTEVQOFcySmMtUmprOUZiNDlfRXJGOWtJRTMxSzc0UTVvMXRvX0x6enhUVFdLZF80cm9uTmhiOW5oNVZGZjU5TV8wNmNEa01hWngyUTByZEstczA3UjhVLV9QNUhGal9iS19OWHdHNkxaOS02NmlWNk83eWR0WjFzV1hCUQ?oc=5",
-      "title": "Rep. Pettersen Says She Voted to Impeach Trump, Rein In His Iran War and Reject Funding Without Restrictions This Week — Vows to Keep Fighting to End the Conflict and Lower Costs for Families",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-12T04:57:59Z",
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9907591",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-10T18:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/09/ncoming-speaker-jeffries-votes-present-on-impeaching-trump-over-iran-war/",
+      "title": "Hakeem Jeffries Votes Present on Trump Impeachment",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-10T03:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.biometricupdate.com/202612/banks-seek-to-shift-ai-agent-losses-to-consumers-as-regulators-question-authorization",
+      "title": "Banks seek to shift AI agent losses to consumers as regulators question authorization",
+      "outlet": null,
+      "domain": "biometricupdate.com",
+      "date": "2026-12-10T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/colorado-nicu-law-dad-parental-leave",
+      "title": "A Colorado law is helping dads take parental leave. A national policy could follow",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-08T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kvnf.org/podcast/kvnf-regional-newscast/2026-12-03/kvnf-regional-newscast-december-32-2026",
+      "title": "KVNF Regional Newscast: December 3, 2026",
+      "outlet": null,
+      "domain": "kvnf.org",
+      "date": "2026-12-03T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://jcpost.com/posts/a9d2ec18-b087-4805-85b7-3f1fd39ddbcf",
+      "title": "One Kan. lawmaker voted against sweeping energy and jobs bill",
+      "outlet": null,
+      "domain": "jcpost.com",
+      "date": "2026-12-02T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.westword.com/news/fbi-raided-rocky-flats-in-1989-but-questions-remain-40966750/",
+      "title": "Documentary spills secrets of Rocky Flats nuclear weapons plant",
+      "outlet": null,
+      "domain": "westword.com",
+      "date": "2026-12-02T19:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services",
+      "title": "ICE commits more than $21M to Thomson Reuters intelligence and surveillance services",
+      "outlet": null,
+      "domain": "biometricupdate.com",
+      "date": "2026-12-02T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kuer.org/politics-government/2026-12-01/house-passes-bajaa-bipartisan-american-affordability-jobs-act",
+      "title": "House sends sweeping permitting bill to Trump's desk. Here's how Utah lawmakers voted",
+      "outlet": null,
+      "domain": "kuer.org",
+      "date": "2026-12-02T04:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.journal-advocate.com/2026/12/01/colorado-baaja-permitting-bill-votes-environment/",
+      "title": "How Colorado's congressional delegation voted on BAAJA permitting bill",
+      "outlet": null,
+      "domain": "journal-advocate.com",
+      "date": "2026-12-02T00:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wisn.com/article/house-bill-energy-infrastructure-permitting/74581669",
+      "title": "House passes permitting bill to speed up energy and infrastructure projects",
+      "outlet": null,
+      "domain": "wisn.com",
+      "date": "2026-12-02T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://krcrtv.com/news/nation-world/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects-epa-naacp-senate-trump-environment-oil-data-center",
+      "title": "Redding Chico Eureka",
+      "outlet": null,
+      "domain": "krcrtv.com",
+      "date": "2026-12-01T23:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wokv.com/news/politics/house-is-nearing/5QEYERWGEA3K5BVF6PEA5URH6M/",
+      "title": "House passes bill to speed up permitting reviews for projects",
+      "outlet": "News",
+      "domain": "wokv.com",
+      "date": "2026-12-01T22:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.willitsnews.com/2026/12/01/house-energy-projects-bill-speedy-reviews/",
+      "title": "House bill to quicken reviews for energy projects has bipartisan support",
+      "outlet": null,
+      "domain": "willitsnews.com",
+      "date": "2026-12-01T22:08:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wgrz.com/article/syndication/associatedpress/house-is-nearing-passage-of-a-bill-to-speed-up-reviews-for-energy-projects/616-0c6479cc-74d2-48ce-9677-05533ed1d109",
+      "title": "House is nearing passage of a bill to speed up reviews for energy projects",
+      "outlet": null,
+      "domain": "wgrz.com",
+      "date": "2026-12-01T20:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksut.org/2026-12-01/passionate-debate-house-bipartisan-baaja-bill-step-forward",
+      "title": "Bipartisan BAAJA energy bill passes; heads to Trump's desk",
+      "outlet": null,
+      "domain": "ksut.org",
+      "date": "2026-12-01T17:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aspenpublicradio.org/2026-12-01/passionate-debate-house-bipartisan-baaja-bill-step-forward",
+      "title": "Passionate debate in the House as bipartisan BAAJA bill takes a step forward",
+      "outlet": null,
+      "domain": "aspenpublicradio.org",
+      "date": "2026-12-01T17:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wyofile.com/house-passes-baaja-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/",
+      "title": "House passes BAAJA bill to speed up permitting reviews for energy and infrastructure projects",
+      "outlet": null,
+      "domain": "wyofile.com",
+      "date": "2026-12-01T17:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.naturalnews.com/2026-11-30-ice-quietly-expands-flock-camera-surveillance-network.html",
+      "title": "ICE quietly expands Flock camera surveillance network, sparking congressional backlash",
+      "outlet": "NaturalNews.com",
+      "domain": "naturalnews.com",
+      "date": "2026-12-01T06:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aspenpublicradio.org/government/2026-11-29/colorado-congressional-members-make-a-last-push-in-lame-duck-session",
+      "title": "Colorado congressional members make a last push in lame duck session",
+      "outlet": null,
+      "domain": "aspenpublicradio.org",
+      "date": "2026-11-30T03:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

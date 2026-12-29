@@ -1,26 +1,16 @@
 {
   "id": "O000086",
   "name": "Burgess Owens",
-  "generated": "2026-12-27T15:52:01Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Burgess Owens",
-    "gdelt": "\"Burgess Owens\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Burgess Owens\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Burgess Owens\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:22:23Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Burgess+Owens%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Burgess+Owens%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Burgess+Owens%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Burgess+Owens%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,61 +23,94 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/O000086.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/O000086.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFRBTGJRYWt0MHRXVE5EUHQ5eDQ2bEVYbDBBNjJpVHV4T3pvTUVuU2x0WGZaVGJ5R2ZTemRGS25IY0NKdk9nNnU3dTZILUNMZjJScVJ4WGZNcVVjMWhVTmVTZEx5LWZPa2dVcUxNNEpOYTVkTWZWVElXa1BoYXM1WkZNcHJBVW9UOVFQTmE0Q1IyTk1UUUExdkw4UlgyRkhWWDhrRC14QU9BNGdpcmRxN08yRUdmbFpUQlY1VzZ4aGNOcmJUdkM3RkQ5aUpEMDRq?oc=5",
-      "title": "Mike Lee, other Utah congressional delegation members vote to override Trump veto of Epstein bill",
-      "outlet": "FOX 13 News Utah",
-      "domain": "fox13now.com",
-      "date": "2026-12-17T20:39:27Z",
+      "url": "https://www.sltrib.com/news/politics/2026/12/28/utahs-congressional-delegation/",
+      "title": "What Utah's congressional delegation thinks of Trump's attack on Cuba",
+      "outlet": null,
+      "domain": "sltrib.com",
+      "date": "2026-12-28T20:02:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSG9hUVlQYzVPWG4tSC04UFlVUFB0YzVPVDcwak5MNHZ4M1dkeEwzRFowcnUxQTJxMHdUUEVMQlhHRnZ6aGgwUU5VMkxySUhqUmhzSDNmUkVZVHlkNGRNZHlnbFV4NmtDQXJzMWo0ZDgwSVVEaWNKVWhhNUc2ZlI4SHU4Q09xTEVMVWpmbTJ3bVFVN1lEWi1qcGJUSGhSY2FUalM4ckc1akRvT3NuTU1HVWNETjhxT3NERkNYMXFPeUszQXdq?oc=5",
-      "title": "Rep. Burgess Owens (R-UT) Delivers Farewell Speech on House Floor",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-17T18:05:23Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxOFF0YURJT3g5azdzVVo2bzQzLUlDM2QyXy1uUmxtUFJsbmJfUDZMck1JeDFkcjlPLWxzTVdvalFUbGxmNXlvZUFRV0Y2RUJMelhUNEJPZHo2QW4xY0RXZHBKeWlKelNsQ09kWHhUbw?oc=5",
-      "title": "Sen. Tim Scott introduces legislation to modernize America’s workforce systems to fill job openings",
-      "outlet": "Forth.News",
-      "domain": "forth.news",
-      "date": "2026-12-15T19:11:26Z",
+      "url": "https://www.sltrib.com/opinion/letters/2026/12/18/letter-utahs-members-congress/",
+      "title": "Letter: Utah's members of Congress should want this vote on record",
+      "outlet": null,
+      "domain": "sltrib.com",
+      "date": "2026-12-18T13:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa3RLenRsZkhuSnVaQXl0Yl92M3RUOXM3eGpUVWN5M0hjanlmdnBXVm5ZRTh6bGFrdTd2NXVna0R3enZ2bW5yNzl2ajV0Wkg1SjZnb09XbS0zZWlaYjRxTmFCSkViWGk4eTRJdVRMejZMSlVRYmc2ZlljajRVZ2pEQldmTlhIdm1iaEVaeGlwbFYwaWdGc1RMdzUtaFpwbVlxdEZjZ0xibE15djRsQl9GRmJxRU1KdUh5Zk8ySDFQX3U2Z0ZR?oc=5",
-      "title": "Rep. Virginia Foxx (R-NC) Delivers Farewell Speech on House Floor",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-14T18:25:22Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53S3JOSk15ZWFWQVZOc0ZzNDBQSDZBRmNsOG9EWXhJSVFnNFRRb3ZjakVqRnVYT18tX3BPUV9lcFpFX1dWZUs1clhtb0d3OGVPcjZZeVJtME16eE8wRmdNR3ZBRDFSYUp2aURycThtZG92MEF6TG1YUEwzcVRIUQ?oc=5",
-      "title": "House Panel Probes Autism Therapy Provider's Billing Practices",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-10T17:56:50Z",
+      "url": "https://www.sltrib.com/news/politics/2026/12/17/trumps-veto-epstein-files-release/",
+      "title": "Trump's veto of Epstein files release gets overridden with help of Utah's GOP House members",
+      "outlet": null,
+      "domain": "sltrib.com",
+      "date": "2026-12-17T17:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sltrib.com/news/politics/2026/12/14/snap-rules-utah-has-low-error-rate/",
+      "title": "SNAP rules: Utah has a low error rate that likely wouldn't trigger payments",
+      "outlet": null,
+      "domain": "sltrib.com",
+      "date": "2026-12-14T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wsmv.com/2026/12/09/congressional-subcommittee-eviscerates-company-that-sent-catastrophic-bills-families-with-children-with-autism/",
+      "title": "WSMV4 Investigates: Congressional subcommittee destroys company that sent catastrophic bills to families with children with autism",
+      "outlet": null,
+      "domain": "wsmv.com",
+      "date": "2026-12-10T02:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sltrib.com/news/2026/12/06/us-army-eyes-another-utah-base/",
+      "title": "U.S. Army eyes another Utah base for a data center",
+      "outlet": null,
+      "domain": "sltrib.com",
+      "date": "2026-12-06T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/inside-growing-student-loan-fraud-233550000.html",
+      "title": "Inside the growing student loan fraud scam and what's being done to stop it",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-11-30T22:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksl.com:443/article/rep-burgess-owens-forwards-bills-empowering-vets-transitioning-to-civilian-jobs/51647052",
+      "title": "Rep. Burgess Owens forwards bills empowering vets transitioning to civilian jobs",
+      "outlet": null,
+      "domain": "ksl.com",
+      "date": "2026-11-30T01:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

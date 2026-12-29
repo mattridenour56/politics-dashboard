@@ -1,26 +1,16 @@
 {
   "id": "C001080",
   "name": "Judy Chu",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Judy Chu",
-    "gdelt": "\"Judy Chu\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Judy Chu\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Judy Chu\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:16:07Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Judy+Chu%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Judy+Chu%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Judy+Chu%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Judy+Chu%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,116 +23,259 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/C001080.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/C001080.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLWc5VU1CQTNYNzNfZVZsdGhaUjBERUh4ZVdWbnVQTGZvalUxRGpPVllucVp5WW1oNVhxTmpHSTFwSXFuZjhVVXAzb2l0RmxUYzdsQ0pBNGg4RHpFbzR6bENPeW42NjBrQ0FvQmRSVFN1WDRINWh5ZXZ5UGs5RXBtLTVENDltal94RmFhWDRHaV9NWFVYcHRzclQzUXpFNnp3SEJDQXBsLWYtc1hQdE44UzA1bUxrRlZTWHo4?oc=5",
-      "title": "Press Release: Judy Chu, Don Bacon Applaud House Passage of NASA Authorization Act",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T16:22:00Z",
+      "url": "https://www.sbsun.com/2026/12/28/southern-california-lawmakers-react-to-president-trumps-order-to-strike-cuba/",
+      "title": "Southern California lawmakers react to President Trump's order to strike Cuba – San Bernardino Sun",
+      "outlet": null,
+      "domain": "sbsun.com",
+      "date": "2026-12-28T18:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMi13bXdmNmQ0ckUtNDJMcTNqZXVCZmRwZkJHdnU3U1Rha0gtazQ2VDNwbUVkcmk0STlBazdHc0hNamlTV1dfNzkxSXRVblU1WFlCLUk3a01LQURpODRDZmpRR2ZVMnlEcnNLb0Z4Y09jdktqdmt6UG9UZng1cExoOUZvV3FmTUd0UThXTTNMM2dIc3FrUEtYZ2xFakRQdw?oc=5",
-      "title": "Pasadena Congresswoman Votes No as House Rejects Annual Defense Bill",
-      "outlet": "Pasadena Now",
-      "domain": "pasadenanow.com",
-      "date": "2026-12-18T14:29:53Z",
+      "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+      "title": "Lawmakers join effort to reject Trump administration's attack on coastal states",
+      "outlet": "News",
+      "domain": "thenewsguard.com",
+      "date": "2026-12-26T20:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHY5MjJtbWtxQTF2WUdSajMxVjMyRmlRLW8tSTdza0E1dGFLc2dxdms4V3hzT0NRY1hMVmlCTWx2dEZhMF9Yd21kcFNNRm9VRFBLMW1QN19lTE43LVBuOE5XRzZ5QnUyamN4ZVc3akczNWtuTDd0N21lM0lvZVA0N0tBcDdSc1lOOEVYT2JQUVYyWnJtZGJYYkRmaVRzUzY0cDlkRHN2dFBZQUhFNnRqSmN3?oc=5",
-      "title": "Press Release: Judy Chu Votes Against Final FY2027 NDAA as House Rejects Bill",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T06:21:00Z",
+      "url": "http://www.bjreview.com/Opinion/Voice/202612/t20261221_800454354.html",
+      "title": "The Criminal Justice System Was Never Built to Save 'Jacky Liang'-- Beijing Review",
+      "outlet": null,
+      "domain": "bjreview.com",
+      "date": "2026-12-25T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLS0wUXA0UTNXQ3gxdHRyb29HVDUzczdkVERWdzJDQmxndERqdmdPMzdsbzBLZmQ5VF9XZElnRFpnbkhNdDcwZjYxc1VjTDFIN1pBczVPWHdQa2NtZjlOYUQxd09xOWIzbUttSVZIQWlHYmpCV3dqN2FhRkFEbXRtRWs3NG5xWjFvUmxLX1l3LW44czVTU2VRYnFSblVubUthYVFySG1KcUpTNzFoa1pHM1ZzdVZDa2JSTnJGdjNpcnNvUW44RG8tbHBn?oc=5",
-      "title": "After NY chef fatally beaten, San Gabriel Valley Asian Americans call for justice, compassion",
-      "outlet": "San Gabriel Valley Tribune",
-      "domain": "sgvtribune.com",
-      "date": "2026-12-16T19:44:46Z",
+      "url": "https://www.navytimes.com/news/pentagon-congress/2026/12/22/military-hazing-likely-to-be-studied-as-standalone-crime-as-new-definitions-stall/",
+      "title": "Military hazing likely to be studied as standalone crime as new definitions stall",
+      "outlet": null,
+      "domain": "navytimes.com",
+      "date": "2026-12-22T16:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWMwRkVhaXZRTTZQdktWZWV2b0Z5Ny1SWVFYYVM0R0toMzltQ0JVT25FczJpVXY5U1U4dnkzWDdIcGljZG04Q1FHT2xJVlZrRXFGNjFDTDZKbXVIWGNLNDZSRjhTMDBSdDNjX3NraWRnLWhkSGhpeFZfZGZmYTNMVGdpSjlFY1ZjWHZycWFUWFhYUG9YMWNKUE5BSVoySzdVZkE2X2NHc3psdkU?oc=5",
-      "title": "A Democrat Congressman Just Admitted This Drives People to Leave Blue States",
-      "outlet": "Townhall",
-      "domain": "townhall.com",
-      "date": "2026-12-16T12:30:05Z",
+      "url": "https://www.dailykos.com/stories/2026/12/20/800144747/community/buckeye-blutos-elegiac-run-for-potus-bombs-at-tpusa/",
+      "title": "Buckeye Bluto's elegiac run for POTUS bombs at TPUSA like Germans at Pearl Harbor",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-20T12:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0RZNjcwT1pNTm92blpsQU0zMW4yaEFJaEM1N0RtWmJOQWZ2Nm5OMDN0SWlUeUR2ak5ieEU2YzAwV1NsSlRVdUQwZ1hjd2xZTWIzVGFXenNXWDVDa1BuYlpaZzJYZG5mdklpYTU1VXBGZzJ3RURqVS0wVk9qRUVScU5zZkV0enpoakZXS094QTM2dHM1SEpoNjdDM3NaUWxYbTB3RVVfTFhQS3RaejVoeVBVZ0pLbm5rSkVKcFR0eXc?oc=5",
-      "title": "Press Release: Rep. Judy Chu Marks Senate Passage of Foster Youth Education Bill Package",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-15T20:21:00Z",
+      "url": "https://www.lifenews.com/2026/12/17/they-want-to-kill-viable-babies-in-abortions-up-to-birth-with-no-limits/",
+      "title": "They Want to Kill Viable Babies in Abortions Up to Birth With No Limits",
+      "outlet": null,
+      "domain": "lifenews.com",
+      "date": "2026-12-17T23:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFJFcUxFNjRKOW5pQmlQdjZBbDRqaTFhb1MtNTloa3RFNVA2TFFRcVg3cEZSZkpEaTBFeXpWQXhSLXlwQW4xNFZYQlZEa1VHYkZGbXU2amw1SEc1TVM5NHk5bjJNTUZrV1huNy1hM1dQTDN3czNVTzZnbTU0OGpxWUpybHJnMXB5Z3VVUUw0TmM3Y0JyRVdKQUtRanFjTU00T3ZwN0xB?oc=5",
-      "title": "From chip sales to treason: Washington revives McCarthyism",
-      "outlet": "Struggle-La Lucha",
-      "domain": "struggle-la-lucha.org",
-      "date": "2026-12-12T17:59:58Z",
+      "url": "https://www.mtpr.org/2026-12-16/a-trump-order-led-to-an-english-only-federal-voter-registration-form-and-a-lawsuit",
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "outlet": null,
+      "domain": "mtpr.org",
+      "date": "2026-12-16T17:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTF2QWhrOVFUVDJMT2JzOTlvaVdwcUJLbXlpYWdONnUzQzJ4VzF6bjhEbUhiREdvNHRvTjkyd3ZUNW9JbG9kbmVIeEo5dG1BdklVcGFnX1lSUnFOUUNiVEJiYmphMGJjT1FTcW9wRmFWeHhVVEUzc2lWVGZRX2RpOVNR?oc=5",
-      "title": "Rep. Thompson and supporters reflect on his 28-year run in Congress",
-      "outlet": "The Press Democrat",
-      "domain": "pressdemocrat.com",
-      "date": "2026-12-12T15:25:37Z",
+      "url": "https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "title": "Abortion Group Rejects Dems' Plan to Restore Roe \"Status Quo\"",
+      "outlet": null,
+      "domain": "theintercept.com",
+      "date": "2026-12-16T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGJ5SmFFYXRZc1NjU083YVRpb3Y4bEJDcXZLUFZBUXprZVpaZklzc1otRklEZHFPbnlPODU0Z2JQeW9ZRERVWXNTSExvQldkNmJRSmZPenpMYnZyNDNURkJiYlZncmtuek9XYVFrekktQVlSSUpTeEVHVVF2V2NTWUR3eVVZeXlST19lNXF5ZjQ0WjQ4TUJQZm5iMENsdEJpaHZzZ1ZPRXFJdw?oc=5",
-      "title": "Progressives Release “Tax the Rich” Policies to Crack Down on a “Rigged” System",
-      "outlet": "Truthout",
-      "domain": "truthout.org",
-      "date": "2026-12-11T19:31:31Z",
+      "url": "https://www.naco.org/news/congress-passes-bipartisan-bills-modernize-chafee-program-foster-youth",
+      "title": "Congress passes bipartisan bills to modernize the Chafee program for foster youth",
+      "outlet": null,
+      "domain": "naco.org",
+      "date": "2026-12-15T17:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGNkQjNKanplc2dBWGtLcGhkZzVZcUZlVjlEcER5aXFWZHQyMHhJSFc4bXMtTUNJSnNKMHd4ZTFQVmFSMklRRDhZRVRoTkJkd0ZFUVFKV3JVc3lqY2diM3pQeDZGZEFYMy1ORmh4dlBtOHg4ZlE0MHRILWNFVVJNU0NuZ18tUUpmOUtzZXl3MWJZTmVhR0d5VXJrMzhtVzdnM1IxdEYzRFA?oc=5",
+      "url": "https://www.myjoyonline.com/family-of-slain-chef-liang-jie-cai-calls-for-unity-as-rallies-honour-him-across-us/",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "outlet": null,
+      "domain": "myjoyonline.com",
+      "date": "2026-12-13T08:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kenya-today.com/report-family-of-slain-new-york-chef-urges-unity-as-nationwide-vigils-honour-him-42248/",
+      "title": "Family of slain New York chef urges unity as nationwide vigils honour him",
+      "outlet": null,
+      "domain": "kenya-today.com",
+      "date": "2026-12-13T06:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/12/us-news/californians-take-to-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+      "title": "Californians march across the state to protest heinous killing of NY chef Jacky Liang",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-13T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.times-standard.com/2026/12/12/mike-thompson-congress-career-ends-2/",
+      "title": "Rep. Mike Thompson's career in elected office is ending abruptly. It won't soon be forgotten in Northern California",
+      "outlet": null,
+      "domain": "times-standard.com",
+      "date": "2026-12-12T21:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16505324.html",
+      "title": "Legacy built by Flying Tigers lives on - China Military",
+      "outlet": null,
+      "domain": "eng.chinamil.com.cn",
+      "date": "2026-12-11T17:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://asianjournal.com/features/opinion-editorial-columnists/mayor-karen-ruth-bass-uncommon-courage-in-public-service-four-decades-of-breaking-barriers/",
+      "title": "Mayor Karen Ruth Bass' Uncommon Courage in Public Service: Four Decades of Breaking Barriers — Opinion & Editorial Columnists",
+      "outlet": null,
+      "domain": "asianjournal.com",
+      "date": "2026-12-11T09:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://mynewsla.com/hollywood/2026/12/10/hollywood-figures-expected-at-hearing-on-federal-film-credit-2/",
       "title": "Hollywood Figures Expected at Hearing on Federal Film Credit",
-      "outlet": "MyNewsLA.com",
+      "outlet": null,
       "domain": "mynewsla.com",
-      "date": "2026-12-10T15:42:56Z",
+      "date": "2026-12-10T15:42:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/teens-charged-with-murder-in-new-york-subway-killing-of-chinese-chef-jacky-liang",
+      "title": "Teens charged with murder in New York subway killing of Chinese chef Jacky Liang",
+      "outlet": null,
+      "domain": "thestar.com.my",
+      "date": "2026-12-10T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/politics/story/2026-12-08/as-congress-scrambles-to-pass-funding-bill-california-leaders-clamor-for-la-county-wildfire-relief",
+      "title": "As Congress scrambles to pass funding bill, California leaders clamor for L.A. County wildfire relief",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-08T23:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://alaska-native-news.com/asian-american-pacific-islander-representation-in-congress-to-reach-record-high/87482/",
+      "title": "Asian American Pacific Islander representation in Congress to reach record high",
+      "outlet": null,
+      "domain": "alaska-native-news.com",
+      "date": "2026-12-08T19:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbclosangeles.com/news/local/mayor-bass-honored-leimert-park-event/3979561/",
+      "title": "Mayor Bass honored for her public service at Leimert Park event",
+      "outlet": "NBC Los Angeles",
+      "domain": "nbclosangeles.com",
+      "date": "2026-12-07T05:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9886957",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-03T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/",
+      "title": "Chinese Agent Eileen Wang's California Campaign Donations",
+      "outlet": null,
+      "domain": "lamag.com",
+      "date": "2026-11-30T19:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://afampointofview.com/warren-scanlon-pressley-46-lawmakers-renew-push-to-reduce-violence-against-individuals-with-mental-health-conditions-and-disabilities/",
+      "title": "Warren, Scanlon, Pressley, 46 Lawmakers Renew Push To Reduce Violence Against Individuals with Mental Health Conditions and Disabilities",
+      "outlet": null,
+      "domain": "afampointofview.com",
+      "date": "2026-11-29T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

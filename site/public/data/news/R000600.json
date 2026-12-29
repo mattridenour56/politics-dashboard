@@ -1,26 +1,16 @@
 {
   "id": "R000600",
   "name": "Aumua Amata Coleman Radewagen",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Aumua Amata Radewagen",
-    "gdelt": "\"Aumua Amata Radewagen\" \"Delegate\" sourcelang:english",
-    "google": "\"Aumua Amata Radewagen\" \"Delegate\""
+    "words": "\"Aumua Amata Radewagen\" \"Delegate\""
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:15:22Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Aumua+Amata+Radewagen%22+%22Delegate%22+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Aumua+Amata+Radewagen%22+%22Delegate%22&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Aumua+Amata+Radewagen%22+%22Delegate%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Aumua+Amata+Radewagen%22+%22Delegate%22+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,6 +23,40 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/R000600.json (written by the Phase 7 Claude task; absent until then)",
-  "items": []
+  "synopsis": "ai/news/R000600.json (written by the daily Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://truthout.org/articles/the-courts-could-sink-trumps-deep-sea-mining-plans-heres-how/",
+      "title": "The Courts Could Sink Trump's Deep-Sea Mining Plans — Here's How",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-03T18:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/trump-legal-showdown/",
+      "title": "Trump admin faces high-stakes legal showdown over 31M acres of seabed",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-03T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.peoplesworld.org/article/courts-could-still-sink-trumps-deep-sea-mining-plans/",
+      "title": "Courts could still sink Trump's deep-sea mining plans",
+      "outlet": "People's World",
+      "domain": "peoplesworld.org",
+      "date": "2026-12-03T09:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    }
+  ]
 }

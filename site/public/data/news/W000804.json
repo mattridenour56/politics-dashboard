@@ -1,26 +1,16 @@
 {
   "id": "W000804",
   "name": "Robert J. Wittman",
-  "generated": "2026-12-28T19:12:26Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Robert Wittman",
-    "gdelt": "\"Robert Wittman\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Robert Wittman\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Robert Wittman\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:12:26Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Robert+Wittman%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Robert+Wittman%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Robert+Wittman%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Robert+Wittman%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,17 +23,105 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/W000804.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/W000804.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+      "title": "Conservatives urge GOP break from Trump after midterm election losses",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-25T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5676329",
+      "title": "《TAIPEI TIMES》 US bill to expedite arms to Taiwan - 焦點",
+      "outlet": null,
+      "domain": "news.ltn.com.tw",
+      "date": "2026-12-17T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869668",
+      "title": "US bill to expedite arms to Taiwan",
+      "outlet": "Taipei Times",
+      "domain": "taipeitimes.com",
+      "date": "2026-12-17T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://focustaiwan.tw:443/politics/202612170012",
+      "title": "U.S. House passes bill to streamline arms sales to Taiwan",
+      "outlet": null,
+      "domain": "focustaiwan.tw",
+      "date": "2026-12-17T08:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/15/house-democrats-majority-districts-shift-left",
+      "title": "House Democrats' majority powered by leftward shifts in nearly all districts",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-16T05:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.naco.org/news/congress-passes-reauthorization-legislation-noaas-digital-coast-program",
+      "title": "Congress passes reauthorization legislation for NOAA's Digital Coast program",
+      "outlet": null,
+      "domain": "naco.org",
+      "date": "2026-12-14T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns/",
+      "title": "House, Senate lawmakers propose restricting T-7 training over pressing concerns",
+      "outlet": null,
+      "domain": "breakingdefense.com",
+      "date": "2026-12-09T21:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cavalierdaily.com/article/2026/12/hawkins-republicans-must-learn-the-right-lesson-from-the-midterms",
+      "title": "HAWKINS: Republicans must learn the right lesson from the midterms",
+      "outlet": null,
+      "domain": "cavalierdaily.com",
+      "date": "2026-12-09T05:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cimsec.org/its-time-to-create-a-joint-commission-on-maritime-security/",
+      "title": "It's Time to Create a Joint Commission on Maritime Security",
+      "outlet": null,
+      "domain": "cimsec.org",
+      "date": "2026-12-02T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

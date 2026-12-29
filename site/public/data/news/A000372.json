@@ -1,26 +1,16 @@
 {
   "id": "A000372",
   "name": "Rick W. Allen",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Rick Allen",
-    "gdelt": "\"Rick Allen\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Rick Allen\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Rick Allen\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:17:53Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Rick+Allen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Rick+Allen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Rick+Allen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Rick+Allen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,50 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/A000372.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/A000372.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVlDU2RXcERiNFlnQTZwcnR1OEZiWTRFR0lxdENlaGtDMk9YZlVNUFMxbmttUFlWUU95MTZCZm9BNWZMdTVRMTh6d1dFX183OW9BR3VyY0Q4eVV2Tmd5Y2dBdF9OYUd1ekNqU1BjY2JEby1nUzBVRl9iY1JQc21qLTE2Ulltd3JqODRXOXgtVVI0V3NQSk5ueXlRMjZ5dXQxMzFybHNrdzVIQ3ZhdG5fQVY5VUloaGszY0kzaWlIQlotOVdF?oc=5",
-      "title": "How Congress voted on overriding Trump’s veto of Epstein bill",
-      "outlet": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "date": "2026-12-18T03:57:19Z",
+      "url": "https://www.wrdw.com/2026/12/21/harlem-residents-raise-post-office-concerns-data-center-takes-shape/",
+      "title": "Harlem residents raise post office concerns as data center takes shape",
+      "outlet": null,
+      "domain": "wrdw.com",
+      "date": "2026-12-22T00:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3pOQ1VHdVVrX21acno5VnJSekEydV9zUEFYemQwN01rdWJQaDZsUWJqQ2pvemJRc0xiMnhnTTZVbzJBSmxoUVZ5T1pGa2NjMnNhNXFTM0dvbTN1NUZrWFV2UUt0MFRCa21qZWtTRW5JT3ZkWjVSMW5JenItd29Pb18zRWtPdjJJTERnWkVrdk5qekV0ZTExdWF1cjBFcERkSjdMemhrYWdXV2llUTl5QjBoUDExVGxFQWdidXRvS1BtMUdhMmdnT21oLTA2My1FY1pMTA?oc=5",
-      "title": "Georgia’s Congressional Delegation Unanimously Supports Epstein Files Transparency Act II Veto Override",
-      "outlet": "Discover Dade",
-      "domain": "discoverdade.com",
-      "date": "2026-12-18T03:45:57Z",
+      "url": "https://chattooga1180.com/georgias-entire-congressional-delegation-including-congressman-clay-fuller-votes-to-override-trumps-epstein-files-veto/",
+      "title": "Georgia's Entire Congressional Delegation, Including Congressman Clay Fuller, Votes to Override Trump's Epstein Files Veto",
+      "outlet": null,
+      "domain": "chattooga1180.com",
+      "date": "2026-12-19T08:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.wsmv.com/2026/12/09/congressional-subcommittee-eviscerates-company-that-sent-catastrophic-bills-families-with-children-with-autism/",
+      "title": "WSMV4 Investigates: Congressional subcommittee destroys company that sent catastrophic bills to families with children with autism",
+      "outlet": null,
+      "domain": "wsmv.com",
+      "date": "2026-12-10T02:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53S3JOSk15ZWFWQVZOc0ZzNDBQSDZBRmNsOG9EWXhJSVFnNFRRb3ZjakVqRnVYT18tX3BPUV9lcFpFX1dWZUs1clhtb0d3OGVPcjZZeVJtME16eE8wRmdNR3ZBRDFSYUp2aURycThtZG92MEF6TG1YUEwzcVRIUQ?oc=5",
-      "title": "House Panel Probes Autism Therapy Provider's Billing Practices",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-10T17:56:50Z",
+      "url": "https://www.peoplesworld.org/article/afl-cios-calemine-defends-pro-act-vs-gop-union-bashing/",
+      "title": "AFL-CIO's Calemine defends PRO Act vs GOP union-bashing",
+      "outlet": "People's World",
+      "domain": "peoplesworld.org",
+      "date": "2026-12-04T17:55:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

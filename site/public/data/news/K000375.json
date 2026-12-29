@@ -1,26 +1,16 @@
 {
   "id": "K000375",
   "name": "William R. Keating",
-  "generated": "2026-12-28T19:08:05Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "William Keating",
-    "gdelt": "\"William Keating\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"William Keating\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"William Keating\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:08:05Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22William+Keating%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22William+Keating%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22William+Keating%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22William+Keating%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,6 +23,95 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/K000375.json (written by the Phase 7 Claude task; absent until then)",
-  "items": []
+  "synopsis": "ai/news/K000375.json (written by the daily Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://tiranaexaminer.com/elisa-spiropali-and-the-moral-bankruptcy-of-political-convenience/",
+      "title": "Elisa Spiropali And The Moral Bankruptcy Of Political Convenience",
+      "outlet": "Tirana Examiner",
+      "domain": "tiranaexaminer.com",
+      "date": "2026-12-19T20:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.bgnes.com/politics/us-congressman-calls-for-investigation-into-lifting-of-sanctions-against-milorad-dodik",
+      "title": "US Congressman Calls for Investigation into Lifting of Sanctions Against Milorad Dodik",
+      "outlet": null,
+      "domain": "bgnes.com",
+      "date": "2026-12-12T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
+      "title": "Zelenskyy 'not sure' where Trump stands as House Democrats tease 'fresh' Ukraine policy",
+      "outlet": null,
+      "domain": "defensenews.com",
+      "date": "2026-12-10T15:52:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/marco-rubio-dumpster-fire/",
+      "title": "'I get your question!' Rubio snaps at reporter over his old Putin 'monster' claim",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-09T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bankingnews.gr/diethni/articles/914976/white-house-rift-over-ukraine-marco-rubio-undercuts-trump-envoys-as-congress-targets-witkoff",
+      "title": "White House rift over Ukraine: Marco Rubio undercuts Trump envoys as Congress targets Witkoff",
+      "outlet": null,
+      "domain": "bankingnews.gr",
+      "date": "2026-12-04T14:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mvtimes.com/2026/12/03/difficulties-toward-a-greener-voyage/",
+      "title": "Difficulties toward a greener voyage",
+      "outlet": null,
+      "domain": "mvtimes.com",
+      "date": "2026-12-03T17:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.com/lawmakers-urge-trump-remove-ukraine-envoy-witkoff-3810476",
+      "title": "Dozens of Lawmakers Demand Witkoff's Removal Over Alleged Kremlin Favoritism and Financial Conflicts",
+      "outlet": null,
+      "domain": "ibtimes.com",
+      "date": "2026-12-03T16:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kyivpost.com/post/91953",
+      "title": "38 US Lawmakers Demand Witkoff's Exit",
+      "outlet": null,
+      "domain": "kyivpost.com",
+      "date": "2026-12-03T10:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    }
+  ]
 }

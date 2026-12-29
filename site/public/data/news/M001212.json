@@ -1,26 +1,16 @@
 {
   "id": "M001212",
   "name": "Barry Moore",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Barry Moore",
-    "gdelt": "\"Barry Moore\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Barry Moore\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Barry Moore\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:15:07Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Barry+Moore%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Barry+Moore%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Barry+Moore%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Barry+Moore%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,105 +23,303 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001212.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001212.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclY3cXVFTkNlN3JNY0NMdGoyZV9BUVhhTGFSZ3BET0ZEbE4tRkpQeDV3SkZWQW1jV2pDQXVncUpBZ0dfTWRXZm1zTEpzbTZ2ZHVuWDAzTnRMWml4a2JWbVo1ek1QV3ZvT3pMaTVEdWNsTzlrRUZabFJiR1ZEWGxneFcwZHJwTS1vUDFLXzFfeGI5TTRMaV9pWERfZGQzNC02ZERjUzl4dWZIa0twTGU5VlU1QllLVGZrbEtxLQ?oc=5",
-      "title": "Rep. Eli Crane’s Bill To Empower Capitol Police To Counter Hostile Drones Passes U.S. House",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-20T07:19:06Z",
+      "url": "https://www.wbrc.com/2026/12/28/alabama-lawmakers-react-us-airstrikes-cuba/",
+      "title": "Alabama lawmakers react to US airstrikes in Cuba",
+      "outlet": null,
+      "domain": "wbrc.com",
+      "date": "2026-12-28T23:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmp0aUhDbXVzanc3VFoyZ3oyd0dpYXZWRTZFc19tVjZ1Sm5VZmF0RWJMbUtfaXVjU2FMWjdiS202dGxOQmEzOUFhNk5GY3BqaFNpUDNWalNIOU1qTUt5U25ncXlOcG9LZ25aTy1aOFRHV1pvWjVVdWI5WGg5TkJqX2dRZG5IZk91ZmtlTkRremtCZHk2V19RZm9B?oc=5",
-      "title": "Meet the Incoming Members of Congress",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-18T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZy1LWFRvVHhZWFc5cE93a281VnNHOU1WSFc3UGMzV0IyaHEyRnREelBmb1BHMG80TW9PWU4xMWtVNDE2eHUweGtmaFJqaHNRMjRoMTJWTWF5YUIyZ2FqX0JyYXNRS3hkYUdCRGRTLWlmUHNLUGZWSTJrZ3liWmt3YUNNcy0zVExueDc5Q2FkRGN3LU5Kem5hdF9lSlk1YVRwWENfN213?oc=5",
-      "title": "Who is Barry Moore, the new Alabama senator taking Tommy Tuberville's seat?",
-      "outlet": "Nacionale",
-      "domain": "nacionale.com",
-      "date": "2026-12-17T20:20:19Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUmJtWlBMYTdZc0VLb0t0QnpROERablQybTJvN0dkNS1rbHdVYVNfWS1QRG5LWHlfZV9VOU9PVVdGa0ZOcFBnNm83bzVwTXhXM1lDRlYxQk5FeGNWVW1YcjRheDVPUU9FZ2VoSlByUjBSWlZ4MUdscUpSd1E5T0tCZWFxLXV2VXN3Wkg4OUl2TFhkWW5IdEZQYXFVTl9WampFVFEzbXJpaW1QY1k5U0k5Y0VuUW9PTHV6SXJJYzBkZFhlMEFIbEsya28taWZxN3dZNjFZLTVR?oc=5",
-      "title": "How 7 Alabama lawmakers voted to override Trump's Epstein files veto",
-      "outlet": "Montgomery Advertiser",
-      "domain": "montgomeryadvertiser.com",
-      "date": "2026-12-17T16:52:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnhFWGxaTjNGUDYyVG5kbDRFYTVudnFrbWRkZHJlTVZjemFPR3RRV3puSUlwTlRUd2dVekd2cmhWYnBoQVRCdTViTTFxWm9mZl9fNVRjSVhFUUVZT29BN2s3VERNMGVkcWhjTXA2dXlTSDM2WVdzNDJueS1WZ3YzREZCWHVJbEZYdVJIZVl4RUw5VWlDV3ZOYTN6YnkxVVM20gG0AUFVX3lxTFBtVlhMOWs2WGtXejlGWDVKR2QyMGZPMWlFMklOUS0wY21LQmNpRy1uWDc4ZGxZcm96Ti1sUzloc0ZsTXEwSkRtWmozSnlHbmE4U1pZQTFuSGJlTjZPdFJwYWxCYjNCeGZ3VXMwLXhDaWJvU2hqemZDM2IwVHdaTWszbjhVekJqbXZxZVVCel9yRU9nOTdSY0ptYlNFRU42TmJRcEkxV212WXlndlE4V1dnRWdQdw?oc=5",
-      "title": "GOP senator says Tuberville could have path to Oval Office if he runs",
-      "outlet": "WTVY",
+      "url": "https://www.wtvy.com/2026/12/28/alabama-leaders-react-us-strike-cuba/",
+      "title": "Alabama leaders react to US strike on Cuba",
+      "outlet": null,
       "domain": "wtvy.com",
-      "date": "2026-12-17T01:26:00Z",
+      "date": "2026-12-28T22:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX1NaY1JFMDlIQ3ktcUlEcVRBdmJWU3JRUWxfcW50MUVoUm9Ub3lZbVJnV3U0aEpTYmExNjNwb29xaC1oSl9BZzEwcG9PZjdHSXdCZzZ4UUtWQW1hV3JSb2dhRDJRUHB6OHhSb01EbGxCX3BTMHgwRlRWN01oc3UtajlnM3g2emxCQkU3MA?oc=5",
-      "title": "Alabama U.S. Senate Election 2026: Latest Polls",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-15T21:29:08Z",
+      "url": "https://perishablenews.com/seafood/shrimpers-celebrate-as-congress-delivers-three-major-wins-before-the-session-ends/",
+      "title": "Shrimpers Celebrate as Congress Delivers Three Major Wins Before the Session Ends",
+      "outlet": null,
+      "domain": "perishablenews.com",
+      "date": "2026-12-24T16:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWnpuUnJmT09lNzZxLVpsNmFDZnBzZnVPZy10QjJILUxpdW15WHpUYmpBQ2ZPbkVRdzNBYUhFNDBTWE0wbGtJOHlDb19mSmR6SllkcEtiN1BOZUlpT3dCQlFjcTZxeGlrVjJXa2ZrX1h2bGs?oc=5",
-      "title": "Members of the 120th U.S. Congress | Senate, House of Representatives, Names, & Dates",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-15T08:00:00Z",
+      "url": "https://yellowhammernews.com/mike-rogers-alabama-republicans-torch-congress-christmas-vacation-as-troops-face-losing-combat-pay/",
+      "title": "Mike Rogers, Alabama Republicans torch Congress' Christmas vacation as troops face losing combat pay",
+      "outlet": null,
+      "domain": "yellowhammernews.com",
+      "date": "2026-12-24T11:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGlLMlozZW9FNmNYNUpSc0FleXlMT1VtbTlHUW5mWXd5QzVvdFJSd0hmX0lPN2k4bFNTT19GNVM2LV8xNmhPTmVfX20zS1BSVnEzaWtkSHhwUlZESk51ZF9vUGp1VXMwTU0tRW9YTjQycnFDU0VjX1RNOE5zOXpJcF9STXRuaGVxQlRIVGFJSHJKQQ?oc=5",
+      "url": "http://www.gulfcoastmedia.com/stories/a-look-at-the-eastern-shore-in-2026-gcms-colin-james-looks-back-at-a-year-of-major-projects,362675",
+      "title": "A look at the Eastern Shore in 2026: GCM's Colin James looks back at a year of major projects, political developments and community news",
+      "outlet": null,
+      "domain": "gulfcoastmedia.com",
+      "date": "2026-12-24T06:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/economy/us-senate-passes-nehls-save-our-shrimpers-act-0017308",
+      "title": "U.S. Senate Passes Nehls' Save Our Shrimpers Act",
+      "outlet": null,
+      "domain": "texasgopvote.com",
+      "date": "2026-12-22T18:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/22/800145386/community/meet-barry-moore-alabamas-latest-trump-sycophant/",
+      "title": "Meet Barry Moore, Alabama's Latest Trump Sycophant",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-22T15:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.worthynews.com/119872-us-congressman-seeks-1-3-billion-egypt-aid-freeze-over-jailed-christian-facing-possible-execution",
+      "title": "US Congressman Seeks $1.3 Billion Egypt Aid Freeze Over Jailed Christian Facing Possible Execution",
+      "outlet": null,
+      "domain": "worthynews.com",
+      "date": "2026-12-21T04:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/17/at-the-races-the-trifecta-tapers-off",
+      "title": "At the Races: The trifecta tapers off",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-17T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wtvy.com/2026/12/17/how-alabamas-congressional-delegation-voted-overriding-trumps-veto-epstein-transparency-bill/",
+      "title": "How Alabama's congressional delegation voted on overriding Trump's veto of Epstein transparency bill",
+      "outlet": null,
+      "domain": "wtvy.com",
+      "date": "2026-12-17T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wtvy.com/2026/12/17/how-alabamas-house-members-voted-overriding-trumps-veto-epstein-transparency-bill/",
+      "title": "How Alabama's House members voted on overriding Trump's veto of Epstein transparency bill",
+      "outlet": null,
+      "domain": "wtvy.com",
+      "date": "2026-12-17T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wvtm13.com/article/tommy-tuberville-emotional-farewell-remarks-senate/74722225",
+      "title": "U.S. Sen. Tuberville tears up during farewell speech on the Senate floor",
+      "outlet": null,
+      "domain": "wvtm13.com",
+      "date": "2026-12-16T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wtvy.com/2026/12/15/alabama-congressional-delegation-shares-healthcare-priorities-final-days-congressional-session/",
+      "title": "Alabama congressional delegation shares healthcare priorities in final days of congressional session",
+      "outlet": null,
+      "domain": "wtvy.com",
+      "date": "2026-12-16T02:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/congress-gets-younger-how-the-average-age-will-change-in-new-term-12818386",
+      "title": "Congress Gets Younger: How the Average Age Will Change in New Term",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-12T14:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://yellowhammernews.com/steve-flowers-enterprise-is-the-pipeline-to-washington-d-c/",
       "title": "Steve Flowers: Enterprise is the pipeline to Washington D.C.",
-      "outlet": "Yellowhammer News",
+      "outlet": null,
       "domain": "yellowhammernews.com",
-      "date": "2026-12-12T12:00:32Z",
+      "date": "2026-12-12T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnctelVpX2RfaFQxbXNfYmNsM1UxUDNnVHRYYWQtb3FLdXVyS1FNdVYzVDA5cFNRaDE5X2ozeHRHQmNBR2dLdzdyY21nejRxVllMZnk4aDc0OENRSVpvajVXYkdEN3ZuNDJHa0ZwaDZjMUhUR2ZTYW5BN1BaaFBkallJdl9PUEpvSWFYREpnWG52YmY1SXJ4UlVzR2htU0FrSGE0aEowLWNMXzBFalRVYy0wNVkzVVZaZ0hMVQ?oc=5",
-      "title": "Alabama’s U.S. House members help pass Farm Bill – Palmer holds out over delay of SNAP reforms",
-      "outlet": "Yellowhammer News",
-      "domain": "yellowhammernews.com",
-      "date": "2026-12-11T22:12:22Z",
+      "url": "http://www.rollcall.com/2026/12/11/senators-governor-appointments-klobuchar-blackburn-tuberville",
+      "title": "3 senators are headed to governor's mansions: What to know",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-12T00:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://yellowhammernews.com/alabamas-u-s-house-members-help-pass-farm-bill-palmer-holds-out-over-delay-of-snap-reforms/",
+      "title": "Alabama's U.S. House members help pass Farm Bill – Palmer holds out over delay of SNAP reforms",
+      "outlet": null,
+      "domain": "yellowhammernews.com",
+      "date": "2026-12-11T22:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ghanamma.com/2026/12/11/nigeria-promises-massacre-survivors-theyll-be-home-by-christmas/",
+      "title": "Nigeria promises massacre survivors they'll be home by Christmas",
+      "outlet": "Ghanamma.com",
+      "domain": "ghanamma.com",
+      "date": "2026-12-11T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christiandaily.com/news/evidence-lacking-in-case-against-christian-convert-in-egypt-defense-argues",
+      "title": "Evidence lacking in case against Christian convert in Egypt, defense argues",
+      "outlet": null,
+      "domain": "christiandaily.com",
+      "date": "2026-12-09T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/us-urged-to-pressure-egypt-nigeria-ethiopia-over-persecution.html",
+      "title": "US urged to pressure Egypt, Nigeria, Ethiopia over persecution",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-12-08T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://yellowhammernews.com/its-time-to-get-america-building-again-gop-delegation-praises-passage-of-the-bipartisan-american-affordability-and-jobs-act/",
+      "title": "'It's time to get America building again!': GOP delegation praises passage of the Bipartisan American Affordability and Jobs Act",
+      "outlet": null,
+      "domain": "yellowhammernews.com",
+      "date": "2026-12-07T12:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox10tv.com/2026/12/06/alabama-port-authority-strengthening-cybersecurity/",
+      "title": "Alabama Port Authority strengthening cybersecurity",
+      "outlet": null,
+      "domain": "fox10tv.com",
+      "date": "2026-12-06T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://yellowhammernews.com/steve-flowers-several-republican-statewide-candidates-turned-in-impressive-performances-in-the-general-election/",
+      "title": "Steve Flowers: Several Republican statewide candidates turned in impressive performances in the general election",
+      "outlet": null,
+      "domain": "yellowhammernews.com",
+      "date": "2026-12-05T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
+      "title": "Christian convert faces possible execution in Egypt as lawmakers demand release",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-05T00:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miragenews.com/trump-signs-permitting-reform-to-cut-energy-1788532/",
+      "title": "Trump Signs Permitting Reform to Cut Energy Bills and Spur Building",
+      "outlet": null,
+      "domain": "miragenews.com",
+      "date": "2026-12-04T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://yellowhammernews.com/barry-moore-predicts-a-huge-defeat-for-democrats-in-2028-if-they-focus-on-lawfare-against-trump/",
+      "title": "Barry Moore predicts 'a huge defeat' for Democrats in 2028 if they focus on lawfare against Trump",
+      "outlet": null,
+      "domain": "yellowhammernews.com",
+      "date": "2026-12-03T11:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/pentagon-posture/4816270/judge-halts-army-execution-fort-hood-shooter-nidal-hasan/",
+      "title": "Halting of Fort Hood shooter's execution is new point of pain for survivors",
+      "outlet": null,
+      "domain": "washingtonexaminer.com",
+      "date": "2026-12-01T15:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

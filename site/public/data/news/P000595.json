@@ -1,26 +1,16 @@
 {
   "id": "P000595",
   "name": "Gary C. Peters",
-  "generated": "2026-12-28T19:02:56Z",
+  "generated": "2026-12-29T01:11:10Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Gary Peters",
-    "gdelt": "\"Gary Peters\" Senator sourcelang:english",
-    "google": "\"Gary Peters\" (Senator OR Sen.)"
+    "words": "\"Gary Peters\" Senator"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:02:56Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:10Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Gary+Peters%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Gary+Peters%22+%28Senator+OR+Sen.%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Gary+Peters%22+%28Senator+OR+Sen.%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Gary+Peters%22+Senator+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,446 +23,732 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/P000595.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/P000595.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRXE2UlJyUHk4R0dDRTFnUzdhY1p1cWd0TUY1SzFqZ3IzQU1FdDQ0RVB1NWhsLVhfZVFSVmZFc1pGZ1RETmdhV29JUHNlbnlzSHBLNlFQRU1HYnZ6WVROVTVpVk9KOWlDWXYtd1ZYQTE3R0VPZUx5NFlkU0pMaDdrMGh4dm1ERFRiSG5MYmw2WllEbklj0gGaAUFVX3lxTE9nV05ibmpndHNUUG1QaGJudHlnd2E2aVZDek9SYVFlSVJTX0lxLVphbWY1TVdyZHhDaXQxcGVKZHhFWUJTSHpZTUtjNFp3OE5pcUowSGxVWVBuamlUeHliTU5wQ3JmbWY0SzdqVjhyOTg0dXQ1WW90MTBkX2pnYkswRGQ4d0RDdWpubUwxLWtiVGNkRDZrVHZvRHc?oc=5",
-      "title": "Four Jewish US senators slam Trump’s military strike on Cuba",
-      "outlet": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "date": "2026-12-28T16:57:16Z",
+      "url": "https://www.kbear102.com/2026/12/25/federal-great-lakes-funding-bill-heads-to-president/",
+      "title": "Federal Great Lakes Funding Bill Heads to President",
+      "outlet": null,
+      "domain": "kbear102.com",
+      "date": "2026-12-25T12:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWFwQlBjVFhtVEZqbG12eFBuNVhuQlVENE1ER0E4SWM4cGI5bnczMWJLc0h3VGJWNTJBbkJYcTByRUliakI5MkF6WTdQR0FMZWV5dEdNaFlaRzgtcGp4cUthWUg5V0lpWEktQ21xZ0VJWFNzb1ptbnJMVmVnYkhTTUthczNhT200R01qdjlJQmY4YkxKbGd4ZFNlZkRJMDlld3pzN0MxdVFvVFVlSjNORThUVG1JT3ZQZmg2Mg?oc=5",
-      "title": "Peters passes U.S. Senate seat baton after years of pushing for accountability on PFAS",
-      "outlet": "Ottawa News Network",
-      "domain": "ottawanewsnetwork.org",
-      "date": "2026-12-24T20:04:02Z",
+      "url": "https://irannewsupdate.com/news/iranian-opposition/u-s-senate-conference-highlights-organized-resistance-and-democratic-alternative-for-iran-drawing-regime-backlash/",
+      "title": "U.S. Senate Conference Highlights Organized Resistance and Democratic Alternative for Iran, Drawing Regime Backlash",
+      "outlet": null,
+      "domain": "irannewsupdate.com",
+      "date": "2026-12-25T08:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0xSeEJtdnQ2RF8xZW5qSzUyNWp3emo0T0RyclNjeEdyWkxNcThSTFNzZS1pZElENDd5aHZUTHVuZjdMU0xwT1ZsU3EyUnVSVDhaX2hwQ1BJWF9tM1l5ZC1Kd19MUlFrSE8zaXRZa1lXT0NtaWZscU1CT0NsVVY1Ug?oc=5",
-      "title": "Attacks on minorities politically motivated, Yunus tells US senator",
-      "outlet": "New Age BD",
-      "domain": "newagebd.net",
-      "date": "2026-12-24T13:47:16Z",
+      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
+      "title": "Here's What Senate Democrat Committee Chairs Have In Store For Next Congress",
+      "outlet": null,
+      "domain": "themainewire.com",
+      "date": "2026-12-24T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbldkTERqaERCc0VGV0ZBZ0JDLXNCS2E3M1FMU0k0eUM2NENHNEUwNnBrRHVxNGZFRkthbDA5V3oxWHZyUGNWVU0wLVZSclNsUFN2V1JYbm5VRnRiRlFWZjQ4VDRvenpmSFp6X1JpRXlLUmkzT3NRTUNYYzhua014aXRNRXJDckI3SmxJNnZFMDdhTG51cGpwRDJTUUZfVFBpeHF5eE1tTUpBc0d6RVl3Ql9IQUtQUkhCbEcxdmxyTjM0QjBzeWIzUVBudTlJRzYyVG0w?oc=5",
-      "title": "Before leaving office, Sen. Gary Peters reflects on partisanship in Congress",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-24T06:49:09Z",
+      "url": "https://www.ibtimes.co.uk/ice-arrested-us-citizens-dhs-figures-1840806",
+      "title": "DHS Reveals 6,835 US Citizen Arrests During Trump's Second Term After Website Listed Only Six Cases",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-24T14:40:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPR0RfT0ktZzJuZmFHdVVFRGtCSnNfLVFLc2kxZHlwS2FtVjY4X2JLa2JqTFJVcjRUMGQ5Yl9rUjlfV3BEVXF4b18yR1hLMW9MSmQwVFlGZXh3X0M5Z3JkN1Q2bDR3TnRmYWZBZnpycVFHU3dfbUk3TnVsZHY0a1l0a0picW5yTjBaWVF4Tm9tZ2xlVlAwUEpxTnJxWHVMNHNyRU5TSi10WEVteTI0LW1yQmNCUFYtd0FjV0E2ZTlsa1EyUWxGTFhZdlRVNlNOa1VmOG42Wks0M1BJdnU3RHpKYk0zN0pocUdNME9seHUwQ0loaEg0LWRsTA?oc=5",
-      "title": "Passing the torch, Sen. Gary Peters reflects on time in Congress",
-      "outlet": "WZZM13.com",
-      "domain": "wzzm13.com",
-      "date": "2026-12-23T22:17:00Z",
+      "url": "https://www.wsws.org/en/articles/2026/12/24/cbvw-d24.html",
+      "title": "Healthcare workers: Demand charges be dropped against Chloe Freeman, Michigan nurse who refused to turn over patient to Border Patrol!",
+      "outlet": null,
+      "domain": "wsws.org",
+      "date": "2026-12-24T05:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbExRZ2RSZUNhN0lUd3RrYkw0M1JTWW9hNnNTbGxaeHlrTnFfb2FnLVRrWGYzYTNfWGhsdFhxcnNzd0V0TnZwVjZ3azBJanhfTlROLXF3N05URXo3LVVTd0tEVmxhMjdKODBMVVJDWVVaSHVsR2VkX2JWcDhELXg3ck5JVE1feU5IMThBRXZzX0VBN0d0VGpzc2xfZm4zUlp4R05xams1Tmw2bUZScTl4TzhPTQ?oc=5",
-      "title": "Peters passes the baton after years of pushing for accountability on PFAS",
-      "outlet": "Michigan Advance",
-      "domain": "michiganadvance.com",
-      "date": "2026-12-22T10:07:06Z",
+      "url": "https://www.whmi.com/news/article/slotkin-peters-great-lakes-protections-2026",
+      "title": "WHMI 93.5 Local News : Slotkin, Peters' Bipartisan Effort To Protect Great Lakes Heads To President's Desk",
+      "outlet": null,
+      "domain": "whmi.com",
+      "date": "2026-12-23T12:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDNlUTdqMDFrQXBVU25yLXhQUDA3eXYySWdJbEdwbU5UZEpmaGxfOGdxWVA4dWdVQkZiMWc5QTRSMjZWT2xxdmVtd18wSG9EZDM3MF93OTNGMVBaVU81Wk9wczZUUWNCZlNWZEdwTHVSOG1NYWRBOGNKWDZoZXMxS2stUXJfWlF6d0lvbmtfdHpKRUFCazNUeFg2VlgyM0FBMzk3S1NFeXBINVlTVUFYMlBnT0poTy15cTZUOElKZWtuTENyZXNtNWprRnR0ZEZURC0taA?oc=5",
-      "title": "Haley Stevens admits she was not part of \"the blue tsunami\" after she backed Mike Rogers over Abdul El-Sayed",
-      "outlet": "primetimer.com",
-      "domain": "primetimer.com",
-      "date": "2026-12-22T07:58:00Z",
+      "url": "https://sunny.fm/featured/the-sunny-morning-show/1565322/outgoing-u-s-senator-gary-peters-looks-back-on-career/",
+      "title": "Outgoing U.S. Senator Gary Peters Looks Back On Career",
+      "outlet": null,
+      "domain": "sunny.fm",
+      "date": "2026-12-22T20:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDd0ZTh0dklvVW9VSUhxb2pOcm1hQzhQTDZfUDNPbDBud3dQaTRqb0hhd1hXbENZeGxNMzluYmFLaFB0NTZXMmJpckxSVHZiMUZrSFhMWHVFdUdRM1JMZEdLU1p6WFkwaDRwOUlSQlU2VEVSMGVONm5JRUNMSVFRcWJWUTJDemI4WHlRUjVYcDFaNUdxVjZwTkhPVU9ObHhCMnk1ekhqOUFXd1ZQa1U3QjlRdmVWTkpIaHpIRQ?oc=5",
-      "title": "Sen. Gary Peters reflects on 18 years in Congress, U.P. accomplishments ahead of retirement",
-      "outlet": "WZMQ 19 News",
-      "domain": "wzmq19.com",
-      "date": "2026-12-21T20:55:04Z",
+      "url": "https://www.bankinfosecurity.com/kirsten-davies-cyber-director-nom-left-in-limbo-by-senate-a-33767",
+      "title": "Kirsten Davies Cyber Director Nom Left in Limbo by Senate",
+      "outlet": null,
+      "domain": "bankinfosecurity.com",
+      "date": "2026-12-21T22:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUlzUzljVmt2ajZlZXlRZGZkVFhtWGZBZVZaY3JrRHV5bmt6US14SnVFUlFDVEtyOGJPNWhPc2pIYktuRzhmRHBwVVNaNWF1cXJPaC0zb01TYnh3cGtjbVN4UC04ZFFYMWtXaXZxZkI2WFdHWEVFd0pmcy14VVBQMnZ2M2xvOEMxREtOaGY4VGVsN1o4Z1F1dTdwbXNqZw?oc=5",
-      "title": "ON THE JOB FOR MICHIGAN: Workforce Development",
-      "outlet": "Senator Gary Peters (.gov)",
-      "domain": "peters.senate.gov",
-      "date": "2026-12-20T22:50:04Z",
+      "url": "https://www.thealpenanews.com/news/local-news/2026/12/peters-bill-to-extend-funding-and-protections-for-the-great-lakes-heads-to-presidents-desk/",
+      "title": "Peters bill to extend funding and protections for the Great Lakes heads to president's desk",
+      "outlet": null,
+      "domain": "thealpenanews.com",
+      "date": "2026-12-21T21:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONENkOHFXMXI1VHpMaWEtRno0RnU3RUMyaTNrQWhHdGdMcXpKbzNJU0UzZE9uNXdtdlpuTkJxMW9nY2RIYXkwLXRQdTRfc0hCcm5Nd0k0QTRPdW5ZSWFwaXA0MDU3QVlzUlpyak5uV2NoQlZfazY2dUpmTUM0U1BIVlpyMHFtT2JzTWYyNlZ4b21OY3N3emRNb0VDQmdGWEJxMGpBQi1GMm5MQUM1TkUyY1NqaUR2eVUwYlgyR1JEX00yNnR1RWlUMGo4WHdCOG12WFgzcHpvcW9oVDdaS1B1UHpfMFFrT2JORjhDR3Z2YnVWMmtJdm1SV3A1SFhNMXI0QTdDVkRxVVlyQQ?oc=5",
-      "title": "Bill aimed at preventing future formula shortages heads to Trump's desk",
-      "outlet": "WWMT",
-      "domain": "wwmt.com",
-      "date": "2026-12-20T18:06:19Z",
+      "url": "https://wtvbam.com/2026/12/21/1013402/",
+      "title": "Bill aimed at preventing future baby formula shortages heads to presidents desk",
+      "outlet": null,
+      "domain": "wtvbam.com",
+      "date": "2026-12-21T13:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMk1Ca3lDejdRLWRNeVJNUEo4NzdkMU85UUN1eXVjX2dmMmh5X09oMEZBY0V4OXpxbFBrRTJTNW9ESmN3ZXF3eU5fVmJpeXhjdnZkT3lZVkRwWWRvamc3MjlMNUVlOWFlb3ZjMzNzVFlJS0JlUmhPWmR0cktEaVRrN01jcFk5QllKN0ppWGE4aXp1NUh1NzJJajgzZmktazNPbXlYemotZGZYOEFyNV9ydEJtTDRocnFHSmVySjFkVVNOWE5lM1dqS0FNQjU5NlJCTXNtUXlB?oc=5",
-      "title": "U.S. Sen. Gary Peters decides to donate public service records to MSU",
-      "outlet": "The Detroit News",
-      "domain": "detroitnews.com",
-      "date": "2026-12-20T17:46:00Z",
+      "url": "https://radioink.com/2026/12/20/radio-bills-119th-congress-am-act-lrfa-voices-keep-it-moving-sunshine/",
+      "title": "AM Act Falls Short in Overtime as Senate Leaves DC for the Year",
+      "outlet": null,
+      "domain": "radioink.com",
+      "date": "2026-12-20T18:52:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTTlqZmRFX2ZyU0NTZHI4bk5reHp1VnRWUTdTbWIyT0FtUnhzX1dPLWdDNWQ0V181UUJrcm5kbjdfQnF3cGVEZEdKbUk0YXM1M3NvendxNzNyb3pYTUoxbnVyaHpzbHYyZ01MSlcwQm94UTd5QzBRZ2kwSmJnQmJUY3NhdEVSRnVPVUkwTGtYS2hUVGtueUVfTDJzaXp5YWprbW5Qa0dXQnhWRE9DR1BxbmhR?oc=5",
-      "title": "Senate passes Peters bill offering grants to local police recruits",
-      "outlet": "SooLeader.com",
-      "domain": "sooleader.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "https://irannewsupdate.com/news/iranian-opposition/u-s-senators-and-former-military-leaders-back-irans-organized-resistance-as-democratic-alternative-to-the-regime/",
+      "title": "U.S. Senators and Former Military Leaders Back Iran's Organized Resistance as Democratic Alternative to the Regime",
+      "outlet": null,
+      "domain": "irannewsupdate.com",
+      "date": "2026-12-20T09:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY080b205dko0T3lhWHc5ZzU5NDR2LURoWkVJTlJjamVDbGdMc2l3bUZkVlhKYWRUbGVkako4bG5CWUU2YUwxUjRVOXdHODF2cDdQNDdOX0pEbTloN3RFQ2FXOVpqSURPRnktTTBDYktmTDlqakc3OEFGa3l1WDh5Z05oV0NpM2VjLWpNbWpQZTAxWVluNG5ZdDM2dFhrZVJwZzRNbkc0UTdiejZEblQ3WnpBOVl6Zk4xZW1KNWNxNW9oU09ZLUFKMkltV0RHdUJmTU1kajl5Y0xTSll5bzVj?oc=5",
-      "title": "Gary Peters to donate his papers to Michigan State University",
-      "outlet": "Lansing State Journal",
-      "domain": "lansingstatejournal.com",
-      "date": "2026-12-18T18:00:00Z",
+      "url": "https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/",
+      "title": "Senate Democrats Question Commerce Secretary on SpaceX's Role in BEAD Program",
+      "outlet": null,
+      "domain": "satellitetoday.com",
+      "date": "2026-12-18T19:46:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbm04QlpwYXBOd1JxRFYyczB6cmh4Qnpid2lseFZCWnFJTXVHVU9MeTBiUUQ1SUtVc2UzSW1SRU1sbzhrS2lfb2pfZHU5VFZtbFdKRVpQVU1ualJweFFjTFZIa29pZFA1ZDlBYmRJeFlPallSRUp5WFJMTmlRNTA5ZG5kVkJrUVlDY2FTU1JtQ2tqay1aSG15UjZwOC1XTS03ZU5JUUxOQzFXSU9vZEhUNGxLNVBRMW1YVHMtU0MtYV8tanRuZTZMbHc1dkwyRG5RdWFGVXp2X2kxby1xSVdrT1Q0MTZ4ZUlaaXotT9IB7AFBVV95cUxPbm04QlpwYXBOd1JxRFYyczB6cmh4Qnpid2lseFZCWnFJTXVHVU9MeTBiUUQ1SUtVc2UzSW1SRU1sbzhrS2lfb2pfZHU5VFZtbFdKRVpQVU1ualJweFFjTFZIa29pZFA1ZDlBYmRJeFlPallSRUp5WFJMTmlRNTA5ZG5kVkJrUVlDY2FTU1JtQ2tqay1aSG15UjZwOC1XTS03ZU5JUUxOQzFXSU9vZEhUNGxLNVBRMW1YVHMtU0MtYV8tanRuZTZMbHc1dkwyRG5RdWFGVXp2X2kxby1xSVdrT1Q0MTZ4ZUlaaXotTw?oc=5",
-      "title": "US Senate Briefing Highlights Iranian Resistance, Calls for Democratic Change Without Foreign Intervention",
-      "outlet": "Iran Freedom",
-      "domain": "iranfreedom.org",
-      "date": "2026-12-18T10:57:59Z",
+      "url": "https://www.foxbangor.com/news/local/susan-collins-helps-pass-bill-to-facilitate-lab-animal-rehabilitation/article_f761821f-f904-4de0-8c86-2063f704ddd2.html",
+      "title": "Susan Collins helps pass bill to facilitate lab animal rehabilitation",
+      "outlet": null,
+      "domain": "foxbangor.com",
+      "date": "2026-12-18T15:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDNwTTJ3aXpjYXlBQTRNLUlxUW9fZndfOS03VEN2RzBseV9nc0Z3NkQtOHA0SHZxYVU0OC1uaVFFLVd1UWNReFRpSVpvNllQdTkxYVpMY3E3V3JkVktrbkRUa3NTWmJZVl9zVDNRQ2VsSndxMHZfY3ZUcllyVGtJSTNHVjltZHNoMktjNlhDVEJ2TnJ3MXE0Sk16SENIX0p20gGmAUFVX3lxTE1mbFVabnVWb3BvTEphWUpRUDRRaUp3dkhfLS1PSDA0UFVlNWxXZ25NLTdfRFdfMXdqX2JxWVZvWXZCakQ2Q0dGZlJhN2JFblQ0T0hmM3BFU2NtdEFFNXJQN0VhMUo2aEhBeTEtaUVlaHJOODBXc0tNUy0zU2w3WDZVT2hmQlptUFBQdFpMNjFiOEMtOXNCZ3ZzbjVNQndCQTQxZ3pxbWc?oc=5",
-      "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-18T04:32:58Z",
+      "url": "https://wcbm.com/national-headline/brendan-carr-calls-out-democrats-for-objecting-to-starlink-deal-that-saves-taxpayers-738-million/",
+      "title": "Brendan Carr Calls Out Democrats for Objecting to Starlink Deal That Saves Taxpayers $738 Million",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-18T13:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdMNVRQdERuYjAxdjNsbTR3bDJILWFvbld1OHU4eUVPRlZJbk5UdmZaYkxzZjdXcTF2Mml5VHF5WWh0bVdOYkJRYk9zSXY1aHlFS2Y5d2Z3YjFybUNVcEJNbTJ0d1d6NHg3ajlZVkNtZWJteVpyRFUwcHFmTklOUFhSbFp6Y1RTUExwNkZQdTV3QdIBlwFBVV95cUxOZXBMX1YzQ1dXQVU5UFctWC1kYklhS3RIOTV4WUtiNTBfRy15UE1jN2x1NEVHN25vTzdpTGViMUVFTzNscTlYaUNpdUV1Szl5djcxTXl0Z1JlaGZsVVhmOGFjRXdjb1ZPMVc0VDJDUEUzUGM4RFRGeWw2V2x1dkFJMzhlVXlZdzVyYWZSZmhvTy0tUUJjNlo4?oc=5",
-      "title": "US Senate backs mapping of drug supply chains",
-      "outlet": "BizzBuzz",
-      "domain": "bizzbuzz.news",
-      "date": "2026-12-18T03:37:19Z",
+      "url": "https://www.ncr-iran.org/en/news/iran-resistance/us-senate-briefing-backs-iranian-led-regime-change-rejects-foreign-imposed-rule/",
+      "title": "US Senate Briefing Backs Iranian-Led Regime Change, Rejects Foreign-Imposed Rule",
+      "outlet": null,
+      "domain": "ncr-iran.org",
+      "date": "2026-12-18T09:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcExGMHhjbE1Bb0M0Ymt1UHA2R2l0TEkxRDB1ZGZzNVlwOWZXdTR0X0w4ZnUtV0JIWi1GeXhSSWE5ajczR1Zfd0RaS2hCM3V1dFlxRmN3bS1INnJUNzExNzVfcVhEcGxlWktDUHVtLWFLOG9KVXB6alhGd2pfOEUySTVTLU51dHlfcmxxRUhEN0Mzdw?oc=5",
-      "title": "Senators Have BEAD Questions for Sec Lutnick and NTIA's Roth",
-      "outlet": "Benton Institute for Broadband & Society",
-      "domain": "benton.org",
-      "date": "2026-12-17T22:16:12Z",
+      "url": "https://www.newsweek.com/abdul-el-sayed-and-haley-stevens-just-cant-let-each-other-go-12837629",
+      "title": "Abdul El-Sayed and Haley Stevens Just Can't Let Each Other Go",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-17T22:08:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtXzlOZG1UTy1uaG9leGdyV1JaNUFOMGdrMUFwYmx4UnRqT3B5R3Vqelp1MXJGRkcxaHV3VlQxTUR0TlNGSXpxdXg5dnI1cXlLMnhFc1UyM0hwbk5yVlZBRDdB?oc=5",
-      "title": "Retiring Michigan Senator Gary Peters bids farewell at DC party",
-      "outlet": "The Detroit News",
-      "domain": "detroitnews.com",
-      "date": "2026-12-17T02:50:38Z",
+      "url": "https://2paragraphs.com/2026/12/trumps-pick-to-lead-government-watchdog-stalls-in-senate-schumer-we-stopped-him-in-his-tracks/",
+      "title": "Trump's Pick to Lead Government Watchdog Stalls in Senate — Schumer: \"We Stopped Him in His Tracks\"",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-17T19:29:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdHlUeUVNM0ItUTE5bldWLVZTM09TNHJKXzZkR1BqbU84cFl6WUQ4Z0hRb2dCOWhqX3EtUUFTMTBfczVYTnZuU0wzN3FjbG8yU25vbTlWSjJmNzl0TnRXSFlScEdUalpuQm5RZnItc0xGZFJ0V0dpemtOaUFUZi1aSnpmMThWa2c1WHI1V2xObWdLY0R5RnB1ODhQUkVwcWpsdDZaR0k4Vk1Xc1p6ZHYwUVVoRUZEQmk2aTQ3emRxSWdxRGF6XzNuWmt5Q2FYb1hlSFh3eXl1SGRWdmhkT080QnB0d1NoQkFIdk5kQi1zWXZYT3Y3NnAzdl94WXpIdUtGaDZBMGxzQQ?oc=5",
-      "title": "Michigan's new congressional delegation will have a lot less clout in Washington | Finley",
-      "outlet": "The Detroit News",
-      "domain": "detroitnews.com",
-      "date": "2026-12-16T22:12:00Z",
+      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
+      "title": "Senate Committee Posts Over 1,000 Pages of Fauci-Aide Messages While Asking Whether NIH Records Were Erased",
+      "outlet": null,
+      "domain": "medicaldaily.com",
+      "date": "2026-12-16T02:46:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8weUsyUEdwZzRuaXU3bjhxTXZJRWV1TkpDc1kya01Yakg1eXEtU19YMi1hSWljTENSOVNaa2RMbFFCNG83SHhjRXBiSkpYcllIOHpFZ0VGRkY4TWFLaHVz?oc=5",
-      "title": "Gary Peters, Michigan senator, delivers farewell speech on Senate floor",
-      "outlet": "Lakeland Ledger",
-      "domain": "theledger.com",
-      "date": "2026-12-16T21:51:26Z",
+      "url": "https://www.weny.com/news/washington-dc/michigan-lawmakers-fighting-to-extend-and-solidify-veterans-burial-benefits/article_317b1d83-7540-55f5-b1ba-2e72e91d93d5.html",
+      "title": "Michigan Lawmakers Fighting to Extend and Solidify Veterans Burial Benefits",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-15T23:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVVvU3V3cmhEWTBKOHRsYzVlSTlfNF9Ock4ybDBiM044a0dTWFktQnRWak9PekVhaDlmRDlvTTk4cl9aTWNtLWZlQmpBWkUzaGo3dmc1aGR2UkxJcHM5Um51YlBBRG5iODVJbnA0QXg0ZnJkclE?oc=5",
-      "title": "Goodbye, Farewell, Don’t Let the Door Hit You on the Way Out",
-      "outlet": "The Contrarian",
-      "domain": "contrariannews.org",
-      "date": "2026-12-16T12:45:39Z",
+      "url": "https://www.bostonglobe.com/2026/12/15/business/small-factories-defense-department-cyber-standards/",
+      "title": "Small factories struggle to meet Defense Department cyber standards",
+      "outlet": null,
+      "domain": "bostonglobe.com",
+      "date": "2026-12-15T23:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa01oaGRXYU1kLU9uc2N5RlZHWFRQdnRLNW5hdlpQSHBBUFdzSk93U2lud09EOXlnN3BLYUlpUDBSZzZWeXRLallELXlQNmhGOWM0MUpJYmNNZVNrY2FYT0M3Q3dac1FKOVFLSG95WTVmY2hFN0lJMXpVcnZUQlhwN1h1MXJxZUVObW5kQndkay1INFNfa29EMjFzbjBDVkV0SVFQLThB0gGrAUFVX3lxTE9PMWxNRWtOUU1mX2ZmRFFxYmxJTHpjbXotbnJfeUQ5RThBR0tWNFlmWkk2Ui1HQXlVSVFaSFR3V29INUNPaGtva3FKRk0xLXRDanRVS09fa3JkUlRpWEEzRlQ1U1NULXJjVDRiSWNJTVFzcHZWdDRjRVd4bWp4QnppNHZyYnpnTzAzYnZjbmJ4SDhKLW9oRDVIT0QxQTRhUDZlMWFSQS14cXJjNA?oc=5",
-      "title": "Postal Service says it will not deliver ballots if states refuse to turn over voter lists under Trump proposal",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-16T05:37:01Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXg4R2RiNm5LQjloa25FZEFhY2tCX2k3U0ExVEJnNzVWeW1Ba21fbkRxYlFFX3M2TDdLeGlQUnViWGNfbFZWdlBiVHhNNUFqZE5ISjhsdlB5dGRPZ3ZaRVlpd24ybWMyX0dXUFFIWUFhbnM0c05DX1JLVmVYT0NFT1pFcHBGYU9hLXAyOXRR?oc=5",
-      "title": "Michigan U.S. Senate Election 2026: Latest Polls",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-15T21:27:52Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOFdtOXoxVTR0NGtSQnR6S0dVUzk2bnhXVUlWRHYtRjdIWTQtZTZBaXVGMHhDeVUwai1RaGFOVHNYQVd5VjNlYUJUalFXR2VVRlplaUZjUkVtd1VNWHJRRVo2SVNZMnRXd0JyOGc5Y0Nqa2F2QVA2ZnlYejBtR2lfZkRfLUk2WHRzU1lJUHowNk83ZGl6TnVfdnJlRU9FTkk5cFRUcGVhazZsTUNvX1lFcEl2TnBncGFIV1hGaXFkWnpvRWZaa3BXZXVTRkNYNVFyT1dGaWt3?oc=5",
+      "url": "https://yellowhammernews.com/katie-britt-leads-senate-passage-of-gary-palmers-bill-shining-light-on-taxpayer-funded-government-settlements/",
       "title": "Katie Britt leads Senate passage of Gary Palmer's bill shining light on taxpayer-funded government settlements",
-      "outlet": "Yellowhammer News",
+      "outlet": null,
       "domain": "yellowhammernews.com",
-      "date": "2026-12-15T21:16:44Z",
+      "date": "2026-12-15T21:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3OENMeGUxdnVIaGR3ak1NQmJxbEp0VWNib1U1OHpCQWN2TlY1SDBfUmg3Ymg3SGpGd3k3RUZJQkU1ZE5UWlpVWXhvTXY5RGtvY3ExZEpmTTlkREhjZzFwOG9DbVZ4bWx6TnlvUWtxcDl4R3VINHBmdFdlNA?oc=5",
-      "title": "Senate Cybersecurity Nominees Face Uncertain Path to Confirmation",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-15T20:34:04Z",
+      "url": "https://www.jpost.com/american-politics/article-918229",
+      "title": "Most Americans see US as divided as Donald Trump approval rating nears lowest level",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-15T07:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iWnFlVTl0MGtUY1kyLVFSdjJhZWpFT1ZoQ2d6VWtaVTIydmYxV1RnTFdidjREZ21MTnlpRjRyVF9ybUZhUE1UOUUxa2EwemJRVEhNYzBJR3ZGMlNGblVpQ1Nn?oc=5",
-      "title": "Milwaukee Mosque Attack: Right‑Wing Provocateur Detained After Confrontation",
-      "outlet": "Forth.News",
-      "domain": "forth.news",
-      "date": "2026-12-15T01:15:09Z",
+      "url": "https://www.businessnorth.com/news_from_other_media/senate-unanimously-passes-bipartisan-bill-focused-on-the-great-lakes/article_0346c39b-bf41-43c7-b791-92e6948fe5ce.html",
+      "title": "Senate passes bipartisan bill focused on the Great Lakes",
+      "outlet": null,
+      "domain": "businessnorth.com",
+      "date": "2026-12-14T20:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNURVSzI1bE1VNUdmSlFfcXNCZVpOYWxoeFVPNkVOVlFGNW1fWVJxVmVPRmpKZG02M3ozQ3BYckZJVXFSZ0xuZENaT0FWallMQVpyXzNHQzZvUzNvRk9DemtlMHMyUGVTaHN0QlRWWjBIUUpSV1NlenR3V2RkMl9GS1ZLblliZHRmZ2U0Z2NONklaTEV2NWdtMG9kajk3R3hRa0J1dXNhVUhNdXNRVGRXUA?oc=5",
-      "title": "Michigan Sen. Gary Peters calls for bipartisanship in farewell address",
-      "outlet": "The Michigan Independent",
-      "domain": "michiganindependent.com",
-      "date": "2026-12-14T19:44:50Z",
+      "url": "https://www.aol.com/articles/michigan-progressives-celebrate-haley-stevens-135040000.html",
+      "title": "Michigan Progressives Celebrate After Haley Stevens Honor Is Pulled",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-14T13:24:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tem5SRG9kVmJoYnY0SFhITml2dDFMN0hJVlNLc0FpRkpSU2ZNZDE0SnM0WHhCOGZKaHdVOFRHdWtPaU5Bdlc0YTR2eXh6b0Z3bkxITWNfU05ib0hSQWhoSkJGRGlrTWk4dkR1UERpMGItR2tlTjVvYmhPWFQ?oc=5",
-      "title": "Senate Permit Tracking Bill Ready for Floor Vote But None Set Yet",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-14T18:33:46Z",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-ferndale-resolution-pulled-b3101896.html",
+      "title": "Turncoat Haley Stevens gets local honor yanked after public outcry",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-13T18:56:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41eXU4cWp5bHNmWWtDWW1mWS1rOGtCdGtac3Y2dUlwQnFobGJhQ3M5cjVPRE5mNzRTOWxDNnFvcUlILTB6OXZVbkJJUi01RnNIZllEczBBbXV4QTV4RE0yRFZrWGt4UGVIYVpXcnJjMkVfeEdXTlJKNg?oc=5",
-      "title": "Senate Panel Advances Davies for Cyber Director Post",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-14T17:33:33Z",
+      "url": "https://www.fingerlakes1.com/2026/12/12/whos-waiting-for-disaster-aid-gillibrand-demands-fema-restore-public-tracking-list/",
+      "title": "Who's waiting for disaster aid: Gillibrand demands FEMA restore public tracking list",
+      "outlet": null,
+      "domain": "fingerlakes1.com",
+      "date": "2026-12-12T09:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWxzbjdPLXZHSzU1alJaMVVnWG02MFM3dURYY0tzWEZrTWhyOXJHcjZ5ai13Ni1nTmNOb3ZDaW5fTWdKQTBuN1hIX01pS3ZqMm9Cdmd2QWxUMENBSUhZWDhQdkhZSDJYV1VpZU5OSVlCNi1TVHFyZFRDb3I3QzZWTUZ6WjcwbUh2RnFIXzk1c2d5aFo3eXlJZ0FYMDgtUXpHZlBIck9fVWRaNkU5ZllWTFJuQXhIdlBVajlJMld2TFd2M2JXX09aYlVJMGRRenZlNHc?oc=5",
-      "title": "Commerce Committee passes Peters’ bipartisan bill to bolster Great Lakes conservation efforts",
-      "outlet": "The Alpena News",
-      "domain": "thealpenanews.com",
-      "date": "2026-12-13T18:10:38Z",
+      "url": "https://www.military.com/bipartisan-senators-blast-hegseth-memo-threatening-ukraine-aid-europe-troop-pullout",
+      "title": "Bipartisan Senators Blast Hegseth Memo Threatening Ukraine Aid and Europe Troop Pullout",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-11T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGdXN3NJVllfZ2FURXFQWmVHaFNWc1B3S0xwT0FYWmtFbWcxTGpJckVmekw5X0ZXeHFFdkVGRktSQm45aGdOQUZ4MkctR1VLVlg1YzBibHVibnNqangwcFdPbzh3c195VnhUWTNaQ3JidzhpNU5uX0FQb2NFX0FPajVhUnd5SnpRaGRvZ3U2RUphSkpEX2llUE9tOGNlbVBkUHlMdlhjSUYzMzdmU1dkX09VZXo?oc=5",
-      "title": "Senate passes Peters' bill to strengthen Great Lakes research support",
-      "outlet": "SooLeader.com",
-      "domain": "sooleader.com",
-      "date": "2026-12-13T15:00:00Z",
+      "url": "https://www.govinfosecurity.com/davies-hints-at-cmmc-overhaul-during-confirmation-hearing-a-33687",
+      "title": "Davies Hints at CMMC Overhaul During Confirmation Hearing",
+      "outlet": null,
+      "domain": "govinfosecurity.com",
+      "date": "2026-12-11T19:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTmdNUlROdVZxVGxiaTZ0RVlVY3h1aVFLS0I0R3RKaDVZX1M5eENTTEZ3bFJvVUI2R2wwUkVUczUzMHU2cFR3NC1pMVlUMVpTSkJCRFJxbUZtMlRkdERhOEQ0ZFp6cWZURVFwdW55amRkT0Z0YlV4elBEdWRnNWpJSkhUZUxOemp2aDJWMU9EWlhLcTFuZWVjUXBiMnh2X2owTWtIeGlIVDdjYm8xZVdhWC16MDVvbDdJSEhMTXRYMTdmem9URzAwTEprV1dLZ1FoZWJKWGVDeTJuLTZ0SnltLUZYV20?oc=5",
-      "title": "Senate unanimously passes Gary Peters' bipartisan bill focused on the Great Lakes",
-      "outlet": "WZZM13.com",
-      "domain": "wzzm13.com",
-      "date": "2026-12-12T19:57:00Z",
+      "url": "https://thenextweb.com/news/kirsten-davies-cyber-director-hearing-rogue-ai-blumenthal-hold",
+      "title": "Trump's cyber pick Kirsten Davies says threats are the worst 'in history'",
+      "outlet": null,
+      "domain": "thenextweb.com",
+      "date": "2026-12-11T14:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3VUQUNTR1gyQzZ6YThaemVnakVvYzRCUEVNQm5fbzJZWDF4QXpvT3l1a2pJY1p3Q1lfb3E2dlFFRUdmd1RQbVRIUEFGb19mZ1NnUHNwb2gweHYyWVlZNjRTVFpiZnhKdGZWNndxWW01TWtuZmtUOFVuWUFiUEpnM0M3cS1iM1dvNXpNWWRKMlJUVlRrOUxOWG5UODlsT2pBd0liblM2aldMVVRzbnZiU0JhbWFYZHFXT0lVODl0UGN4dDAzX0xOeGY4aDN5eW5lYUxtQzZVVVJyOEUwTEhkN2NmUURfdTE1dUxkY1BObEw0Y0ZLbk9fNEk5Q1lOUXVIa2h6U9IBigJBVV95cUxNZHBaSjQ2dFduLVF0dVF2YWl3cjZKQ3RqbmoxNmZUN3N3VlYyRGk1Z0hJWGNyczduYVUtZHNEOG5ZczFwLXBzM01DeXIxLVYweTYyWF9vSDdaNWNYVXRJTHJpZUVaaFVxSTAtTFBuX2N3RGxrWmZWOUdiZlkzY1hJVmo4YmNMYVJKMk5zSGtGbFd5Mjk0cWN4NGtPX21XenpaOUliQU9oVzUyalg4M0c3UmVFLXJ0M19pdG5PTWtOOXdXREU4YVpWdFEzVTF6OUdWX0hWTkMxbkZGS0N5NkZIQU8zYTlWeS1Cd1lyMFRGbnppakgtZ2pTTjlwbUw4dld1TnFnOHRpYVZFQQ?oc=5",
-      "title": "‘Tell me you’ll take Russia, China seriously!’: Sen. Peters presses Davies on Trump’s foreign policy",
-      "outlet": "The Economic Times",
-      "domain": "m.economictimes.com",
-      "date": "2026-12-12T19:44:35Z",
+      "url": "https://www.wyomingnewsnow.tv/news/national/treasury-sought-oversight-on-data-to-prevent-fraud-it-got-none/article_2ffa395f-4db3-5fc2-b6b1-55b492819d67.html",
+      "title": "Treasury sought oversight on data to prevent fraud. It got none.",
+      "outlet": null,
+      "domain": "wyomingnewsnow.tv",
+      "date": "2026-12-10T21:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDJ6SzRXWU9JeTZmaE9GeUpFZEZSTklFUS05Vm9nZWEtdWJyQTNWSEpRM25YMXNqdlRGRHVlUTh2MV9YNm5vUmhzVWVoZGN0Yl9RWVdXUktJTTRvc3NFaEdiVS15M2s5OXFyT042X1FkT0NYWWZXaUVTd0FkYXdFelRYRUVYRmwtOS1pNGRfT0dWWVJ0UFZNMg?oc=5",
-      "title": "Outgoing Sen. Gary Peters reflects on 18 years in Congress",
-      "outlet": "Yahoo",
-      "domain": "yahoo.com",
-      "date": "2026-12-11T22:24:25Z",
+      "url": "https://www.whmi.com/news/article/gov-whitmer-shuts-the-door-on-presidential-bid",
+      "title": "WHMI 93.5 Local News : Gov. Whitmer Shuts the Door on Presidential Bid",
+      "outlet": null,
+      "domain": "whmi.com",
+      "date": "2026-12-10T20:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXpjR1dwa0RXRktfdk1IcjZzdkNMTW5Tc01jWWtCZTZMZ3VQVDlHV25xbnR0dWdXRF8yeVJWcTh3TTdCRzhYNHhvcHREMFhsdzJqZlF1MnA2OUNPeEdDOU1hN3g5TU9SSzluVll1WmdReDQzVlotRzVKOHppMlQwY1ROWkYzVU5KRUZGcmdjaGJBN2N3WGVpTDdLQ0lQM2cxZktNRXh5aHd6Z3lic0pObTJwRUpBTVhP?oc=5",
-      "title": "House approves Young’s bipartisan bill to increase foreign direct investment in U.S.",
-      "outlet": "Ripon Advance",
-      "domain": "riponadvance.com",
-      "date": "2026-12-11T20:17:11Z",
+      "url": "https://www.bostonglobe.com/2026/12/10/nation/gretchen-whitmer-democrats-2028-future/",
+      "title": "Gretchen Whitmer won't run for president: 'Not going to change my mind'",
+      "outlet": null,
+      "domain": "bostonglobe.com",
+      "date": "2026-12-10T16:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjBKNHFlN2NYVjJZYnhyTDY0dllLUm5UX29PZDlQdjEyRUdINEVmN0FOcDg0N1N4Uk96ZVJWd3F1NlFmdTBhOW4xbXZJdnVnX2hXRDB1N3VhaU4xa0Z6NWZsYllkZV90NzFhbjZFelN0SzlvNkdGbHIzeDVXRlp4VDZyemJDV3Zib2NXaGFfMjBWQ3MwcW1paDNYWVA1Qmp0WmRuLUEwOA?oc=5",
-      "title": "Gillibrand is going places — but even she doesn’t know where yet",
-      "outlet": "Semafor",
-      "domain": "semafor.com",
-      "date": "2026-12-11T19:37:00Z",
+      "url": "https://www.fox17online.com/news/gretchen-whitmer-shuts-the-door-on-presidential-bid-and-explains-how-she-started-working-with-trump",
+      "title": "Whitmer shuts door on presidential run, shares how she began working with Trump",
+      "outlet": null,
+      "domain": "fox17online.com",
+      "date": "2026-12-10T13:56:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUWZlUXhPNXh6RlBmMW0tN1ctd25TY3RzanpPM1BfaDN6S0lndWRXNzRvWmxEZV95OHFaNDk5TGFNLXY0enN1NVczOXZvYUtYWnBuNmVZUmRSUndHQmN2SENXZkpQdE5LWnZFQV82dVUzSmdPVmdYSlE5SDF2NDNDUlpjeEszZUhSYzFKaWtn?oc=5",
-      "title": "Senator Steve Daines on the Future of U.S.–Central Asia Relations",
-      "outlet": "The Times Of Central Asia",
+      "url": "https://timesca.com/senator-steve-daines-on-the-future-of-u-s-central-asia-relations/",
+      "title": "Senator Steve Daines on the Future of U.S.–Central Asia Relations - The Times Of Central Asia",
+      "outlet": null,
       "domain": "timesca.com",
-      "date": "2026-12-11T12:44:10Z",
+      "date": "2026-12-10T10:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeDk2Wm1mdXQwMFZqNzIyLWtaOGZLWjQxSzJBYlVDckh4R3ozckVERC1zNklZTlk3N3B4SGdrMUl3YjJUSGtBcHlZZ05jbDc1Mzk3XzNFR21vVlkzakRSZXV4T20wNGRPSmxFWlVNTldNakxzUWpPem1ESWZLaDNvUnZQTWF5bFppaXAtSzRRT3RmUFZKZ3YyUFpzemRxNE9qenpFbTdZZkFSb0g1OGNNNnAwQ2VPR0c1ZkV4UkRXOHF6X1E?oc=5",
-      "title": "WATCH! Senate Erupts As Josh Hawley Tables PELOSI Act, Then Tillis, Peters Block It",
-      "outlet": "Oneindia",
-      "domain": "oneindia.com",
-      "date": "2026-12-11T10:04:01Z",
-      "video": true,
+      "url": "https://abcnews.com/US/wireStory/gretchen-whitmer-shuts-door-presidential-bid-explains-started-138808197",
+      "title": "Gretchen Whitmer shuts the door on presidential bid",
+      "outlet": null,
+      "domain": "abcnews.com",
+      "date": "2026-12-10T06:00:00Z",
+      "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzJXUDJJb2ZNVVQxYm9OTzdVcHQ2eXBPUjVHMTZnOG5IeFhZQkFZWUNnR1ZhaTdwSnVXQmdtMVZmMm1wVk42b0dEZjhyaVltZmxnRlFlWUlGcXZpeWlnZ18tMHAtT0xSLVN5QXJfS2JzNnE0TEJoNlpoVTM5NlUybllqaWVCeUtSQ0x1S0R2Ti0tNWhveWd2cWJfSmdDOUhzU0MxeGR6Y3ItclBfUWk2ZklsNGI3Q0lnMzVySHV4dEprUQ?oc=5",
-      "title": "Leading scientist applauds Peters’ efforts to protect Great Lakes from oil spills",
-      "outlet": "The Alpena News",
-      "domain": "thealpenanews.com",
-      "date": "2026-12-11T08:00:00Z",
+      "url": "https://www.chicagotribune.com/2026/12/10/michigan-gretchen-whitmer-presidential-bid-donald-trump/",
+      "title": "Michigan Gov. Gretchen Whitmer shuts door on presidential bid",
+      "outlet": null,
+      "domain": "chicagotribune.com",
+      "date": "2026-12-10T05:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VN2ZUTkZRT0MwMG1KYzFic2lhTHN2UWpFQlV0SnBkUS1jU2xRaGp0LVJuUmRyYVNkTXFGeWZqSkREel9GT24yN3ZKbl8wbzdhbE5YV0duQ1ZUaUpTZklMejNISGlPQ3U5Q3U0Ymp5QTBlZ0NFZlZia2NMeGtVZw?oc=5",
-      "title": "Senate Panel to Examine Medical Freedom Amid Vaccine Policy Debate",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-10T16:04:42Z",
+      "url": "https://www.adn.com/nation-world/2026/12/10/gretchen-whitmer-shuts-door-on-presidential-bid-and-explains-how-she-started-working-with-trump/",
+      "title": "Gretchen Whitmer shuts door on presidential bid and explains how she started working with Trump",
+      "outlet": null,
+      "domain": "adn.com",
+      "date": "2026-12-10T05:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/biggest-senator-book-deals-as-haley-stevens-targets-abdul-el-sayed-12808641",
+      "title": "Biggest Senator Book Deals as Haley Stevens Targets Abdul El-Sayed",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-09T17:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wjr.com/2026/12/09/whitmer-reflects-on-legacy-as-peters-looks-back-on-18-years-in-congress/",
+      "title": "Whitmer Reflects on Legacy as Peters Looks Back on 18 Years in Congress",
+      "outlet": null,
+      "domain": "wjr.com",
+      "date": "2026-12-09T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-16355745/Senators-slam-Hegseth-memo-Ukraine.html",
+      "title": "Senators from both parties slam Hegseth over memo that would suspend funding for war in Ukraine: 'Disgusting, dangerous and deadly'",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-09T05:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/",
+      "title": "Smithsonian Looks to Congress for Approval of New Board",
+      "outlet": null,
+      "domain": "artforum.com",
+      "date": "2026-12-09T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/eric-ueland/",
+      "title": "Deleted tweet under phony name exposes Trump 'stooge' tapped for key oversight role",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-08T18:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/pentagon-posture/4820123/competition-trump-pick-army-secretary-telle-parnell/",
+      "title": "The competition to be Trump's pick to lead the Army",
+      "outlet": null,
+      "domain": "washingtonexaminer.com",
+      "date": "2026-12-08T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/caitlyn-stephenson-joins-dci-group-302959960.html",
+      "title": "Caitlyn Stephenson Joins DCI Group",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-08T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailydetroit.com/episodes/senator-gary-peters-exit-interview/",
+      "title": "Senator Gary Peters' Exit Interview",
+      "outlet": null,
+      "domain": "dailydetroit.com",
+      "date": "2026-12-08T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.stripes.com/veterans/2026-12-07/veteran-lawmakers-leaving-congress-23689767.html",
+      "title": "Several lawmakers with military backgrounds to exit Congress",
+      "outlet": null,
+      "domain": "stripes.com",
+      "date": "2026-12-07T15:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wxyz.com/news/political/spotlight-on-the-news/spotlight-on-the-news-a-political-farewell-interview-with-u-s-senator-gary-peters",
+      "title": "Spotlight: A political farewell interview with U.S. Senator Gary Peters",
+      "outlet": null,
+      "domain": "wxyz.com",
+      "date": "2026-12-04T19:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/raw-investigates/abdul-el-sayed/",
+      "title": "Squirming Republicans get sudden amnesia over El-Sayed smears: 'Never made that comment'",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-04T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailypress.net/news/local-news/2026/12/sen-gary-peters-bids-farewell-to-senate/",
+      "title": "Sen. Gary Peters bids farewell to Senate",
+      "outlet": null,
+      "domain": "dailypress.net",
+      "date": "2026-12-04T07:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.whmi.com/news/article/sen-peters-delivers-farewell-address-from-us-senate-floor",
+      "title": "WHMI 93.5 Local News : Sen. Peters Delivers Farewell Address from U.S. Senate Floor",
+      "outlet": null,
+      "domain": "whmi.com",
+      "date": "2026-12-03T15:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.abc12.com/news/politics/michigan-sen-gary-peters-delivers-farewell-address-on-senate-floor/article_a6ff138a-f91b-4deb-b487-78ad71010972.html",
+      "title": "Michigan Sen. Gary Peters delivers farewell address on Senate floor",
+      "outlet": null,
+      "domain": "abc12.com",
+      "date": "2026-12-03T03:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theoaklandpress.com/2026/12/05/peters-offers-parting-remarks-emphasizing-bipartisanship-and-authenticity/",
+      "title": "Peters offers parting remarks, emphasizing bipartisanship and authenticity",
+      "outlet": null,
+      "domain": "theoaklandpress.com",
+      "date": "2026-12-03T02:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnem.com/2026/12/03/sen-gary-peters-receives-standing-ovation-during-senate-farewell-speech/",
+      "title": "Sen. Gary Peters receives standing ovation during Senate farewell speech",
+      "outlet": null,
+      "domain": "wnem.com",
+      "date": "2026-12-03T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/trump-nominee-2678600796/",
+      "title": "Trump smacked with stark warning as ousted GOP senator moves to sink nominee",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-03T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wzzm13.com/article/news/local/it-has-been-the-greatest-honor-of-my-life-sen-gary-peters-delivers-farewell-address/69-7d181a07-c251-4f43-9271-df636559704b",
+      "title": "'It has been the greatest honor of my life': Sen. Gary Peters delivers farewell address",
+      "outlet": null,
+      "domain": "wzzm13.com",
+      "date": "2026-12-02T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://midmichigannow.com/news/local/us-sen-gary-peters-delivers-farewell-address",
+      "title": "U.S. Sen. Gary peters delivers farewell address",
+      "outlet": null,
+      "domain": "midmichigannow.com",
+      "date": "2026-12-02T23:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnmufm.org/local-regional-news/2026-12-02/outgoing-us-senator-gary-peters-urges-congress-to-stand-by-principles-be-open-to-compromise",
+      "title": "Outgoing US Senator Gary Peters urges Congress to stand by principles, be open to compromise",
+      "outlet": null,
+      "domain": "wnmufm.org",
+      "date": "2026-12-02T20:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/02/gao-nominee-in-jeopardy-as-ueland-pulled-from-floor-package",
+      "title": "GAO nominee in jeopardy as Ueland pulled from floor package",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-02T18:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wmal.com/2026/12/02/trump-signs-pact-with-azerbaijan/",
+      "title": "Trump Signs Pact With Azerbaijan",
+      "outlet": null,
+      "domain": "wmal.com",
+      "date": "2026-12-02T16:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/trump-gao-nominee-spending-law-violations-1836188",
+      "title": "Trump's Pick to Lead Government Spending Watchdog Won't Say Whether His Administration Violated Spending Laws",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-02T09:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/01/gao-chief-nominee-faces-dicey-senate-vote-after-panels-nod",
+      "title": "GAO chief nominee faces dicey Senate vote after panel's nod",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-01T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ctmirror.org/2026/12/01/blumenthal-backs-schumer-for-majority-leader-murphy-misses-vote/",
+      "title": "Blumenthal backs Schumer for majority leader; Murphy misses vote",
+      "outlet": null,
+      "domain": "ctmirror.org",
+      "date": "2026-12-01T16:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/1/800135908/community/renewable-tuesday-taking-out-the-fossil-fools/",
+      "title": "Renewable Tuesday: Taking Out the Fossil Fools",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-01T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theartnewspaper.com/2026/11/30/midterm-elections-culture-workers-optimism-funding-trump-vanity-projects",
+      "title": "Culture campaigners strike back after US midterm results rekindle optimism",
+      "outlet": null,
+      "domain": "theartnewspaper.com",
+      "date": "2026-11-30T18:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thebulwark.com/p/inside-story-the-making-of-a-brash-divisive-groundbreaking-senator-el-sayed-mcmorrow-stevens-michigan-2026",
+      "title": "The Inside Story of How Abdul El-Sayed Pulled It Off",
+      "outlet": null,
+      "domain": "thebulwark.com",
+      "date": "2026-11-29T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

@@ -1,26 +1,16 @@
 {
   "id": "B001281",
   "name": "Joyce Beatty",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Joyce Beatty",
-    "gdelt": "\"Joyce Beatty\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Joyce Beatty\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Joyce Beatty\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:20:59Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Joyce+Beatty%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Joyce+Beatty%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Joyce+Beatty%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Joyce+Beatty%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,39 +23,457 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001281.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001281.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrRDZMZ3g5WTZNUk1PblVhbEhaeUNjVDMzZEJENGxEQmtmTFN0RHR3dTNYRWpYZURuM0lvQUF4V1NzbG1wOEVaZFE1Q056OXhBZWZ1Um5hamVaaGJhSnUzZUFTY29KeWNIWFlaaDdwclk1TlphZ1BWWVBtXzZPcFk?oc=5",
-      "title": "As Black women go, so should the money flow",
-      "outlet": "Nonprofit Quarterly",
-      "domain": "nonprofitquarterly.org",
-      "date": "2026-12-18T13:05:39Z",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/28/editorial-roundup-united-states-225",
+      "title": "Editorial Roundup: United States",
+      "outlet": "Winnipeg Free Press",
+      "domain": "winnipegfreepress.com",
+      "date": "2026-12-28T19:35:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTZoalcyekFIMFd3YUl3M1d5SGU1Q0FRRGtSZVlHUWJ0VUU0YW1SZEdJWWNpUDY3Q0JuSS12SjdldDg3TEp5b2h2WkZISF9FZmV2YmlSblN3MmRhUlZEbWxqUFNJRGpPMWEzdXFPR05Db2RadFNpZWd1N3YtNWpUMkRsS1Fla3ZlRlpIYkZwT2dhai12UzA3VlA5VlNldmFiYWlEVnBZOGlPQnphWUdfeFpIS1hUVVBNYXpQZWt3?oc=5",
-      "title": "Congresswoman Maxine Waters Statement at Historic Diversity and Inclusion Subcommittee Hearing",
-      "outlet": "BlackPressUSA",
-      "domain": "blackpressusa.com",
-      "date": "2026-12-14T18:28:16Z",
+      "url": "https://www.bostonglobe.com/2026/12/27/opinion/kennedy-center-renovations/",
+      "title": "Kennedy Center needs Congress to save it from Trump",
+      "outlet": null,
+      "domain": "bostonglobe.com",
+      "date": "2026-12-27T09:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVE5KZXdUandla09VYXdMM0tOd2Q0LVNCVTBVVFZpU0o0QjZhZ3hIR1NwN0UwOUkzeDFHb2JhWkpYYk1Bc3Y3NUJ2azMyQjdHb3pPR1N0el9aTW41OUZjMHE4YXAwcHNIZGZnRVh2QlVWTmRJZW51bnBTYWZoeG12dlJRWDhxZEdSa1VB?oc=5",
-      "title": "Jahana Hayes wins race to lead House education, labor committee",
-      "outlet": "CT Mirror",
-      "domain": "ctmirror.org",
-      "date": "2026-12-10T16:26:25Z",
+      "url": "https://www.dailymail.com/news/article-16380243/donald-trump-washington-makeover-democrats.html",
+      "title": "Trump races to get his gilded Washington makeover approved",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-25T14:13:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/justice-department-kennedy-center-trump-name-dispute-1840460",
+      "title": "DOJ Says Kennedy Center 'Cannot Survive' Without Trump and His Administration, Warns of 'Financial Ruin'",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-23T03:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks",
+      "title": "How did an alleged 'conman' become a go-between in US-Iran talks?",
+      "outlet": null,
+      "domain": "aljazeera.com",
+      "date": "2026-12-17T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://crooksandliars.com/2026/12/trump-used-kennedy-center-sell",
+      "title": "Trump Used Kennedy Center To Sell 'Unparalleled Access' To Admin",
+      "outlet": null,
+      "domain": "crooksandliars.com",
+      "date": "2026-12-12T11:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/218936/kennedy-center-sold-access-trump",
+      "title": "The Kennedy Center Sold Access to Trump Officials for Quick Cash",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-11T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/huge-red-flags-fly-after-trumps-kennedy-center-cash-grab",
+      "title": "'Huge Red Flags' Fly After Trump's Kennedy Center Cash Grab",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-11T16:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.courant.com/2026/12/10/cts-jahana-hayes-wins-race-to-lead-house-education-labor-committee/",
+      "title": "CT's Jahana Hayes wins race to lead House education, labor committee",
+      "outlet": null,
+      "domain": "courant.com",
+      "date": "2026-12-10T16:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://pasoroblesdailynews.com/rep-jimmy-panetta-reappointed-chief-deputy-whip/227901/",
+      "title": "Rep. Jimmy Panetta reappointed chief deputy whip",
+      "outlet": null,
+      "domain": "pasoroblesdailynews.com",
+      "date": "2026-12-09T19:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/trump-kennedy-center-2678654307/",
+      "title": "'We're watching closely': Ominous warning after Trump includes strange moniker on promos",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-08T05:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mangalorean.com/trump-present-medallions-to-2026-kennedy-center-honorees-says-renovations-on-performing-arts-center-to-begin-soon/",
+      "title": "Trump present medallions to 2026 Kennedy Center honorees, says renovations on performing arts center to begin soon",
+      "outlet": null,
+      "domain": "mangalorean.com",
+      "date": "2026-12-08T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nzherald.co.nz/world/inside-the-trump-renaming-bid-that-left-the-kennedy-centre-dark/premium/D63HQIAMYRGPJHT4ELGVNS2ZUA/",
+      "title": "Inside the Trump renaming bid that left the Kennedy Centre dark",
+      "outlet": null,
+      "domain": "nzherald.co.nz",
+      "date": "2026-12-07T22:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/trump-80-holds-kennedy-center-hostage-in-vanity-grab",
+      "title": "Trump, 80, Holds Kennedy Center Hostage in Vanity Grab",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-07T21:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/entertainment/kennedy-center-honors-donald-trump-honorees-awards-2026-12801756",
+      "title": "Historic Firsts for Kennedy Center Honors as Venue Changes Under Trump",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-07T21:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.showbiz411.com/2026/12/06/cbs-sunday-morning-airs-explosive-piece-on-what-trump-has-done-to-kennedy-center-mo-rocca-report-blames-president-for-theaters-demise",
+      "title": "CBS Sunday Morning Airs Explosive Piece on What Trump Has Done to Kennedy Center: Mo Rocca Report Blames President for Theater's Demise",
+      "outlet": null,
+      "domain": "showbiz411.com",
+      "date": "2026-12-06T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/trump-shares-kennedy-center-images-104539000.html",
+      "title": "Trump Shares Before and 'After' Kennedy Center Images",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-06T10:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/local/trump-posts-pictures-that-appear-to-show-kennedy-center-post-renovation/4192238/",
+      "title": "Trump post appears to show Kennedy Center post-renovation – NBC4 Washington",
+      "outlet": null,
+      "domain": "nbcwashington.com",
+      "date": "2026-12-06T04:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+      "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
+      "outlet": null,
+      "domain": "billboard.com",
+      "date": "2026-12-05T17:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.westhawaiitoday.com/2026/12/05/top-news/judge-allows-closure-of-kennedy-center-for-trumps-renovation-plan/",
+      "title": "Judge Allows Closure of Kennedy Center for Trump's Renovation Plan",
+      "outlet": null,
+      "domain": "westhawaiitoday.com",
+      "date": "2026-12-05T10:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.tnledger.com/editorial/Article.aspx?id=210880",
+      "title": "The Nashville Ledger",
+      "outlet": null,
+      "domain": "tnledger.com",
+      "date": "2026-12-05T06:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/donald-trump-makes-abrupt-u-turn-on-judge-christopher-cooper-who-he-once-vilified",
+      "title": "Donald Trump Makes Abrupt U-Turn on Judge Christopher Cooper, Who He Once Vilified",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-05T04:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/trump-kennedy-center-2678624373/",
+      "title": "Nuclear option dangled by judge in showdown over Trump's name on Kennedy Center",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-04T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump",
+      "title": "US judge says Kennedy Center can close in bump for Trump",
+      "outlet": null,
+      "domain": "aljazeera.com",
+      "date": "2026-12-04T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/218628/judge-donald-trump-major-win-kennedy-center",
+      "title": "Judge Allows Trump to Close the Kennedy Center After All",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-04T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/kennedy-center-closure-renovation",
+      "title": "Kennedy Center closure and renovation can proceed after judge lifts partial stay",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-04T19:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-closure-court-ruling-b3097071.html",
+      "title": "Judge compares Trump to 'splentic uncle at Thanksgiving' in major Kennedy Center ruling",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-04T19:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/us-politics/article-16345967/Trump-scores-rare-win-judge-grants-two-year-Kennedy-Center-closure-gold-plated-renovations.html",
+      "title": "Trump scores rare win after judge grants two-year Kennedy Center closure for gold-plated renovations",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-04T18:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/us-federal-judge-allows-kennedy-center-closure-for-renovations-handing-trump-a-legal-win/articleshow/136461957.cms",
+      "title": "US federal judge allows Kennedy Center closure for renovations, handing Trump a legal win",
+      "outlet": null,
+      "domain": "timesofindia.indiatimes.com",
+      "date": "2026-12-04T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newstalk1230.iheart.com/content/2026-12-04-judge-permits-kennedy-center-closure-for-renovations-in-washington/",
+      "title": "Judge Permits Kennedy Center Closure For Renovations In Washington",
+      "outlet": null,
+      "domain": "newstalk1230.iheart.com",
+      "date": "2026-12-04T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wusa9.com/article/life/local-life/kennedy-center/federal-judge-allows-trump-admin-close-kennedy-center-two-years/65-382959ec-b327-4097-a7c9-2244a82b5643",
+      "title": "Federal judge allows Trump admin. to partially close Kennedy Center for 2 years",
+      "outlet": null,
+      "domain": "wusa9.com",
+      "date": "2026-12-04T18:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://playbill.com/article/judge-approves-closure-of-kennedy-center-for-2-years",
+      "title": "Judge Approves 2-Year Closure of Kennedy Center",
+      "outlet": null,
+      "domain": "playbill.com",
+      "date": "2026-12-04T18:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wogx.com/news/judge-allows-kennedy-center-close-two-years-renovations",
+      "title": "Judge rules Kennedy Center can close for two-year renovation",
+      "outlet": null,
+      "domain": "wogx.com",
+      "date": "2026-12-04T17:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://medicinehatnews.com/entertainment/entertainment-news/2026/12/04/judge-allows-trump-to-close-but-not-immediately-demolish-kennedy-center/",
+      "title": "Judge allows Trump to close - but not immediately demolish - Kennedy Center - Medicine Hat NewsMedicine Hat News",
+      "outlet": null,
+      "domain": "medicinehatnews.com",
+      "date": "2026-12-04T17:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wwltv.com/article/news/nation-world/federal-judge-allows-kennedy-center-to-close-for-renovation/507-e92c4d4d-29bd-4196-ac8f-2b208ef73097",
+      "title": "Federal judge allows Kennedy Center to close for 2-year renovation",
+      "outlet": null,
+      "domain": "wwltv.com",
+      "date": "2026-12-04T17:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.channelnewsasia.com/world/federal-judge-allows-trump-close-not-immediately-demolish-kennedy-center-6605781",
+      "title": "Federal judge allows Trump to close, but not immediately demolish, Kennedy Center",
+      "outlet": null,
+      "domain": "channelnewsasia.com",
+      "date": "2026-12-04T17:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+      "title": "Judge allows Kennedy Center to close for two years for renovations",
+      "outlet": null,
+      "domain": "nbcnews.com",
+      "date": "2026-12-04T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.russiaherald.com/news/279484378/us-judge-allows-kennedy-center-to-close-for-trump-renovations",
+      "title": "US judge allows Kennedy Center to close for Trump's renovations",
+      "outlet": null,
+      "domain": "russiaherald.com",
+      "date": "2026-12-04T17:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/judge-lets-kennedy-center-close-for-2-year-trump-remodel/",
+      "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
+      "outlet": null,
+      "domain": "staradvertiser.com",
+      "date": "2026-12-04T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/trumps-latest-attempt-to-rebrand-kennedy-center-exposed",
+      "title": "Trump's Latest Attempt to Rebrand Kennedy Center Exposed",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-01T15:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.artnews.com/art-news/news/kennedy-center-tarp-reveals-trump-name-removed-1234808330/",
+      "title": "Storm-Blown Kennedy Center Tarp Reveals Trump's Name Was Removed",
+      "outlet": null,
+      "domain": "artnews.com",
+      "date": "2026-11-30T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

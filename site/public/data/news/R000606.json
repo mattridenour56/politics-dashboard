@@ -1,26 +1,16 @@
 {
   "id": "R000606",
   "name": "Jamie Raskin",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Jamie Raskin",
-    "gdelt": "\"Jamie Raskin\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Jamie Raskin\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Jamie Raskin\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:19:02Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jamie+Raskin%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Jamie+Raskin%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Jamie+Raskin%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jamie+Raskin%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,600 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/R000606.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/R000606.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGOGJEQllmVTQ1YkpXSjNSZFRSQWF2Q2dDSjU0Z2FkQ0M1WjFDVjI1SGIzUjBNcTh3QnBSNC12UDk5dTFVclhXNFRpZnRkbmtNSHhDMDFsd2wwSjVORmY0STYwRHk5TUZkTmN4Z29kX19FOVlhN0ZET3VB0gF_QVVfeXFMT2hCRXhfcERCak1BUEFvRlZXRzBFd3hXZVdGNUx1VUZfMkVJdkw1THZUaDlVRXBHcTRrN3E5NGZOM2VqcU00Vk12YTc4aGQ1NWxRS09OTVM5V3puR0lrbXFqYm9ncEYxNU1CZTFVN2ZyakhGZlRhSzJNX3g5WUZRMA?oc=5",
-      "title": "Archive: 'This Week' Transcripts",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370",
+      "title": "'Reckless warmongering': Congress demands answers on Cuba strikes",
+      "outlet": null,
       "domain": "abcnews.com",
-      "date": "2026-12-20T03:44:08Z",
+      "date": "2026-12-28T23:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
-      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-      "outlet": "Reuters",
-      "domain": "reuters.com",
-      "date": "2026-12-19T07:44:58Z",
+      "url": "https://radaronline.com/p/fox-news-rachel-campos-duffy-warns-world-war-iii-russia-cuba-strikes/",
+      "title": "Fox News Host Warns of 'World War III' After Donald Trump's Cuba Attack",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-28T22:24:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3hrR0RKTjdrNjktUXBqSjFFNzVJSGluYXlSRkgxMEkxRU5sbjFrQmk4My0tV0VpMVh3ZExlRldMUGN6Q0JrektPaXFXeTRscVFTTTdaamw2aG9pSE4xZzlzTjhhSnNMUHlqaVF0REtjeERuelpVd2FOdHA0ck44U0VsdU43SnAtSUkwRXRWaDhyYWtlV3VEQWMwOHFqckxGTlZJM1lKbU9Hc1RYaG1iZnIyN2ZwVE5pZ1Fod3I3SW50MUFjQWZXdFB6ZjVfM0k?oc=5",
-      "title": "House Dem condemns Trump’s Reflecting Pool changes",
-      "outlet": "Wonderwall",
-      "domain": "wonderwall.com",
-      "date": "2026-12-19T05:06:00Z",
+      "url": "https://www.thedailybeast.com/trumps-odds-of-being-forced-out-of-office-soar-after-attack",
+      "title": "Trump's Odds of Being Forced Out of Office Soar After Attack",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-28T20:34:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVBnUllQMUg3emJUT1RBcXMwS2dfMjZhQkxOZzh3dlhmOVpiYVpOenZmTERDYTNBV1pZS0F2RXVWTmFsZ1BzWGlSUWFrNzVYcVpHVkhHMWFnQWJESXRjeGp4TjJiSDVYdXNSaHNTWjhLbFQyWnRqOXM0NS1RLXRORmhET2hIcV93WVpraFJoQ3NGalUzRksyVURpb1ZPMW5weF9BMXlxcHVwZ29qT1UycHRpelU3RkU?oc=5",
-      "title": "Congress overrides Trump veto in overwhelming rebuke over Epstein files",
-      "outlet": "Luxembourg Times",
-      "domain": "luxtimes.lu",
-      "date": "2026-12-18T15:01:38Z",
+      "url": "https://townhall.com/news/jeff-charles/2026/12/28/jamie-raskin-and-robert-garcia-have-some-big-plans-for-the-trump-administration-n2688788",
+      "title": "Jamie Raskin and Robert Garcia Have Some Big Plans for the Trump Administration",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-28T18:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2NBbUtiWHR2bUxBU2NRN2lkdDQ3OEotU3lzSnFNWi1sb21VclZXWW50d05KU0s1dFFaVmV2czBWdjRFRUtpdS0zQXVwcDRmdEtPQmJWZnVISVZBWlEzY1hkVU9XMERLMk9KaVdybE85VV80dURFa1UzZklCaDNXb1dSaGZxNERtUVE?oc=5",
-      "title": "Republican Rebels Override Trump's Epstein Veto 513-6 as Thomas Massie Declares 'His Iron Grip on the GOP Is Over'",
-      "outlet": "International Business Times UK",
+      "url": "https://wtop.com/local/2026/12/what-to-know-about-inauguration-festivities-for-dc-area-lawmakers/",
+      "title": "What to know about inauguration festivities for DC-area lawmakers – WTOP News",
+      "outlet": null,
+      "domain": "wtop.com",
+      "date": "2026-12-27T21:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.zerohedge.com/political/doj-says-come-read-epstein-files-yourself-democrat-says-she-went-five-times-and-was",
+      "title": "DOJ Says Come Read The Epstein Files Yourself... Democrat Says She Went Five Times And Was Blocked",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-27T12:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.naturalnews.com/2026-12-26-critics-raise-concerns-trump-takeover-red-cross-building.html",
+      "title": "Critics Raise Concerns Over Trump's Proposed Takeover of Red Cross Building",
+      "outlet": "NaturalNews.com",
+      "domain": "naturalnews.com",
+      "date": "2026-12-27T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ghanamma.com/2026/12/26/the-jeffries-kushner-backdoor-confab-concerning-but-patently-insignificant/",
+      "title": "The Jeffries-Kushner Backdoor Confab; Concerning But Patently Insignificant",
+      "outlet": "Ghanamma.com",
+      "domain": "ghanamma.com",
+      "date": "2026-12-26T12:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.pilotonline.com/2026/12/28/losing-faith-the-new-congress-will-count-more-nonreligious-members/",
+      "title": "Losing faith? The new Congress will count more nonreligious members",
+      "outlet": null,
+      "domain": "pilotonline.com",
+      "date": "2026-12-24T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/gop-aides-think-their-leaders-will-join-hands-with-democrats-to-block-trump-s-corrupt-red-cross-sale-b3108263.html",
+      "title": "GOP aides think their leaders will join hands with Democrats to block Trump's 'corrupt' Red Cross sale",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-24T20:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.zerohedge.com/political/democrats-just-hired-lawyer-who-beat-trumps-doj-and-theyre-preparing-double-team-behind",
+      "title": "Democrats Just Hired The Lawyer Who Beat Trump's DOJ, And They're Preparing To Double The Team Behind Him",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-24T19:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsone.com/6878567/jamie-raskin-warns-trump-allies-preserve-records/",
+      "title": "Jamie Raskin Warns 6 Trump Allies To Preserve Records",
+      "outlet": null,
+      "domain": "newsone.com",
+      "date": "2026-12-24T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://el-balad.com/17078626",
+      "title": "Who is David O'Neil, the House general counsel? Jeffries pick, start date and what the top House lawyer does",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-23T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
+      "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
+      "outlet": null,
+      "domain": "abcnews.com",
+      "date": "2026-12-23T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jamie-raskin-pam-bondi-caroline-wiles-corruption-probes-b3107782.html",
+      "title": "Top Democrat Jamie Raskin targets Pam Bondi's brother and Susie Wiles' daughters in corruption investigations",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-23T18:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ghanamma.com/2026/12/24/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq-25/",
+      "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+      "outlet": "Ghanamma.com",
+      "domain": "ghanamma.com",
+      "date": "2026-12-23T06:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.az/news/why-the-red-cross-is-challenging-trump-s-25m-property-deal",
+      "title": "Why the Red Cross is challenging Trump's $25M property deal",
+      "outlet": null,
+      "domain": "news.az",
+      "date": "2026-12-22T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://2paragraphs.com/2026/12/raskin-demands-trump-surrender-any-g20-summit-profits-challenges-his-no-profit-claim-prove-it/",
+      "title": "Raskin Demands Trump Surrender Any G20 Summit Profits, Challenges His No-Profit Claim: \"Prove It\"",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-22T19:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wmuk.org/npr-news/2026-12-22/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+      "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+      "outlet": null,
+      "domain": "wmuk.org",
+      "date": "2026-12-22T17:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wxow.com/news/national-politics/trump-says-he-s-turning-red-cross-hq-into-a-white-house-extension-by-selling/article_b2a01c56-44e5-5616-90e0-41454cb43e77.html",
+      "title": "Trump says he's turning Red Cross HQ into a White House extension — by selling it to his library foundation",
+      "outlet": null,
+      "domain": "wxow.com",
+      "date": "2026-12-22T17:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/raskin-demands-trump-resort-g20-financial-records-1840354",
+      "title": "House Democrat Raskin Tells Trump on G20 Profits: 'If That Outlandish Claim Is Somehow True, Prove It'",
+      "outlet": null,
       "domain": "ibtimes.co.uk",
-      "date": "2026-12-18T02:57:27Z",
+      "date": "2026-12-22T14:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zS2MwNjd2dU1kemhiS01SellDU09CajlkTlhjX3BEQ0pSMHFoWVdKaEtOdmZGTUxYeEdQeEVyZlJocW5VdTFrcjQyNUljZmxXZjFfaFBmUXFwamw5Y2MzNTR3cWlxQQ?oc=5",
-      "title": "Jamie Raskin Just Gave Trump's Reflecting Pool Renovations A Hilariously Brutal Nickname",
-      "outlet": "Comic Sands",
-      "domain": "comicsands.com",
-      "date": "2026-12-18T00:27:05Z",
+      "url": "https://www.ghanamma.com/2026/12/23/watchdogs-democrats-slam-trumps-plan-to-sell-red-cross-d-c-hq-to-his-foundation-32/",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "outlet": "Ghanamma.com",
+      "domain": "ghanamma.com",
+      "date": "2026-12-22T10:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlZhVEpqZDZ5Y29iUUdYRVNsUnExSGFrOWNGQ1VGb3RYLV9acW16aExSbmI3T19rNFR0UDh1Q2JZbnMzblZ4VDgtOXp0U3dLTjNhQzhRVGt2aWJ2UnV2WG55XzNuQW82RUlJbm9IWllwby1KLU9mZkxHLTBqZDBoQloxdW43aHc1aXo2REZUeW1kR1U3OHM3eThBTEtxYXNKNV93eTlfa0dzamx0YVNN0gG0AUFVX3lxTE5GRG1HSXRZUzBzVnpzWXVrdDhaYTFzWks1OFZZSi14TE1WX2NhQ20yOE42ZXN0a3B4U0lzbWtBSjV3N3BFay1qN0ZkVkloQVBoVmtrVjhUSzVHNVU2TWhZdmtrb25QN3U3VHBQNl9oT01zNTAzNXd6Rk1xSGdubWZXeGR3OHJyRjFmYlhlTFJDc0otdVlTcFB0RUtaOG0wQ1c5dGRlY1FYNzhwSzZJdUtTLVZWLQ?oc=5",
-      "title": "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-17T19:32:28Z",
+      "url": "https://www.dailykos.com/stories/2026/12/21/800145255/community/but-i-could-have-told-you-donald-this-office-was-not-meant-for-a-convicted-felon-like-you-bye-bye-don-maclean-the-week-in-editorial-cartoons/",
+      "title": "But I Could Have Told You, Donald… This Office Was Not Meant for a Convicted Felon Like You; Bye-Bye, Don Maclean; RIP, Frankie Valli — The Week in Editorial Cartoons (Update #12)",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-21T23:28:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLUd1ci1LaUJLMGU3bk9WVDk3N1NBR3IxU1ZLcFVOSk1ZVlRuQk9KWkZrQ21zUkdFQ0FwaTIybVoxWTZjTWxibEdWbFYxNXdKN0VHRTE5MlJyamFST1dmVDVRaU5CZ0dfSk1TY0hrX0dVZ0o3UG9OWVZucmNqaU5xRmRJckdTSktrbHZXR1RVTkVfdHMtRVZMeE1ldzZ0UG5ac2x2eU5YSmEyUQ?oc=5",
-      "title": "‘There’s a Cover-Up’: US House Votes to Override Trump’s Epstein Files Veto",
-      "outlet": "Palestine Chronicle",
-      "domain": "palestinechronicle.com",
-      "date": "2026-12-17T17:52:16Z",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "outlet": null,
+      "domain": "theverge.com",
+      "date": "2026-12-21T22:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUxvNkxKdkZVQ0I5aDBfMnVHNGluTDlUR3dYaWdfbThoTzNTQ2IxRVVOSjZRMUhDcy16TXh4N3RBUG96azhsRzNBQTNhNUJjaFQzSFpWWmRWdVpMLW5GRnVLbElsTWtteFdTRXFaMmhhcDBiSzFVRmY5ZWRPRmYtSGRMRVcycFpzSnNicHhsZjN5dE53TWlzajNnWVZfVWxMekR6QVlrOGFxRjNuSjdTTXJJYjBzQQ?oc=5",
-      "title": "House Overrides Epstein Veto in Republican Rebuke of Trump",
-      "outlet": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "date": "2026-12-17T17:40:41Z",
+      "url": "https://www.newsbusters.org/blogs/cnsnews/aidan-tetreault/2026/12/21/house-democrats-voted-down-amendment-allowing-only-us",
+      "title": "House Democrats Vote Down U.S. Citizen Voting Amendment",
+      "outlet": null,
+      "domain": "newsbusters.org",
+      "date": "2026-12-21T21:40:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcTNJWXR1RkhxbFZXZnlEakRsMGdxRUhwSm1wRWxYclhjT2txY0VMb0lJUGpGMG5YX1l5ZVZuQ19KZXVYNlhWOXNoS1JoVmtRR3ducmtoRkRFZEU1T3hlanp5YnA3SlVrS1BjSUdoa3RVOFRDM1RaTUZtU2EtdHdRYVBoc1R6M19wYVZoeGJXbFdJWXlOY09pdzFvTmFqQXZ0WjlzUTlVNTlxQUY4YlZlR04xVjhGSkdRbkZmdndlQkZoU01tTmdCVnZBREdRdmt1djY2ZjR5cWNOZ9IB3wFBVV95cUxNZU5FSUpQRXlIRXhXZW82dVp2b3U0eGJYRVNMWWJYald4TjJ5bEQ2RXhGTHR4X1FNRkdMMWNuWkJES3U0SFZ2azNBcTNoSDVWMnVXMHdoN2Y5cmdGc1ZhLTVFZWZiazdqSnF0NW1CaVVDNkh0cFNkUnQ1Y0M5c3RYc1VkalNUSmRlM19iQmpKTVZ6eVBlQUtMeWxDVzJVdmJaYUsxSzE1VW1leXZaa2R5RVlEdGdJREM4SDE3RVJNTEQ2RUZ2TGRuT0VsU21ZWE9kZXVFb3hYcURUcE1IeVFn?oc=5",
-      "title": "US House votes to overturn Trump Epstein veto in extraordinary act of defiance",
-      "outlet": "GMA Network",
-      "domain": "gmanetwork.com",
-      "date": "2026-12-17T16:34:00Z",
+      "url": "https://pjmedia.com/bryan-s-jung/2026/12/20/congress-passes-temporary-extension-of-section-702-fisa-surveillance-law-n4960615",
+      "title": "Senate Passes Temporary Extension of Warrantless Surveillance Program",
+      "outlet": null,
+      "domain": "pjmedia.com",
+      "date": "2026-12-20T19:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1g3RmJ1c3JOblJwWl9YcTJiRlktYTJPU3NJMnBreTlEWFRSYmhnbTVZWHhTa2JUOHhhS2VGcnRnd1V5T0dlc1ZSYTlTS1llU01CQkhXRXlCRmphR0dCYmlienRSdDI0aEFMbTAzNjlUYTBuMDZXNnU2M2FZNF9MRnRIY2tiTWVrZGxzMERuNENJNFZ3ZDJIdkxQNXlNZmQ3UDd0dG5wMVhtdG5seGxyUWNUOGR3dw?oc=5",
-      "title": "Republican-led House rebukes Donald Trump on Epstein files bill",
-      "outlet": "The Detroit News",
-      "domain": "detroitnews.com",
-      "date": "2026-12-17T16:04:00Z",
+      "url": "https://www.theepochtimes.com/us/congress-passes-temporary-extension-of-spy-powers-6138708",
+      "title": "Congress Passes Temporary Extension of Spy Powers",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-20T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0x6MkRDS0dmNEM4Ui01UE8taUZiWHVNX1BtVGIxMzAwaF96blNlb2RqUi1UejFYY096WXNlOTZzSG1nd3hHV0UyVFgtbjBaLXZFLWJxc1B6enF1UWJwXzl0SzFrdnFTZWJlYkZYSkhKdUdrdElITE5kOVViam1MMzRDWkxNd1JJMXNSZzRCd0FiS19qaXM2Ni1nbXdfdlVUdFhtSmNMZWlMUUhJQXdvSWdKYWhTZmdfdmM4VVkwRGE5cFE2?oc=5",
-      "title": "In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto",
-      "outlet": "The Express Tribune",
-      "domain": "tribune.com.pk",
-      "date": "2026-12-17T15:21:06Z",
+      "url": "https://www.hindustantimes.com/world-news/fbi-hack-exposed-personal-info-on-1-lakh-people-including-white-house-staff-judges-report-101797656942764.html",
+      "title": "FBI hack exposed personal info on 1 lakh people, including White House staff, judges: Report",
+      "outlet": null,
+      "domain": "hindustantimes.com",
+      "date": "2026-12-19T05:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFNVenJ3NlZCQXdHbGZUZU5HelljaXdQbnFMZXJ0YVg3T1VYaTZYYS1mc3RoTnRqV2VQbDIyMmx6cElrNElsX0FvU3ZSQXMtRnpYN0x2TzJBeGxZU3FlcWU3bEEzNEtFSkV0bERDZGUyY3pOVklRU1NqZlpHR3czVXRjN2VaMlUzOXJyQlNJZ01VUGN4bGk4MEh1LTN6Z1o2MnJHUncxemx2T0haNkR1eHpJa2JNZmg1YVlNdjBJZlBPWG9ROG5LX2toZGM2cFNZbG5vQg?oc=5",
+      "url": "https://www.dailykos.com/stories/2026/12/18/800144093/community/the-age-of-committee-leadership-in-the-upcoming-congress/",
+      "title": "The age of Democratic committee leadership in the upcoming congress",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-18T22:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://crooksandliars.com/2026/12/exoneration-without-investigation-raskin",
+      "title": "'Exoneration Without Investigation': Raskin Calls Out Trump DOJ Over Nvidia",
+      "outlet": null,
+      "domain": "crooksandliars.com",
+      "date": "2026-12-18T21:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/219227/congress-override-veto-trump-new-era",
+      "title": "Congress's Override Vote Just Might Be the Dawn of a New Era",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-18T21:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dunyanews.tv/en/World/988962-trumps-veto-overturned-as-congress-backs-release-of-epstein-files",
+      "title": "Trump's veto overturned as Congress backs release of Epstein files",
+      "outlet": null,
+      "domain": "dunyanews.tv",
+      "date": "2026-12-17T22:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mvariety.com/news/national/defying-trump-republican-congress-quickly-overrides-his-epstein-veto/article_9d79b16e-fd9d-4cd4-991d-3e609fd5bf60.html",
+      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+      "outlet": null,
+      "domain": "mvariety.com",
+      "date": "2026-12-17T19:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.odwyerpr.com/story/public/25778/2026-12-16/suspiciously-nonsensical-merger.html",
+      "title": "PR News | A 'Suspiciously Nonsensical Merger' - Wed., Dec. 16, 2026",
+      "outlet": null,
+      "domain": "odwyerpr.com",
+      "date": "2026-12-16T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://prospect.org/2026/12/16/house-republican-leaders-fisa-vote-jim-himes/",
+      "title": "House Republican Leaders Tee Up FISA Vote Under Suspension of the Rules",
+      "outlet": null,
+      "domain": "prospect.org",
+      "date": "2026-12-16T22:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://article.wn.com/view/2026/12/16/Democrats_gear_up_for_confrontation_with_Trump_over_pardons__o/",
       "title": "Democrats gear up for confrontation with Trump over pardons, corruption",
-      "outlet": "The Detroit News",
-      "domain": "detroitnews.com",
-      "date": "2026-12-17T13:31:00Z",
+      "outlet": null,
+      "domain": "article.wn.com",
+      "date": "2026-12-15T22:54:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZExSQ1ktck1tcmJZZmpuTklOSjRBalNKa2ZFS0V4R21HeElha3g2RkJjWlZOd3F4V19JMzNBbFcyemRlYnJQU0tzdEo3QjhmMTEtTVFlcDIxUDNGUU1YS3U5Sm1yS2dMLUkxM2pUZU4xU2wtMEpFc2JVS2JNT2dyVlhjN24xV3NpSTBJQkx3SzdxbzZRVklCOVRyYk1EZi1RMTZCaWlGalF6TUlyQTBrRFBiUXY?oc=5",
-      "title": "House, Senate override Trump’s veto of Epstein files bill",
-      "outlet": "Honolulu Star-Advertiser",
-      "domain": "staradvertiser.com",
-      "date": "2026-12-17T12:53:40Z",
+      "url": "https://www.dailymail.com/news/article-16372089/trump-corruption-probe-maga-payouts.html",
+      "title": "Trump hit with sweeping 'corruption' probe... after $5M payout to MAGA martyr's family",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-15T22:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUkdVWkxIWF9DQm0yb3d5Z3Vvek9fU1hsNE9BWlpmS2xUUjVHblF2aWVDZXhReGF1Y2FSVWEzM1dqazN2TzVud29NZnlGN0F4RzEtS0RId0c2TkNBSXVIZV9qT0VFbG5ZRUNIMkZ6akk4MV9nWDhzN1l4U2lQMEE?oc=5",
-      "title": "Jamie Raskin Demands DOJ Briefing On Nvidia Export Control Failures",
-      "outlet": "Yahoo News New Zealand",
-      "domain": "nz.news.yahoo.com",
-      "date": "2026-12-17T11:00:19Z",
+      "url": "https://wcbm.com/national-headline/adam-schiff-and-jamie-raskin-want-to-drag-america-back-into-their-jan-6-obsession/",
+      "title": "Adam Schiff and Jamie Raskin Want to Drag America Back Into Their Jan. 6 Obsession",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-15T16:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xSjJobi1yR0RKNkNnRlNpTjdmNFVDTmZvWnZtMFlTZ3FVVUlTSEdCWkZ3bWR5Y3B5UllScGNMWEgxeEFsbXZSdm5tNVM4akNhTlBLSW1pZFRKb3VYZENWbEVWU2QzczRJeHV4MjNHQ0dnRU0?oc=5",
-      "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
-      "outlet": "San Luis Obispo Tribune",
-      "domain": "sanluisobispo.com",
-      "date": "2026-12-17T09:58:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1NucVV3Zk9EZlA4QnNtREJsMS01UDdQTmlXTWRrLWpnUkNJVkVndHJzYTB1Zm5kS1E3VjVIZEY4N1VINU92T3RNYVQ3d29pdTZoRVRXam51a1k1T1FpLTBSbE16TGx5Ukh6NHp1Nmp6c2pyX0RJUzZFRkZaUWdfUTA0YWVzVnNuU2ZlNGs1Mjk4bjdhWk1pWFBqenB1SnR6ckIxQkFGLTBEbjB1VmVwVGZVdUM4R1BTcUZFNg?oc=5",
-      "title": "Trump’s Biggest Inauguration Donor Hit With Bombshell Probe",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-17T09:51:46Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVmNHTmlQbl9CZHRYUmdmR3VRTXlkUEo0YkVCYWEtdHhxb213M3o3U2poOE1ma0RBOVE2cnFlbF81aDIwdTBwUkxqc1NaXzBOeUl5LWNUQlBZbWZrMFBvUmlQNi04V2cwamU5WE82LTR1SEE1NW5IeFNySk5yakJvWU9FQk1DMTAwLUHSAY8BQVVfeXFMTjhsakRzclNyMDhjVHlPNVZLY0t6T1hpTFVWSG5hZHJMNVdOZ0llclBFVXNKaFJhNGl5ZEV1TmpKRV9XMTJvM3FIU0w1dndpclVRSEZvV0ZUR1JuQWROOWRYTnhJVkxnRUZzcXlhcTBFa2d2SnFfcm5aZ0dNU2hIeF81MHVPMFlQQkpHTW9FU1E?oc=5",
-      "title": "Bondi says Ghislaine Maxwell 'will hopefully die in prison'",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-17T08:21:42Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSjd5UDE5a1luSjRZb0dXcWxNb0pRWmRZbXFqb2xLRFpKVDNTSG0yM19HSUZfQVhxNGp3YjdtaXE1YkRrdlJETW05MWlYa05BVkt0TlhBZWZKX3VsMjRwdm10T0lxWlRRUksxRFBHZmYyRHdYMER3a2cxNWdxNVN0ZWZON25kSUVGYmZVMnlYWC1vd3h6OVduQU8wdnZBZHFRZHRSa0s1bDNfQ1lpRXVPcExDc2NSWGVzTm44YlExRk5lRU5oM3gwMEVSejB0ZWI4M2tZcTVB?oc=5",
-      "title": "\"Moment of reckoning\": Jamie Raskin warns Republicans of political fallout if they back Trump's Epstein files veto",
-      "outlet": "Soap Central",
-      "domain": "soapcentral.com",
-      "date": "2026-12-17T07:38:26Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2ZW5hNm5mNUl2cjZvZHlnd3dqZExfdGVaUENJbjdJbWZvYWtNeW9semlZSGtUb3VlR3VZ?oc=5",
-      "title": "Raskin Warns Republicans the Override Vote Is a Moment of Reckoning",
-      "outlet": "Howl.Link",
-      "domain": "t.co",
-      "date": "2026-12-17T06:31:11Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbGRfYXVmb01DNllHaUZVTlBTamtFUXRTSndreEZETVRiVnlfbUpQbnp6NFlHR0M3bURnZEJTcjNhazR6UFZHRW16MVU2X01KLW5WRW8wRHVGdDJ1a2lnQkdKOS1ORkJQSUd3TmFKbElWNWJxMUhfX2ZCbk1QcC1XbEF1NGZnM2FWUlQ5M3JMZjdHV25PWDI0Q2VDX05Wd1pKZGxPUkZuV3ZlNEtneXN0RnBiTTlwTVQwZW5xSXBjR1lEMHNNdDNrLVduY243Wk1DVXpUc2RZNmxfVmhFY1M1TDNlQy1MSGZLSm1VcWs4N0toTnBUZ0pITEZ1WExVNms?oc=5",
-      "title": "Congress passes bipartisan bill led by Maryland Rep. Jamie Raskin to help feed shelter animals",
-      "outlet": "WUSA9",
-      "domain": "wusa9.com",
-      "date": "2026-12-17T02:48:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOWmhrUzVHYXVxNnozejNkbUF4N3JwU1I3QWdyRFZpNXczOHBtaHNqbXhwQ3Vpekt6ZnhmaEVBOEJEOEJ1NFRfQjEya01zc0t4RExyWUx0N3p0Wi1DY0MzVUd0djliOXdCRGIwbEREZlU5N2xub19UdDZLQmdJQXpqaWRyZm0wallqUDdYTTVsaUZlTWZGZGNIN0phQmRpejZzY0Z4ZW95V25USTBDN0tmbXExTjVsWlFPVFpYN3FKM3JVczNfUl9vcEZGTXhzakM5ZVdqRjFQRUI5RU45YkJqNEpmSjZ1NnRYNHJnUTVyTWlhZHNjV3FISjR5T3lSaXU2VWZqanJwaWF6VWd4WW9EdVY1TnM5OGhoRzZZcWtacVJGTm9JWmd0UHo5UG1tOE1rc3BGNTFpMEhUM2I2c2wyRlV2WVpmRDh6ZEFLQndvUDcwWlhodVVOajVxeTFqdmljWVpSeDM5Y1hvM2xxUXJDUGI4NGQ1dFh2REFBdjMxU1M?oc=5",
-      "title": "‘It is weak. It is disrespectful’: Democratic Representative Ted Lieu urges President Donald Trump to stop sleeping during meetings after footage of him appearing to doze off at the G20 summit circulates online",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T22:57:16Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUnVPRjg2a2d6ZzJaY3N4cWFibXNtR1ctb25iUmFETGhXV0ZzWDB5Q1RBRVQtVVJ1Qm1uRFBxejBlejRVN2tDWTRXSG1feER0ME9yX2lpZ1NpYjdTVDV4Y01ZYTJrNTk5ZWFrempkZkhFSk81UlNwS1N3eGJ3amxJTW5CZlRVTFp1YmwySGxtNldfWDgyZ04tZEt5RVIzWDRhN3Y1a0hiTHZqQnQyVW1JTjd0VWRyLUNlN1U2ZGZxRkZzQkpXTFg4WE9fNFV2SU9y?oc=5",
-      "title": "House Democratic Leaders Introduce Agenda for Task Force on Corruption & Litigation",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-16T12:17:41Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFpXWUFtYktYbFQ4eExVRExYNm5IeDJHYmtjbTcxalpsNEFzb081ZDE1M1dZd2xENzBwNVFuLTFRWGdUZFhMLWhvNmFET0d6Tmk4dTktMkd4NW1sdEUwME1lRi1zRVNKd2xBWHhOaGNNZE1pSHg1Q0RtZHBrWjBOeUdvUGdDb3o3UzNOQXk0bm9zR3Zvamh6QXZVdUxEeTRvSmcyUGMzRVVFQjlvN0HSAbMBQVVfeXFMUHJhenA2MTZtbXhYdzQ3eG1IUkRBMlE1NmRPYWlTcExuWVNteTBzem1UdFZKMnNMczcxVTIwM1NCZzN6bUF0X0tQb2w5N2RKX1EzVTBIUWowZ2U3cWRCVE5MMlViaHJ1WlkwekgyX3l2VnMyWnhpaEM2d1VISUxGQk1tOEN2VmtVMHVXOUVweUh2bGdKSVVzY0k2ODNyV2NJc1R2NWhMSFJuQlk5VFpCQzFwM3c?oc=5",
-      "title": "Lawmakers who reviewed unredacted Epstein files blast DOJ over blacked-out names",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-16T07:25:54Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFYZUlFZG0yREt2N1BuWkxsbWlkaTlNcVpzUUhGcnQtbVVURWFFSnhxT2EwWVlBeHhDLTBXb0tqNXk1bXZhcUpWdDIzZ0tsRWQwMENmN01pV2JDUENGZXZBWFhERmRqdzhUeldFam5IMW9Ta0R5NmR0UUV2elFDcEFHOHBLNlhHUVFMR1c0RGNFTEh0ZVpZTmVZOHRuLThITV8waG8yMW3SAa4BQVVfeXFMTTUwZl80MTBuZEl0Tmo1dHBYbkc4X2pTQ05fUWI5VEtkVEcxWnYxS3RBSXdnQzROZE4wR3BtYVdUOWhqbVhWRW9iLWNqWGtRZTFhQVJoMi12bllqSnNWVld4SHctWk1ydnpTdGpWc1c0QjRMM1FranFhekpjTm11TmlNUVI1ZWtpNXl2V2ozS1VIY0RVNHdZUEpYVDhkVHNERVdUMlFEb0pGUEdtV0hR?oc=5",
-      "title": "Democrats take the House. Here’s what they plan to investigate and their legislative agenda",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-16T05:16:43Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnA2YjFKc0JWeWtsMXBobnNBWTUxVG5yUUV5QnRJQXRzZEhWZVJaOUo2ODh0SmxvRWxtSWtRN1pGa1hzOG8zZmhHQWJ2WUVBQV9FOTNJeUszWk5zZEwtb1NRc0h6MmZ6MldMN25ESC1xRnRiNEJkdldkcmd3OUpjZlRHT2dsT2xVTHB2MFRDWlpsQmFVeUFxUVozcl8?oc=5",
-      "title": "Gun rights group predicts buying surge after Democrats take Congress",
-      "outlet": "Alaska Story",
-      "domain": "thealaskastory.com",
-      "date": "2026-12-16T03:21:20Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzNvcl9KUEd4UjRlTUk3UTJqcDZqdDA2ZWFFbGZaQ1o1NnhYUEc4RlhUakFUOXdKOW9XV01zakxZUG5WZGpwT2hmaHBwaENBVzh5LXJaYU8wM3BzYzlxdHFzcUUzWDBuQkpUTWxpdWl2TGlSXzJmUjlOWTNSOUpCMUZwM2xOQk01RU5neQ?oc=5",
-      "title": "The Anti-Corruption Crusaders Coming for Trumps’ Cronies",
-      "outlet": "The Nation",
-      "domain": "thenation.com",
-      "date": "2026-12-15T21:45:22Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUl9Ud3AtRVBVNEd4a3NFaVkyOE55LTdJY3BxTENwSW4zS05RMzdVaUV4MGtzLVhfeVJEZjg5UFk3Y2Nobm1fVXUtYi1xSmJxV3htRThoWDd2aDIwU1J0Ry1ra29jR05kdUJfazlNVU1LT1pweEUwSzZuY0hrVkw2bzhLM3F1TDV2R0JNZUNfcUxma3ByQ2FNanBzcW9kb3BOLUVoeUFORUNRU3JvM2Nxa0F3U3NwUkZvV1o0Wlh6S3hvMFFDcGk3dExuOHpJTHZudndxWTJtNXgzT0M3cXJzVjgyaFlhMzNLcE9YazF2OVRKQk1HczNua01kVTJlenJwZFVtS2N2RmMzbml6OHNSVmlCaWtka3FPN014SGVHbi1lVUctTVRuVVdTNWpXeHFWUFRUYVJ2M1AzUQ?oc=5",
-      "title": "Republican House Speaker Mike Johnson reflects on his time leading the House when asked whether he has any regrets ahead of stepping down: ‘We did our best’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-15T19:08:44Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORk5ReWVEcC1XTFdhTGJ5eVZYT2ZGSFNJYnZXdmUyXzFkVjlGZTh5bnA0cmhyUmhTakJhemhncXFhdDlSdURYSE1RX3ZGVjMtczFhazlObjkycjB2MTNoazdEYkNSR0JVMnFtTGtBVDd4VS1ZTGdQaHpCbFpYdW5KUkc0WmZRUmF3Q0JRQ0xFWmYteVF5cDV1dk44T1haU1hHSXBRSHd4b2phVW13eHh6dW93dw?oc=5",
-      "title": "Raskin Probes Whether Trump Ties Shielded FIFA’s World Cup Ticketing Practices",
-      "outlet": "TicketNews",
-      "domain": "ticketnews.com",
-      "date": "2026-12-15T15:40:02Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeThkWXVKQ2h3YkdUa2hhOTRvQUp5UU1vek41ZGl6cDJxYWdGZEV5RjRFcXRFZ2VFOXgzMFNKcmx3OGN0RU85ZEx5OWJlYnZkdGQ0WkcwWUZYb2lEUVZFd1J5eWZXbkEzVExNMGk2SjhDUkQwclZvOXhTM2FiMWFBZWthZTR0TDlXWHVDTmdLVGtNYlVKM1lPQlN0bjRFTk9DU2U5LW14ZFFvakdKOU1uanpHZHBmaGtKVFdYQU1vMk9iVnZ6cGZNcjJ0Skpja3BiajRwTUw1X29VRHBza2huclRR?oc=5",
-      "title": "Top Dem Jamie Raskin Gives Donald Trump’s Botched Reflecting Pool a Savage New Nickname",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-14T23:56:13Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOck9wOUhfV2ZVVmFXWHYzRGNra01zWWFaNWk2VXk2TFRwdlRBa0l4b3dBUWRXTWVTRmItdFh6UDRSei1rWW5zVy02bDZZajNXRU9xY283bmFCN2ZiSXZuWDVfWjdNOUNRYjE1a0dzOFJId1N1aFByT1BKa3JBNC00ZEtxOThpVUVVdVg1TGJ6Y2Y3el81VWtjREpiaHk0QWZjcV80b19KTXpNMEJz?oc=5",
-      "title": "Top Dem Gives Trump’s Botched Pool a Savage New Nickname",
-      "outlet": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/jamie-raskin-gives-donald-trumps-botched-reflecting-pool-a-savage-new-nickname",
+      "title": "Jamie Raskin Gives Donald Trump's Botched Reflecting Pool a Savage New Nickname",
+      "outlet": null,
       "domain": "thedailybeast.com",
-      "date": "2026-12-14T22:38:58Z",
+      "date": "2026-12-14T22:38:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHZwN0U0bFE1Vk11Z1VUYlhuUURWcXpybWZpc09oajZ1c25DdHNEWXZBWUQwOXF6eURtZUlUMjNOaC1nMV8teXlxV0wyNWthV192VnRseGxfWkJ4ZzdSdFNZdWRhN2kybjl4WVY1VzVjdzBXYVRaaFlEVkRQN29XQlpxZmdPanlIekVIS3BWUnpIVEctRE40cllWNmVoVXlFSGRyYVdmdTNvWU9kVWRwSDFDTE5Rb25HMEV30gG7AUFVX3lxTE8wdnA3RTRsUTVWTXVnVVRiWG5RRFZxenJtZmlzT2hqNnVzbkN0c0RZdkFZRDA5cXp5RG1lSVQyM05oLWcxXy15eXFXTDI1a2FXX3ZWdGx4bF9aQnhnN1J0U1l1ZGE3aTJuOXhZVjVXNWN3MFdhVFpoWURWRFA3b1dCWnFmZ09qeUh6RUhLcFZSekhURy1ETjRyWVY2ZWhVeUVIZHJhV2Z1M29ZT2RVZHBIMUNMTlFvbkcwRXc?oc=5",
-      "title": "Jeffries, Dems have new Trump White House impeachment target",
-      "outlet": "SILive.com",
-      "domain": "silive.com",
-      "date": "2026-12-14T21:26:00Z",
+      "url": "https://www.americanthinker.com/blog/2026/12/raskin-should-ask-obama-about-those-expensive-concert-tickets/",
+      "title": "Raskin should ask Obama about those expensive concert tickets",
+      "outlet": null,
+      "domain": "americanthinker.com",
+      "date": "2026-12-14T22:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVhaQ3FIRE91Tm9JSkV5dW5tb3JFSzVGYVV3ZTc5QUJsT2U2MmNlVk5MZlVxbE9FTHFVYWQ1ZEdiV3JWOG5wd3U4LVZ1MDRvSVJiam5zZ0pXSVA4RTc4YXRoR19KRlRmTnpTbzA1ZC1xVFotNWkwbUVvRi14Q0tKTV9rZzBsbzFLTmp6M2s5d2JvV19vTzZ3V3R4VFZPaVQ2SmZucUZzOHB0aThPSkszZTlJMl9TTHdmVlVGbEtDcmtnRGs?oc=5",
-      "title": "Dem Loser Haley Stevens Suffers Brutal Takedown After Failed Jab",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-14T20:45:57Z",
+      "url": "https://www.klcc.org/npr-business-money/2026-12-14/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
+      "title": "Trump's Truth Social venture is merging with a nuclear fusion company",
+      "outlet": null,
+      "domain": "klcc.org",
+      "date": "2026-12-14T18:18:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10TDdPcG1mdlhBay1adFNNdTY3aGNraU90dGlTdlR0N0xlcllpcVpUY0dlM0E3NWsyQlViYXRKbTZwSnNsWHBDLXBJeENnLUpoNDhBbDhwYTA2dE1EQ1BRRmNGbWh0cS1DOWRIczJaOGxzMXZWZXh1ag?oc=5",
-      "title": "Will Congress give shelter dogs and cats a treat for the holidays?",
-      "outlet": "WRAL",
-      "domain": "wral.com",
-      "date": "2026-12-14T19:57:19Z",
+      "url": "https://www.wbkb11.com/news/politics/national-politics/trump-white-house-plots-to-run-out-clock-on-democratic-investigations-sources-say/article_eb92100f-6170-561b-bf49-6193290a243b.html",
+      "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+      "outlet": null,
+      "domain": "wbkb11.com",
+      "date": "2026-12-14T11:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPb2xJMTg3QTdpNmxoZ1ZGZ2pSX3FqcUhsY0N4TVpoak9DMWNUdC1SNmpJX3gtSC1IUXgtazNFaHRGdjlEaDJDaTkyc0xiTU05WEwtSG9sSkJYTFR5VGthWGk4M201bS11QUpINFdmZzZQeERHRmg2N3hyS2puWmdvNmVrSnlRM19BOXF1Q2E5UmFaTHpwUDFpU2hpRGlEcE1KTndqZlVMSEttRFJEbHFKcEN5MWMzMGtKTThXNE81bWJ3eUc2cGZleDU3Q2p4NzdzNUxtUk5Ibk83bXpZZVhHSHFNLWNDbkE3ZlJXM09FVXFIdzdwRGlHT2RPaWJKX2E0Q0tjd1ZHTXdNVjFONXhfRTJoV1I2d0pmdXlvQU83NTFpNm9oYXNkMjVVWUpmSkE?oc=5",
-      "title": "Pramila Jayapal Says Democratic Congress Will Work To End Iran War, Impeach Hegseth, and Stop Any Increase to “Pentagon’s Already Bloated Budget”",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-14T19:14:22Z",
+      "url": "https://www.chinatechnews.com/2026/12/14/134973-china-fisa-and-ai-encryption-dominate-jim-himes-interview",
+      "title": "China, FISA and AI Encryption Dominate Jim Himes Interview",
+      "outlet": null,
+      "domain": "chinatechnews.com",
+      "date": "2026-12-13T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0ZUdUZRSlpFNlNkLXZ5eE0tWWkwUFl5MHkzdmxIY3lGZWJZWEZFV1FVZnE3WF9WSjVGLS1lLUtDMlM5eHZ4OWNKaGlkLU0wS2xDbm5TUjFVc0VPTnhtbHFQWjBiNTZMcVFGT0xwdVYyYnp6by1PMHNIbnJZdWZxWk1xZ2RzMGtwalVQMFQtTVVNQVlBQURvVGZIWnNGNnpPSE56Mw?oc=5",
-      "title": "Rep. Jamie Raskin outlines priorities as he prepares to lead House Judiciary Committee",
-      "outlet": "WBAL News Radio",
-      "domain": "wbal.com",
-      "date": "2026-12-14T12:16:28Z",
+      "url": "https://www.chinatechnews.com/2026/12/14/134973-jim-himes-warns-chinas-ai-lead-raises-counterintelligence-and-cybersecurity-risks",
+      "title": "Jim Himes Warns China's AI Lead Raises Counterintelligence and Cybersecurity Risks",
+      "outlet": null,
+      "domain": "chinatechnews.com",
+      "date": "2026-12-13T21:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sMnZ6NEswbVVLQm1hYXQ0MnFkdUZNMkJlbGtxak0wUFFWS2ZUQlRfamZvVUZXVktHWVVRekRfUVZwQThLVU5zV2x2STlhUQ?oc=5",
-      "title": "WATCH: 2026 Election Results and Speeches",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-14T08:00:00Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNVjJ1LXd1SlQ2b1pWM1BfVkN6X3BfYUVuYk1DS0J3ZjU3cFZXVUdHOERwOENtdnhOR1pveXJEMXcyVkd0NUtURElVcDJtbzg3dGZXNTA4OHZ2SEtWT0wtREpIcDh2dmNvYTZLSUNMVDR6TDhXamNYYXozdVpfa0g5dGR4c1dhWDJpM2VkSTBCc3hQQXJCZFBkeERGQ25faXBoRS1mT2IzTjVtUmVEdXctXzExUnhicS1TNVpidGVvS1B4bl8ybWVIVFdrV1VuVVk2WWVTczlfUEtkeW1iMzc3Tm1lVXI1N00wYjhnWFFnQnhWZ0dMN0lNNXdGQzNRZkF2czVUQjdjZnB2cHBnOXdRWkNpQ2RZWXlkMExPcFA0ZGhQR1pLYldkMnJxOEJBMjNOZWlwZUdwekVEb2R6bmVlcXpUTTFzTVU3a0lXNjBYRXk?oc=5",
-      "title": "Democratic Representative Jamie Raskin criticizes FBI Director Kash Patel over two cyber breaches and cuts to the bureau’s cyber workforce: ‘You were partying at Mar-a-Lago’",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-14T05:29:07Z",
+      "url": "https://2paragraphs.com/2026/12/raskin-says-trump-doesnt-own-the-white-house-would-consider-running-for-president-himself/",
+      "title": "Raskin Says Trump \"Doesn't Own the White House\" — Would Consider Running for President Himself",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-13T16:47:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFMwSVFCTzBUekhuWWtqLUVTZl9XbGRSVldUVjVHTllnVWY4NmZVM1dyRi1ZR2xqY29xMU9ZaWhzZFdray1HVF8wQXZMUlE5dkZHUk9aQnNXSGFUUVdVN1RFSms1SHNTOHprTVk0NU94VDBlMEh1T0kzRVVtN1BOdnN1OXBzbFg4YXZXWkI1MDdJOGh4dUpDRXNvVS05NDZXVlpMNVh4VU1BV1V0YmJjNG53?oc=5",
-      "title": "Raskin on 2028 Presidential Run: I Would Look at That if Dems Need Me",
-      "outlet": "Breitbart",
-      "domain": "breitbart.com",
-      "date": "2026-12-14T01:45:52Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWp0VkVrcGdVbkY2aHNYajRiUlBqa0dQUDFkLW5PUy1Cc3hieVRGbDBKa3pXdGVGMDNjQWVHbHlLendUZFAwZzc1SjN0X1Rwb0JFaGJ2cnVKWERSZFI2SExmZ21wUVRpMG9rRU9ZNXBFZloxMU9PSWpQclcyYmNEYw?oc=5",
-      "title": "Jamie Raskin Mocks Trump's Revamped Reflecting Pool With A Truly Slimy Nickname",
-      "outlet": "Yahoo News Singapore",
-      "domain": "sg.news.yahoo.com",
-      "date": "2026-12-14T01:13:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUZMNXBXNFJsWmp2LVpWZkZTQzRNUUdfM2o2WU5HeEUwOHVvdER0SmhLMmR2bUNEd1hoOENoYVFteVh3N21ZS0pmNlZCX1BmTkJTZmpOSTl2YVR5Z3N0MWs3cThRNXYwYmM2ekh0cHZHTGRIWHpHVDBDUmNCZ25sMmpMSXNlWjZWX01iYld0Rll0X2fSAZgBQVVfeXFMTWZ2N1JzNkQ1cGlfYXdUQ1BmZ0c2ZDBDaTJnQUlKMUIzTGwxVVNubFlwaGt2VEQ0U18zWmdvWUEyZ2p3NmJqNHZNUFlJbVRCMVEyWkotQ0Nyb2dvcV9HS09iTDd3TlJxNHBITFFQNlVseVA5bFRMdnBSRER6SzBTbXJRZWtYWHVtR0dEclBGNktCWDdtQWk2YkY?oc=5",
+      "url": "https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731",
       "title": "'This Week' Transcript 12-13-26: Rep. Jamie Raskin, Gina Raimondo & Jamieson Greer",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "outlet": null,
       "domain": "abcnews.com",
-      "date": "2026-12-13T19:54:37Z",
+      "date": "2026-12-13T16:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QY0pxeWEtMG92c1g5RXFFOTd2OGtmelFMTWVEMlNXUE5fa1lIRm00cW1UbjFoMWc1c0I3ZEFpbHlkemoxMTc1VWl2M1ZqUVZXRkREN2MzSFNFREZueUxj0gFcQVVfeXFMUHh5Z0ZqYUtmcmJYX2lSSmI4UWdSek9veE5DeExObDhZejN2QUYtbVphMGJ5U1E3Sk15UUt1RmpFQUVYaUZaTGJ2TnBDWnJocFVYZUQyS2V5QUFVU3Q?oc=5",
-      "title": "Rep. Jamie Raskin on President Trump's D.C. renovations",
-      "outlet": "Modern Ghana",
-      "domain": "modernghana.com",
-      "date": "2026-12-13T17:20:00Z",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-12-poll-just-4-percent-want-congress-to-prioritize-investigating-trump/",
+      "title": "Poll: Just 4 Percent Want Congress to Prioritize Investigating Trump",
+      "outlet": null,
+      "domain": "ktrh.iheart.com",
+      "date": "2026-12-12T15:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnd3MmJlTUJKcTFsMDQ2WXZfbWxKdkVvOF9lRFd2bHdjQnMzZ3o3UjA1RDJCTExZWU1iR29NVzl2YmlXZG5hMGFOTzRYQ2lQbzhWRVhidWQyUm11VWZTdjgyVzJIUDUwbElFVWhUc3gwb0FEd0tuQ3I1MnE4TGR5Q0FERjZRaHhsVXQ4ekNQcXZYRFhYdXB3WWVlWUY1VjA?oc=5",
-      "title": "Transcript: Rep. Jim Himes on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-      "outlet": "CBS News",
-      "domain": "cbsnews.com",
-      "date": "2026-12-13T17:15:00Z",
+      "url": "https://mymotherlode.com/news/national/us-government/11382804/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline.html",
+      "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline",
+      "outlet": null,
+      "domain": "mymotherlode.com",
+      "date": "2026-12-11T13:41:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1VaT3AxdU05c3I4bkF4V2l1V2dwYUYxRDdiaWlBZHZkNFRIMTYxOUZERXdVWHNvbnFlZmktOVVNWHJ3Z0NxaEo2VU9OcjdWWVQ4OXMwX0hUT1cwT1AxcUJRRWZ6MnV1ZjI5SVBvcEk2bEdRajFuWUpXanJxMm1fTzltSWlCb3RpZjdLNjY5SlVEdnhETGk5LUZOd1U3TzZoSkZyaHVhVdIBrAFBVV95cUxNS0prU2MzMEdNRGNFTm1PV1d5ZGw4VERMcjZWM3B5TGUydi1pVU5HLUFVNWR0YzVoaEpRSEFBNzdPa1Nab0RSNGV6ellPc0tzLTJySDJqNVRmSjd5aHQzN1NiUjUzRW5rQXFmdHU4blJxOFgzMXhSNFJBbWFmYzdDNjJkRjVyVFRCSURVNE9IOEJtSlkwWm5QTEVqanNIQmQyWjVyVGxIWERDTlBo?oc=5",
-      "title": "Rep. Jamie Raskin, former Commerce Secretary Gina Raimondo & U.S. Trade Representative Jamieson Greer, Sunday on “This Week” with Co-anchor Jonathan Karl",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-13T08:00:00Z",
+      "url": "https://www.asiaone.com/world/trump-mixes-his-properties-presidency-g20-and-some-decry-bad-optics",
+      "title": "Trump mixes his properties with the presidency for the G20, and some decry 'bad optics'",
+      "outlet": null,
+      "domain": "asiaone.com",
+      "date": "2026-12-11T12:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0ZfOGhrakhxMTR5ZFdYSExGMTJDX2tvYVJfcENpcHl1YWdMVHA4UGR5eW43UWY1aDdhemZPc0wxTU14UmNkT01RVUxGVXlWWjZuUlpfRnFZcUlRSF9iT2JiUDVXY1ROdTdCdjZtVXpKUS1xOVh3alB3bHA3eWdGX0tzRGNDWlZLX3M4dzNCUnhsMnFwNU81Uml2Y2ZkYWQxTGl3NHN1VFJNRnJadXpKRll3QWpycXJj?oc=5",
-      "title": "ShinyHunters FBI Breach Hit 100,000+ People; Congressman Alleges Cover-Up on Second Attack",
-      "outlet": "news.lavx.hu",
-      "domain": "news.lavx.hu",
-      "date": "2026-12-12T02:40:32Z",
+      "url": "https://www.thedailynewsonline.com/news/fbi-hack-exposed-data-on-agents-judges-white-house-staff/article_d824a288-251f-4dd0-81fe-f1b751929696.html",
+      "title": "FBI hack exposed data on agents, judges, White House staff",
+      "outlet": null,
+      "domain": "thedailynewsonline.com",
+      "date": "2026-12-10T19:44:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWFlaUhWRmRlWkNrN3Rfd2xaRVluZjlfbUNfUXNqYkxya290SHBGMXk5aGo5eGtxM040b0tDdXdqZjRGelBIaGhNYlhHWGEtZUh0YTNqc1hkV3ByanpoaTYtckQ1cmJfTFpoYWFqN08xc2EtS2hvMnpSRk5oN09LUlZDV2VMQXp4REhTMG9aYnB4N1lVdVpKVG92M3g2dDFTOHZkRVY5SG5KS3hZMEVzS1VyUXhIQmdEaS10cTItT09IY0Vsc3RUMGwyZWU4dw?oc=5",
-      "title": "Trump mixes his properties with the presidency for the G20, and some decry ‘bad optics’",
-      "outlet": "The Straits Times",
-      "domain": "straitstimes.com",
-      "date": "2026-12-11T13:58:00Z",
+      "url": "https://www.thehindu.com/sci-tech/technology/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/article71802611.ece",
+      "title": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+      "outlet": null,
+      "domain": "thehindu.com",
+      "date": "2026-12-10T12:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTFPYkJzaDIyRU1jclJaTDFlb0R1SHlINnFHYnhxYzhjcTZPcEFMOEhIUUVOVWtRTFU5YVVickZyekRmZV8wZktWODN2QkN1VnlvaHNmUkNMOGRsSGdKdG15aWlRdlA0S2Z5X0VOaDljR1hGVk56dDNvNWY2TDJKNl9xTGdrY0JIOXlaZzFvd1plM0pKallZbkJ0SXN2UEVWQmI4aENITjBYemM?oc=5",
-      "title": "Keystone Kash Told to Testify Over Shocking Cover-Up Claim",
-      "outlet": "The Daily Beast",
-      "domain": "thedailybeast.com",
-      "date": "2026-12-11T13:19:04Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+      "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-09T22:38:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2ZqOWZhSWc4RmpTZmlwTGZkQnBlQnJLVkJmc3FYXy1KdHBfS19tX0VtYWF6Zm5vdXExaERHci1YaGo1VmxFQVBENTh2R2xJY2tnRENaWDd3S0JyT2d0LXdhNWJhMjYtcnY5N0N2UlRkM1JyQ1FPVHBseEpJSnNPWS1rVUNPMVVMUnVoOTFFeUFHem8zY09OMUZrSnhQa01YakpaVkEzZGJYdw?oc=5",
-      "title": "ShinyHunters’ FBI Hack Hit More Than 100,000, Including Judges: Lawmaker",
-      "outlet": "WhoWhatWhy",
-      "domain": "whowhatwhy.org",
-      "date": "2026-12-11T12:04:15Z",
+      "url": "https://www.wrkf.org/2026-12-09/meta-is-ending-its-use-of-ndas-for-data-center-projects-what-does-that-mean-for-louisiana",
+      "title": "Meta is ending its use of NDAs for data center projects. What does that mean for Louisiana?",
+      "outlet": null,
+      "domain": "wrkf.org",
+      "date": "2026-12-09T18:41:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQajZ5eVVPRDlleEdLckN3b01ZbU51Wmk3NUM1eVZVaklUSkpiNzVwRUhYY3VGQkR5R0tXd1VheHV5Nl9lQkszT2RqVVBaOUp0eDZyUmFBRTFRUXBRSVNIYnJDcWt4eWE4dHUwc0tIRlVVQVFUUHRvTWlIUVZBR09UVjNlMHhFRWNYaHY3TFk5ekRCYzVQYTZmMkVlemFaNmJzamFZa0hNNGlUWFFJYlZKZk5UcFQ3a2cyeWpDMzBfREFNa0hVbURzRU1rZw?oc=5",
-      "title": "Hacking group stole data on over 100K people in FBI attack — including White House staff: US rep",
-      "outlet": "New York Post",
+      "url": "https://politicalwire.com/2026/12/09/raskin-targets-trump-medias-nuclear-fusion-deal/",
+      "title": "Raskin Targets Trump Media's Nuclear Fusion Deal",
+      "outlet": null,
+      "domain": "politicalwire.com",
+      "date": "2026-12-09T17:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://townhall.com/news/jeff-charles/2026/12/09/al-greens-at-it-again-and-even-his-own-party-is-sick-of-him-n2687755",
+      "title": "Jeffries and Raskin Abandon Al Green as His Impeachment Stunt Heads to Vote",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-09T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thejournal.ie/readme/don-jnr-7252204-Dec2026/",
+      "title": "Trump's heir apparent: Don Jr's business empire is wobbling, but he still has political ambitions",
+      "outlet": null,
+      "domain": "thejournal.ie",
+      "date": "2026-12-08T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/08/laurel-lee-to-replace-jim-jordan-as-top-judiciary-republican",
+      "title": "Laurel Lee to replace Jim Jordan as top Judiciary Republican",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-08T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/07/democrat-sen-chris-van-hollen-warns-of-withholding-commerce-department-funding-over-nvidia-scandal/",
+      "title": "Van Hollen Prepared to Withhold Commerce Funding over Nvidia Scandal",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-07T19:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://patriotpost.us/opinion/1003448-the-leftist-disdain-for-the-rule-of-law-and-our-representative-democracy",
+      "title": "The Leftist Disdain for the Rule of Law and Our Representative Democracy",
+      "outlet": null,
+      "domain": "patriotpost.us",
+      "date": "2026-12-07T05:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wcbm.com/national-headline/raskin-and-blumenthal-fire-the-first-shot-of-the-democrat-investigation-wars/",
+      "title": "Raskin and Blumenthal Fire the First Shot of the Democrat Investigation Wars",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-07T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.columbian.com/news/2026/dec/06/democrats-accuse-trump-of-witness-intimidation-to-stymie-probes/",
+      "title": "Democrats accuse Trump of witness intimidation to stymie probes",
+      "outlet": null,
+      "domain": "columbian.com",
+      "date": "2026-12-06T23:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latintimes.com/house-democrats-dhs-ice-detainee-death-reviews-602289",
+      "title": "House Democrats Demand Signal Messages and Unredacted Reports Over 62 ICE Detention Deaths",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-06T18:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://bradblog.com/?p=21464",
+      "title": "President at Center of Worst Espionage Scandal Since Atomic Spy Case",
+      "outlet": null,
+      "domain": "bradblog.com",
+      "date": "2026-12-05T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.naturalnews.com/2026-12-05-google-searches-gun-purchase-reach-covid-highs.html",
+      "title": "Google Searches for \"Buy a Gun\" Reach COVID-Era Highs as Democrats Shift to Firearm Legislation",
+      "outlet": "NaturalNews.com",
+      "domain": "naturalnews.com",
+      "date": "2026-12-05T13:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texastribune.org/2026/12/04/texas-lance-gooden-house-ethics-probe-resolved/",
+      "title": "House Ethics Committee closes Lance Gooden travel spending probe",
+      "outlet": null,
+      "domain": "texastribune.org",
+      "date": "2026-12-04T22:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.themarysue.com/ahead-of-democrats-taking-control-of-congress-state-department-sees-record-number-of-resignations-and-retirements-among-senior-officials/",
+      "title": "How many people have left the State Department recently?",
+      "outlet": null,
+      "domain": "themarysue.com",
+      "date": "2026-12-04T21:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.el-balad.com/17072259",
+      "title": "Donald Trump Contractor Executive Order Legality: Raskin, Blumenthal warn of RICO injunction",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-04T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://redstate.com/nick-arama/2026/12/03/jamie-raskins-second-amendment-take-n2210092",
+      "title": "Jamie Raskin Tops Off Dems' Bad Second Amendment Statements With a Real Turkey of a Take",
+      "outlet": null,
+      "domain": "redstate.com",
+      "date": "2026-12-03T23:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://abc7chicago.com/story/ice-loosened-training-standards-thousands-officers-internal-watchdog-finds/20114266/",
+      "title": "ICE loosened training standards for thousands of officers, internal watchdog finds",
+      "outlet": null,
+      "domain": "abc7chicago.com",
+      "date": "2026-12-03T21:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.jpost.com/international/article-917131",
+      "title": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-03T16:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cedarnews.net/newstasks/1230879/ranking-members-raskin-jayapal-demand-answers-record/",
+      "title": "Ranking Members Raskin and Jayapal Demand Answers on Record ICE Detention Deaths, Recklessly Negligent Agent Hiring, and Shady $244 Million No-Bid Contract to Trump-Connected Group With No Experience Providing Legal Services to Unaccompanied Kids - Congresswoman Pramila Jayapal",
+      "outlet": null,
+      "domain": "cedarnews.net",
+      "date": "2026-12-03T14:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cubaheadlines.com/articles/347161",
+      "title": "Trump Media Faces Financial Collapse and Legal Scrutiny Amid Plummeting Stock Prices",
+      "outlet": null,
+      "domain": "cubaheadlines.com",
+      "date": "2026-12-02T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/raw-investigates/trump-impeachment-2678585367/",
+      "title": "Key to firing Trump found hidden in basic employment law: attorney",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-02T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/01/us-news/house-passes-second-epstein-files-bill-brought-by-massie-as-enforcement-mechanism/",
+      "title": "House passes second Jeffrey Epstein files bill brought by Rep. Thomas Massie",
+      "outlet": null,
       "domain": "nypost.com",
-      "date": "2026-12-11T00:12:09Z",
+      "date": "2026-12-01T23:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2RKZF8wMndkb1JpT3R5RGplaDB4SHpNLWFnSm55dUp0VXNfMU0yNW1fWXFTYXVjcG1ZQ0V5bXBFQlNtMWpkUmtxSUtsd0JhMVR5V3NEUUtnRDdyRUpFNWp0Tzh4SFRjOEo2X2VqNVZEcmNXcVBWZVBnVjBsa3ZjeWh6WUhmWTFMNzQ5elVtSmlFX0dDend0R2dJTG8?oc=5",
-      "title": "Inside Jamie Raskin's Plan To Investigate Trumpworld and The Oligarchs",
-      "outlet": "The Lever",
-      "domain": "levernews.com",
-      "date": "2026-12-10T23:00:07Z",
+      "url": "https://dailycaller.com/2026/12/01/house-republicans-environmental-law-institute-climate-judiciary-project-judges-issa-toth-williams/",
+      "title": "Red State Takes Aim At Green Group Over Judge Training In Climate Cases",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-01T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWFlZU8xMmNsVm8yVFZHRnZIS0hqX2x0MFZvOEJFYzdXTHdtRWFfNlRtTW5yaFRNMHgyd0w5WngzQ2c3RkdTTEQxNGpZcWtDdHk1QVFlYklkeWM0d3h3SmhlTUtqS05jbm53MnR0aEdTMzRXSk5KVHdsZU0zYXhIUkE3bzBSMjdoeDRXUDJaSi02NTNXSndjR2pyQm9TWFB4cnhydjN5Q0FLOEk2QUwxamYzYmxIX1c0bWc?oc=5",
-      "title": "FBI Hacks Expose Data Of 100,000 People As Maryland Rep. Raskin Demands Answers From Kash Patel",
-      "outlet": "Tampa Free Press",
-      "domain": "tampafp.com",
-      "date": "2026-12-10T18:47:41Z",
+      "url": "http://www.rollcall.com/2026/11/30/supreme-court-ar-15-case-congress",
+      "title": "What the Supreme Court's big AR-15 case could mean for Congress",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-11-30T23:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOWxac05SN3pJY2psa3NSTDB6eUZTblpQblJmRFpOY3FUd0wxZVpfM0ltWHI3TkZERl80TWtRWmlyVVA5Q2F2MnloMlJ0X2NoSnNzc0t4TVpscnBUeUxkRmRTWGVBWndOMm5rQUtIbHNTeHJ3V0dGbldKanJjWFFlSTRn?oc=5",
-      "title": "Kash Patel Accused of Ordering a Cover-Up After FBI Database Hack",
-      "outlet": "AOL.ca",
-      "domain": "aol.ca",
-      "date": "2026-12-10T16:12:29Z",
+      "url": "https://abovethelaw.com/2026/11/legal-ethics-roundup-martin-loses-ethics-bid-doj-corruption-prosecutions-in-peril-ai-hallucination-lawyer-suspension-creative-court-filings-alito-v-raskin-ca-lawyer-misconduct-surge-mor/",
+      "title": "Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge & More",
+      "outlet": null,
+      "domain": "abovethelaw.com",
+      "date": "2026-11-30T17:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GaGFCYk91dGZoXzVtM1R1R25qeks4ZUFuTXM1R09pUkE2S2ZHdnA3eFgyc3hxS2FBYWNZT1BZZnloaWVtYUstQkdINjRwRmhWaVdIZGxmNTlKT1ZQMmZ2Q3huNmRwREJwb3IzcTdZYng1RDVabTNlMW9HLWFhQQ?oc=5",
-      "title": "Mike Johnson Secretly Plans to Jump Ship",
-      "outlet": "The New Republic",
-      "domain": "newrepublic.com",
-      "date": "2026-12-10T15:36:27Z",
+      "url": "https://highlandcountypress.com/opinions/burning-down-house",
+      "title": "Burning down the house",
+      "outlet": "The Highland County Press",
+      "domain": "highlandcountypress.com",
+      "date": "2026-11-30T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0JSN2FPak04YnVCOUtoSHRLeExhLWdnWmNtWWMydGZWV0piRnVvZHlITUN4NFlhWHlTeEhhWjlGMkJFcFNfRDVpdmlNZGRTWnV1ckl3S0d4ZWRmNXNNMndzUUxIZnE5d1JmQU8yODBpekJuVjhCVGp5UFJjZjZtbXQwdEVwNVhhbVNmUDd3?oc=5",
-      "title": "Kash Patel Accused of Massive Cover-Up After FBI’s Third Hack",
-      "outlet": "The New Republic",
-      "domain": "newrepublic.com",
-      "date": "2026-12-10T14:54:00Z",
+      "url": "https://www.renewamerica.com/columns/kincaid/261130",
+      "title": "At a crossroads between Trump and tyranny",
+      "outlet": null,
+      "domain": "renewamerica.com",
+      "date": "2026-11-29T21:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/raw-investigates/trump-subpoenas-2678512677/",
+      "title": "Trump's vow to defy the law detonates if Congress pulls this trigger",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-11-29T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

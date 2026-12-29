@@ -1,26 +1,16 @@
 {
   "id": "G000559",
   "name": "John Garamendi",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "John Garamendi",
-    "gdelt": "\"John Garamendi\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"John Garamendi\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"John Garamendi\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:15:34Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22John+Garamendi%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22John+Garamendi%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22John+Garamendi%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22John+Garamendi%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,358 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/G000559.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/G000559.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSnZTN2xPQlo3aWRuNVRYVVU2R1Y2UFhrZFAyYnhfSG1VT015WU5qX3ZyTzJHb2dUMnYtS2Z2U1J5NmtwRVhTQ0Y3bTc2X3Aza004MmYwcG5xZjVVeDctUUk4ckppOXNuVVpLak8xcGZIdldFSHZzZjlQVmY3bTZOcmJjemEzMVQ0OE1WdFhUMXVDMW1rMjZadDRVel9qMUEyNjA4V25WbFcyd0tiX2RhR094YklaZGs1cXR6SUJvVGZ6VHJmZ0ZacmRya3drdm1ldzk4SWJOdzBWZUMzaTItRmtYR0ZtaUh5Q0RMRnZtRFBHMWVQMUxOYUs0YU00S0V6T3E1U3F0cGFOVVpzcVM0THk3SFdEX0VheVF0Y3U4YXNqYmJzQTZ3cTRUMmFyTWlSZlk5OXpfQjhZS2JYZUN2NA?oc=5",
-      "title": "Democratic Representative John Garamendi vows to strip funding for Donald Trump's proposed battleships",
-      "outlet": "Wonderwall",
-      "domain": "wonderwall.com",
-      "date": "2026-12-20T19:10:00Z",
+      "url": "https://www.nbcbayarea.com/news/local/trump-defends-cuba-strike-bay-area-reaction/4196440/",
+      "title": "Bay Area Congress members react to strikes on Cuba",
+      "outlet": "NBC Bay Area",
+      "domain": "nbcbayarea.com",
+      "date": "2026-12-28T19:33:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNVFRVWFNUa1hKWkhqeGZmbTI4UEZ6SlluLTRsT214V0FNeWVXMkJ2aWwtZ3RDcXdDeU44YjNnTVN2OTNSMGVsT3FTTXJVTkc1d2djamZrNWw1LU1OVVdfVXFUZ0QwQTd2azVGd0x1MC1IWjR0UjhKQTBMbFctS2tHTkx6dG9QOHQyUDBIWjNuZlRFQzhlLUo0S1RLYzA1VTZRTU0wRzA1WDR3SDVDTXlDOTgzM21RVEt0WGhYd1licTJKdXR2OGpzRnRvTVkxZkZDSDZjVGg1M3BqSXg3SDlhcEY5YmpmSzFfS2tnaDVETk1ZZE5WSG1YY1dkTl9kcEdiOERhOVpLbnFUMm4tdE1rQ3VSYw?oc=5",
+      "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+      "title": "Lawmakers join effort to reject Trump administration's attack on coastal states",
+      "outlet": "News",
+      "domain": "thenewsguard.com",
+      "date": "2026-12-26T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://radaronline.com/p/pete-hegseth-orders-pentagon-to-help-ice-in-deportation-of-immigrants-as-800-flight-mission-hours-approved-to-transfer-migrants/",
+      "title": "Hegseth Authorizes Pentagon Flights for ICE Deportations in Fiscal 2027",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-25T13:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ocregister.com/2026/12/23/should-college-students-earn-federal-money-for-nonpartisan-election-work-some-california-lawmakers-think-so/",
+      "title": "Should college students earn federal money for nonpartisan election work? Some California lawmakers think so",
+      "outlet": null,
+      "domain": "ocregister.com",
+      "date": "2026-12-23T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailyrepublic.com/news/solano-county-specialty-growers-will-benefit-from-farm-bill/article_4543df09-bf50-4585-be5d-3fbd0ae1fd3d.html",
+      "title": "Solano County specialty growers will benefit from Farm Bill",
+      "outlet": null,
+      "domain": "dailyrepublic.com",
+      "date": "2026-12-23T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kpcw.org/npr-news/2026-12-23/trump-upended-education-in-america-what-can-a-new-congress-do-about-it",
+      "title": "Trump upended education in America. What can a new Congress do about it?",
+      "outlet": null,
+      "domain": "kpcw.org",
+      "date": "2026-12-23T05:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nuclear-news.net/2026/12/22/2-a-lawsuit-forces-release-of-doe-study-nnsa-has-no-overarching-management-of-its-plutonium-pit-production-mission/",
+      "title": "Lawsuit Forces Release of DOE Study: NNSA Has No \"Overarching\" Management of its Plutonium Pit Production Mission « nuclear-news",
+      "outlet": null,
+      "domain": "nuclear-news.net",
+      "date": "2026-12-22T05:18:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
+      "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+      "outlet": null,
+      "domain": "gcaptain.com",
+      "date": "2026-12-21T21:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wdov.iheart.com/content/2026-12-17-house-fails-to-pass-national-defense-bill-breaking-65-year-streak/",
+      "title": "House Fails To Pass National Defense Bill, Breaking 65-Year Streak",
+      "outlet": null,
+      "domain": "wdov.iheart.com",
+      "date": "2026-12-17T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wtov9.com/news/nation-world/democrats-prepare-changes-to-defense-policy-bill-as-republican-version-stalls-national-defense-authorization-act-congress-iran-war-rrt",
       "title": "Democrats prepare changes to defense policy bill as Republican version stalls",
-      "outlet": "The National News Desk",
-      "domain": "thenationaldesk.com",
-      "date": "2026-12-17T16:43:54Z",
+      "outlet": null,
+      "domain": "wtov9.com",
+      "date": "2026-12-17T16:43:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaWZQM0NTWnZpYk5ud3RZVDhQb1hacUFQSmFoTFphVUk3MTVIcHdldFhsejdxRWpKY0trRWZ2TEFySlRvM1FqVG91NDIyTEI4eGZ4N201MnRfVUQwWmNPMmlxSVZ3dERZY2xSQXM5Q3A5RjN3OUpJckRhQmNERG5tdlREa2hYam1YNkZkcmtULTEzdjFHR0hrR3NrSTFLWFNtenlkV1IwSDRDaXZMdUVZQV9MT1I4MmRMUmVKbkx3?oc=5",
-      "title": "Trump’s must-pass bill is ‘as dead as fried chicken’: GOP senator",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T21:39:41Z",
+      "url": "https://krcrtv.com/news/nation-world/democrats-prepare-changes-to-defense-policy-bill-as-republican-version-stalls-national-defense-authorization-act-congress-iran-war-rrt",
+      "title": "Redding Chico Eureka",
+      "outlet": null,
+      "domain": "krcrtv.com",
+      "date": "2026-12-17T16:43:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS2xKb2lUTU9lWFVmbjJ2ME1xRjd4ZTJmemxnckhXYjJpRTU1LWtEY1NrRTNQOE14S1dUSENiQXVrR1hBRzNQcF9DcnBSUENmNVVzZDhqQlN6cUR6eDBodVpTc2ZtQ1Q0TzZpNEdoR1RnV3pqREJGUHJWRkIwcmlyRjM2N0ZkTU9QYWxIY3QzM1VTeUU?oc=5",
-      "title": "Garamendi votes yes on Bipartisan Farm Bill",
-      "outlet": "Vallejo Times Herald",
+      "url": "https://www.theepochtimes.com/us/house-rejects-1-15-trillion-defense-policy-bill-6138098",
+      "title": "House Rejects $1.15 Trillion Defense Policy Bill",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-17T06:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bangordailynews.com/2026/12/17/politics/washington/national-defense-authorization-act-maine-joam40zk0w/",
+      "title": "What failure to pass crucial defense bill could mean for Maine",
+      "outlet": null,
+      "domain": "bangordailynews.com",
+      "date": "2026-12-17T06:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://maritime-executive.com/article/congress-may-not-pass-ndaa-before-year-s-end-teeing-up-cuts-next-year",
+      "title": "Congress May Not Pass NDAA Before Year's End, Teeing Up Cuts Next Year",
+      "outlet": null,
+      "domain": "maritime-executive.com",
+      "date": "2026-12-17T02:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/annual-defense-policy-bill-trump/",
+      "title": "Trump's must-pass bill is 'as dead as fried chicken': GOP senator",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesheraldonline.com/2026/12/16/watch-me-grow-inc-hoping-for-community-to-bring-gifts-at-thursday-toy-drive-concert/",
+      "title": "Watch Me Grow, Inc. hoping for community to bring gifts at Thursday toy drive, concert",
+      "outlet": null,
       "domain": "timesheraldonline.com",
-      "date": "2026-12-12T20:43:28Z",
+      "date": "2026-12-16T22:26:00Z",
+      "video": true,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://napavalleyregister.com/news/mare-island-ice-immigration-enforcement/article_51c2fed3-74a3-4af4-b210-c822667af42a.html",
+      "title": "Officials probe possible ICE operations base on Mare Island",
+      "outlet": null,
+      "domain": "napavalleyregister.com",
+      "date": "2026-12-16T19:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcbayarea.com/news/local/vallejo-mare-island-ice-operations-base/4192040/",
+      "title": "Vallejo investigating possible ICE operations base on Mare Island",
+      "outlet": "NBC Bay Area",
+      "domain": "nbcbayarea.com",
+      "date": "2026-12-16T19:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://eastbayexpress.com/rocio-hernandez-champions-childrens-health-and-well-being/",
+      "title": "Rocio Hernández champions children's health and well-being",
+      "outlet": null,
+      "domain": "eastbayexpress.com",
+      "date": "2026-12-16T00:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesheraldonline.com/2026/12/15/north-bay-rapid-response-demands-oversight-concerning-ice-presence-on-mare-island/",
+      "title": "North Bay Rapid Response demands oversight concerning ICE presence on Mare Island",
+      "outlet": null,
+      "domain": "timesheraldonline.com",
+      "date": "2026-12-15T23:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesheraldonline.com/2026/12/12/garamendi-votes-yes-on-bipartisan-farm-bill/",
+      "title": "Garamendi votes yes on Bipartisan Farm Bill",
+      "outlet": null,
+      "domain": "timesheraldonline.com",
+      "date": "2026-12-12T20:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+      "title": "Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more",
+      "outlet": null,
+      "domain": "defenseone.com",
+      "date": "2026-12-10T05:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://haitiantimes.com/2026/12/09/new-bill-proposes-to-make-immigration-deportation-orders-expire-after-10-years/",
+      "title": "New bill proposes to make immigration deportation orders dated 10 years expire",
+      "outlet": null,
+      "domain": "haitiantimes.com",
+      "date": "2026-12-09T20:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kcra.com/article/jensen-huang-nvidia-ceo-testimony-john-garamendi/74633828",
+      "title": "California congressman reflects on Jensen Huang testimony",
+      "outlet": null,
+      "domain": "kcra.com",
+      "date": "2026-12-08T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailydemocrat.com/2026/12/05/yolo-county-secures-16-4-million-to-improve-bicycle-and-pedestrian-safety-in-winters/",
+      "title": "Yolo County secures $16.4 million to improve bicycle and pedestrian safety in Winters",
+      "outlet": null,
+      "domain": "dailydemocrat.com",
+      "date": "2026-12-05T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://pjmedia.com/matt-margolis/2026/12/03/trump-and-jeffries-talk-immigration-healthcare-oh-boy-n4960009",
+      "title": "Trump and Jeffries Talk Immigration and Healthcare: Oh, Boy",
+      "outlet": null,
+      "domain": "pjmedia.com",
+      "date": "2026-12-04T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesheraldonline.com/2026/12/02/garamendi-condemns-ice-activity-in-solano-county/",
+      "title": "Garamendi condemns ICE activity in Solano County",
+      "outlet": null,
+      "domain": "timesheraldonline.com",
+      "date": "2026-12-02T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.samoanews.com/local-news/bipartisan-bill-honor-deceased-peace-corps-volunteers-and-staff-introduced-us-house",
+      "title": "Bipartisan bill to honor deceased Peace Corps volunteers and staff introduced in U.S. House",
+      "outlet": null,
+      "domain": "samoanews.com",
+      "date": "2026-12-02T18:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.armscontrol.org/act/2026-12/news/us-midterm-elections-augur-oversight-shift",
+      "title": "U.S. Midterm Elections Augur Oversight Shift",
+      "outlet": null,
+      "domain": "armscontrol.org",
+      "date": "2026-12-01T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesheraldonline.com/2026/11/30/vallejo-mayor-sorce-recent-ice-activity-abhorrent-behavior/",
+      "title": "Vallejo Mayor Sorce: Recent ICE activity 'abhorrent behavior'",
+      "outlet": "Times Herald Online",
+      "domain": "timesheraldonline.com",
+      "date": "2026-11-30T23:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/epstein-files-act-faces-new-vote-full-list-of-sponsors-12779818",
+      "title": "Epstein Files Act Faces New Vote: Full List of Sponsors",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-11-30T19:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://indiawest.com/garamendi-introduces-deportation-bill-inspired-by-cas-harjit-kaur/",
+      "title": "Harjit Kaur Case Inspires Protect Our Neighbors Act",
+      "outlet": null,
+      "domain": "indiawest.com",
+      "date": "2026-11-30T16:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

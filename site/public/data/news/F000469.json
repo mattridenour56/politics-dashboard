@@ -1,26 +1,16 @@
 {
   "id": "F000469",
   "name": "Russ Fulcher",
-  "generated": "2026-12-28T19:07:02Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Russ Fulcher",
-    "gdelt": "\"Russ Fulcher\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Russ Fulcher\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Russ Fulcher\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:07:02Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Russ+Fulcher%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Russ+Fulcher%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Russ+Fulcher%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Russ+Fulcher%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,94 +23,83 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/F000469.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/F000469.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSkxWbUo1d1FDM1VXSFd4eHo2SHVIWnlaN3l6bHBESFl2SW9VN09qQlRTM0pJUmoydE1iMFBGcWprNWlGd0xkMXl1dUxxS2JEWTZMalVzX2FqU092QkJvY1hvSkJ0dUNNdjB6cW52YmVEVy1hajBHRExmTlV0VTdBVXBqZWtZMmYtQUtsaXpzdloyeTQxMVp6SnkzT2pRTmw3cTRiWnE2Rlp4ellHeTVlbktRUkVnVmtJU25XYm5hVmczMHdJWGNSRQ?oc=5",
-      "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 20th-24th, 2026)",
-      "outlet": "Northwest Progressive Institute",
-      "domain": "nwprogressive.org",
-      "date": "2026-12-27T15:30:00Z",
+      "url": "https://www.spokesman.com/stories/2026/dec/24/new-farm-bill-brings-changes-for-idaho-farms-snap/",
+      "title": "New farm bill brings changes for Idaho farms, SNAP",
+      "outlet": null,
+      "domain": "spokesman.com",
+      "date": "2026-12-22T23:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kMWpPZzM5SDh5cUxGNEJlenRLSXFQN1M2OVcyUDVWN3pOVktYLThla0UxdzJTOW5UZUhRQ2czSGhzc2IwYW5xanh0dzRQSmsyZ25nX2FmalIzQlBCRktOb2pwdXhidVozSXN6bE9XZzN2TU1fa09Yd1hRbjZrUQ?oc=5",
-      "title": "Gray Succeeds Hageman as Wyoming Retains Republican House Seat",
-      "outlet": "Legis1",
-      "domain": "legis1.com",
-      "date": "2026-12-23T17:45:09Z",
+      "url": "https://www.ktvb.com/article/news/local/idaho/nampa-unanimously-passes-moratorium-new-drone-facilities-after-hours-public-comment/277-002a1ddc-f31d-428c-a7b1-7beb18100040",
+      "title": "Nampa unanimously passes moratorium on new drone facilities, after hours of public comment",
+      "outlet": null,
+      "domain": "ktvb.com",
+      "date": "2026-12-22T05:51:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEhnNXRkYjQ5eXk3bk14QVJBTzJxaEw1cnRxa3NEMzR0SnEwVHhRSnJra3VIUjBIdF9UZm9VNUFVOVEzUnEtaThIZ1JWVDBzNFZSbjBRZi1FOW5hdWJ6Ul93eGhSb2k3cXRMdFhqdEJPOF9YbXZ4YXZHYndwVDlhUEUzTUJ6M0tQdG9VTGkwb3lNdHlRdWhOXzRYLW1sM096YW5Qb0Z0RzdrMzdreHFLaGFVSV9CTWFWN1d5aE9TUEo0dw?oc=5",
-      "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 14th-18th)",
-      "outlet": "Northwest Progressive Institute",
-      "domain": "nwprogressive.org",
-      "date": "2026-12-20T15:30:00Z",
+      "url": "https://www.kxly.com/news/washington-idaho-representatives-vote-to-override-trumps-veto-of-epstein-transparency-bill/article_d175c06d-20f2-472d-a22c-a2191476d21f.html",
+      "title": "Washington, Idaho representatives vote to override Trump's veto of Epstein transparency bill",
+      "outlet": null,
+      "domain": "kxly.com",
+      "date": "2026-12-17T19:55:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnJ1bmplbmlTdW0ydG4ybzlqT0RoREZxRzBrYWhTeVdpNDI4M2c1WmhJekdtTEwtLTJxLTV4UU1KMGhtTlJaLXY3S19HNGUzcGRxQ1B3OTNGeU41dzhXRUJYbHZmY2xPZXgxN1JLeU05TWlxRllqTFBCUWlRRGpBODdqSzRsY2VrNGJvNV9LNA?oc=5",
-      "title": "OPINION: You can ignore Utah’s Mike Lee at your peril",
-      "outlet": "The Lewiston Tribune",
-      "domain": "lmtribune.com",
-      "date": "2026-12-20T08:07:24Z",
+      "url": "https://natlawreview.com/article/federal-bill-would-preempt-wiretap-claims-tied-digital-commerce",
+      "title": "New Federal Bill Would End Wave of Litigation Against Consumer We",
+      "outlet": null,
+      "domain": "natlawreview.com",
+      "date": "2026-12-09T21:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTlxd2dycHNoSnFtNEVjOXF0NEt3RTh5Q1h6TkNVU3JoUUxNM01EeERiUDBwUmtLT3JBU2NuSWlybUR3c05CRUxFWkVQd2NXWFZ1eTl2eEhpVm9Wdm54dmxjS1hrc1FPdmQtTndpc3F3TWt0eER5YlN1WXk5QkZqeXdFRUlOcUdH?oc=5",
-      "title": "Farm Bill heads toward the Senate floor as Mountain West Republicans split",
-      "outlet": "Deseret News",
-      "domain": "deseret.com",
-      "date": "2026-12-16T11:00:00Z",
+      "url": "https://natlawreview.com/article/congress-takes-aim-cipa-wiretap-litigation",
+      "title": "HR 1023 Would Bar Wiretap Claims from Commercial Digital Activiti",
+      "outlet": null,
+      "domain": "natlawreview.com",
+      "date": "2026-12-07T20:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFFOTHRmWHFvQUU1bE44TzZmaGlETGZHZjFxLXNyYlJFd2RXb01lVXpEcnEyUFdibW1rNmdFQkZyTHZOenJWd19NY08yU0ttcHZ1R3dpM3B2enZxQkNOQnp6LVV3M0o4bkF6OHd5Q0Z3V1otbXBMVE1XNUdRdzlER3hTM3JNMDM4eEg3dXEwUkluRjlsMTdoRXVxbkRmNnRCWm9JaDFRcnN1dw?oc=5",
-      "title": "Rep. Pat Harrigan on Congressional News of the Day",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-15T13:59:03Z",
-      "video": true,
+      "url": "http://www.rexburgstandardjournal.com/news/local/idaho-lights-up-the-capitol-gem-states-christmas-tree-glows-in-washington/article_29d0eb16-a00c-4c23-a24a-805c99c5df1d.html",
+      "title": "Idaho lights up the Capitol: Gem State's Christmas tree glows in Washington",
+      "outlet": null,
+      "domain": "rexburgstandardjournal.com",
+      "date": "2026-12-07T03:04:00Z",
+      "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcjJRMERsMFVmQWsxUjFnZXhnQUl2TjlmUWpyb2FYUWdoRWtoUnV6V3AyZEFHb0xxWThxRDJfZWcwcWN2TVlVVzhpN1c3d0FxUkdhLU5Ka0h4R1BHaVkwQXZTZnJBWXhYODNGMEY4a1VldTBoclBHalZWN0pkZWd6S2FteC1wSGdpa2c4WWxYVDVJUUNwM3BacDlVc1llU0pyODlQeVdRZXNkemwzWFNTOERGQTZJanV0Z1Q2WEdJWjFjY0xKa0hxWVpFNjJlclBEQjNvRl9zeUcwOUJBTFJITGFHV2FfNFotUlRVS3FUSGVIallrYklF?oc=5",
-      "title": "Rep. Fulcher, conservation group raise separate concerns as Farm Bill advances",
-      "outlet": "Idaho Press",
-      "domain": "idahopress.com",
-      "date": "2026-12-15T01:20:00Z",
+      "url": "https://nwlaborpress.org/2026/12/lame-duck-congress-passes-permitting-reform/",
+      "title": "Lame duck Congress passes permitting reform",
+      "outlet": null,
+      "domain": "nwlaborpress.org",
+      "date": "2026-12-03T18:04:00Z",
       "video": false,
       "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSC11YmV5T0NPbTc5TTVyYS1WMU52NXdhWTh2ZXV0VGhYa0dSVDlyMjAwa19DbWN2RGFjVTZtR0xsSlh5aUQ4T25mbHo3RG1qLXhkOThsdHl5VHZ6VkFJVlNmMVg1eXE5cGE1ZDVVZzRKSTJFQ19BRDVKM3VXTW1JY2I0czFXOFk2T3BtNkxYd1JxbGp2SERlajZ3UXRhZXhxN0Z1ck1RUFZHMXZySU1feDFEcjhmeE9OTGdOTnVTcm9Qbm8?oc=5",
-      "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 7th-11th)",
-      "outlet": "Northwest Progressive Institute",
-      "domain": "nwprogressive.org",
-      "date": "2026-12-13T15:30:00Z",
-      "video": false,
-      "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

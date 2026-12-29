@@ -1,26 +1,16 @@
 {
   "id": "B001300",
   "name": "Nanette Diaz Barragán",
-  "generated": "2026-12-26T15:30:01Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Nanette Barragán",
-    "gdelt": "\"Nanette Barragán\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Nanette Barragán\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Nanette Barragán\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:30:01Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Nanette+Barrag%C3%A1n%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Nanette+Barrag%C3%A1n%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Nanette+Barrag%C3%A1n%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Nanette+Barrag%C3%A1n%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,29 +23,6 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001300.json (written by the Phase 7 Claude task; absent until then)",
-  "items": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3RTR09ELWtWeVdoRWRuV3ozcTludTJqcGo4RTR2cE9QbXN5OWtkTlV0SXhEUHhUNGdPZVNJQkhVUnVoTlNpdlJRRnNrMjhyS0otNWgwQy1UOFBCaUM3SklKemtQT2ZVekUweXpLR2N6elI3eEc4bGM5ZXpETUJKTWRUa1Z6Yjk0UUJSSQ?oc=5",
-      "title": "Trio of House reps urge Netflix to offer free access to World Cup matches",
-      "outlet": "Yahoo Sports",
-      "domain": "sports.yahoo.com",
-      "date": "2026-12-22T21:45:51Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXFyTmRtUlVGdlAzc1JTVlR5MVoybzAwNUFsbk9hMWVjMFZyNzIzXzIzVVVrUGx4QzFVVjY2aVUwOWliZ0VqMG9STUY5Vzd4ajVmUlZsQ3ZrcWtjT3YzaHQtVXVMamZDRHh4OGl4aU9nUEVOcWhMblhDaENNS3hEaFZjQUI3V3QteXRYa1VtUE4yNklz?oc=5",
-      "title": "Congress Urges No Streaming Paywall In Netflix World Cup Deal",
-      "outlet": "Deadline",
-      "domain": "deadline.com",
-      "date": "2026-12-22T17:58:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    }
-  ]
+  "synopsis": "ai/news/B001300.json (written by the daily Claude task; absent until then)",
+  "items": []
 }

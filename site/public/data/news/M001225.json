@@ -1,26 +1,16 @@
 {
   "id": "M001225",
   "name": "Kevin Mullin",
-  "generated": "2026-12-28T19:05:05Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Kevin Mullin",
-    "gdelt": "\"Kevin Mullin\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Kevin Mullin\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Kevin Mullin\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:05:05Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kevin+Mullin%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Kevin+Mullin%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Kevin+Mullin%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kevin+Mullin%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,83 +23,127 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001225.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001225.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWg5YjU0SVJzYy1RTHpDcnJlS2lfdERfZ3ZLQkR6RURDZXUxVERIRnl1TEtGR0p3a2RxUU5TQ29rMjB1X1hrNXRuODU3TUx1R3NUb3VuVmR3RHlqS3VpeDZ3TDlZMXlXYjhwT0plaWY2UTBlSXpRM2lHOTlfMUY0MVpiSEpCbUY3?oc=5",
-      "title": "'ICE Out of Our Skies': Activists Take Immigration Enforcement Fight to San Francisco Airport",
-      "outlet": "Latin Times",
-      "domain": "latintimes.com",
-      "date": "2026-12-22T15:35:24Z",
+      "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+      "title": "Lawmakers join effort to reject Trump administration's attack on coastal states",
+      "outlet": "News",
+      "domain": "thenewsguard.com",
+      "date": "2026-12-26T20:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3ZmNmtRUWlPRjQzRUV6MmlzdzY4bENtNGhCTURYQUw4ak9pZTd0RlVoWmItLXFfQzJXUXp5LXlFUWxFakVObUFjNnN1ZEdTZl9ZVGluT2s3YjRMbkZIbVphejJ5enpNZm9fRV9wVXpTaVMyQ1hIYVRwYUJkbjFEbU53Z3JGVGV2ekVha2YzTkgtNzJFcXVxT2pOMFhsMkpwWXlYZA?oc=5",
+      "url": "https://truthout.org/articles/ices-secret-data-sharing-deal-with-tsa-leads-to-spike-in-airport-arrests/",
+      "title": "ICE's Secret Data-Sharing Deal With TSA Leads to Spike in Airport Arrests",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-23T17:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcbayarea.com/news/local/sfo-ice-detentions-protest-lawsuit-tsa-dhs-data-sharing/4194174/",
       "title": "Protesters rally against ICE detentions at SFO as lawyers sue TSA, DHS over data sharing",
-      "outlet": "NBC Bay Area",
+      "outlet": null,
       "domain": "nbcbayarea.com",
-      "date": "2026-12-22T02:54:50Z",
+      "date": "2026-12-22T03:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMGljQkdkYUZKcmZGdFhxbWRJQ0FJVVkxVTd3TDJGeGdRamVwUktWV0pfeDFKTE5iR2k4bzJVUUFrYzFIWko5NDVNUk9CaUFpOUI1X1F4aHRrcnppTW1LQjhDSFgwS3ZrMGdKV2ZNbW1kb29ubV93aVh1bVI3cTVuekxRampwYzdGR0tv?oc=5",
-      "title": "A New US Bill Would Prepare The Power Grid For Quantum Attacks",
-      "outlet": "Quantum Zeitgeist",
-      "domain": "quantumzeitgeist.com",
-      "date": "2026-12-20T08:00:00Z",
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9935854",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-18T17:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWlVaFZJMEdoNm5vN0V3czRZU09fQmlWbm44eWJUT1B2czBNSjN0Z0lWOTdJejgwV0JGMFFnQ0lVRk9QVHNOQ3owSmMwOVJOcmNlSV9QZGhVWXM1MTdxZ3pWa3ZCMmpIZWJJVTdJZkJBRXhwTjJrRjNUYlV5ME1aOHk3U2FGYjBZeUprdnoyd19JRmhsZUdET1Y4SzBkbWtmbU5vbmdBVGQwajRkc05sRmVmRVIySkN6WEpNWTd0M0RMbFk?oc=5",
-      "title": "Press Release: Fedorchak, Mullin introduce Quantum-GUARD Act to address grid cyber risks",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T16:22:00Z",
+      "url": "https://www.wateronline.com/doc/nacwa-celebrates-congressional-passage-of-wippes-act-representing-critical-victory-for-clean-water-utilities-0001",
+      "title": "NACWA Celebrates Congressional Passage Of WIPPES Act Representing Critical Victory For Clean Water Utilities",
+      "outlet": null,
+      "domain": "wateronline.com",
+      "date": "2026-12-16T01:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkZlOXdjQkxlOWFSYVJQc3VOUGRJdmhKbVdrMFE5dTFLNU1fd2RNUDMzN2FqOTZSa2Y1YmRXWDZEdmFlUmZRb2U1ZS1PMGt1TmNxYTE4ZHlDck1EN3NDU0pmNlp0MVJETjZQR3ZwUThraVo4ek50eU9DdV8zMF9fRlRjam9ROXpyYldvRWFBRFpQOTlaVml6cjA1NWRtM00wZWF5b05BMEpwWFpBM3Zhc1RFTEttUWNTM2daTW01X2JtTHpobTNHWFpMUllveU1jR0FaUVJ6YnJwTVJDMWlv?oc=5",
-      "title": "New Bill: Representative Kevin Mullin introduces H.R. 7985: Curbing Harmful AI Tools By Offering Transparency Act",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T18:12:34Z",
+      "url": "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/inda-applauds-final-congressional-passage-of-bipartisan-wippes-act/",
+      "title": "INDA Applauds Final Congressional Passage Of Bipartisan WIPPES Act",
+      "outlet": null,
+      "domain": "textileworld.com",
+      "date": "2026-12-15T20:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRHJab0hFcUlsMGs3dndpNDYydUN2bk1mcExyWW9KMFI5bC15YktMMTJ4cVY3QnRDcTdDTXJDaEs1VzlGWVZXNG9mRTVuWi1yVmxvTlpsajJsdWs2b0VDSnRNQmVXVDdGRVJINDY4akJvTTRBRVJsOUF0OEFtemk1X0dnNW1vZHgxaDV6S0JVcWZERmJzOXNFSkk0a3lWYWY3WW1DVWJaNl9QSTgwNWkyaGlOZVJNTUIxaXFhRFVnUnV6WXc3X2dORC00SGgzdw?oc=5",
-      "title": "Stakeholders Applaud Passage of Bipartisan “Do Not Flush” Labeling Legislation",
-      "outlet": "Business Wire",
-      "domain": "businesswire.com",
-      "date": "2026-12-14T23:38:00Z",
+      "url": "https://www.nrtoday.com/briefs/merkley-applauds-house-passage-of-bipartisan-bill-to-keep-non-flushable-wipes-out-of-wastewater/article_ceb6afae-62aa-4c79-a74d-da128e2e6c8a.html",
+      "title": "Merkley applauds house passage of bipartisan bill to keep non-flushable wipes out of wastewater infrastructure",
+      "outlet": null,
+      "domain": "nrtoday.com",
+      "date": "2026-12-15T14:23:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQXV0S3prc2hDZjJHdk9YcHo0NHdMbTl2RjRwb1Vra19JSFNKOXNha05teVR2OWR0MjFzRVBCUEhqTndHM01xQlJ3R0hWNWJRQmlvU0xrTWdKQXo3bmEw?oc=5",
-      "title": "Steve Scalise | Party, Religion, Age, Shooting, Biography, & Facts",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-13T08:00:00Z",
+      "url": "https://www.nbcwashington.com/investigations/nitrous-oxide-addiction-claims-lives-so-why-are-dangerous-canisters-so-easy-to-buy/4194876/",
+      "title": "Why are dangerous nitrous oxide canisters so easy to buy? – NBC4 Washington",
+      "outlet": null,
+      "domain": "nbcwashington.com",
+      "date": "2026-12-10T21:53:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lodinews.com/news/article_33e2c5e7-a0db-486a-8def-a9c231ac7f0f.html",
+      "title": "Harder renews call for Lodi woman's release from ICE detention",
+      "outlet": "News",
+      "domain": "lodinews.com",
+      "date": "2026-12-08T20:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mercurynews.com/2026/12/06/rep-lateefah-simon-looks-to-bring-money-back-for-key-east-bay-projects/",
+      "title": "Lateefah Simon on healthcare, accountability and education",
+      "outlet": null,
+      "domain": "mercurynews.com",
+      "date": "2026-12-06T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://afampointofview.com/warren-scanlon-pressley-46-lawmakers-renew-push-to-reduce-violence-against-individuals-with-mental-health-conditions-and-disabilities/",
+      "title": "Warren, Scanlon, Pressley, 46 Lawmakers Renew Push To Reduce Violence Against Individuals with Mental Health Conditions and Disabilities",
+      "outlet": null,
+      "domain": "afampointofview.com",
+      "date": "2026-11-29T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

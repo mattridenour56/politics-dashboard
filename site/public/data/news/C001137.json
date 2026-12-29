@@ -1,26 +1,16 @@
 {
   "id": "C001137",
   "name": "Jeff Crank",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Jeff Crank",
-    "gdelt": "\"Jeff Crank\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Jeff Crank\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Jeff Crank\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:16:49Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jeff+Crank%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Jeff+Crank%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Jeff+Crank%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jeff+Crank%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,72 +23,259 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/C001137.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/C001137.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV1ktaVVEd1FNOWNLbFQ5NE1UYk4wZDMxdUxjc3B5UDhrcjFVNHJZWlFydlphSElLYzZrT1Npb3JuWHdkS0I1c1U0U2FYSFNXcUU4T2hwYWJjekMtdFljZ1pLR1Iyanl3VDJWcnZWc0Fldy1BRTI4UUpCcXVQZjVRazZ0YjZYLTRiQ2lETzF3S0lKRDRpSnI1NDMzTkxRSkdoYjF1aUlJYXZsMzdDVi1RTWtDRXZ6cmZGal81YTdQR2ZwSkpTNXFtTUV6bw?oc=5",
+      "url": "https://www.aol.com/articles/growing-bloc-house-republicans-urges-164216000.html",
+      "title": "Growing bloc of House Republicans urges Congress to return to pass NDAA",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-22T16:42:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.deseret.com/politics/2026/12/22/how-colorado-democrats-transformed-the-state-from-red-to-blue-in-a-generation/",
+      "title": "Colorado went from red to blue. Now Democrats face a new challenge – Deseret News",
+      "outlet": null,
+      "domain": "deseret.com",
+      "date": "2026-12-22T11:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/12/21/trump-calls-ndaa-failure-hope-for-iran-dems-seek-accountability/",
+      "title": "Trump calls NDAA failure 'Hope' for Iran; Dems seek accountability",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-22T00:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aspenpublicradio.org/government/2026-12-22/how-jeff-hurd-held-onto-his-seat-and-what-he-thinks-the-gop-needs-to-do-to-win-back-voters",
       "title": "How Jeff Hurd held onto his seat and what he thinks the GOP needs to do to win back voters",
-      "outlet": "KUNC",
-      "domain": "kunc.org",
-      "date": "2026-12-21T12:20:00Z",
+      "outlet": null,
+      "domain": "aspenpublicradio.org",
+      "date": "2026-12-21T15:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMFgtRndrU3RxakxKN1lHTlY5VmRuNFVoakRQX2o1ODlKN3pDWlFYY2I0WjNpczAzQml1b1cxaDFEV2hydHFKMUw2Y29pMEQ1cGdHRFRBVU85T3NvcnZyOUJ5NGtqR0lqNHN1bDdpTmdzT1lfVlRPREVYZDItNDJVRjN6VVVncnFuZ1BkSnFFd2xEZXJqQ010dGVPUXhBaTlrUmgzNWc3SE1maWNiTjNtckVPTmVuRDI5UGfSAb8BQVVfeXFMTWlDWmpsb0d6NFh3dTloNGJlYkJ1cUtHUXU1XzVmWjF5XzJTWHliRVRzNlZ1NEp2Nk9zczJ0OTZYNDdKZHZwTzBIRHdVQThBT19WeXAtVm9td1dRUXFxNDF4UDk5Q2RSZy14bXN5d0Z2MXlnU3ZxRU9qWHRaRURZaGxmdXBLNnFXcjBWaXNWRVJFdDJEYU8xMGNUQWZJNW5VbVJpMnhEMlU0Y3hhS2czS2RpSHRQSmlGSktSZDFDTUk?oc=5",
-      "title": "US senators can no longer have sexual relationships with staffers as Senate tightens ethics rules",
-      "outlet": "Firstpost",
-      "domain": "firstpost.com",
-      "date": "2026-12-21T00:29:27Z",
+      "url": "https://www.military.com/veterans-will-hold-16-percent-of-new-congress-as-record-13-women-who-served-take-office",
+      "title": "Veterans Will Hold 16% of New Congress as Record 13 Women Who Served Take Office",
+      "outlet": null,
+      "domain": "military.com",
+      "date": "2026-12-21T11:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHFSR295a3M1WXI2b0wycjZhd1ViaTBjYUFBbzlOaGE4T3A1LTF0V2lFeFBUR3JaSV9rN1RSM0tPRnEyZUZGanYwVUtVSlMtNXFzLVE2SXBJaURzNGRta2VyVWZHaUw3MWxBMjZQMC1vQVhjN1lUVU5yd1dLRXp0Q3ducHYyb2duVnZHYlFrWDFSdFU3TDRybkJncUdaTGZZc0lJT3hBcEh4cXpRNGpJM0VVWmxNV2tkVDdCRE95Y0Vyc3doR00tMEdFRWh5eklleXc1YWFn?oc=5",
-      "title": "Colorado Springs residents ask Rep.-elect Killin about local activist targeted by federal officials",
-      "outlet": "Colorado Newsline",
-      "domain": "coloradonewsline.com",
-      "date": "2026-12-16T18:44:31Z",
+      "url": "https://www.gjsentinel.com/lifestyle/health_and_wellness/congress-delays-snap-cuts-passes-farm-bill/article_e3eb620c-7b51-4fbd-b374-c31dd10dbd85.html",
+      "title": "Congress delays SNAP cuts, passes Farm Bill",
+      "outlet": null,
+      "domain": "gjsentinel.com",
+      "date": "2026-12-18T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQXzlYT093LXJGV00zNWhETzNRS2xsSGJKcDk4YWx6dmhvT190NC1ZQUJnQnk5eS1vb1lQSkk0OWVuZ0RaNGwwNFFxenFhaUFCVm11cGpuQTV3NkdodnYtRjdoWXM1Q2U0SEhhdXpOT1R0NVdBeUJLM3QxRFhMWFJSaDRVVE5rQm5RTC1qSDBYbXdIc2hCWmU3SVFib1J5SzZTVGQwR1o0TzNlQUJfNV9wbTNMSnhDa29x?oc=5",
-      "title": "Defending His Landslide Loss, Gabe Evans Throws Barb Kirkmeyer Under the Bus",
-      "outlet": "Colorado Pols",
-      "domain": "coloradopols.com",
-      "date": "2026-12-16T14:30:22Z",
+      "url": "https://www.ksut.org/news/2026-12-17/farm-bill-heads-to-the-finish-line-years-late",
+      "title": "Farm Bill heads to the finish line, years late",
+      "outlet": null,
+      "domain": "ksut.org",
+      "date": "2026-12-18T06:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjFDMW5zbHVRZ0o2ajZKSFJPSkxCQ3B4Mm5YdTdnSkNMeGd4eklaSVVTX0czalFFVDB2YzdQVUVJRzlnWFZNc0xXeFB3TENSZHRjTVk3a0xONkVxMWFvUG9nWVVvc3hlNGVEZ3ZvSXFoMWFOeUM3UWQ4eDNUNm9KNHdnSQ?oc=5",
-      "title": "Colorado 5th Congressional District 2026: Latest Polls",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-15T21:33:04Z",
+      "url": "https://www.kktv.com/news/local-news/brother-of-alleged-epstein-victim-hopeful-as-epstein-files-act-passes",
+      "title": "Brother of alleged Epstein victim optimistic about law's passage",
+      "outlet": null,
+      "domain": "kktv.com",
+      "date": "2026-12-18T03:28:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5",
-      "title": "Democrats flipped 49 House seats. Here are all the districts that changed control in the midterms.",
-      "outlet": "CBS News",
-      "domain": "cbsnews.com",
-      "date": "2026-12-13T04:37:06Z",
+      "url": "https://krdo.com/news/2026/12/17/family-of-virginia-giuffre-praises-congress-for-overriding-president-trumps-veto-of-epstein-bill/",
+      "title": "Family of Virginia Giuffre praises Congress for overriding President Trump's veto of Epstein bill",
+      "outlet": null,
+      "domain": "krdo.com",
+      "date": "2026-12-18T01:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/12/15/golden-dome-zeroed-out-in-stopgap-funding-bill-as-talks-stall-on-ndaa/",
+      "title": "Golden Dome not included in stopgap funding bill",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-16T01:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://bearingarms.com/tomknighton/2026/12/15/bill-expanding-carry-rights-on-military-bases-scrapped-from-ndaa-n1234819",
+      "title": "Bill Expanding Carry Rights on Military Bases Scrapped From NDAA",
+      "outlet": null,
+      "domain": "bearingarms.com",
+      "date": "2026-12-15T23:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/12/15/golden-dome-funding-fails-to-make-stop-gap-budget-bill/",
+      "title": "Golden Dome funding fails to make stop-gap budget bill",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-14T23:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wyomingnewsnow.tv/news/national/congressional-firsts-record-number-of-women-to-be-sworn-into-congress-in-january/article_c13131d9-d3ec-59f9-9bd5-27abb2959b9e.html",
+      "title": "Congressional firsts: Record number of women to be sworn into Congress in January",
+      "outlet": null,
+      "domain": "wyomingnewsnow.tv",
+      "date": "2026-12-12T06:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.postindependent.com/news/us-house-passes-farm-bill-colorado-snap-costs/",
+      "title": "US House passes farm bill, giving Colorado more time before sharing SNAP costs",
+      "outlet": null,
+      "domain": "postindependent.com",
+      "date": "2026-12-12T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.wyomingnews.com/news/from_the_wire/will-colorado-s-lone-republican-in-congress-be-able-to-get-anything-done-he-thinks/article_216090ee-ad11-4f0f-aee8-a5b142cb4307.html",
+      "title": "Will Colorado's lone Republican in Congress be able to get anything done? He thinks so.",
+      "outlet": null,
+      "domain": "wyomingnews.com",
+      "date": "2026-12-05T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/12/03/democrat-jessica-killin-sets-town-hall-in-cd5-before-she-takes-office/",
+      "title": "Democrat Jessica Killin sets town hall in CD5 before she takes office",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-03T15:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kvnf.org/podcast/kvnf-regional-newscast/2026-12-03/kvnf-regional-newscast-december-32-2026",
+      "title": "KVNF Regional Newscast: December 3, 2026",
+      "outlet": null,
+      "domain": "kvnf.org",
+      "date": "2026-12-03T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailycamera.com/2026/12/03/jeff-hurd-only-republican-congress-colorado/",
+      "title": "Jeff Hurd, soon Colorado's lone Republican in Congress, talks strategy",
+      "outlet": null,
+      "domain": "dailycamera.com",
+      "date": "2026-12-03T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.journal-advocate.com/2026/12/01/colorado-baaja-permitting-bill-votes-environment/",
+      "title": "How Colorado's congressional delegation voted on BAAJA permitting bill",
+      "outlet": null,
+      "domain": "journal-advocate.com",
+      "date": "2026-12-02T00:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.armscontrol.org/act/2026-12/news/us-midterm-elections-augur-oversight-shift",
+      "title": "U.S. Midterm Elections Augur Oversight Shift",
+      "outlet": null,
+      "domain": "armscontrol.org",
+      "date": "2026-12-01T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://insidegnss.com/re-launched-gps-caucus-holds-capitol-hill-briefing/",
+      "title": "Re-Launched GPS Caucus Holds Capitol Hill Briefing",
+      "outlet": null,
+      "domain": "insidegnss.com",
+      "date": "2026-11-30T22:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.stripes.com/theaters/us/2026-11-30/white-house-seeks-money-to-keep-golden-dome-moving,-questions-remain-23621370.html",
+      "title": "White House seeks money to keep Golden Dome moving, questions remain",
+      "outlet": null,
+      "domain": "stripes.com",
+      "date": "2026-11-30T20:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/11/29/white-house-seeks-money-to-keep-golden-dome-moving-questions-remain/",
+      "title": "Golden Dome faces questions",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-11-29T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

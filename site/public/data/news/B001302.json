@@ -1,26 +1,16 @@
 {
   "id": "B001302",
   "name": "Andy Biggs",
-  "generated": "2026-12-28T19:04:41Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Andy Biggs",
-    "gdelt": "\"Andy Biggs\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Andy Biggs\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Andy Biggs\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:04:41Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Andy+Biggs%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Andy+Biggs%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Andy+Biggs%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Andy+Biggs%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,259 +23,534 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001302.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001302.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jZ0pfdkUzTlJKSEJhbTRBMFliNUZNSjM5aDgyQndFSFp1Z3FSZU1jYU9KbUFyTjZnNk9XMVFIaTRLNFRaWXJNSDJhdExyempmMEJjbHNHTnVYdmdzY0xWQ25maEMtMmNLUjgzeDI0dUR6UWtT?oc=5",
-      "title": "Boebert wants to be a doula after helping Matt and Ginger Gaetz",
-      "outlet": "Inquisitr",
-      "domain": "inquisitr.com",
-      "date": "2026-12-27T22:24:50Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjUUM4bFZLUGI3bG9tTjU2cFl1amFDaHhjMGZTSk4zNTlCc0dWNzRFN3B3c05lNlJPaExXbGdweFV5ZEI2OGR5RFVBX0FPZG11eXJ2WHhiQVZEV3hJblZB?oc=5",
-      "title": "Byron Donalds",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-25T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDJXeGppRlBJa1JUU0dUUHY1RzJEd2ZzU2dKZXpwU3JyWnplWlBMMTZ2dGFvMFV6SDZKQVMtQUlPTFJ1U3RMZmpFRkh1UHlja0pJc0VTcVk2cllMUmRPMXVPYm1fNU5yZHBQSmVKbzR1Rmd1bEw1dld3R0t6c2VObHh5T0xzNFZ4U0FGM21sUFZEdXRrcENRVkc5VWQ2MmlOVVRscmlvOGYzVlIxbXEtbQ?oc=5",
-      "title": "Congressman Chip Roy on the Corn Ethanol Mandate Elimination Act and FISA Reauthorization - Eliminating Subsidies and Protecting Citizen Privacy",
-      "outlet": "TexasGOPVote",
-      "domain": "texasgopvote.com",
-      "date": "2026-12-23T15:22:45Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTUxdWgxeklEa1NSZWdib3BoOGk2TjcwZ2xEWGlrUk1LdjZuMEhqRUdpRjgxay1HQm5JdVd2SjdSX2tCZ1lPYktEYjNadlBNVENuM3NWNkVTbGVEUVVWLTFUMjRMbHdJVXR5RzBTU2FvSUo1YUMyXzY5S0xzYlpzVlRZZU1IR2Q5MXhuT0hnMklWMUZwM2FpUmhCTWE4RncyQXNNT2tZcndNRW9VZEk2ZjlqclZCR09OdG1kM2NkN2dfRmhpd3pJMg?oc=5",
+      "url": "https://www.kjzz.org/politics/2026-12-23/republican-lawmakers-call-on-hobbs-to-opt-arizona-into-federal-school-tax-credit-program",
       "title": "Republican lawmakers call on Hobbs to opt Arizona into federal school tax credit program",
-      "outlet": "KJZZ",
+      "outlet": null,
       "domain": "kjzz.org",
-      "date": "2026-12-23T12:00:00Z",
+      "date": "2026-12-23T07:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5",
-      "title": "2026 Arizona Midterm Election Results",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "date": "2026-12-23T08:00:00Z",
+      "url": "https://www.abc15.com/news/state/major-richard-star-act-faces-critical-timing-hurdle-before-reaching-trumps-desk",
+      "title": "Major Richard Star Act faces critical timing hurdle before reaching Trump's desk",
+      "outlet": null,
+      "domain": "abc15.com",
+      "date": "2026-12-22T00:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlgtQUlZNFpVR2FDY0VCak53QlA0S0VnZ1VHbjUwZnBlNUJrUDVMZGtyS2dDOHJVRWY2YWY3UmZKdV9JLVhNTkRSZWI2aU9GNElkVUpETzJGemoxaGx5dHlzWTVUb05ZV3NmeWFQaWVBNWx4WkI3X09EYzRicWpPSGF5WU93OHFBcUJrckVvTGlpaFpKZ1BsT3VsRGxJenpUMVlBbThRVElGOUU?oc=5",
-      "title": "Boebert cites book of Isaiah, resigns from Congress weeks before term’s end",
-      "outlet": "JNS",
-      "domain": "jns.org",
-      "date": "2026-12-22T15:05:34Z",
+      "url": "https://thenewamerican.com/us/politics/congress/the-spy-agencies-win-again-fisa-heads-to-trumps-desk/",
+      "title": "The Spy Agencies Win Again: FISA Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "thenewamerican.com",
+      "date": "2026-12-21T16:28:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlp0MGFFcWZLWmpiVS0weG1PNVBkNjdVZUxqUE5WWm5KLWRIMnl5aEp3ejZ6OVdtNnFKLWh0YUZGRHpEZ0NsdXZ0TlNCYmRNZk5uQTdWOGY0R0hFVlB1dE9wVUw5RTZyMlU4MHBwa01CM3Ixb0xtdF95ZS1fT3B1ZHE0LUdFSGNaeDFaeUtGRUw4UXV6bXB2MDV3?oc=5",
-      "title": "Senate Passes Hamadeh’s Kayleigh’s Law, Sending It To Trump’s Desk",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-20T07:39:08Z",
+      "url": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
+      "title": "Trump admin pushes FISA Section 702 reauthorization despite 'KILL FISA' vow",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-19T13:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXZHTlNmamdqeU42MFNobUxBak83dFdRMlRtdkhzOFZKaUFQNktMUTNxWUlQNmpQdlFyc2xCUE0ya01yWjJYR0kwSHhEUFhvdk5DbTdwQ1lDVGxGSXhOU3Fod2VSWDZSMDhSa1BuN0NxandNT2tIUHBERm81VzRTZzBJb19HRWdndTlUa2NxZHZGUVBJa2tB?oc=5",
-      "title": "Hamadeh Secures Expanded Tech Training Benefits For Veterans",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-19T07:35:46Z",
+      "url": "https://www.azpm.org/politics/2026-12-18/arizonas-congressional-members-unite-to-override-trumps-epstein-veto",
+      "title": "Arizona's congressional members unite to override Trump's Epstein veto",
+      "outlet": null,
+      "domain": "azpm.org",
+      "date": "2026-12-19T00:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYTNPZ0ZBRmZjUy1Bck1VaVZGLWxaOU1BMmpGU2NwS01pY3FsRU9LemVYWHJzeVhULUZieElMZUdFeDBTSnVPTmdSRnhPb3hud0JsMmpPNWNacXJfMUk5SWU2eW5fbTVEWTB0RjZ1X1lJQW50cTZ2MnFNN1hiZy1UbG8xbkg1TkdidlZpV2tkOWtTemdKdnBqMk9OcEFSVlpwNXAtTG94R2wwUXc2S0ZOVVRiV2VYUGNKazZkVlpfdTB5TTF4Vm13dzlDOA?oc=5",
-      "title": "Arizona GOP Poll: Rubio Leads Vance By 29 Points In Presidential Race, Senate Field Remains Wide Open",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-18T07:47:16Z",
+      "url": "https://www.lawofficer.com/doj-inspector-general-fbi-informants-january-6/",
+      "title": "What the DOJ Inspector General Found About FBI Informants on Jan. 6",
+      "outlet": null,
+      "domain": "lawofficer.com",
+      "date": "2026-12-18T16:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWldWNUpieE8tZ2RVYjB4aGZZUFlGWmhpdjBoZXkwUnB1SXdZVG1rT1lwT1ZPc3c1d01mZlJIblBPQjRkdnhUcTBPV1RfamQ5Y1kza09Xa0p1aVJKaWsxbTlZVVI2TjFoblZrYU5Pc0c1d3AwRjlYUE5PdjJ4VGcxNXBoLVRjaFZZbGdVU3dUQkVyOG5YaWx5bHFyRmxfck5EWUFUTkRYamxFejVMNlJUT0psZUZUVVRlcXljTUtoTzA?oc=5",
-      "title": "Rep. Andy Biggs (R-AZ) Delivers Farewell Speech on House Floor",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-17T18:15:23Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarín",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.zerohedge.com/political/dems-hand-trump-six-more-months-warrantless-spying-and-what-they-got-return",
+      "title": "Dems Hand Trump Six More Months Of Warrantless Spying, And This Is What They Got In Return",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-17T15:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no",
+      "title": "House passes ROTOR Act in 413-9 vote, sends aviation bill to Trump",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-17T12:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXb0JzQnhOem9OZXdWTzlBNDRUTUpkbE0ybmphYXh0QWZTRlE3UzJUUldzZzlJbW5aS05FQWZ6Y3JQZUpUY0ZIR3pGZzJjRjc0MHE5a0pHbEUwVFp5MVd4SmdoY2diREd5TXlJY045UU0ycGowUU9TUWlDTQ?oc=5",
-      "title": "Who won't be at Turning Point's AmericaFest? These Arizona Republicans",
-      "outlet": "Sacramento Bee",
-      "domain": "sacbee.com",
-      "date": "2026-12-17T12:02:00Z",
+      "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+      "title": "House renews controversial spy authority for 6 months, sending measure to Senate",
+      "outlet": null,
+      "domain": "cbsnews.com",
+      "date": "2026-12-17T04:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KLURTd2Y0OU5Ed25rZXNzVDZGUHkydDlTN2RPU1k0aFJ3TjNlUF94M01HdEtiUEQzMENMSlAyeWF2ckZUSzV4dXIxUXdINWpiZW1ZT0x5WmlsWUU?oc=5",
-      "title": "By Matthew Holloway |",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-17T07:04:59Z",
+      "url": "https://dailycaller.com/2026/12/16/house-extends-section-702-warrantless-spying/",
+      "title": "House GOP Leaders Strike Deal With Dems Allowing Feds To Spy On Americans Without Warrant For 6 More Months",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-17T04:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-      "title": "Is Turning Point USA at Its Own Turning Point?",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-16T10:03:36Z",
+      "url": "https://www.azpm.org/elections/2026-12-16/az-clean-elections-investigation-finds-evidence-3rd-party-candidates-faked-qualifying-donations",
+      "title": "AZ Clean Elections investigation finds evidence 3rd-party candidates faked qualifying donations",
+      "outlet": null,
+      "domain": "azpm.org",
+      "date": "2026-12-16T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVVwN1NnN09FeE90MEZlcjFxNHJkU3JNNzVLNi1uYl9ibjFYSU1JbUZfVWNEZkgxRnA1UzUxOUtpdVZXUV9MU1JXa1NGVlR0UjVhNVg0TlY4eEs4MlJIdnQtYmYxLUFsS25NSjFlbmZhQnZ6U1JmeDlhdVpPMEFndnJMZnBISm5OWlhjRTZrRGhZaXZ0X1lxNF9rTFJxdU5xWHNMU1I4Nkhqbzh2Rnc?oc=5",
-      "title": "Ted Cruz’s College Sports Bill: List of House Republicans Who Voted Against",
-      "outlet": "Newsweek",
+      "url": "https://www.zerohedge.com/political/seeing-no-hands-freedom-caucus-revolt-sinks-fisa-rule-it-hits-floor",
+      "title": "\"Seeing No Hands\": Freedom Caucus Revolt Sinks FISA Rule Before It Hits The Floor",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-16T03:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/15/us-news/rfks-convicted-assassin-sirhan-sirhan-barred-from-testifying-to-congress-by-california-but-delivers-cryptic-message-anyway/",
+      "title": "RFK's assassin Sirhan Sirhan barred from testifying to Congress by California",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-16T00:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thenewamerican.com/us/politics/get-a-warrant-freedom-caucus-torpedoes-fisa-702-vote/",
+      "title": "\"Get a Warrant\": Congressman Calls FISA Alarmism a Psyop",
+      "outlet": null,
+      "domain": "thenewamerican.com",
+      "date": "2026-12-16T00:16:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/15/house-gop-cancels-rule-vote-warrantless-spying-tool-house-freedom-caucus-expressed-opposition/",
+      "title": "House GOP Cancels Rule Vote On Warrantless Spying Tool After House Freedom Caucus Expressed Opposition",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-15T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thefederalist.com/2026/12/15/fisa-vote-delayed-after-freedom-caucus-blasts-intel-cabal-for-spying-on-americans/",
+      "title": "FISA Vote Delayed After Freedom Caucus Blasts Intel Cabal",
+      "outlet": null,
+      "domain": "thefederalist.com",
+      "date": "2026-12-15T20:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://reason.com/2026/12/15/the-security-state-wants-to-reauthorize-warrantless-surveillance-asap/",
+      "title": "Congress is set to vote on renewing FISA's warrantless surveillance powers",
+      "outlet": null,
+      "domain": "reason.com",
+      "date": "2026-12-15T18:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/donald-trump-faces-revolt-from-key-conservative-allies-over-fisa-12827928",
+      "title": "Donald Trump Faces Revolt from Key Conservative Allies Over FISA",
+      "outlet": null,
       "domain": "newsweek.com",
-      "date": "2026-12-16T04:25:00Z",
+      "date": "2026-12-15T18:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNndaVm5rbS1IWjJmQzNuakNydlVPVVQ1OHFaTHZHei1iU05xaGhYdjZsbFNlODludF9UUUw1Z0JVeUo1MUNEYVFRbC0tSUY3STNqSE00NlNrUUE5YVBiMzRfUHNEaTlZU08tWVliY3dyR1dmRWJ2dTlLeGJPX2RuQXJDV3g3ek9WMFkw?oc=5",
-      "title": "Arizona Governor Election 2026: Latest Polls",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-15T21:30:00Z",
+      "url": "https://dailycaller.com/2026/12/15/house-gop-revisions-warrantless-spying-no-warrant/",
+      "title": "House GOP Makes Revisions To Warrantless Spying —But It Doesn't Include A Warrant",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-15T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeVJpaHVycEFXZ016X1dVZHZDS2VVYktTRmZxZTNaNmNwb0x2b1o3Q19fc2xIV0RteUZVbE1ZbjlPS2kxdFN2MjVTWkxTM1NvdTRFRnV1bUh4NjFrYXFhNi00M3B5RGRhWkNCSWExLXQybElEOUJTMnlyYVZ0eW9EdVVubjcxZk02WnBOQVd2NjZyUVlqcjNwVE5xczdJOUVDV25mT0VHT282MDk1ZHE1d3BUUkViTUdtemZuQjk1V0tyNlFSOU91QUdzUlB2dkRxUTl2WVJOTFVtOXlLRjV5MWdBcE01M0FBRE1PTQ?oc=5",
+      "url": "https://tucson.com/news/state-regional/government-politics/article_fe1adee4-59cf-428a-b77a-610707fd2a34.html",
+      "title": "Who are Arizona's richest members of Congress?",
+      "outlet": null,
+      "domain": "tucson.com",
+      "date": "2026-12-15T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://arizonadailyindependent.com/2026/12/14/fallen-officer-zane-t-coolidge-post-office-dedication-bill-proposed-by-rep-hamadeh-passes-senate-unanimously/",
       "title": "Fallen Officer Zane T. Coolidge Post Office Dedication Bill Proposed By Rep. Hamadeh Passes Senate Unanimously",
+      "outlet": null,
+      "domain": "arizonadailyindependent.com",
+      "date": "2026-12-15T00:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kjzz.org/the-show/2026-12-14/from-the-blue-wave-to-chickengate-a-look-back-at-a-wild-2026-in-arizona-politics",
+      "title": "From the blue wave to Chickengate — a look back at a wild 2026 in Arizona politics",
+      "outlet": null,
+      "domain": "kjzz.org",
+      "date": "2026-12-15T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.zerohedge.com/political/act-immediately-bessent-joins-trumps-spy-chiefs-pushing-fisa-renewal-massie-boebert-mace",
+      "title": "\"Act Immediately\": Bessent Joins Trump's Spy Chiefs Pushing FISA Renewal As Massie, Boebert, Mace Revolt",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-14T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/14/congressional-leaders-trump-officials-pass-warrantless-spying-tool-call-jay-clayton/",
+      "title": "Congressional Leaders, Trump Officials Huddle In Last-Ditch Attempt To Push Warrantless Spying Tool",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-14T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ivn.us/what-is-fisa-section-702-why-congress-is-fighting-over-government-surveillance/",
+      "title": "What Is FISA Section 702? Why Congress Is Fighting Over Government Surveillance",
+      "outlet": null,
+      "domain": "ivn.us",
+      "date": "2026-12-13T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/thomas-massie-says-fbi-misled-public-about-surveillance-of-americans-12820633",
+      "title": "Thomas Massie Says FBI Misled Public About Surveillance of Americans",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-13T17:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/article/how-democrats-might-reshape-the-states-6132820",
+      "title": "How Democrats Might Reshape the States",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-11T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://arizonadailyindependent.com/2026/12/10/biggs-congressional-record-shows-little-success-on-legislative-front/",
+      "title": "Biggs' Congressional Record Shows Little Success On Legislative Front",
       "outlet": "Arizona Daily Independent",
       "domain": "arizonadailyindependent.com",
-      "date": "2026-12-15T02:28:57Z",
+      "date": "2026-12-11T02:44:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DZVBVV19qVEZXZ1k4dlkxWDNkOGRyRzBuMXdWcUtoTC0xOHF0UUdGYm1WS0NlZFVDRGd4ZGVOZnlnNldwN0EtUWRUOVhXZjZubVJSTjFZUzZ3cm9nNHFTVGYwOWZmYTAtSHB4SU1KMjMySEh5Zl9sSklaMA?oc=5",
-      "title": "How wealthy is your US representative? What Arizona delegation is worth",
-      "outlet": "Sacramento Bee",
-      "domain": "sacbee.com",
-      "date": "2026-12-14T12:01:00Z",
+      "url": "https://prospect.org/2026/12/10/house-democratic-leadership-enabling-warrantless-surveillance/",
+      "title": "House Democratic Leadership Enabling Warrantless Surveillance",
+      "outlet": null,
+      "domain": "prospect.org",
+      "date": "2026-12-10T20:02:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUpCa2RkNzQ5ZVlqUGVTOUxrelVWWXN0dFNEUjB2c2ZmU0xleUlNaFc5cWNxYTRQd1hqbGxZcml2QlJWZWlodHBHWjhmVW13SDRMWnNxcGRCQVVydUtPcFVZZlZid20xNWFyZDBiZDNkLWF2YmJfa085OWt3R2hwVjhraGJmbHVKMTFCdml5aUNaLU5jVnhxemxHNFpFZEdCWEY1ZlZWTTJFb25vY3JiVzNZTEhueFQ3Q2c?oc=5",
-      "title": "Arizona’s Republican Congressmen Vote For Stop Insider Trading Act; Two Democrats Oppose",
-      "outlet": "AZ FREE NEWS",
-      "domain": "azfreenews.com",
-      "date": "2026-12-13T07:34:17Z",
+      "url": "https://thenewamerican.com/us/trump-administration-presses-congress-to-renew-warrantless-surveillance-powers/",
+      "title": "Trump Administration Presses Congress to Renew Warrantless Surveillance Powers",
+      "outlet": null,
+      "domain": "thenewamerican.com",
+      "date": "2026-12-10T18:49:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXQ2NWRnTkw3TDl5VHFNajVBNHpZbnBOd2E0Q2lPcXE1cHA2RDEyZnFod2NFbnVPRVk5czFpUmNqd29aNWF2aklqUUhRenhwQ25lbTduQkpFbnRucWp0ZTJNejdGVDM0cUhOd2dtX2Y5RFFMY0RiMHc4RG1KaDdCMzJUdTVlc2pSWXhuODFrUmRhWk4wV2RLRWpMMFR4Um53LWtaNGZB?oc=5",
-      "title": "Full List of Republicans Who Voted Against Farm Bill Amid SNAP Revolt",
-      "outlet": "Newsweek",
-      "domain": "newsweek.com",
-      "date": "2026-12-11T18:54:00Z",
+      "url": "https://tribune.com.pk/story/2644702/us-spy-chief-warns-of-iranian-plots-against-us-leaders-if-surveillance-law-not-renewed",
+      "title": "US spy chief warns of Iranian plots against US leaders if surveillance law not renewed",
+      "outlet": null,
+      "domain": "tribune.com.pk",
+      "date": "2026-12-09T07:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlJkYkt5X1l4R21NT05RRGwwNmlaRl9fVWJYUko5LWQ2dXhIMlZNelI0ajE0WHlmRFdVVlljNUwzU0x5ZEdJZlVQNjh3TmFlbjFtaVJxMXkwT194bG5jaFpTT2Nnc0NtNGI2UjdJV3Z0aXpUT3lGbkNBX3dPbkxPWmphenA3SGswTjlQUllmZ0JCQQ?oc=5",
-      "title": "US House fumbles bill setting standards for college athletes’ pay",
-      "outlet": "Now Georgia",
-      "domain": "nowgeorgia.com",
-      "date": "2026-12-10T22:45:41Z",
+      "url": "https://tribune.com.pk/story/2644694/qatar-sends-letters-to-un-security-council-over-lng-tanker-strike-it-blames-on-iran",
+      "title": "Qatar sends letters to UN, Security Council over LNG tanker strike it blames on Iran",
+      "outlet": null,
+      "domain": "tribune.com.pk",
+      "date": "2026-12-09T07:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2JBcXdrZVlxR0hfSnZYV1VVZlJDaVpmeklqWmxCZE1VMzJnSThrdDB4elJJcXh5QU1hSmlnUlUwcVVZTEE2SGt4R28yb2o2aWtrT2lsdG5oN3ZGUnFNVmpSREFGQUtIb3FNcm5oQ2prQ0V0dkIyMkd4NmNHWld4TmJ1d0FHU3I1dUtldHBjaHZoWkpIcmlIdDI1aGhzaVh1VjhzNVBGcldnOG8?oc=5",
-      "title": "College sports act blocked: List of House Republicans who voted against it",
-      "outlet": "Newsweek",
-      "domain": "newsweek.com",
-      "date": "2026-12-10T22:18:00Z",
+      "url": "https://truthout.org/articles/bipartisan-group-opposes-renewal-of-warrantless-spying-in-end-of-year-bills/",
+      "title": "Bipartisan Group Opposes Renewal of Warrantless Spying in End-of-Year Bills",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-08T15:39:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/07/bipartisan-group-lawmakers-oppose-adding-warrantless-spying-tool-to-must-pass-bills-ndaa/",
+      "title": "Bipartisan Group Of Lawmakers Oppose Adding Warrantless Spying Tool To Must-Pass Bill",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-07T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cubaheadlines.com/articles/347546",
+      "title": "Potential Historic Population Decline in U.S. Worries Republicans and Democrats Alike",
+      "outlet": null,
+      "domain": "cubaheadlines.com",
+      "date": "2026-12-07T07:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/donald-trump-puts-us-track-historic-population-drop-since-1790-economists-lawmakers-warn-1836911",
+      "title": "Donald Trump Puts US on Track for Historic Population Drop Since 1790, Economists and Lawmakers Warn",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-06T11:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
+      "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+      "outlet": null,
+      "domain": "reason.com",
+      "date": "2026-12-06T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/population-decline/",
+      "title": "Trump puts US on track for an alarming first in its 250-year history: experts",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-06T02:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/complete-utter-disaster-border-sheriff-warns-dems-could-make-biden-era-border-crisis-100-times-worse",
+      "title": "Mark Lamb says Democrats' immigration policies would worsen border crisis",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-04T09:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kvoa.com/news/politics/arizona-lt-gov--elect-john-giles-diagnosed-with-blood-cancer/article_d05c0eb1-ea44-46bc-a982-934c15c622a5.html",
+      "title": "Arizona Lt. Gov.-elect John Giles diagnosed with blood cancer",
+      "outlet": null,
+      "domain": "kvoa.com",
+      "date": "2026-12-03T22:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.12news.com/article/news/local/arizona/governor-katie-hobbs-running-mate-john-giles-reveals-cancer-diagnosis/75-fd9f7623-4e54-4469-9dfa-b06b04a218d9",
+      "title": "Gov. Katie Hobbs' running mate John Giles reveals cancer diagnosis",
+      "outlet": null,
+      "domain": "12news.com",
+      "date": "2026-12-03T21:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/schumer-says-supreme-court-needs-a-lot-of-change-6132043",
+      "title": "Schumer Says Supreme Court 'Needs a Lot of Change'",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-03T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/vertical-galleries/article-16339201/Ayanna-Pressley-hospitalized-debilitating-head-pain-Capitol.html",
+      "title": "Ayanna Pressley hospitalized after 'debilitating head pain' at Capitol",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-02T13:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thenewamerican.com/us/house-panel-report-confirms-cia-coverup-of-agency-oswald-link/",
+      "title": "House Panel Report Confirms CIA Coverup of Agency-Oswald Link",
+      "outlet": null,
+      "domain": "thenewamerican.com",
+      "date": "2026-12-01T20:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hotpress.com/opinion/us-midterms-six-transgender-and-nonbinary-democrats-made-history-by-winning-in-states-that-had-never-elected-a-trans-person-before-23171498",
+      "title": "US Midterms: \"Six transgender and nonbinary Democrats made history by winning in States that had never elected a trans person before\"",
+      "outlet": null,
+      "domain": "hotpress.com",
+      "date": "2026-12-01T14:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/elon-musk-maga-trump-thanksgiving-b3094168.html",
+      "title": "Elon Musk proclaimed he wasn't MAGA. So he spent Thanksgiving with Trump at Mar-a-Lago",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-11-30T20:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/gops-wing-entering-era-103537000.html",
+      "title": "The GOP's right wing is entering a new era",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-11-30T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/11/29/800133077/series/14-republicans-were-thankful-arent-returning-to-congress/",
+      "title": "14 Republicans we're thankful aren't returning to Congress",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-11-29T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

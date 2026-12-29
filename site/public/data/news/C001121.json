@@ -1,26 +1,16 @@
 {
   "id": "C001121",
   "name": "Jason Crow",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Jason Crow",
-    "gdelt": "\"Jason Crow\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Jason Crow\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Jason Crow\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:16:52Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jason+Crow%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Jason+Crow%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Jason+Crow%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jason+Crow%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,226 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/C001121.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/C001121.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbE56YVROWTFZN2NoWnkydzBhSzJTYlpZOGJtNzhVWVppX2Z3aFN6bjdTQjRUUHA5Z09nbWZZeFdWcFdjdFR4V2N4OHFXMkZBUEpXR3RuYkVJUFlTR3hMRmJlcmVtWS0wSHMzb29qdXIzb2Q4VVRzSUNZb2NmY2tSTA?oc=5",
-      "title": "Adam Smith votes down NDAA over Iran as troop raises stall",
-      "outlet": "Seattle Red",
-      "domain": "seattlered.com",
-      "date": "2026-12-21T13:00:59Z",
+      "url": "https://www.kten.com/news/southwest-congressional-members-divided-on-strike-on-cuba/article_2dc2688f-ad26-53fe-8301-2e7cc06f53d0.html",
+      "title": "Southwest congressional members divided on strike on Cuba",
+      "outlet": null,
+      "domain": "kten.com",
+      "date": "2026-12-28T22:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzZXaWo1OHoydGJTLXdkbUZnNnBENGc5UlhmUDBlQnBqUWx5V3pveWJibUtFUllnNG5JMHh5VEFEdmtpWVRaYkV6aklLd3VRQWFkcEFNTno3WDB5UTZyTk9ZSkxaTXBfVXlTRWZVR1VNODNPRmdJXzAzNVlLMTV0VHQ2d1hCdlMwclJXTzU5cW1tdWdScXc?oc=5",
-      "title": "'A counterintelligence catastrophe': Connecticut rep. lambastes Nvidia CEO Jensen Huang as tensions rise on Capitol Hill",
-      "outlet": "MoneyWise.com",
-      "domain": "moneywise.com",
-      "date": "2026-12-17T11:00:15Z",
+      "url": "https://www.kunc.org/politics/2026-12-28/colorados-congressional-democrats-denounce-attack-on-cuba",
+      "title": "Colorado's congressional Democrats denounce attack on Cuba",
+      "outlet": null,
+      "domain": "kunc.org",
+      "date": "2026-12-28T14:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjlEMlh6anZtTU5JT0lDNVUwV3lmMERDdVlGOHZrUXNmZE1DNFBxTkoycjIzRVllLUNBakFXcG5yd1V6Sm5BeDNrMHBIZGR0MURreHJDdjlHaVZqS0g5UnptUzZKX2RVaHYwT0JuS3VMUE1UMjNLRG5Fck9EQlRPVzV1OHpER2Y5WF9NWE93S2VsaTkyS3RrUTRiYkNyZw?oc=5",
-      "title": "House Tries Again on NDAA Under Rules Needing Democratic Votes",
-      "outlet": "Around Prague",
-      "domain": "aroundprague.cz",
-      "date": "2026-12-17T01:10:32Z",
+      "url": "https://www.dailymail.com/news/article-16397225/Trump-faces-MAGA-revolt-US-president-ordered-precision-strike-Cuba-threatens-powerful-severe-attack-Iran-war-continues.html",
+      "title": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-28T11:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWJrZUt5RTRhM3BRRWpVVzlUV0dST1U3RmVoX01ZbWl0bkQ4YXB3eUNfenh4NzBsV0oxOUg5RGg1ZUM5MzRkWGNGMjlVRmdaclZJT2psbEJTREw5UHE5T3AwNmdySHdUSkE0OE42Uml2ckFWbl9CakM4aU5BRGxxVk0tbFc2cG1lUjJCaUVDVDcxaF9OdE1XZDlMM1hFbEJLV1d1dzFURTVpcVB1S1hlV3BYcUJCOUpPWnJ3VzZmRjV0YVRnS3ZGalFBOUpMZw?oc=5",
-      "title": "Top legal expert warns what Trump’s prosecutions are really designed to do",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T22:27:59Z",
+      "url": "https://tribune.com.pk/story/2647737/lawmakers-warn-trump-against-attacking-cuba",
+      "title": "Lawmakers warn Trump against attacking Cuba",
+      "outlet": null,
+      "domain": "tribune.com.pk",
+      "date": "2026-12-28T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zdFpMQkZhLU1ybTFnb2h2ek9feU5IYTZwLXc5emVUUlNEZ3c5MnNyZS1hQjBkNVBxLUh1Z2FpZlpoVGo5STBwbzR3Zlg0QW16TXVIYXl6OW12SnEwR0RVMU12VGZIR2pQ?oc=5",
-      "title": "Trump accused of new ‘cover-up’ in sex scandal",
-      "outlet": "AlterNet",
+      "url": "https://slguardian.org/us-lawmakers-warn-trump-against-military-action-on-cuba-without-congressional-approval/",
+      "title": "US lawmakers warn Trump against military action on Cuba without congressional approval",
+      "outlet": null,
+      "domain": "slguardian.org",
+      "date": "2026-12-28T07:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.koreaherald.com/article/10981661",
+      "title": "US lawmakers warn against Trump attack on Cuba",
+      "outlet": null,
+      "domain": "koreaherald.com",
+      "date": "2026-12-28T04:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.livemint.com/news/us-news/democrats-republicans-warn-against-military-action-as-donald-trump-says-us-has-a-chance-to-free-cuba-11798424302861.html",
+      "title": "Democrats, Republicans warn against military action as Donald Trump says US has a 'chance to free Cuba'",
+      "outlet": null,
+      "domain": "livemint.com",
+      "date": "2026-12-28T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theglobeandmail.com/world/article-us-military-cuba-attack/",
+      "title": "U.S. lawmakers warn Trump against attack on Cuba",
+      "outlet": null,
+      "domain": "theglobeandmail.com",
+      "date": "2026-12-27T22:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lbc.co.uk/article/cuban-president-says-us-attack-unjustifiable-5Hjdpxd_2/",
+      "title": "Cuban president says US attack would be 'unjustifiable' as Democrats and Republicans warn Trump against strike",
+      "outlet": null,
+      "domain": "lbc.co.uk",
+      "date": "2026-12-27T22:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lbc.co.uk/article/democrats-republicans-turn-on-trump-fears-cuba-invasion-5HjdpxZ_2/",
+      "title": "Democrats and Republicans turn on Trump over fears of Cuba invasion",
+      "outlet": null,
+      "domain": "lbc.co.uk",
+      "date": "2026-12-27T20:22:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.odt.co.nz/news/world/lawmakers-warn-trump-against-attack-on-cuba-as-us-warship-sits-off-coast-xkkufz46",
+      "title": "Lawmakers warn Trump against attack on Cuba as US warship sits off coast",
+      "outlet": null,
+      "domain": "odt.co.nz",
+      "date": "2026-12-27T19:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://bdnews24.com/world/americas/z1sp6g59nd",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "outlet": null,
+      "domain": "bdnews24.com",
+      "date": "2026-12-27T19:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "outlet": null,
+      "domain": "thehindu.com",
+      "date": "2026-12-27T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.khaama.com/us-lawmakers-resume-afghan-siv-travel-exemption/",
+      "title": "22 US Lawmakers Urge Trump to Resume Afghan SIV Programme",
+      "outlet": null,
+      "domain": "khaama.com",
+      "date": "2026-12-24T09:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1852893.html",
+      "title": "US lawmakers seek visas for Afghan allies",
+      "outlet": null,
+      "domain": "prokerala.com",
+      "date": "2026-12-24T07:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thefencepost.com/news/def-changes-on-tap-for-2027/",
+      "title": "DEF changes on tap for 2027",
+      "outlet": null,
+      "domain": "thefencepost.com",
+      "date": "2026-12-23T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/12/22/colorados-winners-and-losers-in-2026-eric-sondermann/",
+      "title": "Colorado's winners and losers in 2026: Eric Sondermann",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-22T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/trump-enemies-2028-gift/",
+      "title": "Trump's bitter attacks implode and become huge 'gift' to his enemies",
+      "outlet": null,
       "domain": "alternet.org",
-      "date": "2026-12-16T19:28:00Z",
+      "date": "2026-12-21T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMzFVNm10SHE3T1BoYnhtd0dPMlAtb0V2by1HLUJvMGJJcUp3NzFrLW1CWUk5WmZvcTRfVGd2UUVCZXZ2S05UQ1lpNkVXbll5TFBKRUZQVnVSY1JSSHhSNmR5MUVqNTdEdXd0NkdWZ1A5WmtPNWNCSGVLVk9YRHdkdE5XanBGMDFrcFVuaGNoRGtVMW5VbWtXYWN1WHVQcFlhZ1FuYkhpZDRDNm5ha3NpLXROY0hnOVYtS2lMbVdjLUVPWklsaGF0aFVua2tkVW9FOFYwVGxHaDE?oc=5",
-      "title": "Representative Jason Crow introduces H.R. 11334: Department of Defense Civilian Protection Enhancement Act",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-16T15:55:00Z",
+      "url": "https://wtov9.com/news/nation-world/house-passes-spy-program-extension-leaving-fight-over-americans-privacy-unresolved",
+      "title": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
+      "outlet": null,
+      "domain": "wtov9.com",
+      "date": "2026-12-17T17:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOaHhUNUlpa2R3WFZKLVhWSDRZUy1uNnF6cmhmdm9JTzltaWpEckxTUU43Z2htVDVDS25KZzdma3k2cXo0WE5rc0swZXp0b0RfN2NQcUxZLVd2Y2xwcG50a0lteGZITlNmZDh4N29uRi0zeC1FVG80cjBBUEhLNk1HeTE5ZUpUbGhqSDV0THZHR3BpYzhmVjRfSlB5NDZGSEZDQVdhNVI3bzhHU2R2eFZCYUNNNG5fa1l0ZTJDVTZFY19vVk5PM0J1bW5KUUhTQWt2ZUVfZ2h1SFpIZHFOSU5ROW5jQTZuQXUwend3SWQ3YTJzLUxwRnZPN0tsR2ZaRDJqZWo1MEoxM0dfMkRCakJEMGRZSFFRek11UDZWaUhmRVY2YTJnbUxEdWczbUJYOU43bEYyUENhY3ZZRTB5T0w5Zg?oc=5",
-      "title": "‘This Is 100% a Lie’: Indiana Democrat Rep. André Carson Sparks Heavy Backlash After Claiming the Biggest U.S. Threat Comes From White Supremacist Organizations, Not Muslim Neighbors",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T15:35:10Z",
+      "url": "https://www.americanthinker.com/articles/2026/12/betraying-our-afghan-allies-who-helped-us-fight-the-war/",
+      "title": "Betraying Our Afghan Allies Who Helped Us Fight The War",
+      "outlet": null,
+      "domain": "americanthinker.com",
+      "date": "2026-12-17T13:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQXzlYT093LXJGV00zNWhETzNRS2xsSGJKcDk4YWx6dmhvT190NC1ZQUJnQnk5eS1vb1lQSkk0OWVuZ0RaNGwwNFFxenFhaUFCVm11cGpuQTV3NkdodnYtRjdoWXM1Q2U0SEhhdXpOT1R0NVdBeUJLM3QxRFhMWFJSaDRVVE5rQm5RTC1qSDBYbXdIc2hCWmU3SVFib1J5SzZTVGQwR1o0TzNlQUJfNV9wbTNMSnhDa29x?oc=5",
-      "title": "Defending His Landslide Loss, Gabe Evans Throws Barb Kirkmeyer Under the Bus",
-      "outlet": "Colorado Pols",
-      "domain": "coloradopols.com",
-      "date": "2026-12-16T14:30:22Z",
+      "url": "https://www.alternet.org/trump-nvidia-scandal-2678753631/",
+      "title": "Trump accused of new 'cover-up' in sex scandal",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T05:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-      "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-16T13:21:44Z",
+      "url": "https://www.nbcsandiego.com/news/local/rep-mike-levin-says-the-119th-congress-has-failed-the-american-people/4114948/",
+      "title": "Rep. Mike Levin says the 119th Congress has failed the American people",
+      "outlet": null,
+      "domain": "nbcsandiego.com",
+      "date": "2026-12-17T02:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZHRxaE9BdVFFZU1yXzhkX2ZGa3RmenhpOTZsaExFMm9yck8yZTlYMmlWSzFrbjdfRkxsdnVaVW5xR2k1RkU3WDM3YTN2UHVJbUhsQ0JGSWVxWDVzMVhnbzd3Z281NzZFNkxuVnVtejdKMDUxa3ZmdURMbFRXNnY2WmlHSV9zNHB6VGZwOFhpdjVDdTZPQkFSMDNQSENnczdxbC1vb2VlOFFsTXdPTnN2MUhSdkxGb2Etb1ZWWHR2ZG4xSWwzQ2gtSURDUkttaFVXVkFPNlcxUk1uRHlYOW9TMUFQeG9QdWFid2dwU3I2dWpSdmR3c2JTS2pDVEliV3FiNFpDU0JtdzNOS1pCRHRtMHBSRUpoclJoT2lV?oc=5",
-      "title": "“It Is Time to Pass the Baton”: Ro Khanna Says Joe Neguse Will Be Senator From Colorado in 2028 and Could One Day Lead the Nation",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-16T08:00:00Z",
+      "url": "https://www.alternet.org/alternet-exclusives/trump-prosecutions/",
+      "title": "Top legal expert warns what Trump's prosecutions are really designed to do",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T00:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZTdGZUlvb0pJSnE5NXdmYnhTajJocnNnbVBUUUJaVXB0NS1aZExRUjdQem43MkZUaFZlTmhOZ0xuQ3ZCMC1FdXUwbHdZV3doV3BKY0ZFeURKTjdDVFRlaUloaXJtZmlUVlNfS1VadGswbkNhU1F3R01SSElvanc1UzdaZHhaWmV5RTZxVFQydGVUMk13aEVKWlB5akVsTTctN1HSAacBQVVfeXFMTzE2Mk1IbHJmY0c1X3B0N2NVZ2R2Snk0TTVXRVRLSzVQYzlqQ0hYaXJsU0cxd0JrdERrQ1libmkyRmFHNHhiVU9ZN3dUemNLeHZRZWpOcTJyeXVDNDFfOGR2Z2hsNGdqZmFWWnJVc2RGUHR2b2J3OHEwTmZQMjI2MF85Z0xBZURiV0J0LTEyTm56TkRVMjJvbGttdnpHVE5Rc2hEOFY5UjA?oc=5",
-      "title": "Democrats praised for ‘illegal orders’ video at Broadway’s ‘A Few Good Men’: ‘Donald Trump can’t handle the truth’",
-      "outlet": "The Hill",
-      "domain": "thehill.com",
-      "date": "2026-12-15T20:25:00Z",
+      "url": "https://www.navytimes.com/news/pentagon-congress/2026/12/16/trump-sent-military-lawyers-to-immigration-courts-theyve-ordered-more-than-10000-deportations/",
+      "title": "Trump sent military lawyers to immigration courts. They've ordered more than 10,000 deportations.",
+      "outlet": null,
+      "domain": "navytimes.com",
+      "date": "2026-12-16T19:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObjMyZ3Etc0lITFF1OGtndi05amVZMjFLLV9TTFhjcE9DSVhjXzJ4TVV2eUhuSFRtYnE4eTkyeHh0M2Voc2c2SXdzSEdCZ0stSU5zczJiejY2RkJnZFB2ckxUZDVmdEVpWFlqdXdDbmRkQnlFb001cFlHeFVqbHFGZE1tY2UyNWpmQWFabm5zLXpEV21MNFlIS24xbk55ZEE1RWp0SjNhLUx6UjlLYnhQYzQyQjFia19xYnhRUGZGTGNjZ0ZDQm9oMy0tWTlGdVBNNXhQemwwam5yZngzQ0E?oc=5",
-      "title": "Representative Jason Crow introduces H.R. 11335: Counter-Wildlife Trafficking and National Security Review Act",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-15T15:50:00Z",
+      "url": "https://www.latintimes.com/house-rejects-fiscal-2027-defense-bill-rule-602836",
+      "title": "House Fails Again to Advance $1.15 Trillion Defense Bill: Iran War Dispute and Year-End Deadline Explained",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-16T06:07:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VQmc0ZlJxRlpOaFFPUE5maVJsOFdxNHNIQ2VNUmd1amVTZWM2ZkNWZmNGdGVoNk1MMWhFZnFlcjNjbUdoRDJOdlhFYkdhRWVIaUE2QnliWWZtR0dTaUx2MA?oc=5",
-      "title": "Elissa Slotkin",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-15T08:00:00Z",
+      "url": "https://www.kyivpost.com/post/93070",
+      "title": "Witkoff, Kushner Face Backlash Over Russia's Invasion of Ukraine",
+      "outlet": null,
+      "domain": "kyivpost.com",
+      "date": "2026-12-16T05:12:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfVmdtd0ZEMEZ0VTdTdGtNamJxa29RMlExektfWXVJVW9qRHh4RUZ1S25jd0NfQ2paTFdfTDMya3dsTkhzNzduUHE2b0c3TVdKSXdmbWdtRVVOMkNDb3d0c1JyLXlKQ0pVZTlEd0FRNA?oc=5",
-      "title": "Former GOP Rep. Adam Kinzinger Bluntly Rips Pete Hegseth For Threatening Dem Senator Mark Kelly",
-      "outlet": "Comic Sands",
-      "domain": "comicsands.com",
-      "date": "2026-12-14T22:57:57Z",
+      "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-14-2026",
+      "title": "Drug War Chronicle Daily Digest, December 14, 2026",
+      "outlet": null,
+      "domain": "stopthedrugwar.org",
+      "date": "2026-12-15T03:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRW8tUzUxODFVb2h4TXhFYVdJSkZ2Zm02c1JuUzZoZTRIOE5ISUxDeXhFTUxRcFZpdC1oSWpuaUNGbURWTllSNHFaQjdtM2JQaDQ5U1l2dnJEWlFBR0FpQjVGRmYxTHdQbHYyUkJfdWZuNXd6ZlpOMmwzdlprekNxcDgtWU1aZDNORFd3U3BQdUNzYl9QaUxfcGk5MUJkdXhRQ0stSVpVeGdBendmQUd6Mm9EOW01MVk?oc=5",
-      "title": "Nvidia billionaire Jensen Huang should not stay CEO, two US lawmakers say",
-      "outlet": "Billionaires.Africa",
-      "domain": "billionaires.africa",
-      "date": "2026-12-12T11:44:48Z",
+      "url": "https://newrepublic.com/article/218940/transcript-fresh-hegseth-fiasco-humiliates-trump-damning-leaks-hit",
+      "title": "Transcript: Fresh Hegseth Fiasco Humiliates Trump as Damning Leaks Hit",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-14T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSTROSE91N2lFckFXdHVWYWgyNWx2NWZsVlE3M2RTcmlYbml5aHRsamZHaVluaklDSmlEYkNEVXdaajZ5WFlPZllTczJZbV9fWTZUajZLQkJvMHNRMlJCcmd3VTV1UTBSdFhZMlBYa3VFSFJuZVQzVXVpRlFad2x5QktHNk95V1Y3cUFjYS1femc?oc=5",
-      "title": "Jason Crow Vindicated (Again) on Military Video",
-      "outlet": "Colorado Pols",
-      "domain": "coloradopols.com",
-      "date": "2026-12-11T20:03:20Z",
+      "url": "https://www.jns.org/news/u-s-news/colorado-dem-calls-for-end-to-iran-war",
+      "title": "Colorado Dem calls for end to Iran war",
+      "outlet": null,
+      "domain": "jns.org",
+      "date": "2026-12-14T15:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOWS1mQno0ckZielZvZHJ4N2J1a1ZiOVNWUmxOejBrSmFfVGpBOWYxcU96N1BIN2wtVmdMMlIwSjhyTHFDVVpGVW9EOFNZcXV4YkFGTDZuVjBQbnZRZl8welRCWjNNWU5VODBMRHczUGVDcjNqY3E5U0NOOHZ4V0NzYzdvU1Y1c196UDNsWkFNcE5ZRlh5RklVU1JmaXFXVmdNMmFCa25TMVhLTGNObHJkbzl5TEZ6Y3hCV3VmTGthTnpnZDI4RUZ1TF9oZWNFVHcyb2ZvSzNqU1dXU0kyUy1aR1lHaGk0V1BISUxPSkM0TUowS2dXdFFVZ0NqMFVzcVFIV1FobWJpNFdwQUluc1pENFcyNEFQcllhMFRYMVR1Wi1XbU94bGhHVWF0eEdQM25LVlhPLUxiSFc3bUN3cjdaeUdRQ2l1WFJweHZ5bUp3QVg5Y1dkMkx0Rw?oc=5",
-      "title": "Jason Crow Moves to Cut Off Federal Funding for Trump’s “Illegal and Reckless War With Iran” — Says Midterm Voters Made Clear They “Don’t Want More Endless Wars in the Middle East”",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-11T19:08:13Z",
+      "url": "https://gazette.com/2026/12/14/michael-bennet-has-defied-the-odds-all-along-dick-wadhams/",
+      "title": "Michael Bennet has defied the odds all along",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-14T12:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOVBvZkgtTVNGcnZKRkpVckRvSWFkbEpxVDVMcG9yQ0VzX0w1QXowcGVVRng3dVkyOG1ZMnc4NFREYzUwX3NuejFHMHpPMlNJU25HZHRySW85SXJlOGZVYUgxUk5GcVlZQTRLd3A3YzhidE9vNTZfeUVWUGo5VHJuZXhCTHJTbFB2SVZpeWtRdVVWdTJDRDUyVFVNWWM2RkNHU3RvbDhBRFJWcGtMMWl0cjNQNGxlLW55VG43dkF0OUtRQkJXbWZCNnVzYXdldHZxUXVqT1V6VlVTTGUyVkRSQ1pvVkUzdE5mdzdfMw?oc=5",
-      "title": "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target",
-      "outlet": "TradingView",
-      "domain": "tradingview.com",
-      "date": "2026-12-11T15:02:15Z",
+      "url": "https://www.ibtimes.co.uk/trump-warns-block-defence-bill-iran-restrictions-1838554",
+      "title": "'Just Finish It All Off': Donald Trump Threatens Veto Over Defence Bill's Iran Restrictions",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-14T11:52:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkI1aHBsNmgyajROektoYkVxLXM4SGgtT0c2RFo0THRvS3FCQmJ1b3Y3V2taRlZYNUh5QWJPdkhMbjBWVDN5c0hwa3RZOUc3dk9GUlRIWV96Q1FON1BZV2o2RjBlaXlTYno5Y3VrSXU4QXd0aG5xRWhHdXVmbVNKZ2ljSVA5MUQzZmlWT2JoUnlnZU1VVHRvTA?oc=5",
-      "title": "Jensen Huang Testimony Made Republican ‘Sick’—What Nvidia CEO Said",
-      "outlet": "Newsweek",
+      "url": "https://www.ibtimes.co.uk/trump-melania-end-wars-iran-military-action-1838528",
+      "title": "Trump Agrees With Melania That 'All War Must End' Then Threatens to Veto Bill Restricting His War on Iran",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-14T11:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/trump-signals-he-could-veto-defense-policy-bill-if-it-restricts-strikes-on-iran-6136498",
+      "title": "Trump Signals He Could Veto Defense Policy Bill If It Restricts Strikes on Iran",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-14T05:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.westhawaiitoday.com/2026/12/13/nation-world-news/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations/",
+      "title": "'Who will be next?' Race for president is the most wide open in generations",
+      "outlet": null,
+      "domain": "westhawaiitoday.com",
+      "date": "2026-12-13T10:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.zerohedge.com/political/sedition-sedition-hegseth-vows-supreme-court-showdown-after-bruising-mark-kelly-loss",
+      "title": "\"Sedition Is Sedition\": Hegseth Vows Supreme Court Showdown After Bruising Mark Kelly Loss",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-13T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.courant.com/2026/12/12/huangs-new-chip-controls-turn-nvidia-into-worlds-ai-gatekeeper/",
+      "title": "Huang's new chip controls turn Nvidia into world's AI gatekeeper – Hartford Courant",
+      "outlet": null,
+      "domain": "courant.com",
+      "date": "2026-12-12T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/west-wing-star-bradley-whitford-sends-pointed-message-to-pentagon-pete-hegseth",
+      "title": "'West Wing' Star Bradley Whitford Sends Pointed Message to Pentagon Pete Hegseth",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-12T15:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://trak.in/stories/nvidia-tightens-global-ai-chip-controls-hardware-ownership-rules/",
+      "title": "Nvidia Tightens Global AI Chip Controls With New Hardware Ownership Rules - Trak.in - Indian Business of Tech, Mobile & Startups",
+      "outlet": null,
+      "domain": "trak.in",
+      "date": "2026-12-12T08:17:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hindustantimes.com/world-news/us-news/hegseth-vows-to-appeal-us-court-ruling-that-pentagon-cant-punish-lawmaker-mark-kelly-for-urging-troops-to-refuse-illegal-orders-101797042330007.html",
+      "title": "Hegseth vows to appeal US court ruling that Pentagon can't punish lawmaker Mark Kelly for urging troops to refuse illegal orders",
+      "outlet": null,
+      "domain": "hindustantimes.com",
+      "date": "2026-12-12T03:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wadk.com/politics-news/2fe686b73e2decef5fb702dc73221649",
+      "title": "Politics News - 1540 WADK Newport",
+      "outlet": null,
+      "domain": "wadk.com",
+      "date": "2026-12-11T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicaldog101.com/2026/12/appeals-court-hegseth-cannot-punish-retired-military-members-for-protected-free-speech/comment-page-1/",
+      "title": "Appeals Court…Hegseth Cannot Punish retired Military Members for Protected Free Speech",
+      "outlet": null,
+      "domain": "politicaldog101.com",
+      "date": "2026-12-11T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.esquire.com/news-politics/politics/a74679130/jensen-huang-congress/",
+      "title": "Jensen Huang May Be the Worst Witness on His Own Behalf the World Has Ever Seen",
+      "outlet": null,
+      "domain": "esquire.com",
+      "date": "2026-12-11T21:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wkjc.com/politics/87dda49b2a8c16e8cb841b9e4303e02a",
+      "title": "Politics - Carroll Broadcasting Inc.",
+      "outlet": null,
+      "domain": "wkjc.com",
+      "date": "2026-12-11T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/tech/2026/12/11/both-sides-of-the-aisle-blast-nvidia-boss-jensen-huang-after-house-intelligence-committee-hearing/",
+      "title": "Both Sides of the Aisle Blast Nvidia Boss Jensen Huang After House Intelligence Committee Hearing",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-11T18:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.moneycontrol.com/artificial-intelligence/jensen-huang-s-new-chip-controls-turn-nvidia-into-world-s-ai-gatekeeper-article-14102063.html",
+      "title": "Jensen Huang's new chip controls turn Nvidia into world's AI gatekeeper",
+      "outlet": null,
+      "domain": "moneycontrol.com",
+      "date": "2026-12-11T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wokv.com/news/politics/court-rules-pentagon/MR5D72NMLM5W7AF6WNG3PFXMRU/",
+      "title": "Court rules Pentagon can't punish Mark Kelly for video to troops",
+      "outlet": null,
+      "domain": "wokv.com",
+      "date": "2026-12-11T17:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kyma.com/decision-politics/national-politics/2026/12/11/nvidia-ceo-jensen-huang-faces-bipartisan-scrutiny/",
+      "title": "NVIDIA CEO Jensen Huang faces bipartisan scrutiny",
+      "outlet": null,
+      "domain": "kyma.com",
+      "date": "2026-12-11T17:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/pentagon-pete-humiliated-as-judges-issue-scathing-mark-kelly-ruling",
+      "title": "Pentagon Pete Humiliated as Judges Issue Scathing Mark Kelly Ruling",
+      "outlet": null,
+      "domain": "thedailybeast.com",
+      "date": "2026-12-11T17:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ktbb.com/post/?p=1568531",
+      "title": "Appeals court upholds ruling Hegseth can't punish Sen. Mark Kelly for unlawful orders video – KTBB News, Weather, Talk",
+      "outlet": null,
+      "domain": "ktbb.com",
+      "date": "2026-12-11T17:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/tech/2026/12/11/jensen-huang-says-nvidia-will-tighten-control-over-export-of-ai-chips/",
+      "title": "Jensen Huang Says Nvidia Will Tighten Control over Export of AI Chips",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-11T16:52:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wcvb.com/article/appeals-court-blocks-pentagon-punishing-mark-kelly/74676837",
+      "title": "Court rules Pentagon lacks authority to punish senator for telling troops to resist illegal orders",
+      "outlet": null,
+      "domain": "wcvb.com",
+      "date": "2026-12-11T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.weau.com/2026/12/11/court-rules-pentagon-lacks-authority-punish-sen-mark-kelly-telling-troops-resist-illegal-orders/",
+      "title": "Court rules Pentagon lacks authority to punish senator for video to troops",
+      "outlet": null,
+      "domain": "weau.com",
+      "date": "2026-12-11T15:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.decaturdaily.com/news/other_news/national/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders/article_95fd86ca-0e76-41ad-bedf-4d01ac1200f2.html",
+      "title": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders",
+      "outlet": null,
+      "domain": "decaturdaily.com",
+      "date": "2026-12-11T15:32:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newser.com/story/401472/huang-to-house-intelligence-committee-im-sorry.html",
+      "title": "Huang to House Intelligence Committee: 'I'm Sorry'",
+      "outlet": null,
+      "domain": "newser.com",
+      "date": "2026-12-10T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-hearing-trump-lutnick-white-house-press-conference-b3100798.html",
+      "title": "'Massive failure': Jensen Huang leaves Congress wanting more over chip sales to China — from Trump's White House",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-10T23:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/jensen-huang-testimony-made-republican-231546000.html",
+      "title": "Jensen Huang testimony made Republican 'sick'—what Nvidia CEO said",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-10T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/jensen-huang-nvidia-testimony-pat-fallon-house-intelligence-12814571",
+      "title": "Nvidia CEO Jensen Huang's Testimony Leaves Republican Pat Fallon 'Sick'",
+      "outlet": null,
       "domain": "newsweek.com",
       "date": "2026-12-10T22:42:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2tsYzFEYXpDckZzNlFQclFXS2lmSFB1cWV3Q0xVVHZUN2Rkajl1UkRBZkdLMGxLZTc0bjZZN2FvMnlTakQxeUFaUEpZVG9fT1ZwWERkeFROa29iOXk2RHFFSlRtbXJyZEVSZjNDQ3ZJOV9XTmtmRGMxemhiOV9pUA?oc=5",
-      "title": "Ban on Buying Individual Stocks for Lawmakers, President and Justices Clears House Vote 296-126",
-      "outlet": "Latin Times",
-      "domain": "latintimes.com",
-      "date": "2026-12-10T15:47:40Z",
+      "url": "https://www.wfmj.com/news/consumer/nvidia-ceo-jensen-huang-apologizes-for-poor-judgment-about-security/article_fdf0874e-c17b-5179-8edd-dce7ac8c5ccd.html",
+      "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
+      "outlet": null,
+      "domain": "wfmj.com",
+      "date": "2026-12-10T21:46:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcbayarea.com/news/national-international/nvidia-ceo-jensen-huang-house-intelligence-committee/4189490/",
+      "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill",
+      "outlet": "NBC Bay Area",
+      "domain": "nbcbayarea.com",
+      "date": "2026-12-10T17:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wbrz.com/news/nvidia-ceo-jensen-huang-apologizes-for-using-poor-judgment-and-outlines-new-chip-sale-safeguards",
+      "title": "Nvidia CEO Jensen Huang apologizes for using poor judgment and outlines new chip sale safeguards",
+      "outlet": null,
+      "domain": "wbrz.com",
+      "date": "2026-12-10T16:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.northcountrypublicradio.org/news/npr/nx-s1-6070743/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+      "outlet": null,
+      "domain": "northcountrypublicradio.org",
+      "date": "2026-12-10T15:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thebusinessjournal.com/nvidia-china-chip-sales-investigation/",
+      "title": "Nvidia CEO apologizes amid China chip investigation",
+      "outlet": null,
+      "domain": "thebusinessjournal.com",
+      "date": "2026-12-10T14:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://abcnews.com/Technology/wireStory/nvidia-ceo-jensen-huangs-apology-calm-roiling-anger-138812145",
+      "title": "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill",
+      "outlet": null,
+      "domain": "abcnews.com",
+      "date": "2026-12-10T12:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kten.com/news/politics/trump-keeping-close-tabs-on-reaction-to-huang-as-ceo-returns-to-capitol-hill-for/article_d29721a9-a5ea-5dbc-be78-748b8f001050.html",
+      "title": "Trump keeping close tabs on reaction to Huang as CEO returns to Capitol Hill for another hearing",
+      "outlet": null,
+      "domain": "kten.com",
+      "date": "2026-12-10T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://tribune.com.pk/story/2644871/democrats-introduce-ndaa-amendment-to-restrict-funding-for-trumps-military-operations-against-iran",
+      "title": "Democrats introduce NDAA amendment to restrict funding for Trump's military operations against Iran",
+      "outlet": null,
+      "domain": "tribune.com.pk",
+      "date": "2026-12-10T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.middle-east-online.com/en/us-congress-drops-broader-plans-closer-military-ties-israel-115-trillion-defence-bill",
+      "title": "US Congress drops broader plans for closer military ties with Israel in $1.15 trillion defence bill",
+      "outlet": null,
+      "domain": "middle-east-online.com",
+      "date": "2026-12-10T01:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.adn.com/nation-world/2026/12/05/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/",
+      "title": "Democrats see new leverage to restrict Trump's war in Iran as a possible government shutdown looms",
+      "outlet": null,
+      "domain": "adn.com",
+      "date": "2026-12-05T23:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.shanghainews.net/news/279484821/essential-that-congress-review-intelligence-congressman-krishnamoorthi-led-lawmakers-urge-us-state-secy-rubio-to-release-huang-memo",
+      "title": "\"Essential that Congress review intelligence\": Congressman Krishnamoorthi-led lawmakers urge US State Secy Rubio to release Huang memo",
+      "outlet": null,
+      "domain": "shanghainews.net",
+      "date": "2026-12-05T06:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/trump-retribution-president-doj/",
+      "title": "Trump 'retribution tour' got Bolton —but blew up everywhere else",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-04T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/regulator-prediction-markets",
+      "title": "US regulator moves to limit prediction market bets contrary to 'public interest'",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-04T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://foreignpolicy.com/live/ravi-ask-me-anything-looking-back-at-2026/",
+      "title": "Ask Me Anything: Looking Back at 2026",
+      "outlet": null,
+      "domain": "foreignpolicy.com",
+      "date": "2026-12-03T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://foreignpolicy.com/live/ben-buchanan-case-for-ai-chip-controls/",
+      "title": "The Case for Chip Controls",
+      "outlet": null,
+      "domain": "foreignpolicy.com",
+      "date": "2026-12-03T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kvnf.org/podcast/kvnf-regional-newscast/2026-12-03/kvnf-regional-newscast-december-32-2026",
+      "title": "KVNF Regional Newscast: December 3, 2026",
+      "outlet": null,
+      "domain": "kvnf.org",
+      "date": "2026-12-03T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.khaama.com/afghan-tps-bill-seven-signatures-short-house-vote/",
+      "title": "Afghan TPS Bill Needs Seven Signatures to Force US House Vote",
+      "outlet": null,
+      "domain": "khaama.com",
+      "date": "2026-12-03T08:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://foreignpolicy.com/live/chrystia-freeland-canada-strategy-trump/?tpcc=recirc_trending062921",
+      "title": "Canada's Strategy for Navigating Trump [Video]",
+      "outlet": "Foreign Policy",
+      "domain": "foreignpolicy.com",
+      "date": "2026-12-02T19:00:00Z",
+      "video": true,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wwmt.com/news/connect-to-congress/democrats-target-prediction-market-betting-in-broader-push-to-curb-corruption-insider-trading-kalshi-polymarket-wagers-stock-ban",
+      "title": "Democrats target prediction market betting in broader push to curb corruption",
+      "outlet": null,
+      "domain": "wwmt.com",
+      "date": "2026-12-01T17:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://krcrtv.com/news/nation-world/house-passes-spy-program-extension-leaving-fight-over-americans-privacy-unresolved",
+      "title": "Redding Chico Eureka",
+      "outlet": null,
+      "domain": "krcrtv.com",
+      "date": "2026-12-01T17:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://gazette.com/2026/11/30/colorado-rep-crow-targets-prediction-market-trades-by-top-officials/",
+      "title": "Crow introduces bill cracking down on prediction market trading",
+      "outlet": null,
+      "domain": "gazette.com",
+      "date": "2026-12-01T04:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/democrats-seek-to-ban-congress-president-from-betting-in-prediction-markets/",
+      "title": "Democrats Seek to Ban Congress, President From Betting in Prediction Markets",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-11-30T21:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/lawmakers-want-ban-president-other-150006000.html",
+      "title": "Lawmakers want to ban president and other DC officials from placing prediction market bets",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-11-30T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

@@ -1,26 +1,16 @@
 {
   "id": "R000610",
   "name": "Guy Reschenthaler",
-  "generated": "2026-12-26T15:34:10Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Guy Reschenthaler",
-    "gdelt": "\"Guy Reschenthaler\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Guy Reschenthaler\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Guy Reschenthaler\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:34:10Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Guy+Reschenthaler%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Guy+Reschenthaler%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Guy+Reschenthaler%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Guy+Reschenthaler%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,6 +23,40 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/R000610.json (written by the Phase 7 Claude task; absent until then)",
-  "items": []
+  "synopsis": "ai/news/R000610.json (written by the daily Claude task; absent until then)",
+  "items": [
+    {
+      "url": "https://www.washjeff.edu/ross-family-extends-legacy-of-giving-through-investment-in-wj-athletics/",
+      "title": "Ross Family Extends Legacy of Giving Through Investment in W&J Athletics - Washington & Jefferson College",
+      "outlet": null,
+      "domain": "washjeff.edu",
+      "date": "2026-12-11T20:18:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.armstrongeconomics.com/world-news/corruption/was-covid-a-usaid-funded-disaster/",
+      "title": "Was COVID A USAID-Funded Disaster?",
+      "outlet": "Armstrong Economics",
+      "domain": "armstrongeconomics.com",
+      "date": "2026-12-01T05:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/elon-musk-accuses-usaid-funding-coronavirus-research-that-killed-millions-wuhan-lab-row-1835769",
+      "title": "Elon Musk Accuses USAID of Funding Coronavirus Research 'That Killed Millions' in Wuhan Lab Row",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-11-30T16:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    }
+  ]
 }

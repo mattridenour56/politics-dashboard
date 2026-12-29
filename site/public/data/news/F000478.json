@@ -1,26 +1,16 @@
 {
   "id": "F000478",
   "name": "Russell Fry",
-  "generated": "2026-12-28T19:11:35Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Russell Fry",
-    "gdelt": "\"Russell Fry\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Russell Fry\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Russell Fry\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:11:35Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Russell+Fry%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Russell+Fry%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Russell+Fry%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Russell+Fry%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,105 +23,116 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/F000478.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/F000478.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1VmaEZXZEVvdW1ENm1iUkJVOHZjaG9mUGEwRHMyTnotdWtvNzd5bHJDYzlES2pqZEwzczhsamY4WnBDSU1qeXNBd3ZfZFByVlA1Ql9NUXVkdktvTTdQYS1aTzhhUEpUZ1FxS3pmS0RmZ3NIdTFaak9GTFR3SWFrYlZ3Q2p6ZExma1d5MlVQQjlYSnNY?oc=5",
+      "url": "https://perishablenews.com/seafood/shrimpers-celebrate-as-congress-delivers-three-major-wins-before-the-session-ends/",
+      "title": "Shrimpers Celebrate as Congress Delivers Three Major Wins Before the Session Ends",
+      "outlet": null,
+      "domain": "perishablenews.com",
+      "date": "2026-12-24T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texasgopvote.com/economy/us-senate-passes-nehls-save-our-shrimpers-act-0017308",
       "title": "U.S. Senate Passes Nehls' Save Our Shrimpers Act",
-      "outlet": "TexasGOPVote",
+      "outlet": null,
       "domain": "texasgopvote.com",
-      "date": "2026-12-22T18:15:55Z",
+      "date": "2026-12-22T18:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczRJZ0tLZFN6TVhNRXNoU21Xc0EtaFdXM0s0bHR3RjlIdjR5MWsycUczSTVrbDVpUTNLRkp1Wkg5ZWdRRkk4YjNhazlfeE1Ibm1ESERHV3dfam1YQTdWRmZfZlRFelE5ZnFQdmk1Wk5zSmZ2RWgwS1ZMekE3XzF4REp6MA?oc=5",
-      "title": "Bill authorizing nearly $80M for Grand Strand, Pee Dee water infrastructure heads to Trump’s desk",
-      "outlet": "AOL.com",
-      "domain": "aol.com",
-      "date": "2026-12-21T23:27:39Z",
+      "url": "https://wpde.com/news/local-politics/connect-to-the-capitol-criminal-justice-reform-scout-invests-big-wilson-to-retire",
+      "title": "Connect to the Capitol: Criminal justice reform, Scout invests big, Wilson to retire",
+      "outlet": null,
+      "domain": "wpde.com",
+      "date": "2026-12-20T14:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONEp2blpkekR1ckZrd1NPNWJXXzJOUW9mUTNwc2M5VTBvUHZSQ3B2bnFrUW01Z1lnSGI5MHVNcS05bmcxQ2xqWEdUR1JoYThTa05JUHpnbXZRSVZSMThxSGwydTIteXJjQm0td1BXS2xGMTI0NHUzZ0RoRmo2Q1JjUVF6RDdqZXZrY19rMElDV2U3Q3E0VElHcmZZTXpUMGI0dEpoX3hSemU4ZE1ET281M3hudWFPaHZJb1hWaHlwRjFNMzBtMlQ5UHNSWmwxclpucjVGTHdVWWhvb3RkSkZObEJ1R3h5VGx3cy1rTUwwVXdYeF9PUTZpMUZIM0tKRkR3U3F4LXh3?oc=5",
-      "title": "2 bills backed by Russell Fry head to president's desk",
-      "outlet": "WCIV",
-      "domain": "abcnews4.com",
-      "date": "2026-12-21T21:53:33Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWc3Uy1kbWJhRXZ0cUNjd1h6NWxTNm5KMndIaTVJVnAtcnN1WnRoUU9ob1cxUHhPaDQ2M0Z1elNZY0xQU2JOSG5NbVJPUzRBTEZscXY5am9reFFlZm16WmZmc2tLV25MNjBpOWJvNlVKSkR5ZkhPVVloUUh1WHZBbHlTcmVVN0NZNTQ1MG1ib3RhV2ZpWlItQi1vaERBdWlWUlhqQ3NIZk1PWFRfcEF6and4SEt3b3Z1N1lVUTJ6dkZuYnFXWkNhSWRKdVVJYzdzV256eXYwQ1Q?oc=5",
-      "title": "SC lawmakers vote to override Trump's veto of Epstein files bill",
-      "outlet": "Greenville Online",
-      "domain": "greenvilleonline.com",
-      "date": "2026-12-17T22:04:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzNhdjZoWlpNYTctdUJ5bzFXa0t6UXJ2YVBma3NWMW5FRjF0YkE5Z25Hak5YX0NYU3IzbUFwQ3ZjTmZLSVBjNTZUTW5hNVdzVGNSQjRlZy1NcmV4V1ZER01xX08wcHd5TVE2VV9sclpib3hSaXNFeHBzMTd3ZUxTLTFyS0JtSUpMenBfREIwazZWUEtSU2ZaSG9ndnhoSkcxNFdvMUQ0YldNTXB5aEQ3Ymk0U3Z5eHFITU14NGJxWnNZQ0o3SmdXT1g2bF8tdw?oc=5",
-      "title": "Eyemart Express celebrates grand opening in Conway",
-      "outlet": "MyHorryNews.com",
+      "url": "https://www.myhorrynews.com/news/eyemart-express-celebrates-grand-opening-in-conway/article_9d50a046-68f5-482c-bc6a-931b813d3427.html",
+      "title": "Eyemart Express opens new location on Church Street Conway",
+      "outlet": "News",
       "domain": "myhorrynews.com",
       "date": "2026-12-17T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWNkR2R0QURiYlpqVC1DQ19wZ1BhUmVCc2poUmtUa3A0UU9HRk1ZeWJMMXZVZHN4SC0zZUhtRzhQaGwtUDZxUkRXMTB4R3lva29LcEVRbldlSEU1M3FlUzZESGNqR0I4a25Va3VnQ25pVVBqR2dNZ2VXYlY4X3p5M29oZDlVUTV6VGNNUF9QSElHSE5iMWxZWUtvMWR4S01FZlh4V1VYU0NybWpmU2ExUlo3THdRTEFDd21HX3J5c3JuOFVUOS1ENnNMWDFvWXdkeFVuQTNyNWdmOVlDVVdHag?oc=5",
-      "title": "Gov-elect Alan Wilson announces support for Logan Federico’s Law",
-      "outlet": "MyHorryNews.com",
+      "url": "https://www.wbtv.com/2026/12/16/gov-elect-alan-wilson-publicly-backs-sc-bill-named-logan-federico/",
+      "title": "Gov.-elect Alan Wilson publicly backs SC bill named for Logan Federico",
+      "outlet": null,
+      "domain": "wbtv.com",
+      "date": "2026-12-16T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miragenews.com/trump-signs-permitting-reform-to-cut-energy-1788532/",
+      "title": "Trump Signs Permitting Reform to Cut Energy Bills and Spur Building",
+      "outlet": null,
+      "domain": "miragenews.com",
+      "date": "2026-12-04T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.myhorrynews.com/news/fry-titus-announce-bipartisan-future-interstate-caucus/article_f0c7cf5a-0e02-4f74-8389-7569d0269393.html",
+      "title": "Russell Fry joins bipartisan Future Interstate Caucus",
+      "outlet": "News",
       "domain": "myhorrynews.com",
-      "date": "2026-12-17T13:00:00Z",
+      "date": "2026-12-03T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFkxRk55RVJwaWp3c29VaUFxR2h4T1VKWVBCNHBCMC1YdFBXbmJRRTlCYmtSMkhfWUdneHZQUXQ0X2xoNHVjc0dFT21SY0xETlJRRm1SdzBWMVh2Y0xIT2FpbXRnUGNaRnNzRVN4dWJKMFBoRmlzeHBWSGlLNW9RbTJZWVhKblFVSUlPTEVKZFY4b2dBZ3BTZkJFVmowc2RsSjJkelBiUUdFczBRT0lJT05Xb2lkRUpUN1BZMEY5MTFLVUk5YjlR?oc=5",
-      "title": "Press conference in Myrtle Beach on May 6 Logans Law",
-      "outlet": "MyHorryNews.com",
-      "domain": "myhorrynews.com",
-      "date": "2026-12-16T18:56:00Z",
+      "url": "https://www.miragenews.com/congress-sends-landmark-permitting-reform-to-1786991/",
+      "title": "Congress Sends Landmark Permitting Reform to Trump's Desk",
+      "outlet": null,
+      "domain": "miragenews.com",
+      "date": "2026-12-02T05:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQlNRclpDRE52ZWotR0VzQnJQelRvWGZvbk9nRzZRSFBHRW5oQ3czZXVVTVJnUDI4ZHU5MGNIREdDbkRGRkpldkJocFFfc2tVMGRwNDhyN0NiTDlNdGZmYTVsMkU4YXRlU1JQTkdJWmx5ZHgxNnVOV3BVWUVic3BzWkNSYy1lREwyTURjTmpjRmItMjJaYUhzRFdSQVJ1RTN3cU9HUDdwMnEtdmgwdXVCaUVfR01yc1pKaktHeTdFMnRDdjRwbHpz0gHbAUFVX3lxTFBBdE92Qi1INmk2YUp1aTRjZFhPcFJwYjJoVGdYWFJqT0hOUE5GaWRyWk1VVXRpcFd3dHhCME43czI0bzRiaWVoNEZKMEVWdk9rY3JfRzVicmtCaWctYjRCX0ltRVdTc3ROWWNzS2xCZWU0MndGQkl0RERJZ2d3WkdEVFdvb2xVMURwMFpUbDhCUkRyTHV5dlhkM3FibjBKR0JtMkV6ZTlBSWFhQVdkMllnQmhlYnVFRFQyWnRoN2lmd0dkQkNSQ0FwZWFzekoxTjFYQkZJLVE3WmhGUQ?oc=5",
-      "title": "Louisiana congressman’s bill would expand wastewater testing as U.S. loses measles elimination status",
-      "outlet": "WAFB",
-      "domain": "wafb.com",
-      "date": "2026-12-16T00:26:00Z",
+      "url": "http://www.theitem.com/stories/us-measles-outbreak-prompts-bipartisan-call-for-more-wastewater-testing,449215",
+      "title": "U.S. measles outbreak prompts bipartisan call for more wastewater testing",
+      "outlet": null,
+      "domain": "theitem.com",
+      "date": "2026-12-01T23:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXQ2NWRnTkw3TDl5VHFNajVBNHpZbnBOd2E0Q2lPcXE1cHA2RDEyZnFod2NFbnVPRVk5czFpUmNqd29aNWF2aklqUUhRenhwQ25lbTduQkpFbnRucWp0ZTJNejdGVDM0cUhOd2dtX2Y5RFFMY0RiMHc4RG1KaDdCMzJUdTVlc2pSWXhuODFrUmRhWk4wV2RLRWpMMFR4Um53LWtaNGZB?oc=5",
-      "title": "Full List of Republicans Who Voted Against Farm Bill Amid SNAP Revolt",
-      "outlet": "Newsweek",
-      "domain": "newsweek.com",
-      "date": "2026-12-11T18:54:00Z",
+      "url": "https://wpde.com/news/local/florence-county-sheriffs-office-considers-nearly-4-million-helicopter-purchase",
+      "title": "Florence County Sheriff's Office considers nearly $4 million helicopter purchase",
+      "outlet": null,
+      "domain": "wpde.com",
+      "date": "2026-11-30T21:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     }
   ]

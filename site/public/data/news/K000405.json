@@ -1,26 +1,16 @@
 {
   "id": "K000405",
   "name": "Brad Knott",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Brad Knott",
-    "gdelt": "\"Brad Knott\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Brad Knott\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Brad Knott\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:19:56Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brad+Knott%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Brad+Knott%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Brad+Knott%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brad+Knott%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,17 +23,72 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/K000405.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/K000405.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5",
-      "title": "Democrats flipped 49 House seats. Here are all the districts that changed control in the midterms.",
-      "outlet": "CBS News",
-      "domain": "cbsnews.com",
-      "date": "2026-12-13T04:37:06Z",
+      "url": "https://www.wral.com/news/nccapitol/sanford-lee-county-nc-growth-fastest-pharmaceutical-jobs-rural-housing-prices-december-2026/",
+      "title": "'A 10-year overnight success': How Sanford became one of the nation's fastest growing small cities :: WRAL.com",
+      "outlet": null,
+      "domain": "wral.com",
+      "date": "2026-12-20T13:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/virginia-foxx-thanks-god-in-emotional-farewell.html",
+      "title": "Virginia Foxx thanks God in emotional farewell",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-12-17T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lifenews.com/2026/12/08/democrat-amendment-to-treat-abortion-centers-like-churches-fails/",
+      "title": "Democrat Amendment to Treat Abortion Centers Like Churches Fails",
+      "outlet": null,
+      "domain": "lifenews.com",
+      "date": "2026-12-08T14:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://abc7.com/post/nc-teen-creates-pearl-harbor-history-lesson-students-using-virtual-reality-hopes-have-classrooms-us/20128141/",
+      "title": "NC teen creates Pearl Harbor history lesson for students using virtual reality, hopes to have in classrooms across the U.S.",
+      "outlet": null,
+      "domain": "abc7.com",
+      "date": "2026-12-07T21:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/news/senators-reject-push-to-extend-worship-protections-to-abortion.html",
+      "title": "Senators reject push to extend worship protections to abortion",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-12-04T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kasu.org/politics/2026-12-01/democrat-paul-barringer-won-his-hotly-contested-nc-district-now-he-needs-to-govern-it",
+      "title": "Democrat Paul Barringer won his hotly contested NC district. Now, he needs to govern it",
+      "outlet": null,
+      "domain": "kasu.org",
+      "date": "2026-12-01T12:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

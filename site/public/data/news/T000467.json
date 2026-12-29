@@ -1,26 +1,16 @@
 {
   "id": "T000467",
   "name": "Glenn Thompson",
-  "generated": "2026-12-28T19:11:26Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Glenn Thompson",
-    "gdelt": "\"Glenn Thompson\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Glenn Thompson\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Glenn Thompson\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:11:26Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Glenn+Thompson%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Glenn+Thompson%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Glenn+Thompson%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Glenn+Thompson%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,160 +23,567 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/T000467.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/T000467.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQa3oyNkFucEdJNmk3YUd4UzlrM3ZnVEdndDU0NWRGQTQ1dE4yVl9vdUY4d0pNQ1J5TkN1dlhJc3MyeDFQWm5fSUg5cFdPYjNiRjREb1hFdlhMQ2JmLTUwUktQZVpHUVloTTl3Z3FrVDZZUnBCOGpoNFpUZlFIOEVOcGFSXzhMQy1jNTgwY3QtUE1GTWFQbllPQmk3OTVNRE5mMjY5RzRBUHFRVnMtaDRDUG1nVi1DVXhmNEdIbUFSU1gydWNWNkRId21Jbkx1dm53Mm9XUk1zQXhSOG52WUo5Z21QQ2R6NWFzUWc?oc=5",
-      "title": "Judge throws out lawsuit attempting to stop Trump's presidential library",
-      "outlet": "wtwcfox",
-      "domain": "fox49.tv",
-      "date": "2026-12-24T18:29:08Z",
+      "url": "https://www.local3news.com/local-news/update-president-trump-signs-bipartisan-farm-bill-into-law/article_61cef1aa-a721-4158-8d81-a467aafd435e.html",
+      "title": "Farm bill signed into law, extending programs to 2031",
+      "outlet": null,
+      "domain": "local3news.com",
+      "date": "2026-12-24T17:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZjRMUDhXMDRzUVI0MFNFMUR0V0g2S1c5NVRrZEZDUGttS0NxY2d6N1BMLTJrTDNqT1Z3bXpNV0hBV1ZISHBVQW55X1NVU2ZjbHphNzUzYjRaNlNMVFZUSlM0NXdrQmYyQkUyRk1CcU8wY2VmTkE2MFNmQlJUSFBKQXlKRnVNeWswaWRMRHpFck5ha25pNDNlY3R3?oc=5",
-      "title": "Fox News Cuts Away From Donald Trump’s Rambling Mar-a-Lago Speech",
-      "outlet": "The Daily Beast",
+      "url": "https://ctmirror.org/2026/12/24/trump-signs-farm-bill-along-with-order-weakening-snap-provision/",
+      "title": "Trump signs farm bill, along with order weakening SNAP provision",
+      "outlet": null,
+      "domain": "ctmirror.org",
+      "date": "2026-12-24T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kttn.com/trump-signs-farm-bill-and-issues-order-affecting-snap-cost-delays/",
+      "title": "Trump signs farm bill and issues order affecting SNAP cost delays",
+      "outlet": null,
+      "domain": "kttn.com",
+      "date": "2026-12-24T10:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thedailybeast.com/fox-news-cuts-away-from-donald-trumps-rambling-mar-a-lago-speech",
+      "title": "Fox News Cuts Away From Donald Trump's Rambling Mar-a-Lago Speech",
+      "outlet": null,
       "domain": "thedailybeast.com",
       "date": "2026-12-24T03:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdG1XM3NYZGlkWk9wamF0MHRTeVVrcXB4QlpDQkVDZkJ0UmJZaWE2ZXA1bERIaEk1VnpLRFh6cUM3STBJdm1MT2t2cXowT0xpbnBteVV5MHFNVHFMQzlIUW1OTk5MTVBtRzU3NG9VWnVvWnJfVjJJT0RVNE96bXZVY2JPZzMxeUhVWHlXZHF1bVdXUGtabS1wV0RNUUk3d05QVGppcVZXbjc5SWRUU2p6VHg5SE1OY1hLYzBXaA?oc=5",
-      "title": "Press Release: Trump signs farm bill into law after bipartisan congressional approval",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-23T22:21:00Z",
+      "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/",
+      "title": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-24T00:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdFlnMDhMNl9GNDBWYWRXYXZnUVBUT01md2txZEVkNDM2VkFhRndvUjlJdnh4NEhBOGdwR2tOOG5LeUVWNnNKdWhQc1BucGRwT3JGRDJHWDlub2pUOGZIZEV1WmJ6Xy1NdkExVHd6dkQyWTM0SG1DVzJETnpBaXVfalg1YjdjV1JNMmdQY3VXZXpKdTZ5MWh2RVZ1QWg4TkdVR1F5N3U3SDlUOWJ2VW1EamZMZGQwM2dzY3NHUlBHeHN6MzFGREFZMmk0aU1nUWkyQVdKeFVHZlZzekExLWowYW1uLVFzWmtBUTYwZ0dScnlNUnhCcHc?oc=5",
-      "title": "Kentucky GOP Rep. Massie says he is considering a 2028 bid for the White House",
-      "outlet": "WPEC",
-      "domain": "cbs12.com",
-      "date": "2026-12-21T16:20:21Z",
+      "url": "https://www.fultonsun.com/news/2026/dec/26/trump-signs-farm-bill-along-with-order-weakening/",
+      "title": "Trump signs farm bill, along with order weakening food assistance provision",
+      "outlet": null,
+      "domain": "fultonsun.com",
+      "date": "2026-12-23T22:52:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEhnNXRkYjQ5eXk3bk14QVJBTzJxaEw1cnRxa3NEMzR0SnEwVHhRSnJra3VIUjBIdF9UZm9VNUFVOVEzUnEtaThIZ1JWVDBzNFZSbjBRZi1FOW5hdWJ6Ul93eGhSb2k3cXRMdFhqdEJPOF9YbXZ4YXZHYndwVDlhUEUzTUJ6M0tQdG9VTGkwb3lNdHlRdWhOXzRYLW1sM096YW5Qb0Z0RzdrMzdreHFLaGFVSV9CTWFWN1d5aE9TUEo0dw?oc=5",
-      "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 14th-18th)",
-      "outlet": "Northwest Progressive Institute",
-      "domain": "nwprogressive.org",
-      "date": "2026-12-20T15:30:00Z",
+      "url": "https://www.ivpressonline.com/news/congress-passes-first-five-year-farm-bill-since-2018-drawing-praise-from-usda-and-california/article_cc537096-2bbf-4998-bb7b-8beb574a5575.html",
+      "title": "Congress passes first five-year farm bill since 2018, drawing praise from USDA and California senators",
+      "outlet": null,
+      "domain": "ivpressonline.com",
+      "date": "2026-12-19T08:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHhNZUJvd2l1UER1LUdEU1FSQ29tMU1qUnJZR01DMFFFSnN3VWs3VWd3UDBackNVeUZ6VjY2eTh0OHJHOUNRRDNDWkM2YmRTajZLVE5zVExXeWg3U0lESkMyNzhpZVN4QU9nQm80LVp0Qlc5RGVoaVVUYVJoR3NIdW42SnE4dXp4NlVJ0gGfAUFVX3lxTE1Rdjg3b3NWMDhKTFk2UV9Oak9Fa0ZkUUN4RHZhQ0tlNl9RVUJ3MmtrNnFLRjF6WFNIY2doWXVzLU9xVWJGSG9idTVQVFZyU0paUExsRHhkdVhWbXhGcDRleV9rcVZKaktnNExGYmNFXzFzV3o0Qzh6U28xTFdidDNZYW5aSngyczh4WHpzdFgwaHJqeWRzMXBKelJQZ25Cdw?oc=5",
+      "url": "https://www.riotimesonline.com/puerto-rico-farm-bill-trump-desk/",
+      "title": "Puerto Rico Farm Bill Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "riotimesonline.com",
+      "date": "2026-12-19T04:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.keyc.com/2026/12/18/minnesota-politicians-react-passing-2026-farm-bill/",
       "title": "Minnesota politicians react to passing 2026 Farm Bill",
-      "outlet": "KEYC News Now",
+      "outlet": null,
       "domain": "keyc.com",
-      "date": "2026-12-18T23:35:00Z",
+      "date": "2026-12-19T03:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbDY3Z3hXQlJFcUZCQUZySERKTzAwUkx0V2RCSklKNExvZ3R0SXQ4enJEUDBfV2VTSzMyR3h5RDJNOTIwVEhuUVBBU0d3UFlVTHFTcUExdDV6MG1wTlVLOFg3RGNSM1dBQ3RDUW9zMnEtNERrVXBlaU1jcWtVZHRjcGhrYVM4RXN0OFFhU3JTNm9MSjhHc1d5RDdQU1V0UnRUWm5Rbw?oc=5",
-      "title": "Press Release: Glenn Thompson Reacts to Senate Passage of Farm Bill",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T18:22:00Z",
+      "url": "https://www.valleynewslive.com/2026/12/18/farm-bill-heads-president-trump-with-changes-north-dakota-minnesota/",
+      "title": "Farm bill heads to President Trump with changes for North Dakota, Minnesota",
+      "outlet": null,
+      "domain": "valleynewslive.com",
+      "date": "2026-12-19T02:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarín",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.wkbw.com/chautauqua-county/new-york-farmers-and-lawmakers-celebrate-passage-of-first-farm-bill-in-8-years",
+      "title": "New York farmers and lawmakers celebrate passage of first Farm Bill in 8 years",
+      "outlet": null,
+      "domain": "wkbw.com",
+      "date": "2026-12-18T21:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.prnewswire.com/news-releases/awwa-commends-congress-for-protecting-source-water-in-2026-farm-bill-302971861.html",
+      "title": "AWWA commends Congress for protecting source water in 2026 Farm Bill",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-18T19:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzBDQkNMUmhUWGZQRUwtZUZoRjJxLXI5bGhwOVBQNEpjRlNhMDVoWDFkOHZONng1c2cyaUszbVV3czEtaTEzVUwzTzhHQkpXODZ6ZVdIcWtVaWkxLTlFOVV6SWxCank4UmdHc0FJdGNvTjNkNTdQM3VrYU1Iakpmb3pYU21rek94aHR4dVhod2ZVbjRvMzI1c2tJLVVOdHhZTmR3Vl9lOA?oc=5",
-      "title": "Press Release: Thompson Issues Statement After House Passes Farm Bill",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-11T18:23:00Z",
+      "url": "https://www.lancasterfarming.com/farming-news/news/new-york-s-new-farm-bureau-president-skellie-talks-labor/article_1f585828-9d4d-4bc4-ad9a-6669c8ca4299.html",
+      "title": "New York's New Farm Bureau President Skellie Talks Labor",
+      "outlet": null,
+      "domain": "lancasterfarming.com",
+      "date": "2026-12-18T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jeEdtbm1zc09YNmN4X19YUDB6elVtSnphZ0ZDdHZma0pLa1ZibUVvUVh5bUN3YXEtVWFGWmh4Qnd5SDUtQUsxYW5hWWw2amNEYU55R21PSm5lSV9I?oc=5",
-      "title": "House Passes Farm Bill Delaying SNAP Cost Sharing",
-      "outlet": "bsinews.id",
-      "domain": "bsinews.id",
-      "date": "2026-12-11T18:05:00Z",
+      "url": "https://www.inquisitr.com/senate-passes-farm-bill-snap-delay/",
+      "title": "Senate passes farm bill delaying SNAP cost shift to states",
+      "outlet": null,
+      "domain": "inquisitr.com",
+      "date": "2026-12-18T16:14:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZl9LMTdXc0xXTGNRWVRZRmpqN3E3dmNtdERLdHFOWFU0TGZJalk5cGN3dm1HRkd0c1hNXzd6TEVRaHUyZWpodHg5TkI0V2M1Vmt2QTF5dUdaWm5iaEZHeUhzMG1RemlyaEViS0xVMGRRNDhhOUJjQUxDOEQxTk9QRDBpREJySG0zVExBZTRWb0ZWblZjZDY1clZSV1F5UjFIcEoycVdqdlJ6T2ZfWUxPdzJQWjE5YkNpNThISW43WnNET0czYTBOa2JGaXhWc00?oc=5",
-      "title": "Congress Vote: The House has passed H.R. 11270 - Farm, Food, and National Security Act of 2026",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
+      "url": "https://www.lancasterfarming.com/farming-news/news/ag-policy-roundup-house-ag-committee-leadership-in-place/article_4f979d4c-4157-4c7f-87fb-9b75da620144.html",
+      "title": "Ag Policy Roundup: House Ag Committee Leadership in Place",
+      "outlet": null,
+      "domain": "lancasterfarming.com",
+      "date": "2026-12-16T18:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.insurancejournal.com/news/midwest/2026/12/16/896164.htm",
+      "title": "Farm Bill Clears House as Congress Races to Send It to Senate",
+      "outlet": null,
+      "domain": "insurancejournal.com",
+      "date": "2026-12-16T17:27:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rfdtv.com/boozman-says-farm-bill-nearing-the-finish-line-as-house-version-moves-toward-monday-senate-vote",
+      "title": "Boozman Optimistic as Senate Moves Forward on Long-Awaited Farm Bill",
+      "outlet": null,
+      "domain": "rfdtv.com",
+      "date": "2026-12-15T16:12:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kvia.com/news/us-world/stacker-news/2026/12/15/the-dairy-industry-is-quietly-building-a-more-exploitable-workforce/",
+      "title": "The dairy industry is quietly building a more exploitable workforce",
+      "outlet": null,
+      "domain": "kvia.com",
+      "date": "2026-12-14T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newstribune.com/news/2026/dec/13/overwhelming-bipartisan-support-powers-farm-bill/",
+      "title": "Overwhelming bipartisan support powers farm bill through House",
+      "outlet": null,
+      "domain": "newstribune.com",
+      "date": "2026-12-13T04:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wcbm.com/national-headline/boozman-makes-the-case-for-arkansas-farmers-as-farm-bill-clears-house/",
+      "title": "Boozman Makes the Case for Arkansas Farmers As Farm Bill Clears House",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-12T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thefiscaltimes.com:443/newsletter/20261211-Senate-Poised-Avert-Shutdown-After-Advancing-Stopgap-Bill",
+      "title": "Senate Poised to Avert Shutdown After Advancing Stopgap Bill",
+      "outlet": null,
+      "domain": "thefiscaltimes.com",
+      "date": "2026-12-12T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ironmountaindailynews.com/news/business/2026/12/house-passes-a-5-year-farm-bill-senate-action-awaits/",
+      "title": "House passes a 5-year farm bill; Senate action awaits",
+      "outlet": null,
+      "domain": "ironmountaindailynews.com",
+      "date": "2026-12-12T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wishtv.com/news/politics/us-farm-bill-with-potential-boost-for-corn-growers-awaits-senate-action/",
+      "title": "US farm bill with potential boost for corn growers awaits Senate action",
+      "outlet": null,
+      "domain": "wishtv.com",
+      "date": "2026-12-11T21:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://pjmedia.com/david-manney/2026/12/11/the-house-voted-to-delay-snap-cost-sharing-governors-owe-us-a-plan-n4960297",
+      "title": "The House Voted to Delay SNAP Cost Sharing. Governors Owe Us a Plan.",
+      "outlet": null,
+      "domain": "pjmedia.com",
+      "date": "2026-12-11T20:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wibw.com/2026/12/11/house-passes-5-year-farm-bill-with-rare-buy-in-both-parties-senate-action-awaits/",
+      "title": "House passes farm bill with 2-year SNAP cost delay",
+      "outlet": null,
+      "domain": "wibw.com",
+      "date": "2026-12-11T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://2paragraphs.com/2026/12/mike-lee-slams-gop-for-surrendering-republican-victories-as-house-passes-farm-bill-376-43/",
+      "title": "Mike Lee Slams GOP for Surrendering \"Republican Victories\" as House Passes Farm Bill 376-43",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-11T17:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://ktbb.com/post/?p=1568523",
+      "title": "The House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits – KTBB News, Weather, Talk",
+      "outlet": null,
+      "domain": "ktbb.com",
+      "date": "2026-12-11T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.adn.com/nation-world/2026/12/11/house-passes-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/",
+      "title": "House passes 5-year farm bill that delays cuts to SNAP spending",
+      "outlet": null,
+      "domain": "adn.com",
+      "date": "2026-12-11T17:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.supertalk.fm/u-s-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/",
+      "title": "U.S. House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits",
+      "outlet": null,
+      "domain": "supertalk.fm",
       "date": "2026-12-11T17:05:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VWTVaanpaS09OZWRkeENPWG8tNTU1bm41Q2YzeXJLRmozSmR5ZHAzN21TOFJ0OTVScjI5elZjaE9vMHZ4eXRzU1l5ZzFRWTZXTFMyQ0RvUHBjRmp3S0VBYnRNSlhieFFJd0hUS0JlQlBUSFk?oc=5",
+      "url": "https://littleapplepost.com/posts/0901498d-5f7f-4ffc-a294-35b49600f336",
       "title": "🎥Kan. Congressman celebrates: Farm Bill clears another hurdle",
-      "outlet": "Salina Post",
-      "domain": "salinapost.com",
-      "date": "2026-12-11T16:30:25Z",
+      "outlet": null,
+      "domain": "littleapplepost.com",
+      "date": "2026-12-11T16:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0YwelVoNWpsRmp0NGJXRVFjR1lQOHBmSmFibVJFSTRqbkxHaURYcElBRktDNXZURXRqUzRBSXhmLXNyeHdOVXpvRnNKYWJaUFliT2pLM0VrVVNMR0VCNlgwc0xvdFduMXBENVdMdFNfTklVYjVWUHRZX2NuRmM5VHIzOWlGa2xpN2FqQ28wdzRfeEJwUHdfZw?oc=5",
-      "title": "Thomas Massie Vows to Vote No on Farm Bill That Omits a Ban on Foreign Adversaries Buying US Farmland",
-      "outlet": "International Business Times UK",
-      "domain": "ibtimes.co.uk",
-      "date": "2026-12-11T16:18:52Z",
+      "url": "https://www.theepochtimes.com/us/house-passes-farm-bill-that-delays-snap-rules-authorizes-year-round-e15-sales-6135321",
+      "title": "House Passes Farm Bill That Delays SNAP Rules, Authorizes Year-Round E15 Sales",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-11T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/house-passes-long-awaited-farm-163034000.html",
+      "title": "House passes long-awaited farm bill, pleasing ranchers and delaying SNAP cuts",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-11T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.springfieldnewssun.com/local/ohio-farmers-react-to-passage-of-farm-bill-by-u-s-house/article_6d972d6b-a8ab-5abd-92c7-6af83916e549.html",
+      "title": "Ohio farmers react to passage of farm bill by U.S. House",
+      "outlet": null,
+      "domain": "springfieldnewssun.com",
+      "date": "2026-12-11T16:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/thomas-massie-farm-bill-foreign-adversaries-us-farmland-ban-1838210",
+      "title": "Thomas Massie Vows to Vote No on Farm Bill That Omits a Ban on Foreign Adversaries Buying US Farmland",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-11T16:18:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox21online.com/news/political/house-passes-farm-bill-with-two-year-delay-to-snap-cost-changes/article_717ba0c3-ea5a-4e99-86c7-075c4198b5aa.html",
+      "title": "House passes farm bill with two-year delay to SNAP cost changes",
+      "outlet": null,
+      "domain": "fox21online.com",
+      "date": "2026-12-11T16:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hometownsource.com/morrison_county_record/morrison_county_record/house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties/article_e98ed54e-dbee-49dc-b6b7-1f29c159e189.html",
+      "title": "House passes a 5-year farm bill with rare buy-in from both parties.",
+      "outlet": null,
+      "domain": "hometownsource.com",
+      "date": "2026-12-11T12:47:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/11/800140156/community/abbreviated-pundit-roundup-focus-on-healthcare/",
+      "title": "Abbreviated Pundit Roundup: Focus on healthcare",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-11T11:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/us-senate-temporary-funding-deal-government-shutdown-1838105",
+      "title": "Lawmakers Race To Prevent US Government Shutdown as Major Spending and Defense Bills Stall",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-11T11:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kurv.com/the-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/",
+      "title": "The House Passes A 5-Year Farm Bill With Rare Buy-In From Both Parties. Senate Action Awaits – 710am KURV",
+      "outlet": null,
+      "domain": "kurv.com",
+      "date": "2026-12-11T05:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://salinapost.com/posts/24f6a16a-99f0-4fb8-a7a1-ce4c5a05af10",
+      "title": "House tees up farm bill vote with rare buy-in from both parties",
+      "outlet": null,
+      "domain": "salinapost.com",
+      "date": "2026-12-11T05:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lancasterfarming.com/farming-news/news/farm-bill-gets-closer-to-passage-after-wild-week/article_f300e22e-89dc-4c18-863f-28dc4a0bd0f6.html",
+      "title": "Farm Bill Gets Closer to Passage After Wild Week",
+      "outlet": null,
+      "domain": "lancasterfarming.com",
+      "date": "2026-12-10T13:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/government-shutdown-2678672664/",
+      "title": "GOP leadership rushes to stamp out internal 'revolt' as US inches toward shutdown: report",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-09T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/house-senate-republicans-collision-course-000551000.html",
+      "title": "House, Senate Republicans on a collision course with shutdown looming",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-09T00:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/farm-bill-government-shutdown-12803389",
+      "title": "Farm Bill Complicates Efforts to Avert Government Shutdown",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-08T14:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/us-lawmakers-unveil-negotiated-farm-bill-call-for-swift-passage-by-congress-6133607",
+      "title": "US Lawmakers Unveil Negotiated Farm Bill, Call for Swift Passage by Congress",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-07T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/why-is-the-flag-at-half-mast-today-december-7-marks-pearl-harbors-85th-anniversary-as-just-11-known-survivors-remain-to-share-their-memories/articleshow/136530275.cms",
+      "title": "pearl harbor remembrance day: Why is the flag at half-mast today? December 7 marks Pearl Harbor's 85th anniversary, as just 11 known survivors remain to share their memories",
+      "outlet": null,
+      "domain": "economictimes.indiatimes.com",
+      "date": "2026-12-07T13:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/farm-bill-multiple-blows-china-12799729",
+      "title": "Long-Awaited Farm Bill Deals Multiple Blows to China",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-07T12:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.northcentralpa.com/news/local/u-s-senate-passes-endless-mountains-national-heritage-area-bill/article_032f79b4-7cfe-411f-b7a7-bc6075f36b42.html",
+      "title": "Endless Mountains heritage area bill passes U.S. Senate",
+      "outlet": null,
+      "domain": "northcentralpa.com",
+      "date": "2026-12-03T17:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fairfieldsuntimes.com/news/investigative_reports/the-bacon-wars-pig-farmers-battle-tech-barons-over-animal-welfare/article_1686f548-a16e-5183-abd7-2e447018c1d9.html",
+      "title": "The Bacon Wars: Pig Farmers Battle Tech Barons Over Animal Welfare",
+      "outlet": null,
+      "domain": "fairfieldsuntimes.com",
+      "date": "2026-12-03T07:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/11/30/us-news/rep-buddy-carter-spends-final-night-on-office-cot-and-tells-new-house-lawmakers-to-hit-the-gym/",
+      "title": "Exclusive | Rep. Buddy Carter spends final night on office cot — and tells new House lawmakers to hit the gym",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-11-30T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sungazette.com/news/top-news/2026/11/b-52-flyover-honors-decorated-veteran/",
+      "title": "B-52 flyover honors decorated veteran - Williamsport Sun-Gazette",
+      "outlet": null,
+      "domain": "sungazette.com",
+      "date": "2026-11-30T09:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

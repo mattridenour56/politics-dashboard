@@ -1,26 +1,16 @@
 {
   "id": "K000376",
   "name": "Mike Kelly",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Mike Kelly",
-    "gdelt": "\"Mike Kelly\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Mike Kelly\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Mike Kelly\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:21:20Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mike+Kelly%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Mike+Kelly%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Mike+Kelly%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mike+Kelly%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,149 +23,237 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/K000376.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/K000376.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGNkUzhsWTdMS0FUc2t0UTdUeE5iMU9MSDdEYXdqVG5CWGZ2RFAyUk52ckxvajQtcldCb3dWbUV4dDZfdlJDVVBTVUlUOUpySVBhTDZwY1FoLW9vWTYyb1h5dThQM1hmSUpUc182WjgwWnEyeTNsVnNWcUpxNGk4Tm00VndjcDNqdkYtMTA2RU96SFFNTzJ3ZWRudkVYZWdoa3NpMVhLZUtsZDloYTVXYS1UbEZzU1lwNWpr?oc=5",
-      "title": "Kelly applauds House passage of tax package, secures key legislative victories",
-      "outlet": "Congressman Mike Kelly | (.gov)",
-      "domain": "kelly.house.gov",
-      "date": "2026-12-21T14:55:05Z",
+      "url": "https://www.weny.com/news/washington-dc/republicans-democrats-divided-on-trump-s-military-strike-on-cuba/article_707a0791-96a7-5b84-8446-e03df0a8f67b.html",
+      "title": "Republicans, Democrats Divided on Trump's Military Strike on Cuba",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-28T21:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGOGJEQllmVTQ1YkpXSjNSZFRSQWF2Q2dDSjU0Z2FkQ0M1WjFDVjI1SGIzUjBNcTh3QnBSNC12UDk5dTFVclhXNFRpZnRkbmtNSHhDMDFsd2wwSjVORmY0STYwRHk5TUZkTmN4Z29kX19FOVlhN0ZET3VB0gF_QVVfeXFMT2hCRXhfcERCak1BUEFvRlZXRzBFd3hXZVdGNUx1VUZfMkVJdkw1THZUaDlVRXBHcTRrN3E5NGZOM2VqcU00Vk12YTc4aGQ1NWxRS09OTVM5V3puR0lrbXFqYm9ncEYxNU1CZTFVN2ZyakhGZlRhSzJNX3g5WUZRMA?oc=5",
-      "title": "Archive: 'This Week' Transcripts",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-20T03:44:08Z",
+      "url": "https://www.wfmj.com/news/local-news/local-pa-representative-praises-u-s-military-strikes-on-cuba/article_9c28d941-5d4e-4b6b-ad2c-0c5efa5ef50f.html",
+      "title": "Local PA Representative praises U.S. military strikes on Cuba",
+      "outlet": null,
+      "domain": "wfmj.com",
+      "date": "2026-12-28T19:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xS3pxZHdNRlNWYmwzZWJHaTc3dTN6LXdsRVZJeTQzSms4OTQ0Zy1lMHFRVU9scDdFQW5mNFNIbDB1RzNtQ0Y4dU9IRVd2bU5FWF9hVkJkdEJad1pfT1VoSA?oc=5",
-      "title": "Mikie Sherrill | Navy Career, New Jersey Governor, Role in Impeachment, Mod Squad, & Biography",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "https://www.wtae.com/article/western-pennsylvania-lawmakers-cuba-strike/74804184",
+      "title": "Shapiro calls U.S. strikes on Cuba 'unprovoked,' calls out Trump",
+      "outlet": null,
+      "domain": "wtae.com",
+      "date": "2026-12-28T19:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWFKOXI0SjBJX2VYeE4teTdaY0ZmM21NQ2djMk5GdzZiSVR0VDF2b1F6VGxUckxWSkpVTW5SUjRDZ2JSeV9kWkhEZFJTWThtV2IxYXFOS29qb0FISEFXdzVNWmFXWWp2S1dMTGlVVHBhQkl1SXpQWGlVdGVEVElmZFNhNGE1TndiTmExUWt1T2NxdlA3U1FVZXNfYw?oc=5",
-      "title": "Moran, Bost offer bicameral bill to support military veterans",
-      "outlet": "Ripon Advance",
-      "domain": "riponadvance.com",
-      "date": "2026-12-18T08:50:50Z",
+      "url": "https://www.erienewsnow.com/news/rep-kelly-praises-united-states-military-action-in-cuba/article_9b9e50cc-0ed9-401e-a200-46ae6531fa52.html",
+      "title": "Rep. Kelly Praises United States Military Action in Cuba",
+      "outlet": null,
+      "domain": "erienewsnow.com",
+      "date": "2026-12-28T16:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.sungazette.com/news/top-news/2026/12/most-of-states-delegation-backs-farm-bill/",
+      "title": "Most of state's delegation backs farm bill - Williamsport Sun-Gazette",
+      "outlet": null,
+      "domain": "sungazette.com",
+      "date": "2026-12-23T08:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://wisr680.com/rep-kelly-introduces-bill-tying-school-tax-credit-to-inflation/",
+      "title": "Rep. Kelly Introduces Bill Tying School Tax Credit To Inflation",
+      "outlet": null,
+      "domain": "wisr680.com",
+      "date": "2026-12-21T11:50:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMld5N1FkLUw1d3NVbXI3Yl9lVzVVQXpRWW9VMndXMGR4UVBPU3lTNV9LSWVnRmpiUmNJdkRqV0VGZUpwSWtscmRWdlcxaHlSOGxqRmxfWi02NTRkOVJCbU5LRjlkaVA0MDFFdThoUTBtOHlEYVNGVkgyeEQ1YlFQeGt4NnlfVTMtd3fSAYoBQVVfeXFMTjJXeTdRZC1MNXdzVW1yN2JfZVc1VUF6UVlvVTJ3VzBkeFFQT1N5UzVfS0llZ0ZqYlJjSXZEaldFRmVKcElrbHJkVnZXMWh5UjhsakZsX1otNjU0ZDlSQm1OS0Y5ZGlQNDAxRXU4aFEwbTh5RGFTRlZIMnhENWJRUHhreDZ5X1UzLXd3?oc=5",
+      "url": "https://www.aarp.org/medicare/senate-passes-prior-authorization-bill/",
+      "title": "Medicare Advantage Prior Authorization Bill Passes",
+      "outlet": null,
+      "domain": "aarp.org",
+      "date": "2026-12-21T02:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox32chicago.com/news/new-illinois-laws-2027-breakdown",
+      "title": "New Illinois laws take effect in 2027",
+      "outlet": null,
+      "domain": "fox32chicago.com",
+      "date": "2026-12-18T18:08:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://indiawest.com/senate-approves-raja-krishnamoorthi-bill-to-disclose-college-costs-graduate-earnings/",
+      "title": "Senate Passes College Transparency Act on Costs and Earnings",
+      "outlet": null,
+      "domain": "indiawest.com",
+      "date": "2026-12-17T18:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1850010.html",
       "title": "US Senate backs college earnings disclosure",
-      "outlet": "Social News XYZ",
-      "domain": "socialnews.xyz",
-      "date": "2026-12-17T09:00:41Z",
+      "outlet": null,
+      "domain": "prokerala.com",
+      "date": "2026-12-17T05:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VQmc0ZlJxRlpOaFFPUE5maVJsOFdxNHNIQ2VNUmd1amVTZWM2ZkNWZmNGdGVoNk1MMWhFZnFlcjNjbUdoRDJOdlhFYkdhRWVIaUE2QnliWWZtR0dTaUx2MA?oc=5",
-      "title": "Elissa Slotkin",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-15T08:00:00Z",
+      "url": "https://politicspa.com/house-passes-bipartisan-farm-bill/155298/",
+      "title": "House Passes Bipartisan Farm Bill",
+      "outlet": null,
+      "domain": "politicspa.com",
+      "date": "2026-12-11T22:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLURXYk9EenJRUExvTG80RFlPZnUxcHNMUXc0QnU5cXBCNEJCb0Q3WDBIWkZMa1JLNlVNVDl3cXlTVkVsRURNeUhlNFFScDBNdHNyNTYwVFhrTHpHZkxLY2JZMDQ5eWRaeFFha2lwZXhEa1JOVnNpaGF2QU12NUhLQW9xWmlmb21kdlA4OVYzTE56UlptQ3UxeWtsdDBQZGszQlE?oc=5",
-      "title": "Bipartisan Group of House Members Presses EU to Drop Digital Tax",
-      "outlet": "The Well News",
-      "domain": "thewellnews.com",
-      "date": "2026-12-14T22:11:54Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uUjFVbDQzM0RpNzZhTWllVjdkaDNmNS1qVW1qMHlnMlFnNHhkMVVOV1BZWjl5NDRTd3d0OU1kcXg2bVpXZnBDVTZWdy1QUFRHMzVPeWJCZElJTzFwc09INmd1VQ?oc=5",
-      "title": "Jasmine Crockett",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-14T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekdUMkhUUGtsSnFDZXVsQjEwdjY0bmpMRkZydm51ZXdNeV94SmE2UlIzREVGNVA4aUFBNXQ2LUhqMENnckt1NFotWDgwcExRX1ZSRWtFbVlHWFQ0VHcweVNISl9NVjZmSFI3MHNucVpVVlFyR2F1WXM4NzJhWno3MnRkdVhmdG42RHRfSkpldVA3MlBhTHpUS0RORHB4UQ?oc=5",
-      "title": "Press Release: Mike Kelly votes for 2026 Farm Bill in House",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-11T18:23:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1ZxNDA4SE1aMnA5czFzc1lTZHFBbGtrVXZ2UnlVeWV2ZWN0TDczSUptbnY2WFh6dlVXWjhPeUkyUmFVa0NHc0N0TWRFNTZGNEZDM1dnVlUyblRoaFZ0OE5ZSTF6c1VROUFETmw5N0syd2dSMWYzYXJxOWg3M2ZrRmtVM1dIRjRlM1N5WDZWRTZBUXV2YjAyNjU0T3ZZZw?oc=5",
-      "title": "Kelly votes for Farm, Food, and National Security Act of 2026",
-      "outlet": "Congressman Mike Kelly | (.gov)",
-      "domain": "kelly.house.gov",
-      "date": "2026-12-11T16:05:58Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHlUU2R2WkJmRThsT1pIMS1McXppV19zQS1xNEVpeHZKUTYtZHJTOG9lcVNiMlhfLXRROEstOGFlbFo5S2JEWFltQWJoUlh4WnhCZjdzS1c3dXYyYTFJcENfOGZOcXE0Vld5Qk5aY2xNdkoyYzRGYWFpdlJuay1GS0hVbVZkQQ?oc=5",
+      "url": "https://www.erienewsnow.com/news/washington-dc/rep-kelly-pushes-for-prior-authorization-reform/article_14360161-96d3-5da8-8c22-0dc57c8fac10.html",
       "title": "Rep. Kelly Pushes for Prior Authorization Reform",
-      "outlet": "WZMQ 19 News",
-      "domain": "wzmq19.com",
-      "date": "2026-12-10T22:21:27Z",
+      "outlet": null,
+      "domain": "erienewsnow.com",
+      "date": "2026-12-10T22:19:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.weny.com/news/washington-dc/all-eyes-on-senate-to-avert-government-shutdown-before-friday-deadline/article_5edc3af6-ff7f-5eda-a767-1b9452d397a9.html",
+      "title": "All Eyes on Senate to Avert Government Shutdown Before Friday Deadline",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-09T22:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://riponadvance.com/featured/kelly-joyce-offer-bill-to-help-senior-citizens-get-prescribed-meds-faster/",
+      "title": "Kelly, Joyce offer bill to help senior citizens get prescribed meds faster",
+      "outlet": null,
+      "domain": "riponadvance.com",
+      "date": "2026-12-08T22:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wisr680.com/rep-kellys-medicare-advantage-prior-authorization-bill-passes-house/",
+      "title": "Rep. Kelly's Medicare Advantage Prior Authorization Bill Passes House",
+      "outlet": null,
+      "domain": "wisr680.com",
+      "date": "2026-12-08T11:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.news-medical.net/news/20261204/Ophthalmologists-endorse-bill-protecting-access-to-prescribed-Medicare-medications.aspx",
+      "title": "Ophthalmologists endorse bill protecting access to prescribed Medicare medications",
+      "outlet": null,
+      "domain": "news-medical.net",
+      "date": "2026-12-05T04:27:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/pennsylvania/congressional-stock-trading-ban-pennsylvania-delegation-trades-20261204.html",
+      "title": "Pa. lawmakers want to ban Congress from stock trading. They traded up to $153 million this session.",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-04T15:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsindiatimes.com/house-passes-rep-ami-bera-led-bipartisan-legislation-to-improve-healthcare-access-for-seniors/",
+      "title": "House Passes Rep. Ami Bera-Led Bipartisan Legislation To Improve Healthcare Access For Seniors",
+      "outlet": null,
+      "domain": "newsindiatimes.com",
+      "date": "2026-12-03T18:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.erienewsnow.com/news/sweeping-permitting-reform-legislation-approved-in-congress/article_b3b8eee3-b303-449a-9a43-63eda275eb0c.html",
+      "title": "Sweeping Permitting Reform Legislation Approved in Congress",
+      "outlet": null,
+      "domain": "erienewsnow.com",
+      "date": "2026-12-02T21:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox32chicago.com/news/illinois-new-laws-2027",
+      "title": "New Illinois laws in 2027: What you need to know",
+      "outlet": null,
+      "domain": "fox32chicago.com",
+      "date": "2026-11-30T12:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.butlereagle.com/20261129/kelly-culpable-for-disastrous-policies/",
+      "title": "Kelly culpable for disastrous policies",
+      "outlet": null,
+      "domain": "butlereagle.com",
+      "date": "2026-11-29T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

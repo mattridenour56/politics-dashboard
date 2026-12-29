@@ -1,26 +1,16 @@
 {
   "id": "B001318",
   "name": "Becca Balint",
-  "generated": "2026-12-27T15:52:01Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Becca Balint",
-    "gdelt": "\"Becca Balint\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Becca Balint\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Becca Balint\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:22:44Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Becca+Balint%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Becca+Balint%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Becca+Balint%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Becca+Balint%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,105 +23,633 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001318.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001318.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SNHVkOWhyMmdKcUdFa0JtVkdSTVBVVG1VSXNUXzBVTElpUlMzY3hCcVNmMG5PZDdKMlV1eHQ0T0I1cjhDS1JvWHFta09lU2VxNVJLZkZMMFFUSzNrY3lER2p1bXY4OE0?oc=5",
-      "title": "‘We Oppose Monopoly Power’: House Democrat Outlines Antitrust Agenda for Next Congress",
-      "outlet": "Common Dreams",
-      "domain": "commondreams.org",
-      "date": "2026-12-17T21:39:37Z",
+      "url": "https://www.wcax.com/2026/12/28/vermont-new-hampshire-lawmakers-condemn-us-precision-strikes-cuba/",
+      "title": "Vt., NH, NY lawmakers condemn US precision strikes on Cuba",
+      "outlet": null,
+      "domain": "wcax.com",
+      "date": "2026-12-28T20:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcURiZWREVHItZDZkMll6VjJ6WDk3OVJMR3dFb09XdnFTU2p6Rm1KMTlxLTFXZ0ZYZmtUNC0tTGNEM3REZlFCYlBqZWtxSGQ5UlBudkhTN2x4MjNEVVA2aFhEZFhOTG1OcDBMUk9XMHFva0RxM3RXcDNOUTAxdTlUUlJrSzhNMEFtdndiUkJZbFBIejdsa2w3dElXaUYxRG1nelBzZXk3ZVoyeEJUV3N3WTJGLWowbTg?oc=5",
-      "title": "House Democrat Eyes Trump DOJ Antitrust Probe, Takes Aim At Visa, Mastercard And Ticketmaster",
-      "outlet": "Tampa Free Press",
-      "domain": "tampafp.com",
-      "date": "2026-12-17T15:15:37Z",
+      "url": "https://www.manchesterjournal.com/statenews/vt-delegation-condemns-bombing-of-cuba/5708949",
+      "title": "Vt. delegation condemns bombing of Cuba",
+      "outlet": null,
+      "domain": "manchesterjournal.com",
+      "date": "2026-12-28T20:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbjVneDJiUExlOEJrUzJfQklleTVvLXJxekhWWUJsMUJqT0NWQnA1MFMxYUFFSkxLZlAxVmxnSWVqYWxKblJDcTIxMWZtaGdYWHFKZzZzc1BfcnpqeUFWbUNGRjJkQ1BzYnQwaUVaNTllVlNXa0VVTWFuUTNDQTFqZVpLWGFJX2NRVGc?oc=5",
+      "url": "https://www.timesargus.com/news/local/vt-lawmakers-react-to-u-s-attack-on-cuba/article_b93a9f48-c749-51bb-8458-f27003414997.html",
+      "title": "Vt. lawmakers react to U.S. attack on Cuba",
+      "outlet": null,
+      "domain": "timesargus.com",
+      "date": "2026-12-28T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332914/20261223/senators-say-doordash-instacart-deal-would-give-77-delivery-app-share-grocery-data-says-19-share.htm",
+      "title": "Senators Say DoorDash-Instacart Deal Would Give 77% Delivery-App Share; Grocery Data Says 19% Share",
+      "outlet": null,
+      "domain": "techtimes.com",
+      "date": "2026-12-23T12:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.jpost.com/american-politics/article-918718",
+      "title": "Top Democrats object to nearly $7 billion in offensive weapons for Israel",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-20T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/18/congress-overrides-trumps-veto-of-epstein-transparency-law/",
+      "title": "Congress overrides Trump's veto of Epstein transparency law",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-18T20:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9931719",
+      "title": "Targeted News Service",
+      "outlet": null,
+      "domain": "targetednews.com",
+      "date": "2026-12-18T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newsroomamerica.com/a/D5dnCx2naC1SMZgrR7qjrtI5JKr/homeland_security_secretary_markwayne_mullin_called_the_10_story_projection_at_the_metropolitan_detention_center_in_los_angeles_reprehensible_and_vowed_prosecution_of_those_responsible.html",
+      "title": "DHS Condemns Projection of Hanging ICE Officer onto Los Angeles Detention Center",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-18T16:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bakeryandsnacks.com/Article/2026/12/17/doordash-acquisition-of-instacart-needs-more-consideration/",
+      "title": "DoorDash acquisition of Instacart needs more consideration",
+      "outlet": null,
+      "domain": "bakeryandsnacks.com",
+      "date": "2026-12-17T14:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.el-balad.com/17076529",
+      "title": "Doordash: Baldwin questions $17 billion Instacart deal",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-16T22:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wrjn.com/news/2026/12/16/baldwin-lawmakers-question-doordashs-17-billion-instacart-deal",
+      "title": "Baldwin, lawmakers question DoorDash's $17 billion Instacart deal",
+      "outlet": null,
+      "domain": "wrjn.com",
+      "date": "2026-12-16T18:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/warren-challenges-doordash-instacart-acquisition-1839170",
       "title": "'Seems Like a Recipe for Disaster': Elizabeth Warren Challenges DoorDash CEO Over $17B Instacart Deal",
-      "outlet": "International Business Times UK",
+      "outlet": null,
       "domain": "ibtimes.co.uk",
-      "date": "2026-12-16T14:57:15Z",
+      "date": "2026-12-16T14:57:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmliRGJ1YzZfZ0FVODF5QTZxMTAyQlFjdmU0ZzRsM1pOODh4bHpjRkxGWFc5YkJIanFVeWNfRUVsSy0ySE1KUWdYbEltZ0tPVXlzM2d6X0tWQ1NxVkd6by1rU044THF6VEN4ckdnZ3BpWERyUzluSXV5aXk4c2pHZm9VVGhHMnpJTFlucUYwSVhENG9NSXc?oc=5",
-      "title": "US Lawmakers Call for Halt to Israel Arms Sales at ‘Naza’ Screening",
-      "outlet": "Clarion India",
-      "domain": "clarionindia.net",
-      "date": "2026-12-15T14:26:53Z",
+      "url": "https://www.weau.com/2026/12/15/senator-baldwin-worries-proposed-doordash-instacart-merger-could-drive-up-grocery-costs/",
+      "title": "Senator Baldwin worries proposed DoorDash-Instacart merger could drive up grocery costs",
+      "outlet": null,
+      "domain": "weau.com",
+      "date": "2026-12-15T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYTl4WjNOOFV4Zmgxa0tvNmFZQ1pYZmJ4SDJqWkp3RWl0ZEpsbE9nNjJ4eXRXckFYdjFWSWtRMEFvWkdwcUxaX0dpckpKbTY2Um41YW9YZ3VWN0k1OEI0OGlNZG1HZkhXUDd5eVlaTTVYQ21pTGdKQU9Gc0U0Q1RBelF6S2ZfOTFDRnR5Nl9NTkdBZ1pmd19STlVjXy1tQXhVZjdZQ09oNldxTzNQLUVoZk03VGxqNGstNnRNRXRlWmhNaFFKR3Q1enY1NDQ?oc=5",
-      "title": "\"Are we surprised?\": Rep. Jared Moskowitz takes a swipe at Trump for hosting G20 summit at his own resort",
-      "outlet": "primetimer.com",
-      "domain": "primetimer.com",
-      "date": "2026-12-15T12:50:00Z",
+      "url": "https://www.ibtimes.co.uk/elizabeth-warren-doordash-instacart-merger-consumer-worker-risks-1838935",
+      "title": "'Recipe for Disaster': Elizabeth Warren Challenges $17 Billion DoorDash-Instacart Deal Over Consumer and Worker Risks",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-15T17:27:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yMFpuMWFXR0ZoeXVYZ3MtR1J3OFRWQzh4MDl2Vl9wWXhwRGxTYk9VQmJYVUMzN0dOSGlUWUcwNi1DS1ZlT1BORll4RGVMZVB1QU51b0VJSmMyQ3RvVEZJVjhGNA?oc=5",
-      "title": "House Backs Rescinding Tariffs on Canada in a Rebuke to President",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-14T08:00:00Z",
+      "url": "https://www.timesargus.com/news/local/capitol-beat-school-safety-grant-awarded-to-vt/article_8dfd3312-77f8-5b24-b4b2-41ff6ae378e1.html",
+      "title": "Capitol Beat: School safety grant awarded to Vt.",
+      "outlet": null,
+      "domain": "timesargus.com",
+      "date": "2026-12-15T05:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55YmFBdmNILUNUQW1fNldTMHJiUGdNVnl3bWV6WHlwNGt6UDE0U0NaSUd4OF9nbkJGZkFzMmxCVzI5a09RMnloS1ZxbG5Cc2dLd2h0VVJiZ18zSEhSQk56OEVmWnFud1lOSXM2NVV0MnA?oc=5",
-      "title": "NAZA screens on Capitol Hill in screening co-hosted by Senator Peter Welch, Representative Pramila Jayapal, Representative Becca Balint, Representative Jim McGovern and Senator Bernie Sanders.",
-      "outlet": "Together Films",
-      "domain": "togetherfilms.org",
-      "date": "2026-12-11T23:23:45Z",
+      "url": "https://www.universityherald.com/articles/80793/20261214/senator-calls-federal-investigation-googles-ai-practices-schools.htm",
+      "title": "Senator Calls for Federal Investigation into Google's AI Practices in Schools",
+      "outlet": null,
+      "domain": "universityherald.com",
+      "date": "2026-12-14T17:16:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGJ5SmFFYXRZc1NjU083YVRpb3Y4bEJDcXZLUFZBUXprZVpaZklzc1otRklEZHFPbnlPODU0Z2JQeW9ZRERVWXNTSExvQldkNmJRSmZPenpMYnZyNDNURkJiYlZncmtuek9XYVFrekktQVlSSUpTeEVHVVF2V2NTWUR3eVVZeXlST19lNXF5ZjQ0WjQ4TUJQZm5iMENsdEJpaHZzZ1ZPRXFJdw?oc=5",
-      "title": "Progressives Release “Tax the Rich” Policies to Crack Down on a “Rigged” System",
-      "outlet": "Truthout",
-      "domain": "truthout.org",
-      "date": "2026-12-11T19:31:31Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+      "title": "'Bigger than one man': Democrats on what new Israeli government means for Gaza",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-14T12:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzllZ1h4eXdxYnUxckJyNWk1QUZ4UElxeWlvTFR2Y0NRaXdqNEMxX1JxQUJscG1JWGdVQ2p2WHdIeU9mN2ticlkxREhEdW02dnIwaVpSU1o4WndrdkNfNTFWdXRDS0pUNU5DVlE2c3lKcDdCaTZmSWh1V1hSR29tSVlHcHZoOXlwZGNQdjU5VmcyNk9LbTFNUV9WVkhzOFEyZE1QTDJodmx5cTlfbk5fSVF2dEotaGtNdlZBRFJIMFVSd3hxekkyQVg1TjNBWVVVdzZfN3JlLTBzTlY1eXlKMUxYZw?oc=5",
-      "title": "Press Release: Becca Balint-Led Progressive Caucus Releases Tax Plan Targeting Corporate and Billionaire Loopholes",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-11T00:23:00Z",
+      "url": "https://www.manchesterjournal.com/local-news/sanders-brings-cookies-carols-and-conversation-to-putney/5698907",
+      "title": "Sanders brings cookies, carols and conversation to Putney",
+      "outlet": null,
+      "domain": "manchesterjournal.com",
+      "date": "2026-12-13T23:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/rubio-bronzer/",
+      "title": "Reaching for Trump's orange spray tan and throne",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-13T16:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://atholdailynews.com/2026/12/13/marydiane-baker-time-to-end-a-futile-war/",
+      "title": "MaryDiane Baker: Time to end a futile war",
+      "outlet": "Athol Daily News",
+      "domain": "atholdailynews.com",
+      "date": "2026-12-13T06:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/us-closes-historic-canada-border-crossing-blow-thousands-americans-12819087",
+      "title": "US Closes Historic Canada Border Crossing in Blow to Thousands of Americans",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-12T14:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://deadline.com/2026/12/naza-screening-sen-bernie-sanders-1237248041/",
+      "title": "Sen. Bernie Sanders Praises 'NAZA' Documentary",
+      "outlet": null,
+      "domain": "deadline.com",
+      "date": "2026-12-11T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.algemeiner.com/2026/12/10/screening-anti-israel-naza-documentary-capitol-hill-draws-progressive-lawmakers/",
+      "title": "Screening of Anti-Israel 'NAZA' Documentary on Capitol Hill Draws Progressive Lawmakers",
+      "outlet": null,
+      "domain": "algemeiner.com",
+      "date": "2026-12-11T03:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/lawmakers-downplay-shutdown-fears-funding-fight-exposes-cracks-capitol-hill",
+      "title": "Government shutdown odds improve as lawmakers predict a deal will pass",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-10T21:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/raw-investigates/department-of-war-pete-hegseth/",
+      "title": "Brand new round of Hegseth humiliation delights Dems: 'Small little man'",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-10T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.reformer.com/opinionletters/defund-the-war-on-iran/5696006",
+      "title": "Defund the war on Iran",
+      "outlet": null,
+      "domain": "reformer.com",
+      "date": "2026-12-10T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.arabnews.com/world/us-lawmakers-urge-congress-to-block-israel-funding-3015989",
+      "title": "Arab News | US lawmakers urge Congress to block Israel funding",
+      "outlet": null,
+      "domain": "arabnews.com",
+      "date": "2026-12-10T16:08:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ynetnews.com/article/rkxvmlueme",
+      "title": "Trump honors Israeli hero of flydubai hijacking attempt at White House Hanukkah celeb",
+      "outlet": null,
+      "domain": "ynetnews.com",
+      "date": "2026-12-10T13:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicaldog101.com/2026/12/the-middle-east-12-9-2026-netanyahu-gone/",
+      "title": "The Middle East 12/9/2026…Netanyahu Gone?",
+      "outlet": null,
+      "domain": "politicaldog101.com",
+      "date": "2026-12-10T08:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+      "title": "Lawmakers urge Congress to 'cut off all funding' to Israel at NAZA screening",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-09T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/09/vermonts-congressional-delegation-is-laying-plans-january/",
+      "title": "Vermont's congressional delegation is laying plans for January",
+      "outlet": null,
+      "domain": "wcax.com",
+      "date": "2026-12-09T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://patriotpost.us/opinion/1003418-republicans-slash-bureaucracy-to-unleash-american-energy-and-lower-prices",
+      "title": "Republicans Slash Bureaucracy to Unleash American Energy and Lower Prices",
+      "outlet": null,
+      "domain": "patriotpost.us",
+      "date": "2026-12-08T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.citywatchla.com/voices/33956-baaja-humbug-the-corporate-giveaway-behind-the-affordability-pitch",
+      "title": "CityWatch LA - BAAJA Humbug: The Corporate Giveaway Behind the Affordability Pitch",
+      "outlet": null,
+      "domain": "citywatchla.com",
+      "date": "2026-12-08T05:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vermontbiz.com/news/2026/december/07/vermont-gets-79-million-nbrc-catalyst-grants",
+      "title": "Vermont gets $7.9 million in NBRC Catalyst grants",
+      "outlet": null,
+      "domain": "vermontbiz.com",
+      "date": "2026-12-07T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/6/800138148/community/rep-delia-ramirez-raise-the-alarm-about-tech-companies-contracts-with-dhs/",
+      "title": "Reps. Ramirez & Simon along with 25 others raise the alarm about tech companies' contracts with DHS; today's edition of Democrats working for us!",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-06T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesargus.com/opinion/editorials/editorial-bad-education/article_ba7f75dd-a27e-5055-8653-f8e2ff9985e9.html",
+      "title": "Editorial: Bad education",
+      "outlet": null,
+      "domain": "timesargus.com",
+      "date": "2026-12-04T05:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.universityherald.com/articles/80749/20261203/parents-sue-google-over-ai-tools-schools-lawmakers-demand-federal-investigation.htm",
+      "title": "Parents Sue Google Over AI Tools in Schools as Lawmakers Demand Federal Investigation",
+      "outlet": null,
+      "domain": "universityherald.com",
+      "date": "2026-12-03T15:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://westchester.news12.com/2026/12/03/google-faces-lawsuit-from-parents-over-ai-in-schools/VhzB5fsSxSkb9iNg9LdpH",
+      "title": "News 12 | Westchester | Google Faces Lawsuit From Parents Over Ai In Schools",
+      "outlet": null,
+      "domain": "westchester.news12.com",
+      "date": "2026-12-03T15:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://americanbazaaronline.com/2026/12/02/parents-sue-google-over-gemini-ai-use-in-us-schools-493611/",
+      "title": "Parents sue Google over Gemini AI use in US schools",
+      "outlet": null,
+      "domain": "americanbazaaronline.com",
+      "date": "2026-12-02T18:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/entertainment/ms-rachel-politics-democrat-hamas-accusation-12785908",
+      "title": "Examining Ms. Rachel's Politics After 'Hamas Spokesperson' Accusation",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-02T17:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/us-parents-sue-google-over-gemini-school-access-1836257",
+      "title": "Google Faces Federal Lawsuit as US Parents Seek Gemini AI's Removal From Educational Products",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-02T13:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wcbm.com/national-headline/dem-lawmakers-accuse-google-of-strong-arming-schools-and-demand-a-federal-investigation/",
+      "title": "Dem Lawmakers Accuse Google of Strong-Arming Schools and Demand a Federal Investigation",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-02T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/world-nation/story/2026-12-08/parents-sue-google-ai-in-schools-lausd",
+      "title": "Parents sue Google over AI in schools as LAUSD disables Gemini features",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-12-02T12:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.itechpost.com/articles/237944/20261202/google-gemini-faces-ai-class-action-schools-lawsuit-sparks-education-controversy.htm",
+      "title": "Google Gemini Faces AI Class Action as Schools Lawsuit Sparks Education Controversy",
+      "outlet": null,
+      "domain": "itechpost.com",
+      "date": "2026-12-02T10:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.arkansasonline.com/news/2026/dec/03/google-faces-lawsuit-over-ai-in-classrooms/",
+      "title": "Google faces lawsuit over AI in classrooms",
+      "outlet": null,
+      "domain": "arkansasonline.com",
+      "date": "2026-12-02T08:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.morungexpress.com/google-faces-lawsuit-scrutiny-in-us-over-ai-integration-in-schools",
+      "title": "Google faces lawsuit, scrutiny in US over AI integration in schools",
+      "outlet": null,
+      "domain": "morungexpress.com",
+      "date": "2026-12-02T08:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hindustantimes.com/world-news/google-faces-lawsuit-over-ai-in-schools-as-parents-seek-removal-of-gemini-from-education-products-101796193348822.html",
+      "title": "Google faces lawsuit over AI in schools as parents seek removal of Gemini from education products",
+      "outlet": null,
+      "domain": "hindustantimes.com",
+      "date": "2026-12-02T06:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/01/business/parents-sue-google-amid-ai-takeover-in-schools/",
+      "title": "Parents sue Google amid AI takeover in schools",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-02T04:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.business-standard.com/technology/tech-news/google-faces-lawsuit-from-parents-over-gemini-ai-rollout-in-us-schools-126120200089_1.html",
+      "title": "Google faces lawsuit from parents over Gemini AI rollout in US schools",
+      "outlet": null,
+      "domain": "business-standard.com",
+      "date": "2026-12-02T04:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-02T03:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.siasat.com/google-faces-lawsuit-from-us-parents-over-ai-use-in-schools-3591457/",
+      "title": "Google faces lawsuit from US parents over AI use in schools",
+      "outlet": null,
+      "domain": "siasat.com",
+      "date": "2026-12-02T03:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.freepressjournal.in/tech/google-faces-lawsuit-over-gemini-ai-in-schools-as-parents-seek-its-removal-and-us-lawmakers-demand-federal-investigation",
+      "title": "Google Faces Lawsuit Over Gemini AI In Schools As Parents Seek Its Removal And US Lawmakers Demand Federal Investigation",
+      "outlet": null,
+      "domain": "freepressjournal.in",
+      "date": "2026-12-02T02:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hindustantimes.com/education/news/new-york-google-faces-lawsuit-from-parents-over-ai-in-schools-101796182697033.html",
+      "title": "New York: Google faces lawsuit from parents over AI in schools",
+      "outlet": null,
+      "domain": "hindustantimes.com",
+      "date": "2026-12-02T01:29:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://twitchy.com/brettt/2026/12/01/vt-rep-denounces-demonization-of-somali-community-after-mn-uber-driver-killed-n2434950",
+      "title": "VT Rep. Tries to Pin Death of MN Uber Driver on Trump and Vance Demonizing the Somali Community",
+      "outlet": null,
+      "domain": "twitchy.com",
+      "date": "2026-12-01T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/11/30/tenn-democrat-makes-history-as-first-pansexual-house-member/",
+      "title": "Tenn. Democrat makes history as first pansexual House member",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-11-30T21:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://vnews.com/2026/11/30/balint-bill-student-data-privacy/",
+      "title": "Balint introduces bill on data privacy protections, tech guidelines for schools",
+      "outlet": null,
+      "domain": "vnews.com",
+      "date": "2026-11-30T12:03:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://afampointofview.com/warren-scanlon-pressley-46-lawmakers-renew-push-to-reduce-violence-against-individuals-with-mental-health-conditions-and-disabilities/",
+      "title": "Warren, Scanlon, Pressley, 46 Lawmakers Renew Push To Reduce Violence Against Individuals with Mental Health Conditions and Disabilities",
+      "outlet": null,
+      "domain": "afampointofview.com",
+      "date": "2026-11-29T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

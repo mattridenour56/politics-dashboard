@@ -1,26 +1,16 @@
 {
   "id": "P000607",
   "name": "Mark Pocan",
-  "generated": "2026-12-27T15:52:01Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Mark Pocan",
-    "gdelt": "\"Mark Pocan\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Mark Pocan\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Mark Pocan\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:22:47Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mark+Pocan%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Mark+Pocan%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Mark+Pocan%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mark+Pocan%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,127 +23,567 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/P000607.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/P000607.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTW5ndm90NTYtMzJQM1ZsOGVwTld0bkVmYjlhbjlpZmFPN25wYUljd1pqbUVkZHdvQjd0TkVlcnp3STNUZFlmbEprOGpsVDE0dDlXdExOZU1FYUdMcTJ3emZIZTZJRHRkQkJzVl9mVmZkdDkxamhkYlgzMnFiaUJLZlM1b1ZoeEI3Rmk4Z1c5VU1ZRmw3c1hGTlo0Rlp0SVA2QmV2VzlOM01Oc0VHWG9QZ1R6WFYzZFVocXNQYUFIN2xZdTFpZ1Z1OVNOMktSVzNPRktQLW5yYm91MXZZRXdRSzBCSXZXMnhJMWRpalVyb1dsNHZkcHE2UG51TTVfZw?oc=5",
-      "title": "Rashida Tlaib introduces resolution demanding immediate release of Dr. Hussam Abu Safiya from Israeli custody",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-18T14:44:11Z",
+      "url": "https://www.weau.com/2026/12/28/local-legislators-react-us-launching-airstrikes-cuba/",
+      "title": "Local legislators react to US launching airstrikes on Cuba",
+      "outlet": null,
+      "domain": "weau.com",
+      "date": "2026-12-28T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZjZNaGxUOUJoT3ZtaW4zUU5KTTZsYVJJVWlmVzd6b0JuXzFmcEl1NlhVOXBTeHVHMTdoem9fUHBhUUx6X2dsR21oNXV6blJMSkxaTmRjMmhtckVmRUtacE9jOWxZTXpkbjF5OU5Bcm5ETlRScW9XNTF1blV3Zl8tZVl5Y25RLXBScXZyckp2Sm5aWGJJNnBaQTdEeDVWVDhjWHk3MEtMUGh6YXhF?oc=5",
-      "title": "Trump’s Epstein Veto Overridden, AOC Says He’s ‘All Over’ the Files",
-      "outlet": "Democratic Left",
-      "domain": "democraticleft.dsausa.org",
-      "date": "2026-12-18T12:00:00Z",
+      "url": "https://www.wjfw.com/news/regional/wisconsin-members-of-congress-expectedly-split-on-cuba-strikes/article_7252ea8d-9a68-56fe-8367-d4c4907a646f.html",
+      "title": "Wisconsin members of Congress expectedly split on Cuba strikes",
+      "outlet": null,
+      "domain": "wjfw.com",
+      "date": "2026-12-28T18:35:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVlrU3ZJVmlYUWQtbW9rV05wZnVwUTdyekpWSTRxV1FHZGpiNHU1MmwtcFktWjFxWlBaYWFNTlhsbGphZF9TSTZ1WXVYMjFfelkzRk1wWEI1allyY2ZLemZyeEx6R05iU2dXM2ZJVUxYbG4yN2NMdmhFZXhGdHJHWFRjd3FmNUp4WEpuMG9wZG5hZjNJUVF4elFZdzBZSHowVmpadndqRTdWMzRKaXJvNm5QbG9UbWdFcWI1aHR4WTg3NGVSeVBqTklKb21ld1lHSkE?oc=5",
-      "title": "DC Wrap: Nearly all of Wisconsin’s congressional delegation votes to override Trump veto of Epstein bill",
-      "outlet": "WisPolitics",
-      "domain": "wispolitics.com",
-      "date": "2026-12-17T21:36:51Z",
+      "url": "https://urbanmilwaukee.com/pressrelease/pocan-calls-for-war-powers-resolution-after-trumps-illegal-attack-on-cuba/",
+      "title": "Pocan Calls for War Powers Resolution After Trump's Illegal Attack on Cuba » Urban Milwaukee",
+      "outlet": null,
+      "domain": "urbanmilwaukee.com",
+      "date": "2026-12-28T18:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNME82REVSYTJrQjZXb3oxd3BFZnkxZlIwLU02RkhpaHZGdjc1VTEtOGxSTG5ESzU3WXdWeDdadnUtOHByS3dGZl85QUVhTUg5YU1iNHJCLWpIM3RUYWJrblZVZFlXdDdKbUlYdkZJMFRGYUYyN09YdEdXcnhvMHVRQnBsMFFtSUpvWFJsLXhWQmFzVlMwcWw1VmdJaERUNzRjSVFnMWl4bjd5X0FTQ2UtallVTVpVNlFfT3JrWGZhNEVyaGJ3TTRyS053?oc=5",
-      "title": "Press Release: Mark Pocan Says He Voted Against House Veterans Bill Over Privatization Concerns",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T06:21:00Z",
+      "url": "https://www.riotimesonline.com/cuba-condemns-us-strike-havana-iran-russia-react/",
+      "title": "Cuba Calls US Strike an Act of Aggression",
+      "outlet": null,
+      "domain": "riotimesonline.com",
+      "date": "2026-12-28T11:29:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcDU0QkFoVXJlTVBPazZIT0xhaHVuV2xVN1M1R09PXzZjQ05wbDMtZjBjbDhEdlhtUmd1U0hqN0pWeWtNZXhzTzhLWjN3OW5oR3dtS0hoUlJTR255c0RSc3pqTnhJVnVuUDNWcDNSZWQ2R3JpS25WbU9fRU9aaC1ZM2lRTQ?oc=5",
-      "title": "The House Republican majority comes to a close. Turmoil was its trademark.",
-      "outlet": "The Boston Globe",
+      "url": "https://truthout.org/articles/from-shop-floors-to-statehouses-the-labor-movement-picked-up-steam-in-2026/",
+      "title": "From Shop Floors to Statehouses, the Labor Movement Picked Up Steam in 2026",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-26T22:37:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wadk.com/politics-news/7f2e60e17bcc35fef66aee340dad579f",
+      "title": "Politics News - 1540 WADK Newport",
+      "outlet": null,
+      "domain": "wadk.com",
+      "date": "2026-12-24T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wkjc.com/politics/5633772fa9f05c8f7389a5d2933bff68",
+      "title": "Politics - Carroll Broadcasting Inc.",
+      "outlet": null,
+      "domain": "wkjc.com",
+      "date": "2026-12-24T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://thesource.com/2026/12/24/rob-manfred-responds-to-congress/",
+      "title": "The Source |SOURCE SPORTS: Rob Manfred Responds To Congress, Claims MLB Has Lost Money For 7 Straight Seasons Without Providing Requested Financial Records",
+      "outlet": null,
+      "domain": "thesource.com",
+      "date": "2026-12-24T19:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://reviewingthebrew.com/wisconsin-congressman-among-the-group-calling-for-more-transparency-from-mlb-amid-ongoing-lockout-01maj6crk2f0",
+      "title": "Wisconsin Congressman among the group calling for more transparency from MLB amid ongoing lockout",
+      "outlet": null,
+      "domain": "reviewingthebrew.com",
+      "date": "2026-12-24T00:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
+      "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
+      "outlet": null,
+      "domain": "abcnews.com",
+      "date": "2026-12-23T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wbkb11.com/news/politics/national-politics/hearings-to-follow-red-cross-hq-sale-to-trump-foundation-what-to-know/article_01aa5def-4767-562c-8d6c-bf6fc3f5385b.html",
+      "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
+      "outlet": null,
+      "domain": "wbkb11.com",
+      "date": "2026-12-23T20:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts",
+      "title": "Democrats offer rare praise of Elon Musk's SpaceX stock donation to Trump accounts",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-23T19:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wrjn.com/news/2026/12/22/wisconsin-biofuels-group-thanks-farm-bill-backers",
+      "title": "Wisconsin biofuels group thanks farm bill backers",
+      "outlet": null,
+      "domain": "wrjn.com",
+      "date": "2026-12-22T21:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://alaska-native-news.com/trump-admin-defies-congressional-dems-with-plan-to-send-over-6b-in-weapons-to-israel/87727/",
+      "title": "Trump Admin Defies Congressional Dems With Plan to Send Over $6B in Weapons to Israel",
+      "outlet": null,
+      "domain": "alaska-native-news.com",
+      "date": "2026-12-20T08:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/18/congress-overrides-trumps-veto-of-epstein-transparency-law/",
+      "title": "Congress overrides Trump's veto of Epstein transparency law",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-18T20:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wisn.com/article/us-house-senate-override-trumps-veto-of-epstein-files-bill-how-wisconsin-lawmakers-voted/74737067",
+      "title": "U.S. House, Senate override Trump's veto of Epstein files bill: How Wisconsin lawmakers voted",
+      "outlet": null,
+      "domain": "wisn.com",
+      "date": "2026-12-18T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://aa.com.tr/en/americas/us-lawmakers-introduce-resolution-urging-israel-to-release-detained-gaza-pediatrician/4163293",
+      "title": "US lawmakers introduce resolution urging Israel to release detained Gaza pediatrician",
+      "outlet": null,
+      "domain": "aa.com.tr",
+      "date": "2026-12-18T00:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.bostonglobe.com/2026/12/16/nation/house-republicans-mike-johnson/",
+      "title": "The House Republican majority ends. Speaker Johnson has 'no regrets.'",
+      "outlet": null,
       "domain": "bostonglobe.com",
-      "date": "2026-12-16T17:09:00Z",
+      "date": "2026-12-16T22:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0Q4bXlhYVNCaDNZRkF3b2RJbFpGTkgtUTZ1ZGlrNEt3dzZEUEdRaE1TUTdlWmRoUWR1dVVrcXVsdUNoZk1od0FJOHFYUHphZjhvU1MwTTFqbktYYW96ZzBXc3BxQ1Z2RXAtd1RKZXFtdzR6V2tMTWJIam9WNnIwYU5HTmsydzhNVE5ramFSOEV6S0xhck40MGhBX0NDR2kwdUtmeEN0MUd2X0FTa3hYN0lDX216c1ZrZHNrem1KWEhVaVJIVVdqa012NXUtLUU?oc=5",
-      "title": "Rep. Harriett Hageman on Priorities for the 120th Congress and News of the Day",
-      "outlet": "C-SPAN",
-      "domain": "c-span.org",
-      "date": "2026-12-16T12:58:55Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVRTWV9DMkdSZFdzV0dseXh0OTZvRXNPazJZUG0yTGxxZG1kR2pDWUlnNVJiamlZb3F5UGgycVNYelZkOGlZZjc2VE84QUFCa2RmOHgwT1RCaG1Eai1OelJJdHpLQktlNUIzaVZJMmtZMjhjbDVrSVZaWlpfOWlrUTdMUDJTRDFXM3lydjFLMVYwWnB1M2xaUGNqeWVzWG1BRmdhSjdVTVQ1YnZ0Smhrc3B0a1hiSGtKU1VVUmVKVU1rT1Zw?oc=5",
-      "title": "Rep. Moore honors David 'Dawud' Alston after fatal mosque shooting",
-      "outlet": "Spectrum News 13",
-      "domain": "spectrumnews1.com",
-      "date": "2026-12-15T23:21:00Z",
+      "url": "https://www.ukiahdailyjournal.com/2026/12/16/house-republican-majority-recap/",
+      "title": "Republican's majority in the House limps to an end",
+      "outlet": null,
+      "domain": "ukiahdailyjournal.com",
+      "date": "2026-12-16T20:47:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVhnZzNGS2t3Z0ZseVNqR3Bqa3hjNnM1MEwxd2tzQVhpU1FHTnVjM01ZQ1VELWo4MWxrUWZoNW1yb3JEZW84NnNPOWU1bFJxTWdoM2c2d0VoY2l0WXcxblhNOEFPSUVaenFUN19ab215anNpMWRadlpIM3BqU0VxUGk2WmtmVUdWNEw0MVBQVDZWM1FjWUlmUldRSTZGMkJQRnZ4SHhndGdfUQ?oc=5",
-      "title": "Protect College Sports Act Passes U.S. House. See How Wisconsin’s Delegation Voted.",
-      "outlet": "The Heartland Post",
-      "domain": "heartlandpost.com",
-      "date": "2026-12-15T08:00:00Z",
+      "url": "https://www.kwtx.com/2026/12/17/ap-analysis-house-republican-majority-comes-close-turmoil-was-its-trademark/",
+      "title": "AP Analysis: The House Republican majority comes to a close. Turmoil was its trademark",
+      "outlet": null,
+      "domain": "kwtx.com",
+      "date": "2026-12-16T20:25:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFg2WnIwejZZZXY2V0t3eHp2ZlBpSGlROGJhZXRQdmJNTHhzWEJIUGJHTlFSR2w5b1RwOGUtaURwTjVrU0xva2ZzMlRjVng4M202d0Rtd2RpUDZXc2tIUi03MjhLQkJvdnhBUGwtTmdKTkdST2lhNndzRHJtQ3RBWmdITk5Kc3ZIa0VnRk9Gb2ZrazloME93OTZUTVktX0t1Zjl0ZDVrTFk?oc=5",
-      "title": "Republican Congressman Tells Reporter ‘Drop Dead’ After Iran War Question",
-      "outlet": "Newsweek",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/14/783197/us-seeks-to-break-cuba-through-hunger-and-despair-president-d%C3%ADaz-canel",
+      "title": "Díaz-Canel says Cuba defies US blockade, condemns Washington's policy of collective punishment",
+      "outlet": null,
+      "domain": "presstv.co.uk",
+      "date": "2026-12-15T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/media/ms-rachel-floated-dsa-members-longshot-2028-presidential-candidate-report",
+      "title": "Ms Rachel reportedly floated as 2028 presidential candidate by DSA",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-14T22:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquisitr.com/rahm-emanuel-back-ocasio-cortez-senate/",
+      "title": "Rahm Emanuel would back Ocasio-Cortez if she wins primary",
+      "outlet": null,
+      "domain": "inquisitr.com",
+      "date": "2026-12-13T16:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.presstv.co.uk/Detail/2026/12/12/783009/congressman-mcgovern-calls-for-end-to-us-embargo-and-threats-of-war-against-cuba",
+      "title": "US Congressman McGovern condemns Trump-Rubio threats against Cuba, demands end to embargo and war path",
+      "outlet": null,
+      "domain": "presstv.co.uk",
+      "date": "2026-12-13T01:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/republican-congressman-tells-reporter-drop-dead-after-iran-war-question-12818404",
+      "title": "Republican Congressman Tells Reporter 'Drop Dead' After Iran War Question",
+      "outlet": null,
       "domain": "newsweek.com",
       "date": "2026-12-11T22:22:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNR1F3MWFTUC1KZlBKTVlabTRaX3FkeE5nOTY0LVJvQ0kxMTYwNGFoNnhWSDlIQThFMEhDSG1WQ1ZuT1RCTVd0anZZVnpaaUM4Xzg4MGRMZw?oc=5",
-      "title": "Not Just Republicans: Ultra-Leftists Venting Anger Over AOC's Senate Announcement",
-      "outlet": "National Memo",
-      "domain": "nationalmemo.com",
-      "date": "2026-12-11T06:14:17Z",
+      "url": "https://urbanmilwaukee.com/2026/12/11/steil-gets-a-house-win-as-his-time-in-congress-runs-short/",
+      "title": "Steil Gets a House Win as His Time in Congress Runs Short",
+      "outlet": null,
+      "domain": "urbanmilwaukee.com",
+      "date": "2026-12-11T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUU1Gby1OZlpQQW9UOFNyMzFaQXllT1lKTUdiTDdLNkdYRGFWVHpJdmNRWWFibVkyc3pGelFPdDNnUUtGd1ZSM1dsbV9SRXVIMWJXaW9qYXd3Y2U5aGRhN2lhUU1ySjF2eFlETHhhR3FVUGx5OTNqZkpaTGxHaHJlYVF4ai1ZQnlYMVd2Z2piN1BvZ3VHcnZZ?oc=5",
-      "title": "House Democrats press MLB to reveal team profits as political pressure over lockout mounts - The Athletic",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-10T20:56:43Z",
+      "url": "https://www.wisbusiness.com/2026/fri-am-news-wisbusiness-the-podcast-with-jeremy-quick-myoworks-evers-seeks-hubzone-designation-for-washburn-county/",
+      "title": "FRI AM News: WisBusiness: the Podcast with Jeremy Quick, MyoWorks; Evers seeks HUBZone designation for Washburn County",
+      "outlet": null,
+      "domain": "wisbusiness.com",
+      "date": "2026-12-11T12:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
+      "title": "US Rep. Bryan Steil's insider trading ban passes House",
+      "outlet": null,
+      "domain": "wpr.org",
+      "date": "2026-12-10T22:22:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://urbanmilwaukee.com/pressrelease/rep-fitzgeralds-bill-authorizing-wisconsin-memorials-at-national-battlefields-passes-house-of-representatives/",
+      "title": "Rep. Fitzgerald's Bill Authorizing Wisconsin Memorials at National Battlefields Passes House of Representatives » Urban Milwaukee",
+      "outlet": null,
+      "domain": "urbanmilwaukee.com",
+      "date": "2026-12-10T14:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://nypost.com/2026/12/10/us-news/aoc-isnt-running-for-president-and-mamdani-cant-but-these-left-wing-dems-might/",
+      "title": "AOC isn't running for president and Mamdani can't; but these left-wing Dems might",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-10T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.com/ocasio-cortez-2028-senate-bid-progressive-field-3810685",
+      "title": "Now That AOC is Not Running For President, Who Could the Progressives Back Instead?",
+      "outlet": null,
+      "domain": "ibtimes.com",
+      "date": "2026-12-10T11:32:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://urbanmilwaukee.com/2026/12/09/brunette-drops-out-of-supreme-court-race-endorses-colon/",
+      "title": "Brunette Drops Out of Supreme Court Race, Endorses Colón",
+      "outlet": null,
+      "domain": "urbanmilwaukee.com",
+      "date": "2026-12-09T19:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/218794/aoc-senate-mainstream-democrats",
+      "title": "We're Old Enough to Remember When Mainstream Dems Hated AOC",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-09T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://americanbazaaronline.com/2026/12/09/ro-khanna-leads-push-to-drop-us-israel-defense-provision-494201/",
+      "title": "Ro Khanna Leads Push to Drop US-Israel Defense Provision",
+      "outlet": null,
+      "domain": "americanbazaaronline.com",
+      "date": "2026-12-09T16:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/mike-johnson-says-aoc-zero-165027000.html",
+      "title": "Mike Johnson says AOC has \"zero chance\" of winning presidency",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-09T16:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/ocasio-cortezs-senate-bid-scrambles-100923000.html",
+      "title": "Ocasio-Cortez's Senate bid scrambles progressives' 2028 plans",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-09T10:09:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wsbradio.com/news/politics/aoc-isnt-running/K6QWSX3LRE2PXLB2UINHWRNPPQ/",
+      "title": "With AOC out, who are the progressives who could run for president?",
+      "outlet": null,
+      "domain": "wsbradio.com",
+      "date": "2026-12-08T23:32:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox6now.com/news/uw-madison-dog-cat-experiment-oversight",
+      "title": "UW promises increased oversight of dog, cat experiments",
+      "outlet": null,
+      "domain": "fox6now.com",
+      "date": "2026-12-08T23:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president",
+      "title": "AOC will run for Senate in 2028. Which Democrats might run for president?",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-08T20:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mcall.com/2026/12/08/presidential-election-2028-progressive-candidates-if-not-aoc/",
+      "title": "Who will step into progressive void in 28 presidential race if not AOC",
+      "outlet": null,
+      "domain": "mcall.com",
+      "date": "2026-12-08T17:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://abcnews.com/Politics/wireStory/aoc-running-president-bernie-sanders-loyalists-stepping-void-138758911",
+      "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
+      "outlet": null,
+      "domain": "abcnews.com",
+      "date": "2026-12-08T17:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://prospect.org/2026/12/08/revive-the-office-of-technology-assessment/",
+      "title": "Revive the Office of Technology Assessment - The American Prospect",
+      "outlet": null,
+      "domain": "prospect.org",
+      "date": "2026-12-08T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/government-shutdown-democrats-iran-war-defunding-december-12801680",
+      "title": "Democrats Resist Defunding Iran War in December Showdown: Full List",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-07T21:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailykos.com/stories/2026/12/7/800138760/community/who-wil/",
+      "title": "Who are the Power Brokers Inside the New Democratic Trifecta in Wisconsin",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-07T17:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/donald-trump-veto-ms-now/",
+      "title": "Democrats have a sneaky plan to get past Trump's veto pen: report",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-04T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wisbusiness.com/2026/fri-am-news-wisbusiness-the-podcast-with-roger-lam-ordify-ai-tusler-aims-to-close-loophole-limiting-scrutiny-of-some-energy-projects/",
+      "title": "FRI AM News: WisBusiness: the Podcast with Roger Lam, Ordify AI; Tusler aims to close 'loophole' limiting scrutiny of some energy projects",
+      "outlet": null,
+      "domain": "wisbusiness.com",
+      "date": "2026-12-04T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cbs58.com/news/detained-immigrants-on-hunger-strike-at-dodge-county-jail-sheriff-denies-allegations-of-inhumane-conditions",
+      "title": "Detained immigrants on hunger strike at Dodge County Jail; sheriff denies allegations of 'inhumane' conditions",
+      "outlet": null,
+      "domain": "cbs58.com",
+      "date": "2026-12-04T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.metroweekly.com/2026/12/ritchie-torres-chair-congressional-equality-caucus/",
+      "title": "Ritchie Torres to Lead Congress' LGBTQ Equality Caucus",
+      "outlet": null,
+      "domain": "metroweekly.com",
+      "date": "2026-12-03T23:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://yooper.fm/news/2026/12/02/pedro-col%C3%B3n-is-the-clear-frontrunner-for-state-supreme-court-in-2027-as-he-looks-to-make-history",
+      "title": "Pedro Colón is the clear frontrunner for state Supreme Court in 2027 as he looks to make history",
+      "outlet": null,
+      "domain": "yooper.fm",
+      "date": "2026-12-02T21:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/11/30/tenn-democrat-makes-history-as-first-pansexual-house-member/",
+      "title": "Tenn. Democrat makes history as first pansexual House member",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-11-30T21:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://afampointofview.com/warren-scanlon-pressley-46-lawmakers-renew-push-to-reduce-violence-against-individuals-with-mental-health-conditions-and-disabilities/",
+      "title": "Warren, Scanlon, Pressley, 46 Lawmakers Renew Push To Reduce Violence Against Individuals with Mental Health Conditions and Disabilities",
+      "outlet": null,
+      "domain": "afampointofview.com",
+      "date": "2026-11-29T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

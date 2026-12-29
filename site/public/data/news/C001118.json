@@ -1,26 +1,16 @@
 {
   "id": "C001118",
   "name": "Ben Cline",
-  "generated": "2026-12-27T15:52:01Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Ben Cline",
-    "gdelt": "\"Ben Cline\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Ben Cline\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Ben Cline\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:22:32Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ben+Cline%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Ben+Cline%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Ben+Cline%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ben+Cline%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,105 +23,182 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/C001118.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/C001118.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXBNaEw1cWhIb2FGeFRSa1NENFVpQlI0WTNONDA3S3hPU1A4NE92UmFka3otMTFzZHlxdWhpRmpHWFB3amNlOWxERUdCZHNhMVNNSXhod3VaOTZrZ0JJbVRQN1g5RUl4UXRHeDR5cVVFLXY5TU1jNzJraU5BTzl1Q1BvOHN3ZEtfU0dmWnQ0VXhlbFFVUDh6Zld0dXo2RUh2QVBaWThNOA?oc=5",
-      "title": "SCOOP: Rep. Ben Cline takes RSC helm, predicts GOP wins House back in 2028",
-      "outlet": "Washington Reporter",
-      "domain": "washingtonreporter.news",
-      "date": "2026-12-17T20:17:11Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0tCVHA0R0FmNFRkTUVlRWZqVGs5Z2ZQMVMwOU5IVG9HVExEVFlRWU12STI4c0Y5OUQwY181Q2RuS1hObjZiVFZPcG4yQ3lHVHN2eVRQeFE5bmVvUkZhb1ZjT1QtbTN5dlhCT3VzU2xrTW5Bc1p1NVJpV1k1VXp1YzBta3E5NkpKMjZ1dF9pVzZ6UjNJa0RhcFhlWmF5TmZ6aXFTcTRwbERhcFI4S0FscUQ4RW1BYTRmVVcxai1Ob2ZoYjhJenBTOGFaaTA?oc=5",
-      "title": "Haridopolos named vice chair of Republican Study Committee",
-      "outlet": "Florida Today",
-      "domain": "floridatoday.com",
-      "date": "2026-12-17T17:40:23Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzJVVmpnUmJ1N1R6MGVReUdPdUJrVlN1MTBxZ19KWkRGb21jazMxVTgxZUxlMk1mLTdjcC15Y01KTDMwUGd3Q29NY3ZPQVdhS1VrcmdPTG5vdTJ3c2pfTzlyR0tUcDE4UWhhc3RVQ3BhYnhRV2ZkTWp0VmhTTDZoQnhCaDBoMkswMWVSZDUzc1RzNWQteVNubnc4aGx5RlM0Zmt4ZUNQUDQyU3VneFV0Q2tpNFZLOWs?oc=5",
-      "title": "Gov. Spanberger proposes universal free school lunch, which our congressman opposes",
-      "outlet": "Augusta Free Press",
+      "url": "https://augustafreepress.com/news/trump-launches-strikes-on-cuba-claims-success-though-hazy-on-why-he-did-it/",
+      "title": "Trump launches strikes on Cuba, claims success, though hazy on why he did it",
+      "outlet": null,
       "domain": "augustafreepress.com",
-      "date": "2026-12-17T16:07:45Z",
+      "date": "2026-12-28T15:41:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmhaRG5EOEZhd0hzSl93U0hxbmlnbWlBSWRIbHl4SXFXTEdEQ3VHNTRVNHJFOUdiNTZQeXVER3hfU29Sb0wyUWNTYmk5aVFTRHZGMWhCOE9wZ0UyYm03YlNYNmlLY0hObHFfSFhKLUxSdnd0Tlk0Zm9YU1VmelhxbGRtYjd4SEc3dU44TFlwV1Y2b3lRTHVsOWZiTnhDbi1wVFBWckxNczBudW51SDhvZFR4cGhKM3BZRG5zeWVoLWRqaVpUUFlmUEFETzRUSEY0enVjTlBHeVRvS2w1U0IzdXhCd2VrQQ?oc=5",
-      "title": "House Ethics Committee panel recommends chamber censure Henry Cuellar over alleged ‘impermissible gifts’",
-      "outlet": "BizPac Review",
-      "domain": "bizpacreview.com",
-      "date": "2026-12-17T00:53:11Z",
+      "url": "https://www.wdbj7.com/2026/12/24/rep-cline-wants-regional-pause-data-centers/",
+      "title": "Rep. Cline wants regional pause on data centers",
+      "outlet": null,
+      "domain": "wdbj7.com",
+      "date": "2026-12-25T02:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenJZdnpVTzNXSThJMXYtSTdkS2xDNzc2OGpEWjczQXVjNG00d3hGVTFTOHpvbzNYY1UybVBOUTRyQzVKZUFBZmFSNFhrajk0MGJNV0VyOTVBZU1PX01EQzZDMk8xUFZGZ2p1eFlObVB0RlBHRDFtZGV6YURYR1dET0gtVGkzRVBSWEpMSGJNXzhTYndua3A5dkRhc0prWkVfQWhYM083ZEpHeUNOOUE?oc=5",
-      "title": "House ethics panel recommends censure or $600,000 fine for Rep. Henry Cuellar over ‘impermissible gifts’",
-      "outlet": "NBC News",
+      "url": "https://www.whsv.com/2026/12/23/rep-ben-cline-holds-town-hall-augusta-county-before-returning-washington/",
+      "title": "Rep. Ben Cline holds town hall in Augusta County before returning to Washington",
+      "outlet": null,
+      "domain": "whsv.com",
+      "date": "2026-12-23T03:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://augustafreepress.com/news/mark-obenshain-real-life-scrooge-takes-brave-stand-against-free-school-lunches/",
+      "title": "Mark Obenshain, real life Scrooge, takes brave stand against free school lunches",
+      "outlet": null,
+      "domain": "augustafreepress.com",
+      "date": "2026-12-22T16:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nvdaily.com/nvdaily/cline-discusses-medicare-for-all-transmission-lines-at-town-hall/article_22650573-8757-5dbd-90f4-368265b6108e.html",
+      "title": "Cline discusses Medicare for All, transmission lines at town hall",
+      "outlet": null,
+      "domain": "nvdaily.com",
+      "date": "2026-12-22T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://augustafreepress.com/news/i-64-aint-gonna-fix-itself-our-folks-in-richmond-dc-need-to-do-their-jobs/",
+      "title": "I-64 ain't gonna fix itself: Our folks in Richmond, DC, need to do their jobs",
+      "outlet": null,
+      "domain": "augustafreepress.com",
+      "date": "2026-12-19T18:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdbj7.com/2026/12/17/roanoke-legislators-seek-ban-local-governments-signing-ndas-with-companies/",
+      "title": "Roanoke legislators seek to ban local governments from signing NDAs with companies",
+      "outlet": null,
+      "domain": "wdbj7.com",
+      "date": "2026-12-17T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://augustafreepress.com/news/gov-spanberger-proposes-universal-free-school-lunch-which-our-congressman-opposes/",
+      "title": "Gov. Spanberger proposes universal free school lunch, which our congressman opposes",
+      "outlet": null,
+      "domain": "augustafreepress.com",
+      "date": "2026-12-17T16:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.rollcall.com/2026/12/16/house-ethics-subpanel-accuses-cuellar-impermissible-gifts",
+      "title": "House Ethics subpanel accuses Cuellar of accepting impermissible gifts",
+      "outlet": null,
+      "domain": "rollcall.com",
+      "date": "2026-12-17T01:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dailycaller.com/2026/12/16/house-ethics-committee-recommends-censure-henry-cuellar/",
+      "title": "House Ethics Committee Panel Recommends Chamber Censure Henry Cuellar Over Alleged 'Impermissible Gifts'",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-16T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
+      "title": "House ethics panel recommends censure or $600,000 fine for Rep. Henry Cuellar over 'impermissible gifts'",
+      "outlet": null,
       "domain": "nbcnews.com",
-      "date": "2026-12-16T20:44:27Z",
+      "date": "2026-12-16T20:44:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelRvdkZFNjdFN2pGY0dXTE1YdTMxVHNmdE5BbUE3TVM3Q1VKNndvR09GSEhuaVlVdWRvemZOZDlmc3pjSHAwV3pFVHpXOHNZaGNOQ3ZscXNYQl9zcWxILVFmZnF2TFJUMVpFbmdrYnY4bjJnc1E2bDVsX0dta3A4UnZlUnc5djdudHQ2Nm1sa3ZmUU9Sa093RA?oc=5",
-      "title": "House Ethics investigators recommend censure and $600,000 fine for Cuellar",
-      "outlet": "MLQ.ai",
-      "domain": "mlq.ai",
-      "date": "2026-12-16T20:34:16Z",
+      "url": "https://dailycaller.com/2026/12/10/august-pfluger-republican-study-committee-gavel-ben-cline-heritage-interview/",
+      "title": "EXCLUSIVE: Rep. August Pfluger Hands Off Conservative Caucus Gavel, Credits His Team For Big Wins",
+      "outlet": null,
+      "domain": "dailycaller.com",
+      "date": "2026-12-10T23:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPLUw5QUdKU1NwRzdXSlE1Z2xXRklsZlFQRGtBcHliT19UckhTdzdUXzNtQjUzQkdCVS1BV1JMTjRBSzVnMk5pNnh2SjNLX2hDdFM2RWVicFZJV1NTdkQtVUhFVS1CakdTcXJfWkxJSF82bXFiTE1ueWxXeXZQcF9iMGhPS25Dd1JkQVZZM1pLQXdGVWtpa3loNVYwc2xETVcxQXFCT2tJS1JEU2tqNUZtS09tbW84NExaZWFLWVJxWmdJNG84UFZCakdmMnZEVDluelA3SGJTNzdaX1JxdXhzdkJJbGEzc3pYUV9rd19FaHM2RGVJbjl6TmpsQUFDQzFuWTJyWFJBVy1jazg?oc=5",
-      "title": "Rep. Ben Cline discusses agriculture, Social Security and Trump at town hall | Politics And Government | dnronline.com",
-      "outlet": "Daily News-Record",
-      "domain": "dnronline.com",
-      "date": "2026-12-14T20:30:00Z",
+      "url": "https://augustafreepress.com/news/ben-cline-in-the-minority-glosses-over-his-true-motivation-which-is-to-change-the-country/",
+      "title": "Ben Cline, in the minority, glosses over his 'true motivation,' which is 'to change the country'",
+      "outlet": null,
+      "domain": "augustafreepress.com",
+      "date": "2026-12-10T19:06:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV3l3dC1WS19wOWl0d3FsZnAzTmRQaGlYbVdDbUs3Zi1idWdJOERqTjRVZElMaDhMZHJicGctU1FMX0o1NW9kckVnalk5TXBoeUxQY2xCN3l0Q3dCbFVzSFJCR1lIa3U1NGVfZW5RcS03ejk2MnBLS2M2YUdxMWdVd2JMS3ZzY3ZfUm9tVXRDUWZfMHc?oc=5",
-      "title": "Cline sponsors copyright reform bill for photographers",
-      "outlet": "Ripon Advance",
-      "domain": "riponadvance.com",
-      "date": "2026-12-11T21:30:56Z",
+      "url": "https://www.winchesterstar.com/winchester_star/open-forum-va-distillers-deserve-a-fair-shot/article_6c63f599-5383-5cad-894a-60e461378e67.html",
+      "title": "Open Forum: Va. distillers deserve a fair shot",
+      "outlet": null,
+      "domain": "winchesterstar.com",
+      "date": "2026-12-09T05:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.winchesterstar.com/winchester_star/cline-obenshain-reflect-on-november-election-look-ahead/article_9d47a1ee-a313-5506-9f3f-64681b4d4951.html",
+      "title": "Cline, Obenshain reflect on November election, look ahead",
+      "outlet": null,
+      "domain": "winchesterstar.com",
+      "date": "2026-12-07T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://augustafreepress.com/news/ellen-mclaughlin-running-for-re-election-in-36th-house-district-analysis/",
+      "title": "Ellen McLaughlin running for re-election in 36th House District: Analysis",
+      "outlet": null,
+      "domain": "augustafreepress.com",
+      "date": "2026-12-07T16:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

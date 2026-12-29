@@ -1,26 +1,16 @@
 {
   "id": "G000602",
   "name": "Laura Gillen",
-  "generated": "2026-12-26T15:33:22Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Laura Gillen",
-    "gdelt": "\"Laura Gillen\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Laura Gillen\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Laura Gillen\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:33:22Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Laura+Gillen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Laura+Gillen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Laura+Gillen%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Laura+Gillen%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,105 +23,193 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/G000602.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/G000602.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05LUlmM1RtZklrTUl6S1QyR01KSmJGS2FRdEpWbzczblkwcWctLS1JVTN5bk5rRlpoOFFEcEg5S3FHX1pOeGdFOEpkREgtQzV5eTRJSEtSMUZRUUhDaF9ORzhDT1FuSDAtcG9MSDltY08yZHJ0blBkQg?oc=5",
-      "title": "Kaidence Henry Was 11 When Her Dad Collapsed at Home. With No CPR Training, She Kept Him Alive Until Help Came, and a Congresswoman Honored Her",
-      "outlet": "AOL.com",
-      "domain": "aol.com",
-      "date": "2026-12-25T00:00:00Z",
+      "url": "https://www.gcnews.com/articles/state-grant-to-help-fund-lead-water-line-replacements/",
+      "title": "State grant to help fund lead water line replacements",
+      "outlet": null,
+      "domain": "gcnews.com",
+      "date": "2026-12-18T04:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2tyY2c5NWtGVXpUbTJnWFlWelM0OU5MVXZWMXNsNFloOVZuWEJTbUFtQ1VxbWNlZ3pWX3ZXVHNxS2V4RktFOUhScC14QTM4R2ZfTWhwZzZNUVcxWXBCSGFuV3pVb212cWpKSWR5R0RwTmhxaFF0YVZuUzFKSjNaWUVwWG5kZmZBd0tzaTR0d01pbFhVcnFQNmJGSk9UYkNrU1JaZUZPUnliQ1ByUGU0SVdsY0J4M0lnOURVSjVR?oc=5",
+      "url": "https://www.newsday.com/long-island/politics/epstein-bill-override-long-island-h5zdac81",
+      "title": "Long Island representatives join in overwhelming override to Trump's veto of Epstein transparency bill",
+      "outlet": null,
+      "domain": "newsday.com",
+      "date": "2026-12-17T16:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsday.com/long-island/politics/deported-solutions-reform-gyv7ip3t",
       "title": "Could Trump and Congress compromise on immigration? How a deal could be reached.",
-      "outlet": "Congressman Thomas Suozzi | (.gov)",
-      "domain": "suozzi.house.gov",
-      "date": "2026-12-17T17:18:26Z",
+      "outlet": null,
+      "domain": "newsday.com",
+      "date": "2026-12-17T02:33:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRlBUd3VrUjFzcDRPS1FYdkhfX0o0c0tVQlRFcWY2ZjlfaEp4eTY3b1pUZjg5ckIwZ0VHdmVPZ1dTRGdZOUJYZm50OGlWc09EdUQwby1fVzhfeXJOZmtKOGhZc0ViYTlvLUp6UUFWY056UlBQMFlfS0x5cVY2TFN1RDkyNl9KRXQ5TXVTOC1UNWNJWmVzZ3hzT0dIcno0STlLazhKc2NXWEZpYUR2VUZrQW9jVGFfYm8xVGFHcjlHX3F6VTNFeFQzVzFOME02dExXRGt0WG8ydEZwcHNrV1pGb0tnWUMzbmdLTDQtU0tvc3d1RlE?oc=5",
-      "title": "Press Release: Rep. Laura Gillen Announces House Passage of Bipartisan Water Bill With $125 Million for Long Island Projects",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T16:22:00Z",
+      "url": "https://www.newsday.com/long-island/politics/suozzi-selling-stocks-pzqqrsnt",
+      "title": "Rep. Tom Suozzi says he's selling stocks and securities, including Nvidia",
+      "outlet": null,
+      "domain": "newsday.com",
+      "date": "2026-12-17T00:58:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHBxejh5U0Q5VC15WTNxZXJMQlI2VFRaeVVVWktPaGE0UTFSNE5RaXVlNmhOc1dMZ3Q3TjQ5RXdTdjlCY3B1eEdlX3d3TExkQUZSS0hOZ1VkR2RCU0wzY0FhMmFYRFI4WUl6c1dtZnZ3d2M4dUxHV3pvRzZ6Wi1YOHl6aVB6bVdTZWFnN3IzSXkybWstV3pzVU9nZ2I0MW1DQk5HMnRHTk16Nzg2SGd1b0F5NzBPR1Nkc2cyOXpTdw?oc=5",
-      "title": "House Passes Bipartisan Water Package With $125 Million for Long Island Water Projects Rep. Gillen Secured",
-      "outlet": "Representative Laura Gillen | (.gov)",
-      "domain": "gillen.house.gov",
-      "date": "2026-12-17T14:51:13Z",
+      "url": "https://nypost.com/2026/12/10/us-news/republicans-ask-moderate-dems-do-you-support-ocasio-cortez-for-senate/",
+      "title": "Republicans ask `moderate' Dems: Do you support Ocasio-Cortez for Senate?",
+      "outlet": null,
+      "domain": "nypost.com",
+      "date": "2026-12-10T11:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2lIaHphdzhJSVZLWV9Xa1JhN3ZlaFRsdDhaYnFYTkZfOXRoc1F4TTZqMEtSSml6Y3Y0Yzg3LW9pcEJSMEZmMTU5empscWJ4Y3Vwai1GNkpyRngyd2hCLS1uWmJXT1Y2ZVluUW1kcjNWamdMOWdzWnNPM09qN0pmMzlpSjFsaHNPaHpxelJWZkNtaGRCX004WVMzY05LTUhYbW9jNTdUUnp6S3A1TTdoc3Z3?oc=5",
-      "title": "House Blocks Defense Authorization Bill Three Times This Month",
-      "outlet": "The South Shore Press",
-      "domain": "southshorepress.com",
-      "date": "2026-12-17T14:15:52Z",
+      "url": "https://www.newsweek.com/top-democrats-abstain-on-trump-impeachment-vote-over-iran-war-12809196",
+      "title": "Top Democrats Abstain on Trump Impeachment Vote Over Iran War",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-10T00:41:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQTRXMm9YVlduNEU0eENLLXFqSVhqNE5Nc1BkbTFmSHdhdkhLSWRvdlYyM29Vd2ZxdUpFTXB1VHh4cHc4LVdJYjNLdFhKSlBLOFBzTFIyQnRjRTVpdkx3M3ZJMUxGM2FFT1lFeG1kVGJmQWxqdFJaakNmeUdOT19fNFNxZ2ZZUVlfRTB3RndNQmJqSjhIZ3lnZFVoMHNua3lyeURHdHFSMW1Yd2l3NTdteFJHZXBKM1lNTnN6eWY5eTM?oc=5",
-      "title": "Press Release: Laura Gillen Reflects on First Term in Congress and Federal Funding Gains",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T00:21:00Z",
+      "url": "https://www.dailykos.com/stories/2026/12/8/800139559/community/top-comments-will-i-finally-have-a-candidate-i-will-be-happy-to-elect-edition/",
+      "title": "Top Comments: Will I Finally Have a Candidate I Will Be Happy To Elect? Edition",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-09T03:02:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTNDa0N3MFlNdmd5VnJGSTRYS21RTUZzdTNIY2pKcXlZZFBSYUR3NDhub0lYdXNWdFhHM0dGM3BXSmpyd29YaDlNWHYwNGpLOGZKdHM5SnM3NGU0M25Xd2NqbjRrb1M1WlJ5alBheHA0akRnTkE5MlhQVThnc0k2NlJobDF0UUhuN2tWQ0lCUHVRVHBEcjQ4dHQ3by1CZThUbGRzRFpJVmdQeVpwX1FxUUFwRkJnSmptUjhB?oc=5",
-      "title": "Rep. Gillen Reflects on Her First Term in Congress, Delivering for Long Islanders and Securing Millions in Federal Funding",
-      "outlet": "Representative Laura Gillen | (.gov)",
-      "domain": "gillen.house.gov",
-      "date": "2026-12-16T21:29:53Z",
+      "url": "https://www.newsday.com/news/nation/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-l14653",
+      "title": "Rep. Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
+      "outlet": null,
+      "domain": "newsday.com",
+      "date": "2026-12-08T05:02:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRldKR2dlQW9oTmpobkQwdkZVd3hQYm1nLVQtSWNLakp4QjNDa1hKVW5ZVUVvbUJVSl9vcFdqT3cwc21SdjZ2Qk15bGJ0TF95SzJjaFA3RWVRcXFoYmVhaHozWDBWWS11RTV0b0ZKcTJCbzNYZGhqTkhWN2FJNXZWT29rOFVnclhuT29UdUNHcDhQYWhQT2ZjS3pTVVNyamhsS0Z1bEZ0TndCNVJFdFF6R0R1T2JiVlpFa2Z4cnlGQ1I?oc=5",
-      "title": "Rep. Gillen Congratulates Garden City High School Football Team on Sixth Straight Long Island Championship",
-      "outlet": "Representative Laura Gillen | (.gov)",
-      "domain": "gillen.house.gov",
-      "date": "2026-12-11T16:30:58Z",
+      "url": "https://thepaper24-7.com/2026/12/chuck-schumer-retire-2028/",
+      "title": "Chuck Schumer to Retire in 2028 After 52 Years in Politics",
+      "outlet": null,
+      "domain": "thepaper24-7.com",
+      "date": "2026-12-07T05:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2twZVltTzd1ZW01TmxuY2JXZDlaWDR2NkJIbXRoXzZxdTdveVNXM0JNUTJIMUFDdXNoQjFEU3A1aTN5QjRGRGktcVRZT1ZGd1ZjTUs3d0NTazZvMkxOazNlNnROSmkzcnlSY3VPUzdyc1JycXlIcjhZczZfbzJERE1BWnVJbjE3RXA1a3JydnVnOUhZdHlvWmpsYUJzOXdfTjZiNDJGOHJqUnhfbmFOTmdPX3UyQXMxclRmSVhaWQ?oc=5",
-      "title": "Another record: House passes Begich's 15th bill - aviation safety upgrade for rural control towers",
-      "outlet": "Alaska Story",
-      "domain": "thealaskastory.com",
-      "date": "2026-12-10T22:32:08Z",
+      "url": "https://www.gcnews.com/articles/runner-in-red-resiliency-workshop-for-teens/",
+      "title": "Runner in Red Resiliency Workshop for teens - Garden City News",
+      "outlet": null,
+      "domain": "gcnews.com",
+      "date": "2026-12-04T02:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsday.com/long-island/politics/baaja-bill-environment-c2xnrukq",
+      "title": "Contentious environmental bill to speed permitting passed with Long Island representatives' support",
+      "outlet": null,
+      "domain": "newsday.com",
+      "date": "2026-12-02T22:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.npr.org/transcripts/nx-s1-6060121",
+      "title": "FAA head details causes behind November national ground stop",
+      "outlet": null,
+      "domain": "npr.org",
+      "date": "2026-12-02T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/widely-criticized-industry-backed-permitting-reform-bill-heads-to-trumps-desk/",
+      "title": "Widely Criticized Industry-Backed Permitting Reform Bill Heads to Trump's Desk",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-02T17:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://legalinsurrection.com/2026/12/house-passes-permitting-reform-bill-with-46-democrats-joining-republicans/",
+      "title": "House Passes Permitting Reform Bill With 46 Democrats Joining Republicans",
+      "outlet": null,
+      "domain": "legalinsurrection.com",
+      "date": "2026-12-02T14:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.firerescue1.com/fire-apparatus/bipartisan-bill-would-direct-usfa-to-study-rising-fire-truck-costs-delivery-delays",
+      "title": "National Fire Apparatus Assessment Act targets rising fire truck costs, delays",
+      "outlet": null,
+      "domain": "firerescue1.com",
+      "date": "2026-12-02T13:16:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/senators-sean-duffy-over-funding-100724000.html",
+      "title": "Senators to question Sean Duffy over funding request, FAA ground stop",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-12-02T10:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rte.ie/news/us/2026/1202/1601393-nancy-pelosi/",
+      "title": "Supporting Ireland during Brexit 'right thing'",
+      "outlet": null,
+      "domain": "rte.ie",
+      "date": "2026-12-02T06:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

@@ -1,26 +1,16 @@
 {
   "id": "M001204",
   "name": "Daniel Meuser",
-  "generated": "2026-12-28T19:11:20Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Daniel Meuser",
-    "gdelt": "\"Daniel Meuser\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Daniel Meuser\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Daniel Meuser\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-28T19:11:20Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Daniel+Meuser%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Daniel+Meuser%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Daniel+Meuser%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Daniel+Meuser%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,83 +23,479 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001204.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001204.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEFOeUJGSG1Lc2M1QV9wNnVzcDR4b2d4NVdiZHFMeDRHNzFVQVdmcUt5ejUtQmx5RmNkMTA1SVBMVmNCYWFjSGNRMGhEZTRiSjJGbm9faFp4THFRRk15NWp0LWRWbFlCaWVqdzVzRnVhWU9HOUhkcEZZaWJLMk1OS1AtbHdTRUlleVQzMVA1Rkg1X3FuMWNjZ29Ub1E2RnBFUEpUTnZKTDd3LTRH?oc=5",
-      "title": "Press Release: Dan Meuser Praises Trump Tariff on Anthracite Coal Imports",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-22T16:20:00Z",
+      "url": "https://www.wfmz.com/news/national/unprovoked-vs-direct-threat-pa-n-j-officials-have-split-reactions-to-u-s-airstrikes/article_0d65f176-5275-4f4a-9b87-eee80c6b4eb0.html",
+      "title": "'Unprovoked' vs. 'direct threat': Pa., N.J. officials have split reactions to U.S. airstrikes on Cuba",
+      "outlet": null,
+      "domain": "wfmz.com",
+      "date": "2026-12-28T21:22:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3RtM0Fjcmx0Unh1WjNrYVI2bWxEOHBOS29tVkE3b2ZPM1VrS090aklOYTVmNkdSYjRvZ3NPeGxhUFJkQ3RsLXBZUjBwVjJIRnROTXZmSzl2TjBSSzhkVC1BaUV2UWM0OFg5eGhWYktQUEhTdXVrMDQyV1hLdlpicERzU1Ayb0RiOFFGZGZ5YlBvM2dlNWtkQmVqcm1yOWVIM2tNRDloQ0lUSkZ1dFd4VUtVUUVNZw?oc=5",
-      "title": "Press Release: Dan Meuser Applauds ITC Ruling on Canadian Fresh Mushroom Imports",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-18T22:22:00Z",
+      "url": "https://wjactv.com/news/local/pennsylvania-politicians-react-to-us-military-strikes-on-cuba-donald-trump-president-united-states-governor-josh-shapiro-democrat-republican",
+      "title": "Pennsylvania politicians react to U.S. military strikes on Cuba",
+      "outlet": null,
+      "domain": "wjactv.com",
+      "date": "2026-12-28T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.timesleader.com/news/1772728/capitol-roundup-meuser-applauds-tariff-on-anthracite-coal-imports",
+      "title": "CAPITOL ROUNDUP: Meuser applauds tariff on anthracite coal imports",
+      "outlet": null,
+      "domain": "timesleader.com",
+      "date": "2026-12-27T14:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYWd5U01rZzZ4RTJXY2I3OWJSM0lJbUFYeHJRcGJ0RzNSM3N5N2J5WE5JY1AzMFdBa3dhLXpuUzlWY2JRa19RN2QxYU0wNHMtU1hZMTktOG1vc01wajU1ZFV3RFV2S2l6b0ZYVEpiVkU3eXFVYjFZOFUxZjRRcXM2cVNfakVYRGw4Q2IwWHFSVzUtNTVkSFdPbzdZLXFYeVNxWndkVlV2VElCemVuSjR3a09qOENxQXBCOVdVWnA5LVJCbFplLU1EWjBSZUt5UQ?oc=5",
-      "title": "Republican Congressman Says He ‘Didn’t Mean It’ After Telling Reporter to ‘Drop Dead’ Over Iran War Questions",
-      "outlet": "People.com",
-      "domain": "people.com",
-      "date": "2026-12-15T18:53:49Z",
+      "url": "https://wcbm.com/national-headline/check-your-stocking-trump-imposes-100-tariff-on-this-type-of-coal/",
+      "title": "Check Your Stocking: Trump Imposes '100% Tariff' on This Type of Coal",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-25T12:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSeHhmdXBfeXRlT2ZhRHQyUmt4czRHak5IOVVvRDRiazhTdHVCbkhQeXNFWW9ad3ZIbXVxY05WQUFHYWF2MEtlZEpLOWo3d3hYYkJYc3NRUWZvUm5LLW53b1JZSQ?oc=5",
-      "title": "First Draft: Prem Responds to the GOP Rep. ‘Drop Dead’ Attack and that Viral Video",
-      "outlet": "Zeteo | Substack",
-      "domain": "zeteo.com",
-      "date": "2026-12-14T12:20:45Z",
+      "url": "https://www.northcentralpa.com/news/local/meuser-praises-100-tariff-on-foreign-anthracite-coal-imports/article_6a9c7304-0027-47df-985b-82e96e624c46.html",
+      "title": "Meuser praises 100% tariff on anthracite coal imports",
+      "outlet": null,
+      "domain": "northcentralpa.com",
+      "date": "2026-12-24T11:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHc1dkpUM1cySUJ0THEwVFlLZWNPWklBVXVJWTFCVWlKUmRYa09jNHhXamw1S0NSNXpoMGxOUDBKZ2E2U3BRRjBtX3ZtNGZpbXJyMGtpV3FBWUxabW5YaEc1b0FWMVd3X0JzRXBhSkYwQkhfeURFMjYzTEJNQzh1SDlMSTdYcmh2QlpHUG9JNGNWWDdxR0hNUTkzSEwwa2k3OFM2a19QbzUtS1RScmc?oc=5",
-      "title": "Congressman Tells Journalist to Drop Dead After Questions About Iran School Strike",
-      "outlet": "SSBCrack",
-      "domain": "news.ssbcrack.com",
-      "date": "2026-12-11T19:05:21Z",
+      "url": "https://www.sungazette.com/news/top-news/2026/12/congressman-praises-tariff-on-coal-import/",
+      "title": "Congressman praises tariff on coal import - Williamsport Sun-Gazette",
+      "outlet": null,
+      "domain": "sungazette.com",
+      "date": "2026-12-23T08:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwRUlVRXpYeGhEcXM2V3Z4STJwSmlQSWlBUncyY25DYXpGalVyaUlSaWJRWE5WU3pOQkx5bHVKQmtDZHpkSmxGcFZGNlU0QnFKSUtpdmxPal9JS0NCLTNpbnZ4Qms?oc=5",
-      "title": "A Congressman Told Me to ‘Drop Dead.’ I’d Asked About the U.S. Killing 120 Kids",
-      "outlet": "Zeteo | Substack",
-      "domain": "zeteo.com",
-      "date": "2026-12-11T12:06:56Z",
+      "url": "https://www.latintimes.com/us-100-percent-tariff-imported-anthracite-peru-603298",
+      "title": "Trump Imposes 100% Tariff on Imported Anthracite, Hitting Peru Hardest While Capping Rates for Key Allies",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-23T03:21:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sungazette.com/news/top-news/2026/12/final-county-budget-passes-with-no-changes-in-real-estate-taxes/",
+      "title": "Final county budget passes with no changes in real estate taxes",
+      "outlet": null,
+      "domain": "sungazette.com",
+      "date": "2026-12-21T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thetimes-tribune.com/2026/12/20/our-opinion-9th-district-deserves-better-than-meusers-viral-outrage/",
+      "title": "Our Opinion: 9th District deserves better than Meuser's viral outrage",
+      "outlet": null,
+      "domain": "thetimes-tribune.com",
+      "date": "2026-12-20T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thetimes-tribune.com/2026/12/20/letter-meuser-falsely-stereotyped-journalist/",
+      "title": "Letter: Meuser falsely stereotyped journalist",
+      "outlet": null,
+      "domain": "thetimes-tribune.com",
+      "date": "2026-12-20T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://americanbazaaronline.com/2026/12/15/ro-khanna-condemns-dan-meuser-remarks-journalist-494635/",
+      "title": "Ro Khanna condemns Meuser's remarks toward journalist",
+      "outlet": null,
+      "domain": "americanbazaaronline.com",
+      "date": "2026-12-15T22:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.americanthinker.com/blog/2026/12/accountability-drop-dead-is-not-good-enough/",
+      "title": "Accountability: 'Drop dead' is not good enough",
+      "outlet": null,
+      "domain": "americanthinker.com",
+      "date": "2026-12-15T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/pennsylvania/pennsylvania-society-new-york-elections-20261214.html",
+      "title": "Pennsylvania's political elite spent the weekend in New York. Here's what happened.",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-14T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://radaronline.com/p/dan-meuser-vows-more-discipline-after-drop-dead-comment-prem-thakker/",
+      "title": "GOP's Dan Meuser Vows to Change After Telling Reporter to 'Drop Dead'",
+      "outlet": null,
+      "domain": "radaronline.com",
+      "date": "2026-12-14T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesleader.com/news/1771513/meuser-says-hell-show-more-discipline-after-drop-dead-remark-to-reporter",
+      "title": "Meuser says he'll show 'more discipline' after 'drop dead' remark to reporter",
+      "outlet": null,
+      "domain": "timesleader.com",
+      "date": "2026-12-14T23:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wgal.com/article/pa-cumberland-house-fire-smoke-lower-allen/74696449",
+      "title": "Cumberland County fire destroys recently sold house, chief says",
+      "outlet": null,
+      "domain": "wgal.com",
+      "date": "2026-12-14T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wgal.com/article/pa-chester-homicide-2010-thomas-ferguson-shot-reward-offered/74696860",
+      "title": "Pa. State Police offer $5K reward in 2010 Chester County homicide case",
+      "outlet": null,
+      "domain": "wgal.com",
+      "date": "2026-12-14T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://crooksandliars.com/2026/12/dan-meuser-pathetically-attempts-damage",
+      "title": "Dan Meuser Lies For Damage Control After Telling Reporter To 'Drop Dead'",
+      "outlet": null,
+      "domain": "crooksandliars.com",
+      "date": "2026-12-14T12:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cjr.org/the_media_today/the-new-soldier-in-trumps-war-on-journalism-mike-waltz-maga-death-rattle-professionalization.php",
+      "title": "The New Soldier in Trump's War on Journalism - Columbia Journalism Review",
+      "outlet": null,
+      "domain": "cjr.org",
+      "date": "2026-12-14T11:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesleader.com/news/1771375/capitol-roundup-pennsylvania-to-restart-federal-disadvantaged-business-enterprise-program",
+      "title": "CAPITOL ROUNDUP: Pennsylvania to restart Federal Disadvantaged Business Enterprise program",
+      "outlet": null,
+      "domain": "timesleader.com",
+      "date": "2026-12-13T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wgal.com/article/pennsylvania-congressman-meuser-tells-journalist-to-drop-dead/74677438",
+      "title": "Dan Meuser tells journalist to drop dead over Iran bombing",
+      "outlet": null,
+      "domain": "wgal.com",
+      "date": "2026-12-13T02:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/dan-meuser-2678709723/",
+      "title": "MAGA lawmaker torn apart after 'wild' lie unravels on tape: 'It's literally on video'",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-12T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsitem.com/news/local/meuser-tells-reporter-to-drop-dead-during-interview-on-capitol-hill-steps-spokesperson-for-congressman/article_958d1931-648c-49b5-88fc-351215ddac88.html",
+      "title": "Meuser tells reporter to 'drop dead' during interview on Capitol Hill steps: Spokesperson for congressman says video was 'heavily edited'",
+      "outlet": null,
+      "domain": "newsitem.com",
+      "date": "2026-12-12T22:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/meuser-reporter-drop-dead-us-strike-iran-20261212.html",
+      "title": "GOP Rep. Dan Meuser of Pa. told a reporter to 'drop dead' when asked about a deadly U.S. strike in Iran",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-12T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/news/house/4832437/dan-meuser-tell-reporter-drop-dead-iran/",
+      "title": "GOP congressman tells reporter to 'drop dead' and calls him Iranian sympathizer",
+      "outlet": null,
+      "domain": "washingtonexaminer.com",
+      "date": "2026-12-12T15:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-12-2026.html",
+      "title": "Links 12/12/2026",
+      "outlet": "naked capitalism",
+      "domain": "nakedcapitalism.com",
+      "date": "2026-12-12T11:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://drudge.com/news/296067/pennsylvania-congressman-reporter-drop",
+      "title": "Pennsylvania Congressman to Reporter: 'Drop Dead'",
+      "outlet": null,
+      "domain": "drudge.com",
+      "date": "2026-12-12T03:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicspa.com/rep-dan-meuser-tells-american-reporter-to-drop-dead-and-do-society-a-favor-when-questioned-about-u-s-strike-on-iranian-school/155302/",
+      "title": "Rep. Dan Meuser Tells American Reporter to 'Drop Dead' and 'Do Society A Favor' When Questioned About U.S. Strike on Iranian School",
+      "outlet": null,
+      "domain": "politicspa.com",
+      "date": "2026-12-11T22:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/republican-congressman-tells-reporter-drop-dead-after-iran-war-question-12818404",
+      "title": "Republican Congressman Tells Reporter 'Drop Dead' After Iran War Question",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-11T22:22:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.standardspeaker.com/2026/12/11/meuser-tells-journalist-to-drop-dead-during-heated-capitol-exchange/",
+      "title": "Meuser tells journalist to 'drop dead' during heated Capitol exchange",
+      "outlet": null,
+      "domain": "standardspeaker.com",
+      "date": "2026-12-11T20:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://newrepublic.com/post/218925/dan-meuser-maga-iran-prem-thakker",
+      "title": "\"Drop Dead\": MAGA Rep. Dan Meuser Tells Reporter to Die Over Iran",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-11T20:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://truthout.org/articles/gop-house-member-tells-journalist-to-drop-dead-when-asked-about-minab-massacre/",
+      "title": "GOP House Member Tells Journalist to \"Drop Dead\" When Asked About Minab Massacre",
+      "outlet": null,
+      "domain": "truthout.org",
+      "date": "2026-12-11T19:40:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wtov9.com/news/nation-world/dan-meuser-tells-reporter-to-drop-dead-after-exchange-about-iran-war-united-states-congressman-interview-ayatollah",
+      "title": "Rep. Dan Meuser tells reporter to 'drop dead' after exchange about Iran war",
+      "outlet": null,
+      "domain": "wtov9.com",
+      "date": "2026-12-11T19:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://fox56.com/news/local/watch-meuser-tells-reporter-drop-dead-during-exchange-about-iran-school-strike",
+      "title": "WATCH: Meuser tells reporter 'drop dead' during exchange about Iran school strike",
+      "outlet": null,
+      "domain": "fox56.com",
+      "date": "2026-12-11T18:13:00Z",
+      "video": true,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/dan-meuser-iran/",
+      "title": "MAGA rep tells reporter to 'drop dead' in an on-camera unraveling",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-11T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.tmz.com/2026/12/11/dan-meuser-explains-drop-dead-comment/",
+      "title": "Rep. Dan Meuser Says 'Drop Dead' Remark to Reporter Was Just an Expression",
+      "outlet": null,
+      "domain": "tmz.com",
+      "date": "2026-12-11T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jezebel.com/gop-rep-tells-reporter-to-drop-dead-for-asking-about-war-in-iran",
+      "title": "GOP Rep. Tells Reporter to 'Drop Dead' for Asking About War in Iran",
+      "outlet": null,
+      "domain": "jezebel.com",
+      "date": "2026-12-11T17:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/dan-meuser-2678694284/",
+      "title": "Utter shock as MAGA lawmaker drops 'most vicious' rant 'ever from an American politician'",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-11T14:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.post-gazette.com/politics/national/fetterman-republican-democratic-primary-6MIYBNBIRZCC3AH7TQQI233754/",
+      "title": "Top Republican senators say they'd welcome John Fetterman into the GOP",
+      "outlet": null,
+      "domain": "post-gazette.com",
+      "date": "2026-12-10T11:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesleader.com/news/1767296/capitol-roundup-37th-annual-holiday-wish-program-distributes-gifts-to-over-800-pennsylvanians",
+      "title": "CAPITOL ROUNDUP: 37th annual Holiday Wish program distributes gifts to over 800 Pennsylvanians",
+      "outlet": null,
+      "domain": "timesleader.com",
+      "date": "2026-12-06T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/pennsylvania/congressional-stock-trading-ban-pennsylvania-delegation-trades-20261204.html",
+      "title": "Pa. lawmakers want to ban Congress from stock trading. They traded up to $153 million this session.",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-04T15:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.northcentralpa.com/news/local/u-s-senate-passes-endless-mountains-national-heritage-area-bill/article_032f79b4-7cfe-411f-b7a7-bc6075f36b42.html",
+      "title": "Endless Mountains heritage area bill passes U.S. Senate",
+      "outlet": null,
+      "domain": "northcentralpa.com",
+      "date": "2026-12-03T17:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.tnonline.com/20261130/schuylkill-oks-6-2m-fire-school-contracts/",
+      "title": "Schuylkill OKs $6.2M fire school contracts – Times News Online",
+      "outlet": null,
+      "domain": "tnonline.com",
+      "date": "2026-11-30T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

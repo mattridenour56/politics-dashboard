@@ -1,26 +1,16 @@
 {
   "id": "T000490",
   "name": "David J. Taylor",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:14Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "David Taylor",
-    "gdelt": "\"David Taylor\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"David Taylor\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"David Taylor\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:20:56Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:14Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22David+Taylor%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22David+Taylor%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22David+Taylor%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22David+Taylor%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,61 +23,94 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/T000490.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/T000490.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xS3pxZHdNRlNWYmwzZWJHaTc3dTN6LXdsRVZJeTQzSms4OTQ0Zy1lMHFRVU9scDdFQW5mNFNIbDB1RzNtQ0Y4dU9IRVd2bU5FWF9hVkJkdEJad1pfT1VoSA?oc=5",
-      "title": "Mikie Sherrill | Navy Career, New Jersey Governor, Role in Impeachment, Mod Squad, & Biography",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "http://www.jpost.com/american-politics/article-919424",
+      "title": "New US Congress is still far more religious than its voters",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-27T00:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IREhFWWRfcWpQYk8zNnhxeU9jcWRrVzIxWlJfZXpFU2E2aU5qMDI2RE9rTTh0b1RYZEthRWZySHFrdEtXSThJZ1ZROU5aM3k0bVZTTHRXa1owbW83clF0MA?oc=5",
-      "title": "James Talarico",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-17T08:00:00Z",
+      "url": "https://highlandcountypress.com/2026-year-review-part-1",
+      "title": "2026: The Year in Review, Part 1",
+      "outlet": "The Highland County Press",
+      "domain": "highlandcountypress.com",
+      "date": "2026-12-26T23:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uUjFVbDQzM0RpNzZhTWllVjdkaDNmNS1qVW1qMHlnMlFnNHhkMVVOV1BZWjl5NDRTd3d0OU1kcXg2bVpXZnBDVTZWdy1QUFRHMzVPeWJCZElJTzFwc09INmd1VQ?oc=5",
-      "title": "Jasmine Crockett",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-14T08:00:00Z",
+      "url": "https://www.pilotonline.com/2026/12/28/losing-faith-the-new-congress-will-count-more-nonreligious-members/",
+      "title": "Losing faith? The new Congress will count more nonreligious members",
+      "outlet": null,
+      "domain": "pilotonline.com",
+      "date": "2026-12-24T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONDlaUW90czVzcHFMeGNYYWhVUVFtTG8wU1JaVGNxNHl2Qkw2dTFrTmtydU44eFh3aHFfMEc3Rko3NTRheUoySnhnZ0c0dXN5czd0ay1QU3Q4c2xYSnlxVnhPVU5aZDVMRjVlUmRUWGJZLVpQalFmbi1zUzR4bDY3TGoteG1hZFlhRFJuSVBKekNJTEpqeUI1LUZKclZGUlRqNVdMUDhhcHQtUGpxSXJxenExUDBrYkU3MGFtLWV6M0tIeHdh?oc=5",
-      "title": "JPMorgan Chase & Co. (NYSE:JPM) Shares Purchased by Rep. David Taylor",
-      "outlet": "MarketBeat",
-      "domain": "marketbeat.com",
-      "date": "2026-12-12T07:02:41Z",
+      "url": "https://highlandcountypress.com/congressman-taylor-applauds-results-i-73-corridor-feasibility-study",
+      "title": "Congressman Taylor applauds results of I-73 Corridor Feasibility Study",
+      "outlet": null,
+      "domain": "highlandcountypress.com",
+      "date": "2026-12-21T19:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLWRHRnQzTEVxRXdVZFhralV3ODVmVGw2dDBuUU9kN1VSaUV5U0ZlbUp5YkVxMWE2X3ZyMG56ckhJbzZ5eVNNNEVkTS1iVGR1SUZTZUpaZjhrTlF2Y1lGUnhvQnFUV0s2YkhwSGJ0bUozMXg0UHJ5WkRrbW9oclZnZUdEelJaOTctNzRpTWV3cS02bU9TT3JZbE1EYTFINEdkZGFWS1lsdnh6S0ZsN2Jz?oc=5",
-      "title": "Congress Trade: Representative David Taylor Just Disclosed New Stock Trades",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-11T14:43:00Z",
+      "url": "https://www.themountainpress.com/news/pigeon-forge-rezoning-dies-due-to-lack-of-second/article_2ecb13ef-5d5e-5e0d-82e7-b51fe558ab28.html",
+      "title": "Pigeon Forge rezoning dies due to lack of second",
+      "outlet": null,
+      "domain": "themountainpress.com",
+      "date": "2026-12-15T16:56:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/us-arrests-mother-daughter-alleged-scam-team-on-100-foreign-warrants-6136680",
+      "title": "US Arrests Mother-Daughter Alleged Scam Team on 100 Foreign Warrants",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-14T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://local12.com/health/health-updates/new-clermont-county-va-clinic-brings-primary-mental-health-care-closer-veterans-vets-army-navy-air-force-marines-ivy-pointe-boulevard-hospital-medical-care-medicine-cincinnati-ohio",
+      "title": "New Clermont County VA clinic brings primary and mental health care closer to veterans",
+      "outlet": null,
+      "domain": "local12.com",
+      "date": "2026-12-07T19:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miragenews.com/trump-signs-permitting-reform-to-cut-energy-1788532/",
+      "title": "Trump Signs Permitting Reform to Cut Energy Bills and Spur Building",
+      "outlet": null,
+      "domain": "miragenews.com",
+      "date": "2026-12-04T02:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

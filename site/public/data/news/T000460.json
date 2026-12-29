@@ -1,26 +1,16 @@
 {
   "id": "T000460",
   "name": "Mike Thompson",
-  "generated": "2026-12-26T15:29:31Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Mike Thompson",
-    "gdelt": "\"Mike Thompson\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Mike Thompson\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Mike Thompson\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:29:31Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mike+Thompson%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Mike+Thompson%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Mike+Thompson%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mike+Thompson%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,259 +23,336 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/T000460.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/T000460.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSG1nUFNDZmkwdXBPdmY5WVpVeDk0OTNxV05zeWZId0MzVWItZlltSjdfVnNPQkwtVDNTVUV4Qy0tZ1RFZnBaN3BGXzF6ODBmNV9LZkpFLWozMUc2QmVXVFZRWGpyTzIyeW1hbHhIeTlTNjQwNmxhdUVsWjBDUElzUThTcjR6R2tpVGpoWl9TUQ?oc=5",
+      "url": "https://www.davisenterprise.com/news/newsom-appoints-thompson-to-gambling-control-commission/article_8e7dffb4-e4ec-4a67-a9f4-cb06ed8425e1.html",
+      "title": "Newsom appoints Thompson to Gambling Control Commission",
+      "outlet": null,
+      "domain": "davisenterprise.com",
+      "date": "2026-12-28T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://napavalleyregister.com/news/eric-jones-mike-thompson-elections-congress-house-representatives/article_a8830a01-9f71-44da-b656-2e837e245904.html",
+      "title": "Jones upsets incumbent Thompson, takes Congressional seat",
+      "outlet": null,
+      "domain": "napavalleyregister.com",
+      "date": "2026-12-28T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+      "title": "Lawmakers join effort to reject Trump administration's attack on coastal states",
+      "outlet": "News",
+      "domain": "thenewsguard.com",
+      "date": "2026-12-26T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.willitsnews.com/2026/12/26/newsom-appoints-rep-mike-thompson-to-gambling-commission-following-election-loss-2/",
+      "title": "Newsom appoints Rep. Mike Thompson to gambling commission following election loss",
+      "outlet": null,
+      "domain": "willitsnews.com",
+      "date": "2026-12-26T17:20:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailydemocrat.com/2026/12/26/former-congressman-named-to-state-commission/",
       "title": "Former congressman named to state commission",
-      "outlet": "Daily Democrat",
+      "outlet": null,
       "domain": "dailydemocrat.com",
-      "date": "2026-12-26T14:01:15Z",
+      "date": "2026-12-26T14:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYmtTZEJ1SEkxdlBFMW1TdHVCMC1SblhEc3BTd0VZR3hpTDdrWFRCY0JFOXctY2VCX0FnRUpuaHFscWxJWVVOdHhnWnJQRWJiSzBtVUFvRWp0YjR1Vm5ocDZwVGJUZF9ZZk9fcllnaw?oc=5",
-      "title": "Democrats Target Student Loan and College Policy Changes",
-      "outlet": "BeritaJejaring.co.id",
-      "domain": "beritajejaring.co.id",
-      "date": "2026-12-25T21:12:00Z",
+      "url": "https://el-balad.com/17079344",
+      "title": "Democratic Student Loan Borrower Aid: Democrats eye 2026-27 loan cuts",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-25T21:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RnRSZ2JONDVEaTYxQkgwWGwzaGs3R05mTFdqUllnYjN1MWJVSnFxbEZzVkNXVjNtOG1hTm9iQzVlWFl0cmhvQzZkLUpZOEEwang4MXRZdVRwYUJYcEtZVXA4ZkxmcXFO?oc=5",
-      "title": "Democrats Target Student Loan Rules and College Funding",
-      "outlet": "Demokratis.co.id",
-      "domain": "demokratis.co.id",
-      "date": "2026-12-25T21:07:00Z",
+      "url": "https://www.thenews.com.pk/latest/1428965-mike-thompson-lands-california-gambling-board-appointment-after-election-defeat",
+      "title": "Mike Thompson lands California gambling board appointment after election defeat",
+      "outlet": null,
+      "domain": "thenews.com.pk",
+      "date": "2026-12-25T03:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15OXFiU0p1VkRlZDJQSXRxdUJoM0JvdVl4R2U0Ti01TTZLYnlmYk5wSERGWGVSbGpEU3BNaFU3Sk9VZzAyVUNrZlplLWNoOFVGNGthYnZvcWd5NU1CZ1NHRjhJdkJLWW41NUFoWlhZblVVSl9ybzhEX1pIa1E?oc=5",
-      "title": "Newsom taps outgoing Rep. Mike Thompson for California gambling commission",
-      "outlet": "AOL.ca",
-      "domain": "aol.ca",
-      "date": "2026-12-24T22:31:37Z",
+      "url": "https://newsroomamerica.com/a/31qvMBgU5u0ZfG9ooTe3L7xbovs/governor_gavin_newsom_announced_appointments_to_state_agencies_including_the_department_of_food_and_agriculture_calepa_the_department_of_toxic_substances_control_and_the_office_of_civil_rights.html",
+      "title": "Governor Newsom announces appointments across California agencies",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-24T01:03:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkxxdks4VFVOMDdKUzNZbzk0Uy10elFWQ2FSV1ZWNkdZbDJDSXlOSE1aMnc0YVRlWDZnOE5EYTljUGFDNVhUS2RZaGY4a2c3QXh0c3JQR3g3X3Y1TkoyekNNcDlydHFnWmZhWWlNMjdNemFDQ0QyanVlR1pVdHJJVkNRWFRyTkQ0cl9n0gGLAUFVX3lxTE5jV2RXQzVjRWpzVmpSTXgzMDVNSHhKWjZyWHRBRy1adVFWUGxybXB0ZXlIUGxtWGIzYUZndnNZdWZZRXg4YUVpRno4bktwUG4yUWVzUXBfNE5GRFFVVWhIUnFlbXAweHY5WGhpa3BaRWotU244aU9wQldKTFBtUGRuc0JxWWpjWGsxX00?oc=5",
-      "title": "Gavin Newsom names Rep. Mike Thompson to $186,000 state post after election loss",
-      "outlet": "Sacramento Bee",
-      "domain": "sacbee.com",
-      "date": "2026-12-24T21:37:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80VUFXQWlKb29SaE9MSVZYdjZjLUh3b1Q1d2VNbnQwbkFLaU1laEhCN1FiZ0U1aWFLU1hQd19vQ2x1WS1SUTJzTGFtdk9OTk5mUXBKckJTS0hjWTZjWFJhLWNueEZRVUt1ejBkbTBJZC01RVFiVy1oZFhqMXNkUQ?oc=5",
-      "title": "No. 4: Thompson Concedes 4th District to Jones After 28 Years in Congress",
-      "outlet": "Napa Valley Features | Substack",
-      "domain": "napavalleyfocus.substack.com",
-      "date": "2026-12-24T14:02:05Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWl1V0tyUlNPS0xDX3BlempNb0pFNlpyQ1M3QXJFRzJEQlVrd3QxNHc3TmpKUW9yVi1Na3RQSWZmTGRZMllMczNGSjFfS1E4SmFWbmdiUUNzV3BRNDQ1b01nOUVkTUlHaG42VUx0RTNKVFEzUFBXU082UUtBLVo5M3lhZVlPc3duTTh4NA?oc=5",
-      "title": "California GOP congressman ousted by Newsom’s redrawn map exits after parting shot on ‘corrupt’ practice",
-      "outlet": "AOL.com",
+      "url": "https://www.aol.com/articles/student-loan-democrats-plan-major-190029000.html",
+      "title": "Student loan update: Democrats plan for major changes when they take power",
+      "outlet": null,
       "domain": "aol.com",
-      "date": "2026-12-23T20:07:39Z",
+      "date": "2026-12-23T18:24:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFZVa282S1dsWXBWVGNKTnhUaG5Nb3R3SWZQbE9oR0N1TV9EbmVTWHRyLUVReVVvenVxZkZleWNTYXB0OXRzYlppVWxkbTlwZlFDQUhPcS1XdkVZaUstb004SlFVM3dYYTI2Q21icXEtYUczVGdlVDRJTndOZUNWTWk1R3NXVERyOGc?oc=5",
-      "title": "Northern California is about to lose its last Republican in Congress",
-      "outlet": "San Francisco Chronicle",
-      "domain": "sfchronicle.com",
-      "date": "2026-12-22T12:06:58Z",
+      "url": "https://www.prnewswire.com/news-releases/32-american-and-british-military-veterans-in-public-office-issue-joint-declaration-on-ukraine-transatlantic-alliances-and-peace-302974489.html",
+      "title": "32 American and British Military Veterans in Public Office Issue Joint Declaration on Ukraine, Transatlantic Alliances, and Peace",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-23T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGNkUzhsWTdMS0FUc2t0UTdUeE5iMU9MSDdEYXdqVG5CWGZ2RFAyUk52ckxvajQtcldCb3dWbUV4dDZfdlJDVVBTVUlUOUpySVBhTDZwY1FoLW9vWTYyb1h5dThQM1hmSUpUc182WjgwWnEyeTNsVnNWcUpxNGk4Tm00VndjcDNqdkYtMTA2RU96SFFNTzJ3ZWRudkVYZWdoa3NpMVhLZUtsZDloYTVXYS1UbEZzU1lwNWpr?oc=5",
-      "title": "Kelly applauds House passage of tax package, secures key legislative victories",
-      "outlet": "Congressman Mike Kelly | (.gov)",
-      "domain": "kelly.house.gov",
-      "date": "2026-12-21T14:58:34Z",
+      "url": "https://www.thecommunityvoice.com/community/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/article_3e2406a6-fa4b-42bc-ab86-53211795eff7.html",
+      "title": "Sonoma Water applauds congressional passage of $63 million in federal water infrastructure authorizations",
+      "outlet": null,
+      "domain": "thecommunityvoice.com",
+      "date": "2026-12-22T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Qd1FxNE5TVkZhWUw4X0E1cFFibllKZFNHdTRKSTBISldyZVdlbEgzeWc3SWZMTk16MDI2NElKcWRFNVVhcjQyWldoOW9mTmdHbGZvWDZtS3o4Uzd3cXNvVk1JMEliUQ?oc=5",
-      "title": "Abigail Spanberger",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-21T08:00:00Z",
+      "url": "https://www.tribuneindia.com/news/punjab/resolution-in-us-house-to-honour-activist-khalra/",
+      "title": "Resolution in US House to honour activist Khalra",
+      "outlet": null,
+      "domain": "tribuneindia.com",
+      "date": "2026-12-17T20:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNdURSNFhnS21uLXFsR0d6WHFQS21wWUN1ZFNsVmhTQ0VYTjljb1Q2QmNpcDhGUUVuR0hETjRvZS0zNWRzNDBoX05fbGY5NHBrVVh1MDhJUGxTNEU0bmZDZW1JV3prVkIycnF0ajNRdnNvZDROQ0dZWnFvQi1CbXpJRzQtTHpnVWF5dExLVVZIVHB5M3kyanh1T1BVdGs2b2lYUnduTGttUlF1WFZ3VVM0bEhJNjJSQ0JEVWlhNHE0ODZJOVV2UEFueTZwazJIVGh1YUpQRDJudzhJVTg2NjJYaFpiQmpKdVRNVmZYOGVsRUdiOWhiNTNhWkJPdmhrMTBfbzUwOGN3S3dXOTVNTkxESTJYQ0g1TUs3bWZWTGVzODF3ZHVQVWxycTB5TnZ2ZnFHM1NnNkVjWmR3empZT0o0ZmxvNXd2Yzlfa182Unk5bkdwamRtTFJ1X29kbDd5NkUyOUE?oc=5",
-      "title": "Rep. Mike Thompson Backs Full Retirement Pay For Combat-Injured Veterans — Warns Congress Must Ensure They Don’t Lose Access To The “Specialized, High-Quality Healthcare They Have Earned”",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "newsbreak.com",
-      "date": "2026-12-19T22:11:01Z",
+      "url": "https://www.freshplaza.com/north-america/article/9903537/california-walnut-commission-applauds-signing-of-u-s-india-bilateral-trade-agreement/",
+      "title": "California Walnut Commission applauds signing of U.S.-India Bilateral Trade Agreement",
+      "outlet": null,
+      "domain": "freshplaza.com",
+      "date": "2026-12-17T13:37:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xS3pxZHdNRlNWYmwzZWJHaTc3dTN6LXdsRVZJeTQzSms4OTQ0Zy1lMHFRVU9scDdFQW5mNFNIbDB1RzNtQ0Y4dU9IRVd2bU5FWF9hVkJkdEJad1pfT1VoSA?oc=5",
-      "title": "Mikie Sherrill | Navy Career, New Jersey Governor, Role in Impeachment, Mod Squad, & Biography",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "https://www.mendocinobeacon.com/2026/12/15/century-club-sonoma-families/",
+      "title": "Five winegrowing families inducted into Century Club for 100 years of farming in Sonoma County",
+      "outlet": null,
+      "domain": "mendocinobeacon.com",
+      "date": "2026-12-15T22:44:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KaHhHY3p3eHRTMkhDSklEQklfd1hKcExsQzlzYXJ1OTZORWVndm43Y1lGNzZ2SWNfdl84ZjFyb19udWVMSk02anI2bVJzd24yYUJVSlBsa3VIWDg?oc=5",
-      "title": "Mike Waltz | Signalgate, National Security Adviser, U.S. Congress, Military Service, Press Secretary, & Family",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-19T08:00:00Z",
+      "url": "https://www.tdmr.org/5-federal-government-updates-for-dentists-to-know/",
+      "title": "5 federal government updates for dentists to know - Texas Dentists for Medicaid Reform",
+      "outlet": null,
+      "domain": "tdmr.org",
+      "date": "2026-12-15T18:48:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.times-standard.com/2026/12/12/mike-thompson-congress-career-ends-2/",
+      "title": "Rep. Mike Thompson's career in elected office is ending abruptly. It won't soon be forgotten in Northern California",
+      "outlet": null,
+      "domain": "times-standard.com",
+      "date": "2026-12-12T21:49:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.timesheraldonline.com/2026/12/10/thompson-bill-extending-benefits-for-military-survivors-passes-house/",
+      "title": "Thompson Bill extending benefits for military survivors passes House",
+      "outlet": null,
+      "domain": "timesheraldonline.com",
+      "date": "2026-12-10T20:56:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkx3UnBlMzRaR3RnOWlUaWVieFBhekJPMmF2Q3EyNU5ibGRjTU9pd05VUmVad1hfWjJ6VWJMRHo4Y3BDa3JSNUNlYnU1NERqeFpybEk5ZUgwa09DSExxV05rZ1JMT2RfUVc2b1d0RVRvOFZPM3Vmei1uUDFtLVRrcmdtSQ?oc=5",
-      "title": "Live general election results for key U.S. races",
-      "outlet": "Austin American-Statesman",
-      "domain": "statesman.com",
-      "date": "2026-12-17T08:00:00Z",
+      "url": "https://napavalleyregister.com/star/opinion/vantage-point-schoch-shock-and-awe/article_6a371668-7043-47da-93fc-59928c3da95a.html",
+      "title": "Vantage Point: Schoch, shock and awe",
+      "outlet": null,
+      "domain": "napavalleyregister.com",
+      "date": "2026-12-09T03:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWVZYjJNU0ZWMkN2b2E2N21acVpac2Z6OU5fb2FkZ20xMzRRdUR6OV9aYl92dVNPbkZKXzVZbjA4V1IzdXpjVVlNLXlrYXZCQW16bmh5bHZjd05iZWZKdzJ1OXQ2cEpJc2N1ZVlRZEFPWmN5eGdfVk1XMHBkQ0oxVFVVdDZ6UXJEWU9YcERJRFdGc3VZMDlqRlNTT1kyVG9ScF9xTUFXUkV1eXloY3dhQVN3?oc=5",
-      "title": "Press Release: Mike Thompson Bill on Military Survivor Benefits Passes Senate",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-16T20:21:00Z",
+      "url": "https://napavalleyregister.com/star/opinion/letter-a-message-from-eric-jones-to-st-helena/article_c2609b42-1fc0-4644-a9df-8397cd9e99d6.html",
+      "title": "Letter: A message from Eric Jones to St. Helena",
+      "outlet": null,
+      "domain": "napavalleyregister.com",
+      "date": "2026-12-09T03:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanFWYThVZ29Gd3dVbHJLNTFydkc5cXFTZmdkU3V6dTQ5WERJWE40cWJUeWk5UFVOU2QxTF9mcFVheng0V0xaUzhMbGZOODgzaUVkdUNnUzJpYWl1NURfcnM4ZjI3QktVTExsWnRWVnVNdTZGNExoRzVVX0RmS1IteF92NndEUjVDN3dPbzMtQ2dRV215bTJEOWl5OWFVYkY1RWhVYm5OWVIzblpkVjRSWmlZbG5BRXNKaDFuQ1RnTGNVQ28?oc=5",
-      "title": "Delegation for 12.15.26 — Farm fight — Cybersecurity — Sunshine — Saving lives — Pray Safe",
-      "outlet": "Florida Politics",
-      "domain": "floridapolitics.com",
-      "date": "2026-12-15T19:34:52Z",
+      "url": "https://www.stripes.com/veterans/2026-12-07/veteran-lawmakers-leaving-congress-23689767.html",
+      "title": "Several lawmakers with military backgrounds to exit Congress",
+      "outlet": null,
+      "domain": "stripes.com",
+      "date": "2026-12-07T15:31:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VQmc0ZlJxRlpOaFFPUE5maVJsOFdxNHNIQ2VNUmd1amVTZWM2ZkNWZmNGdGVoNk1MMWhFZnFlcjNjbUdoRDJOdlhFYkdhRWVIaUE2QnliWWZtR0dTaUx2MA?oc=5",
-      "title": "Elissa Slotkin",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-15T08:00:00Z",
+      "url": "https://www.appeal-democrat.com/news/eric-jones-taps-yuba-sutter-officials-community-leaders-to-assist-with-his-move-to-congress/article_b08cc33a-0294-4be2-9d36-c846b5137e59.html",
+      "title": "Eric Jones taps Yuba-Sutter officials, community leaders to assist with his move to Congress",
+      "outlet": null,
+      "domain": "appeal-democrat.com",
+      "date": "2026-12-07T15:26:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uUjFVbDQzM0RpNzZhTWllVjdkaDNmNS1qVW1qMHlnMlFnNHhkMVVOV1BZWjl5NDRTd3d0OU1kcXg2bVpXZnBDVTZWdy1QUFRHMzVPeWJCZElJTzFwc09INmd1VQ?oc=5",
-      "title": "Jasmine Crockett",
-      "outlet": "Britannica",
-      "domain": "britannica.com",
-      "date": "2026-12-14T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFpTTlQ2U0dGQmN3amc4cVlkMHpBVERHUVZObTVEenFlQ3E0eVJJNkJ1ay1yeF9UNVMtWC03ZE5JbmV1aVVvamc4REF3T0lqYy05Tm5xX0pLYV9EQVdiSUpLVzUtOTFCLUcxWGhyTl9ZaWNkSXh3dkt5WXQ0VVA5bWJVRDRQSnlIbFE?oc=5",
-      "title": "Congressman-elect Eric Jones says he's not focused on political labels | CA Politics 360",
-      "outlet": "KCRA",
-      "domain": "kcra.com",
-      "date": "2026-12-12T16:25:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQazdBYWc4VDJucUJ0ajhxcko3aUx6aG5pRE12NS10MlVfNXdJRGNVUFdCNGk2dmN3WncteHBpYjhCYmFiUjMwbmVuMWxMODd5dU5xUnJKNTlXOTFBRTg1RC1adHV5cVd6aU03c041dGFoQzBnb2xjOHN5SGpSSTUyUw?oc=5",
-      "title": "Rep. Thompson and supporters reflect on his 28-year run in Congress",
-      "outlet": "East Bay Times",
-      "domain": "eastbaytimes.com",
-      "date": "2026-12-12T15:25:37Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQblg5MDd3UlYwNmFPdlVjU0FDdjJzbktDUjdYN0FONThFQWlpNFJfdWc4UDk5X1NCOUFHTkE1amx3NFc1SndvRE9ScFhnX05YM3pVNmY2cGE4WDBzR2R1RmNUZVJsX1NNLU5mdVh6dEdzR3FCNUtWX2h4MXp6ZDZoQkcwR1hjWWNNLXExMUNNMHhFVU1NbGhNRzFCNmVUaE9QdHlvSVVzc0lTLTVFWEgtaWVtNU1DX0xkazMzcw?oc=5",
-      "title": "Photos: Rep. Mike Thompson's long career serving Northern California",
-      "outlet": "The Press Democrat",
+      "url": "https://www.pressdemocrat.com/2026/12/05/santa-rosa-mayor-selection-alvarez/",
+      "title": "With Santa Rosa council poised to pick mayor, one councilmember looks to be campaigning for the role",
+      "outlet": null,
       "domain": "pressdemocrat.com",
-      "date": "2026-12-12T15:22:37Z",
+      "date": "2026-12-05T19:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://sonomasun.com/2026/12/05/josette-brose-eichar-how-old-is-too-old/",
+      "title": "Josette Brose-Eichar: How Old Is Too Old? - Sonoma Valley Sun",
+      "outlet": null,
+      "domain": "sonomasun.com",
+      "date": "2026-12-05T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailydemocrat.com/2026/12/05/yolo-county-secures-16-4-million-to-improve-bicycle-and-pedestrian-safety-in-winters/",
+      "title": "Yolo County secures $16.4 million to improve bicycle and pedestrian safety in Winters",
+      "outlet": null,
+      "domain": "dailydemocrat.com",
+      "date": "2026-12-05T14:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://sonomasun.com/2026/12/03/tension-and-fear-in-aftermath-of-county-ice-raids/",
+      "title": "Tension and Fear in Aftermath of County ICE Raids",
+      "outlet": null,
+      "domain": "sonomasun.com",
+      "date": "2026-12-03T13:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.mtdemocrat.com/prospecting/local-authors-receive-kingdom-legacy-impact-award/article_d3430fc3-4ee3-4fa4-9812-0656a4d6c66d.html",
+      "title": "Local authors receive Kingdom Legacy Impact Award",
+      "outlet": null,
+      "domain": "mtdemocrat.com",
+      "date": "2026-12-02T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sonomanews.com/2026/12/01/eric-jones-congress-transition-team-california/",
+      "title": "California's 4th District Rep.-elect Eric Jones announces team of local advisors to guide transition",
+      "outlet": null,
+      "domain": "sonomanews.com",
+      "date": "2026-12-02T00:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://napavalleyregister.com/news/napa-eric-jones-congress-truchard-transition-team-politics/article_9e2bda5c-604a-4933-993d-47cce00099f6.html",
+      "title": "ones creates community transition team that includes Napans",
+      "outlet": null,
+      "domain": "napavalleyregister.com",
+      "date": "2026-12-01T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latimes.com/environment/story/2026-11-30/california-democrats-divided-over-sweeping-bill-to-speed-energy-projects-weaken-environmental-rules",
+      "title": "California Democrats divided over sweeping U.S. bill to speed energy projects, weaken environmental rules",
+      "outlet": null,
+      "domain": "latimes.com",
+      "date": "2026-11-30T17:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.appeal-democrat.com/news/rural-yuba-county-waits-as-fight-to-save-landline-phones-comes-to-a-boiling-point/article_6d734e98-6da1-4f2d-a094-ba2cd8e88227.html",
+      "title": "Rural Yuba County waits as fight to save landline phones comes to a boiling point",
+      "outlet": null,
+      "domain": "appeal-democrat.com",
+      "date": "2026-11-30T17:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

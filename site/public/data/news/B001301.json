@@ -1,26 +1,16 @@
 {
   "id": "B001301",
   "name": "Jack Bergman",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Jack Bergman",
-    "gdelt": "\"Jack Bergman\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Jack Bergman\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Jack Bergman\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:19:08Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jack+Bergman%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Jack+Bergman%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Jack+Bergman%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jack+Bergman%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,61 +23,204 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001301.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001301.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXZiZDBqRXFDZllQRDFrcEstVWIyVy1ja0tzTFFKeXl1WHVsQjZWeWsxQ2ZNUGNmS1lCVlpIdlpQRFVjNzZnTm9uQl9YRmVqWElQOXRRRk02alJKSjJSRWdUY1BRSTM5UTBTRm1SWmlwX1NDejg0RTlNYUtpTGZnbnc2MGl3VEhqdnQzV0tlN1hEeW9QLUYtSTdDeFV0NVFYOUwwc01acnRXWFhpaHo5RUhHYjZmOEJEZmROVkpTSzFIWmVlazJNYXF2MUlDT1ZzWTNaeExBbHFyNHZjUXFLRkVqUFfSAeoBQVVfeXFMTUF0RTl5eXNXcFl2NXp6dzI3LWtiRnYwNzlidlJ6ZEVqbDd3eTRNWkRoVUlFNy11QVo4ZE42RVJyUzNuYUZWVkQ1WDVJRGo1VlpBTVo5Nkx4TTZJR184UHp2eTVtTTdFcV9Lb0hLMUF1NEd2Z1JpQzJmLThwYWhMVWc3TEZHY1U1VEhkaUl6SGFzLWJsdGtPQVNReWY0UmpWTUdVRkpoWUhOdXN4aVRrT1lBZDZZZWNHUWZwSGQyNnZpaHo2MkhQeGxzMktoZnZEZkpNTEN4alQ4WlNsSUczbkhkU1JqX2pFM3ZB?oc=5",
-      "title": "How every House member voted to override Trump's Epstein files veto: Full 415–5 list as Senate goes next",
-      "outlet": "Clarin.com",
-      "domain": "clarin.com",
-      "date": "2026-12-17T17:46:27Z",
+      "url": "https://www.weny.com/news/washington-dc/republicans-democrats-divided-on-trump-s-military-strike-on-cuba/article_707a0791-96a7-5b84-8446-e03df0a8f67b.html",
+      "title": "Republicans, Democrats Divided on Trump's Military Strike on Cuba",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-28T21:20:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.weny.com/news/washington-dc/congressional-effort-to-bring-a-veterans-cemetery-to-michigan-s-upper-peninsula/article_fe0a3ba2-431a-523d-9142-032c5c1377a2.html",
+      "title": "Congressional Effort to Bring a Veterans Cemetery to Michigan's Upper Peninsula",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-28T19:08:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0hXUnR6cERqbjNMMEVMNTlIT3BxWFRYOXRQRWtiTkt2MFNvZnhGd3RjUTgwYnYxQ2d4T0dTVnV3S2NVbUlvQ0k2S2d2Rkd3Q3E3MGdKWkpLM2JMX1lYM0lQdDZDaEtQN1dncWhLOEN5RVA3Ym90ME1hb2hkcFlrckxmX1dtRmkzLTl0b0lqZklfOG83bGVxVElHWklEMklBd05WdXJYVndUem5sRFRZY1ZHQzBibGtRLWk2RzgzNTNDOVB5ZEE?oc=5",
-      "title": "State Rep.-elect Rink responds to McBroom’s calls for UP statehood",
-      "outlet": "Iron Mountain Daily News",
-      "domain": "ironmountaindailynews.com",
-      "date": "2026-12-17T00:18:07Z",
+      "url": "https://www.prnewswire.com/news-releases/32-american-and-british-military-veterans-in-public-office-issue-joint-declaration-on-ukraine-transatlantic-alliances-and-peace-302974489.html",
+      "title": "32 American and British Military Veterans in Public Office Issue Joint Declaration on Ukraine, Transatlantic Alliances, and Peace",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-23T18:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzdPTkxEZ19mZHVBYXhxMnVRak1vT2NSb28tenVwZGRXR3A0S2dXOG11SVc2SWE4LXJpMnk2eXlMOHl2dGtZX2VqQ3l4WmFLTDd6QW5NZ0F0OXAtcnJXUTlLUWF0ZDNLQ1dMS3VMMWd6UHQ1ZkNab2NmdEl4Ync1bm5HSU5qMGx2LU9mTWs0RWppLTM4UHpJWnBOcnNtT1ZuUXNYWWFHLUVIalk?oc=5",
+      "url": "https://www.outdoornews.com/2026/12/16/cormorant-control-act-stews-in-congress/",
+      "title": "Cormorant control act stews in Congress",
+      "outlet": null,
+      "domain": "outdoornews.com",
+      "date": "2026-12-16T22:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miningjournal.net/news/front-page-news/2026/12/anna-aho-rink-responds-to-mcbrooms-calls-for-u-p-statehood/",
+      "title": "Anna Aho Rink responds to McBroom's calls for U.P. statehood",
+      "outlet": null,
+      "domain": "miningjournal.net",
+      "date": "2026-12-16T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.weny.com/news/washington-dc/michigan-lawmakers-fighting-to-extend-and-solidify-veterans-burial-benefits/article_317b1d83-7540-55f5-b1ba-2e72e91d93d5.html",
       "title": "Michigan Lawmakers Fighting to Extend and Solidify Veterans Burial Benefits",
-      "outlet": "WZMQ 19 News",
-      "domain": "wzmq19.com",
-      "date": "2026-12-16T00:07:17Z",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-15T23:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajB5MnlxTzFEaWV5bjNfRC1pT3Nza0tLaUZKQ01HS0ZiYndnWXlsMTNsbm93RHhHZ0tzOVRET0g3OVpCNkpzVHRYV045MHdYcVlkd1BYaWNWR3hUZ3Rva3BTeHBCN0U1ci1FaVZHZnZpTFNwbi15SXV3Ujdzbk5wR1hndVpCSVRpcDFuTlIyblVIcEhvYjRBNFN0N3ByWmQzNl9oc2ROOA?oc=5",
-      "title": "Bipartisan legislation to address cancer among nuclear weapons technicians",
-      "outlet": "WNEM",
-      "domain": "wnem.com",
-      "date": "2026-12-10T19:43:00Z",
+      "url": "https://www.spokesman.com/stories/2026/dec/11/after-grilling-oracles-larry-ellison-on-va-compute/",
+      "title": "After grilling Oracle's Larry Ellison on VA computer system, House Democrats promise tough oversight but no change of course",
+      "outlet": null,
+      "domain": "spokesman.com",
+      "date": "2026-12-12T01:29:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.timesheraldonline.com/2026/12/10/thompson-bill-extending-benefits-for-military-survivors-passes-house/",
+      "title": "Thompson Bill extending benefits for military survivors passes House",
+      "outlet": null,
+      "domain": "timesheraldonline.com",
+      "date": "2026-12-10T20:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnem.com/2026/12/10/bipartisan-legislation-address-cancer-among-nuclear-weapons-technicians/",
+      "title": "Bipartisan legislation to address cancer among nuclear weapons technicians",
+      "outlet": null,
+      "domain": "wnem.com",
+      "date": "2026-12-10T20:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://patriotpost.us/digests/2026-12-10-mid-day-digest",
+      "title": "Mid-Day Digest — December 10, 2026",
+      "outlet": null,
+      "domain": "patriotpost.us",
+      "date": "2026-12-10T17:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miningjournal.net/news/front-page-news/2026/12/prestin-expresses-support-for-u-p-statehood/",
+      "title": "Prestin expresses support for U.P. statehood",
+      "outlet": "The Mining Journal",
+      "domain": "miningjournal.net",
+      "date": "2026-12-10T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miningjournal.net/news/front-page-news/2026/12/mcbroom-presents-bill-for-u-p-statehood/",
+      "title": "McBroom presents bill for U.P. statehood",
+      "outlet": "The Mining Journal",
+      "domain": "miningjournal.net",
+      "date": "2026-12-10T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.enterstageright.com/archive/articles/1226/bergman.html",
+      "title": "ESR | A patriot takes the Hill: Rep. Jack Bergman (LtGen, USMC Ret.)",
+      "outlet": null,
+      "domain": "enterstageright.com",
+      "date": "2026-12-09T22:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.weny.com/news/washington-dc/bergman-to-serve-as-ranking-member-on-house-committee-on-veterans-affairs/article_4be4db2c-d1c3-5eae-afa5-0aa1de14904e.html",
+      "title": "Bergman to Serve as Ranking Member on House Committee on Veterans' Affairs",
+      "outlet": null,
+      "domain": "weny.com",
+      "date": "2026-12-08T22:28:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wilx.com/2026/12/08/slotkin-leads-bipartisan-push-bring-defense-investments-michigan/",
+      "title": "Slotkin leads bipartisan push to bring defense investments to Michigan",
+      "outlet": null,
+      "domain": "wilx.com",
+      "date": "2026-12-08T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailypress.net/news/local-news/2026/12/bay-and-gogebic-colleges-civics-corps-students-hosted-fifth-annual-veterans-speak/",
+      "title": "Bay and Gogebic Colleges' Civics Corps students hosted fifth annual Veterans Speak",
+      "outlet": null,
+      "domain": "dailypress.net",
+      "date": "2026-12-08T12:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://highlandcountypress.com/headlines/psychedelic-mental-healthcare-veterans-wins-bipartisan-backing-us-house-panel",
+      "title": "Psychedelic mental healthcare for veterans wins bipartisan backing from US House panel",
+      "outlet": null,
+      "domain": "highlandcountypress.com",
+      "date": "2026-12-02T05:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.interlochenpublicradio.org/ipr-news/2026-11-30/save-elle-traverse-city-family-with-rare-disease-diagnosis-sees-hope-for-their-child",
+      "title": "'Save Elle': Traverse City family with rare disease diagnosis sees hope for their child",
+      "outlet": null,
+      "domain": "interlochenpublicradio.org",
+      "date": "2026-11-30T16:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

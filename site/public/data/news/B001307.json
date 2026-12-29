@@ -1,26 +1,16 @@
 {
   "id": "B001307",
   "name": "James R. Baird",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:13Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "James Baird",
-    "gdelt": "\"James Baird\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"James Baird\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"James Baird\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:18:26Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:13Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22James+Baird%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22James+Baird%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22James+Baird%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22James+Baird%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,17 +23,61 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/B001307.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/B001307.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnM0MTRzOXphczJidHFMT2pQWEE5N0hzNUJ3bXNJZEY3aWFYeTJBaDNDZ2M5c1RBblJucXRoNjl5SzlsTWE3Nm1Ya0F6ZUFTaGd1bWUtN3M2cExqTUVScG11NUtXWC1hUHNmOFpBM1VZd1ROekR1TElvS0RpSFdESEpYQ3Ftd2NhaXc?oc=5",
-      "title": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
-      "outlet": "The New York Times",
-      "domain": "nytimes.com",
-      "date": "2026-12-17T16:08:19Z",
+      "url": "https://www.agri-pulse.com/articles/25649-farm-bill-passes-house-in-vote-of-376-43-now-heads-to-senate",
+      "title": "Farm bill passes House in vote of 376-43, now heads to Senate",
+      "outlet": null,
+      "domain": "agri-pulse.com",
+      "date": "2026-12-11T15:59:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.miragenews.com/congress-sends-landmark-permitting-reform-to-1786991/",
+      "title": "Congress Sends Landmark Permitting Reform to Trump's Desk",
+      "outlet": null,
+      "domain": "miragenews.com",
+      "date": "2026-12-02T05:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.insideindianabusiness.com/articles/indiana-delegation-urges-air-force-to-keep-grissom-lodging-facilities-open",
+      "title": "Indiana delegation urges Air Force to keep Grissom lodging facilities open",
+      "outlet": "Inside INdiana Business",
+      "domain": "insideindianabusiness.com",
+      "date": "2026-12-01T22:48:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsbug.info/wcinews/news/indiana-s-u-s-house-delegation-backs-indiana-bid-for-u-s-space-academy/article_3d5624db-c29c-4faf-bdeb-5e862b1a2ec5.html",
+      "title": "Indiana's U.S. House Delegation Backs Indiana Bid for U.S. Space Academy",
+      "outlet": "News",
+      "domain": "newsbug.info",
+      "date": "2026-12-01T02:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.aol.com/articles/nvidia-openai-crystal-ball-curiously-175846000.html",
+      "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+      "outlet": null,
+      "domain": "aol.com",
+      "date": "2026-11-29T17:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

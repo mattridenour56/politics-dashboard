@@ -1,26 +1,16 @@
 {
   "id": "C001091",
   "name": "Joaquin Castro",
-  "generated": "2026-12-27T15:52:00Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Joaquin Castro",
-    "gdelt": "\"Joaquin Castro\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Joaquin Castro\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Joaquin Castro\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-21T18:22:02Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "skipped: failing tonight"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Joaquin+Castro%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Joaquin+Castro%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Joaquin+Castro%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Joaquin+Castro%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,127 +23,886 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/C001091.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/C001091.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGOGJEQllmVTQ1YkpXSjNSZFRSQWF2Q2dDSjU0Z2FkQ0M1WjFDVjI1SGIzUjBNcTh3QnBSNC12UDk5dTFVclhXNFRpZnRkbmtNSHhDMDFsd2wwSjVORmY0STYwRHk5TUZkTmN4Z29kX19FOVlhN0ZET3VB0gF_QVVfeXFMT2hCRXhfcERCak1BUEFvRlZXRzBFd3hXZVdGNUx1VUZfMkVJdkw1THZUaDlVRXBHcTRrN3E5NGZOM2VqcU00Vk12YTc4aGQ1NWxRS09OTVM5V3puR0lrbXFqYm9ncEYxNU1CZTFVN2ZyakhGZlRhSzJNX3g5WUZRMA?oc=5",
-      "title": "Archive: 'This Week' Transcripts",
-      "outlet": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "date": "2026-12-20T03:44:08Z",
+      "url": "https://www.rawstory.com/mike-johnson-2678861475/",
+      "title": "Expert blows lid off secret agenda behind Mike Johnson's surrender to Trump",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-27T16:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWDJsN19LUEpZQjdjaGJQWHkxY1JkakFJSFRnaXFSZ2h0b3BxUk5BbjVTQ2hOSVpXX0JscS1UaWNyeHgzZHM1NmV6QnkzZXIzMHN1V3JheFlkV0RXQkR5VmVsWVBFcHVSZ0Fja284bDJwd3Q2UElWaFpDSHpDQTJfdlA0Z0hyVkRnU0Y5WmhiZW9JUVFnQlp6cU91ZzhmQ3E2Tks2aDUyZlpHTllJ?oc=5",
-      "title": "Rep. Greg Casar demands release of pregnant woman from ICE custody",
-      "outlet": "KABB",
-      "domain": "foxsanantonio.com",
-      "date": "2026-12-18T22:25:21Z",
+      "url": "https://newrepublic.com/article/219122/hinojosa-talarico-broke-republicans-stranglehold-texas",
+      "title": "Hinojosa and Talarico Broke Republicans' Stranglehold in Texas",
+      "outlet": null,
+      "domain": "newrepublic.com",
+      "date": "2026-12-26T13:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONTZjRkFZZm0zbXRGQ2tUSzRSRVI4bTRqYXFmaTJySDJNSmZqdGdMeGdlWW96cjVUdEN5RkgzaXlHVWVtMXVBZjRWbktoeHNPZURMR2g5MjhPcDlpbHEydDBTOHQtTjI5cmdqR1h2UFRQNzJSUEFWVkdiNmQyclJJN25aWE10VVBKNm5iSXlXM1A3THRzQ1R3R3JtTEJYOTg4bFJFbTdDZnI0QksyYlp6c25HX3hDdXRtZzloQmpqTXVOUUkzU3pHY3NZZ0o3ZXBaR1U2WlFOaGtTdWVrLVZfMHFsS2RQRGVzV0pOZXlIby1ySGpaVTd6MHVsakHSAYQCQVVfeXFMUDJJYy04dkxYZFplOUJyNWlzZTU1V0xLSWtLc2xEalNNUFVrVmg1MzdBdDNKc0RxaGxkcDh3SlhSWDE4Q3p5bXpPM2RiZjhjYmhwOXc3RVJWSHlpdmNLcGUyVWVrZUF2Q05KUGtaaktOZzRzSEhKQVVSSndOeXlWMlo5TG0wS0M3VWVHaVh6aDZPV2lVYldTSlpQQ1VLQ0ZsTUlYSnhUTGNZN18wSGJRelRReUVreHN6MGJHamNhSjYtOHJTNkpibkJveGpCWC1UN3E3a2xWOWo2ZXhkTGRjVnlNRTJ2aWI1WjltWGlLbDM5VXExSmhHTDhFZjFQVGhQM0txUTI?oc=5",
-      "title": "Man shot by ICE officer in San Antonio recovering, seeks immigration protections",
-      "outlet": "Houston Public Media",
-      "domain": "houstonpublicmedia.org",
-      "date": "2026-12-17T14:14:13Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-24T01:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUc4VnRUSDV4empuVklrR1lsTFR6WFVQS3dyR3I1X1B1VnZhWHBRNnNhYkpLbWZTOHY5bld2d3JFZkVpV0hZcUZGYXdBUHROSVR6M0NlME1TZDVTbEZQdkxUQ3V4YnVqbjY0ZnlwMXp5bEJtRFQtbXpobWU5U0pieDcyV2RTZU81cnYzSVUxNUhfZElvMmhRMjhmdHpzODlIcXJlODBGZzhIaUJBbHBSNl9rbHN0T1dtc3hnRjctVXBEVEE?oc=5",
-      "title": "Texas’ political shift took decades. Now Democrats must deliver for all Texans.",
-      "outlet": "Houston Chronicle",
-      "domain": "houstonchronicle.com",
-      "date": "2026-12-17T12:12:24Z",
+      "url": "https://www.sacurrent.com/news/san-antonio-news/dozens-of-migrant-children-will-spend-christmas-in-dilley-trailer-prison-u-s-rep-castro-says/",
+      "title": "Dozens of migrant children will spend Christmas in Dilley trailer prison, U.S. Rep. Castro says",
+      "outlet": null,
+      "domain": "sacurrent.com",
+      "date": "2026-12-23T14:30:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHk1aXZ4empVaDFnREpmVWt2ZEJPSlBEdVB0bk9GX21BU2lRNjF2S3g0ajJ2b3FxOHZtdXVEd2VPNFBBRmdUNnpyTlo2cF9WQTJKQV94M2duWGlWMUJ4M1pjV3p3N0p0U1BiOWNaQWVuMHNLWjA1WG50LXg0NHdaeHo2ZHc2c3RYMW9sUmNKZ3pxTEhhSVFkVEEwbXN4VjMwV0RTSGFKVnBwTzRjVkNQY1FwYlF3SzdH?oc=5",
-      "title": "Press Release: Joaquin Castro Presses ICE for Answers in San Antonio Shooting Case",
-      "outlet": "Quiver Quantitative",
-      "domain": "quiverquant.com",
-      "date": "2026-12-17T00:21:00Z",
+      "url": "https://www.kens5.com/article/news/politics/immigration-news/us-rep-joaquin-castro-renews-call-end-child-detention-11th-visit-dilley-facility-ice-texas/273-34ea46b4-ee78-48a4-8cb7-f17c698ce0d0",
+      "title": "U.S. Rep. Joaquin Castro renews call for end to child detention after 11th visit to Dilley facility this year",
+      "outlet": null,
+      "domain": "kens5.com",
+      "date": "2026-12-23T04:22:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGphQ2lqbWxhRlhDSVV3cVRuZ0NGS2FpM0FYVnVYRFMwMG45RlM4djV1Z3p6RzlkVU9valNFY0xobzFrbjNaRFBnX3cwdWMtZGt3U3pqLWlQcVowMVlDX1JPYXJZY003OE5zUE1lZmRJMHhPUGFCZ3FhWU04cHdsLWtVam9POVlXQ2E0UFlGQjFNUkx0ZGtiSmtyUU9LVl9heWc?oc=5",
-      "title": "Man shot by ICE is getting better. But what happens when he leaves hospital?",
-      "outlet": "San Antonio Express-News",
-      "domain": "expressnews.com",
-      "date": "2026-12-14T23:40:39Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWmw1WVZPWWwtU1dsYTM3SEdoQzVqNGZva25jeFdOYm9UNW5HM040cFRoU2ppaHhseElLQnNPOV9ORVVGNkgyMnNBVFBqZ2Vzd2tEdWFaZzBjVnZ0SkFJQVdpZU9JRUxSUXJTUDd2UEd4MkxLc2hrOE5qVjlIQUF0dWJQVE1FV0pQTi1iYUxqdm5uRnRlcU92eUY2NGVGaDhpTjY5RC1xTWJSOVZyNnpBQUwyWllMWmVGSlpVOWNXZzc1akZZQ1lBLU8yNmtjQWRvbXVVajZXeW5FVmVLVzhHT0cxWHQzOWxXOGxURkpxV1NLdw?oc=5",
-      "title": "Sara Gonzales exposes Democrats' real agenda for Texas: 'Turn every state in America into a sanctuary state'",
-      "outlet": "Blaze Media",
-      "domain": "theblaze.com",
-      "date": "2026-12-14T18:43:20Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaSHlMeFd5MDJGQ0ozRThfU0xvS3d4aEo5eTR6Z3hwOXY3Tmt2amFMMEJMZWJhRkdENXNUZGJQV2kzMmFBZExXOHJCanRhVE13WUJyS2lLNndIdlFibVZiU1d4X2lTV3R3d25jZk1wb2FTaHBlUG9rcmJR?oc=5",
-      "title": "New Leadership Faces Its First Test: ICE Accountability",
-      "outlet": "saobserver.com",
-      "domain": "saobserver.com",
-      "date": "2026-12-14T14:35:10Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzJMM3RGNGJVMzh0V3Q1WEtYYTFobU9abGxMdFZiaExkcVVlSFZ4YjlvZ2s1Nk1SbW1yXy1DSEtvYVhQSDZ3aW10X29vS1NUWmxQanFvTWRGOF9ZOTZUY0NocFBLb0J6MkdabXdoT0hZc1JWS2ZGUDFzLVdLd18zN0J5N3FkalEzc1dlbFZiUTVKOXV2cnRaVmxJQ2FySDA?oc=5",
-      "title": "Watch as relatives of man shot by ICE in San Antonio are released from detention",
-      "outlet": "San Antonio Express-News",
-      "domain": "expressnews.com",
-      "date": "2026-12-12T03:22:06Z",
-      "video": true,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZzV4TWR2UUNOeTAwaUZsdzlXMFI1T3NqQkJYa2hJblNHRmZuVGxMLVdoNXNyMXBidmRBQ2JsR21VX3gzWWNrS2pabFFpejlkeFViZmNIcDI1UlNNdEpIdmdranpTa2dwdXoyUGVXMlNpNEVwVkFwWnpRc21xeU04Z0tlUGFKWFRJMXdkcG1kV1htSUtSZDRMNG9WS3dYX3ZydU92MlVsZlRjaWtDWEtMdHk3cHhDVFByRW1LVFJfenVBUmZ5RFphS2RhSlHSAdIBQVVfeXFMTWIwZG5iQ0N5SUY2aGxWdXZsQW9mTFFCQkNCTTg1bEZpemlGLU5CRFlDRThtWjAyQ1JyaVhMLTFpcVIxQ3l3SDV1MVQwNlBHZC02YUJoUDlpenE3aUdDb1JIWHpBdERVdUJ0VE9mNTN4cFJaSEdSczJrMFItS2RadG5YeFN3QnM0RzdiWXNOOEk1QmdNeU1fYkh3SkFncmI4VjNJVFVzN0djNTNuZ0JGZGt2TmdGa0dSUHBIbERxNTFlTURiajRta3pBRVZ2VUotSVh3?oc=5",
-      "title": "Man who saw brother shot in back by ICE officer released from detention, lawmaker says",
-      "outlet": "FourStatesHomepage.com",
-      "domain": "fourstateshomepage.com",
-      "date": "2026-12-12T02:50:25Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXNSS0c0aE5QTVpnbjNNcnFzQkVRT1FiekRkZHlLZkR4QzlINDBIdkJQWmRfN0lWemp2QlQ0VjNvb242Q3VBN1gwdXJfM0ExbEdFSkNYSURWbXhLbl8tYnJXSzhYUWd4ams0U0ZySjdkd1NTaUVVMXJ5cGhUeEtpSWNLUUc0SF9DTVA1UEtTd0NjQ0hzMG43T25XUHVlM1ZBaGpESkVn?oc=5",
-      "title": "Relatives of man shot by ICE agent released from detention",
-      "outlet": "WOAI",
+      "url": "https://news4sanantonio.com/news/instagram/castro-advocates-press-to-shut-dilley-center-as-sheriff-raises-concerns-over-alternatives",
+      "title": "Castro, advocates press to shut Dilley center as sheriff raises concerns over alternatives",
+      "outlet": null,
       "domain": "news4sanantonio.com",
-      "date": "2026-12-11T08:00:00Z",
+      "date": "2026-12-23T04:09:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://politicaldog101.com/2026/12/about-trumps-red-cross-building-grab-in-broad-daylight/",
+      "title": "About Trump's Red Cross Building Grab in Broad Daylight",
+      "outlet": null,
+      "domain": "politicaldog101.com",
+      "date": "2026-12-23T02:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/democrats-block-trump-red-cross-building-deal-how-12854714",
+      "title": "Trump's Red Cross Building Deal: How Democrats Plan to Block $25M Sale",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-23T00:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.themarysue.com/city-block-with-red-cross-hq-sold-to-trumps-library-foundation-for-25-million-but-its-assessed-value-is-111-million-presidential-discount/",
+      "title": "City block with Red Cross sold to Trump library foundation for $25m",
+      "outlet": null,
+      "domain": "themarysue.com",
+      "date": "2026-12-22T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/alternet-exclusives/trump-king-power/",
+      "title": "No election is going to save us —and Trump just proved it",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-22T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/trump-library-foundation-red-cross-headquarters-sale-1840443",
+      "title": "Trump's Library Foundation Strikes $25M Red Cross HQ Deal as Jeffries Calls It 'Corrupt Self-Dealing'",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-22T21:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/trump-red-cross-2678819025/",
+      "title": "'Will not stand': Trump sparks furious backlash after 'patently illegal' Red Cross deal",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-22T21:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-corrupt-b3107036.html",
+      "title": "America loses it over 'corrupt' $25M deal that gives Trump control of Red Cross building land",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-22T17:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sacurrent.com/news/texas-news/u-s-rep-greg-casar-secures-release-of-pregnant-woman-from-dilley-migrant-prison-camp-near-san-antonio/",
+      "title": "U.S. Rep. Greg Casar secures release of pregnant woman from Dilley migrant prison camp near San Antonio",
+      "outlet": null,
+      "domain": "sacurrent.com",
+      "date": "2026-12-22T17:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/new-israeli-pm-seeks-to-show-trump-he-s-the-right-kind-of-ally",
+      "title": "New Israeli PM seeks to show Trump he's the right kind of ally",
+      "outlet": null,
+      "domain": "freemalaysiatoday.com",
+      "date": "2026-12-21T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.nzherald.co.nz/world/new-israeli-leader-to-meet-donald-trump-for-the-first-time-with-iran-high-on-the-agenda/2S4IAHXPPJASBO6ZUMW2FE5ROE/",
+      "title": "New Israeli leader to meet Donald Trump for the first time, with Iran high on the agenda",
+      "outlet": null,
+      "domain": "nzherald.co.nz",
+      "date": "2026-12-21T18:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jewishaz.com/us_worldnews/top-u-s-democrats-criticize-eisenkot-s-plans-for-more-than-3-000-settler-homes/article_ec702526-53ab-4d0c-b149-f864fba34258.html",
+      "title": "Top U.S. Democrats criticize Eisenkot's plans for more than 3,000 settler homes",
+      "outlet": null,
+      "domain": "jewishaz.com",
+      "date": "2026-12-18T18:44:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hngn.com/articles/274167/20261218/israel-orders-outposts-cleared-it-advances-3000-settler-homes.htm",
+      "title": "Israel Orders Outposts Cleared as It Advances 3,000 Settler Homes",
+      "outlet": null,
+      "domain": "hngn.com",
+      "date": "2026-12-18T16:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-918621",
+      "title": "Israel advances 3,028 West Bank settlement homes, drawing Democratic criticism",
+      "outlet": null,
+      "domain": "jpost.com",
+      "date": "2026-12-18T04:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texastribune.org/2026/12/17/texas-senate-bill-4-democrats-dhs-oversight-letter-sb4/",
+      "title": "Texas Democrats seek answers on SB 4 arrests and deportations",
+      "outlet": null,
+      "domain": "texastribune.org",
+      "date": "2026-12-18T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sacurrent.com/news/texas-news/democrats-in-congress-seek-answers-on-deportations-tied-to-previously-blocked-texas-immigration-law/",
+      "title": "Democrats in Congress seek answers on deportations tied to previously blocked Texas immigration law",
+      "outlet": null,
+      "domain": "sacurrent.com",
+      "date": "2026-12-18T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.clevelandjewishnews.com/jta/ahead-of-eisenkot-trump-meeting-israel-advances-plans-for-more-than-3-000-settler-homes/article_6627321d-5006-5542-8fca-77872f5edbdf.html",
+      "title": "Ahead of Eisenkot Trump meeting, Israel advances plans for more than 3,000 settler homes",
+      "outlet": null,
+      "domain": "clevelandjewishnews.com",
+      "date": "2026-12-17T23:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://standardnewswire.com/vpp-endorses-stop-the-settlements-act-calls-for-sanctions-on-companies-expanding-west-bank-outposts/",
+      "title": "VPP Endorses Stop the Settlements Act, Calls for Sanctions on Companies Expanding West Bank Outposts",
+      "outlet": null,
+      "domain": "standardnewswire.com",
+      "date": "2026-12-17T20:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/ice-agent-accused-of-green-card-sex-deal-faces-more-claims-from-women-12834141",
+      "title": "ICE Agent Accused of Green Card Sex Deal Faces More Claims From Women",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-17T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://cedarnews.net/newstasks/1296991/man-shot-ice-officer-san-antonio-recovering/",
+      "title": "Man shot by ICE officer in San Antonio recovering, seeks immigration protections",
+      "outlet": null,
+      "domain": "cedarnews.net",
+      "date": "2026-12-17T05:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksat.com/news/local/2026/12/17/neighbors-share-frustrations-with-councilwoman-misty-spears-after-ice-shooting/",
+      "title": "Neighbors share frustrations with Councilwoman Misty Spears after ICE shooting",
+      "outlet": null,
+      "domain": "ksat.com",
+      "date": "2026-12-17T03:51:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://crooksandliars.com/2026/12/7-year-old-calls-dilley-detention-center",
+      "title": "7-Year-Old Calls For Dilley Detention Center To Be Closed",
+      "outlet": null,
+      "domain": "crooksandliars.com",
+      "date": "2026-12-14T19:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theblaze.com/shows/sara-gonzales-unfiltered/sara-gonzales-exposes-democrats-real-agenda-for-texas-turn-every-state-in-america-into-a-sanctuary-state",
+      "title": "Sara Gonzales exposes Democrats' real agenda for Texas: 'Turn every state in America into a sanctuary state'",
+      "outlet": null,
+      "domain": "theblaze.com",
+      "date": "2026-12-14T18:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.tpr.org/podcast/the-source/2026-12-13/san-antonio-mayor-calls-for-independent-investigation-into-ice-shooting",
+      "title": "San Antonio mayor calls for independent investigation into ICE shooting",
+      "outlet": null,
+      "domain": "tpr.org",
+      "date": "2026-12-13T21:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.gilmermirror.com/2026/12/13/ice-releases-family-members-of-honduran-man-a-federal-agent-shot-in-san-antonio/",
+      "title": "ICE releases family members of Honduran man a federal agent shot in San Antonio",
+      "outlet": null,
+      "domain": "gilmermirror.com",
+      "date": "2026-12-13T14:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ktep.org/2026-12-14/man-shot-by-ice-officer-in-san-antonio-sues-federal-authorities-alleging-violations-of-constitutional-rights",
+      "title": "Man shot by ICE officer in San Antonio sues federal authorities, alleging violations of constitutional rights",
+      "outlet": null,
+      "domain": "ktep.org",
+      "date": "2026-12-12T11:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-16363271/Boy-spent-73-days-locked-inside-ICE-prison.html",
+      "title": "Boy, 7, who spent 73 days locked inside ICE prison said guards there screamed at children, with migrant electrician at separate facility horribly injured after being asked to fix equipment",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-12T00:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.texastribune.org/2026/12/11/san-antonio-ice-shooting-family-released/",
+      "title": "ICE releases family of man shot by agent in San Antonio",
+      "outlet": null,
+      "domain": "texastribune.org",
+      "date": "2026-12-11T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.arabnews.com/world/children-once-detained-in-us-immigration-raids-visit-washington-3016072",
+      "title": "Arab News | Children once detained in US immigration raids visit Washington",
+      "outlet": null,
+      "domain": "arabnews.com",
+      "date": "2026-12-11T03:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-16358075/ice-agent-shot-migrant-taser-gun-texas.html",
+      "title": "ICE goon shot migrant after reaching for gun instead of taser and only switched on bodycam after the man was bleeding on the ground, report claims",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-10T05:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.fox7austin.com/news/ice-agent-who-shot-man-san-antonio-may-have-accidentally-drawn-gun-instead-taser-reports",
+      "title": "ICE agent who shot man in San Antonio may have accidentally drawn gun instead of Taser: reports",
+      "outlet": null,
+      "domain": "fox7austin.com",
+      "date": "2026-12-09T23:24:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.tpr.org/border-immigration/2026-12-09/castro-skeptical-ice-officer-intended-to-use-taser-in-izaguirre-shooting",
+      "title": "Castro 'skeptical' ICE officer intended to use Taser in Izaguirre shooting",
+      "outlet": null,
+      "domain": "tpr.org",
+      "date": "2026-12-09T21:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/seven-year-old-girl-mother-released-texas-ice-detention-1837775",
+      "title": "7-Year-Old Who Wrote to Trump From ICE Detention Is Released With Mother After Six Weeks",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-09T16:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ice-trump-release-new-orleans-girl",
+      "title": "Girl who wrote to Trump from ICE detention center released with her mother",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-09T12:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/texas-democrats-demand-answers-ice-shooting-san-antonio-1837654",
+      "title": "Texas Democrats Demand Answers After Witness Says ICE Officer Shot Honduran Man in Back as He Fled Arrest",
+      "outlet": null,
+      "domain": "ibtimes.co.uk",
+      "date": "2026-12-09T11:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.latintimes.com/texas-prosecutor-opens-probe-ice-agents-shooting-honduran-painter-san-antonio-602417",
+      "title": "Texas Prosecutor Opens Probe Into ICE Agent's Shooting of Honduran Painter in San Antonio",
+      "outlet": null,
+      "domain": "latintimes.com",
+      "date": "2026-12-09T02:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kwbu.org/news-from-across-texas/2026-12-09/dhs-secretary-says-texas-may-not-get-7-5-billion-in-border-security-reimbursements",
+      "title": "DHS Secretary says Texas may not get $7.5 billion in border security reimbursements",
+      "outlet": null,
+      "domain": "kwbu.org",
+      "date": "2026-12-09T00:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/wife-of-48-year-old-honduran-immigrant-shot-by-ice-officer-in-texas-feared-he-would-die-as-he-was-rushed-to-hospital-in-critical-condition-a-fear-that-came-true-victim-now-stable/articleshow/136576135.cms",
+      "title": "Wife of 48-year-old Honduran immigrant shot by ICE officer in Texas feared he would die as he was rushed to hospital in critical condition: 'A fear that came true'; victim now stable",
+      "outlet": null,
+      "domain": "timesofindia.indiatimes.com",
+      "date": "2026-12-08T23:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sacurrent.com/news/san-antonio-news/san-antonio-activist-blames-city-manager-city-attorney-for-lack-of-local-action-against-ice/",
+      "title": "San Antonio activist blames city manager, city attorney for lack of local action against ICE",
+      "outlet": null,
+      "domain": "sacurrent.com",
+      "date": "2026-12-08T22:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://jewishcurrents.org/majorities-in-hand-congressional-democrats-cant-agree-on-how-far-west-bank-sanctions-should-go",
+      "title": "Congressional Democrats Can't Agree on How Far West Bank Sanctions…",
+      "outlet": null,
+      "domain": "jewishcurrents.org",
+      "date": "2026-12-08T19:50:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news4sanantonio.com/news/instagram/what-role-should-san-antonio-police-play-in-federal-immigration-enforcement",
+      "title": "What role should San Antonio police play in federal immigration enforcement?",
+      "outlet": null,
+      "domain": "news4sanantonio.com",
+      "date": "2026-12-08T16:21:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.taylorvilledailynews.com/district-attorney-to-launch-separate-probe-into-ice-agents-shooting-of-man-in-texas/",
+      "title": "District attorney to launch separate probe into ICE agent's shooting of man in Texas",
+      "outlet": null,
+      "domain": "taylorvilledailynews.com",
+      "date": "2026-12-08T05:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.tpr.org/border-immigration/2026-12-07/castro-calls-for-possible-criminal-prosecution-of-ice-officer-in-san-antonio-shooting",
+      "title": "Castro calls for possible criminal prosecution of ICE officer in San Antonio shooting",
+      "outlet": null,
+      "domain": "tpr.org",
+      "date": "2026-12-08T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ktep.org/2026-12-08/castro-demands-dhs-answers-on-ice-shooting",
+      "title": "Castro demands DHS answers on ICE shooting",
+      "outlet": null,
+      "domain": "ktep.org",
+      "date": "2026-12-08T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting",
+      "title": "Police, District Attorney launch investigations into ICE officer-involved shooting",
+      "outlet": null,
+      "domain": "news4sanantonio.com",
+      "date": "2026-12-07T22:39:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sacurrent.com/news/texas-news/san-antonio-ice-shooting-likely-violated-agencys-own-use-of-force-policy-expert-says/",
+      "title": "San Antonio ICE shooting likely violated agency's own use-of-force policy, expert says",
+      "outlet": null,
+      "domain": "sacurrent.com",
+      "date": "2026-12-07T21:58:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksat.com/news/local/2026/12/07/how-gina-hinojosa-james-talarico-other-local-leaders-react-to-ice-shooting-in-san-antonio/",
+      "title": "How Gina Hinojosa, James Talarico, other local leaders react to ICE shooting in San Antonio",
+      "outlet": null,
+      "domain": "ksat.com",
+      "date": "2026-12-07T19:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://townhall.com/news/jeff-charles/2026/12/07/hinojosa-accuses-ice-of-terrorizing-communities-after-agent-shot-fleeing-illegal-alien-n2687644",
+      "title": "Hinojosa Accuses ICE of Terrorizing Communities After Agent Shoots Illegal Alien",
+      "outlet": null,
+      "domain": "townhall.com",
+      "date": "2026-12-07T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news4sanantonio.com/news/local/poll-should-congress-tighten-use-of-force-rules-for-federal-immigration-officers-san-antonio-texas-investigation-evidence-debate-accountability",
+      "title": "POLL: Should Congress tighten use-of-force rules for federal immigration officers?",
+      "outlet": null,
+      "domain": "news4sanantonio.com",
+      "date": "2026-12-07T16:35:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wjla.com/news/nation-world/congressman-calls-for-protection-of-witnesses-after-ice-shooting-in-san-antonio",
+      "title": "Congressman calls for protection of witnesses after ICE shooting in San Antonio",
+      "outlet": null,
+      "domain": "wjla.com",
+      "date": "2026-12-07T04:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://kyma.com/news/top-stories/2026/12/06/one-person-hospitalized-in-ice-involved-shooting/",
+      "title": "One person hospitalized in ICE involved shooting in Texas",
+      "outlet": null,
+      "domain": "kyma.com",
+      "date": "2026-12-06T21:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://morningstaronline.co.uk/article/man-shot-us-immigration-enforcement-critical-condition",
+      "title": "Man shot by US immigration enforcement in critical condition",
+      "outlet": null,
+      "domain": "morningstaronline.co.uk",
+      "date": "2026-12-06T17:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://attackofthefanboy.com/news/ex-trump-white-house-staffer-calls-out-ice-after-they-shoot-a-detainee-and-blame-it-on-sanctuary-politicians-i-no-longer-recognize-the-agency/",
+      "title": "Sophia Kinzinger criticizes ICE response to San Antonio shooting",
+      "outlet": null,
+      "domain": "attackofthefanboy.com",
+      "date": "2026-12-06T16:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.winnipegfreepress.com/world/2026/12/06/ap-news-in-brief-at-1204-a-m-est-522",
+      "title": "AP News in Brief at 12:04 a.m. EST",
+      "outlet": "Winnipeg Free Press",
+      "domain": "winnipegfreepress.com",
+      "date": "2026-12-06T05:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "http://www.thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_9e1019fe-ec9d-50cd-8397-8faa3aacca8c.html",
+      "title": "AP News in Brief at 11:04 p.m. EST",
+      "outlet": null,
+      "domain": "thegazette.com",
+      "date": "2026-12-06T04:04:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://pjmedia.com/david-manney/2026/12/05/investigate-the-san-antonio-shooting-enough-with-calling-ice-terrorists-n4960076",
+      "title": "Investigate the San Antonio Shooting. Enough With Calling ICE Terrorists.",
+      "outlet": null,
+      "domain": "pjmedia.com",
+      "date": "2026-12-05T22:25:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.lawofficer.com/san-antonio-ice-officer-shooting/",
+      "title": "ICE Officer Shoots Man After Traffic Stop at San Antonio Strip Mall",
+      "outlet": null,
+      "domain": "lawofficer.com",
+      "date": "2026-12-05T20:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.krgv.com/news/man-shot-by-ice-officers-in-san-antonio-in-critical-condition/",
+      "title": "Man shot by ICE officers in San Antonio in critical condition",
+      "outlet": null,
+      "domain": "krgv.com",
+      "date": "2026-12-05T18:53:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksat.com/news/2026/12/05/live-updates-san-antonio-protesters-rally-against-ice-gardaworld-day-after-shoot/",
+      "title": "Live updates: San Antonio protesters rally against ICE, GardaWorld day after shooting",
+      "outlet": null,
+      "domain": "ksat.com",
+      "date": "2026-12-05T17:18:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.az/news/us-agent-shoots-and-critically-injures-man-in-texas",
+      "title": "US agent shoots and critically injures man in Texas",
+      "outlet": null,
+      "domain": "news.az",
+      "date": "2026-12-05T13:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.manilatimes.net/2026/12/06/world/americas-emea/us-immigration-agent-critically-injures-man-in-texas-shooting/2484286",
+      "title": "US immigration agent critically injures man in Texas shooting",
+      "outlet": null,
+      "domain": "manilatimes.net",
+      "date": "2026-12-05T07:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.ksat.com/news/local/2026/12/04/1-hospitalized-after-shooting-on-north-side-safd-says/",
+      "title": "ICE officer shoots man on North Side, SAPD says",
+      "outlet": null,
+      "domain": "ksat.com",
+      "date": "2026-12-04T22:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wxow.com/news/top-stories/man-remains-in-critical-condition-after-ice-officer-shoots-him-at-san-antonio-shopping-center/article_7296c820-9e37-5a39-b10d-349ed08d9136.html",
+      "title": "Man remains in critical condition after ICE officer shoots him at San Antonio shopping center",
+      "outlet": null,
+      "domain": "wxow.com",
+      "date": "2026-12-04T22:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kezi.com/news/national/ice-officer-shoots-man-at-san-antonio-shopping-center-police-say/article_9d9a4310-a69e-539e-8963-f12b0576f5f2.html",
+      "title": "ICE officer shoots man at San Antonio shopping center, police say",
+      "outlet": null,
+      "domain": "kezi.com",
+      "date": "2026-12-04T22:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kvue.com/article/news/politics/immigration-news/pregnant-woman-dilley-ice-facility-joaquin-castro-texas/269-ed2e7b70-a4c0-42aa-b1bd-0492f3ce02ab",
+      "title": "Congressman calls for shutdown of ICE facility after announcing release of pregnant detainee",
+      "outlet": null,
+      "domain": "kvue.com",
+      "date": "2026-12-04T21:14:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://wset.com/news/nation-world/live-one-person-hospitalized-in-shooting-homeland-security-investigating",
+      "title": "One person hospitalized in ICE-involved shooting, Homeland Security investigating",
+      "outlet": null,
+      "domain": "wset.com",
+      "date": "2026-12-04T20:01:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.cantechletter.com/newswires/tri-national-coalition-converges-on-gardaworld-headquarters-in-montreal-to-say-non-to-us2-5b-ice-detention-deals/",
+      "title": "TRI-NATIONAL COALITION CONVERGES ON GARDAWORLD HEADQUARTERS IN MONTREAL TO SAY \"NON!\" TO US$2.5B ICE DETENTION DEALS",
+      "outlet": null,
+      "domain": "cantechletter.com",
+      "date": "2026-12-03T19:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congressman-joaquin-castro-calls-terrorist-designation-settler-groups",
+      "title": "Congressman Joaquin Castro calls for terrorist designation of settler groups",
+      "outlet": null,
+      "domain": "middleeasteye.net",
+      "date": "2026-12-03T03:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.hngn.com/articles/274015/20261201/huang-tells-house-he-made-serious-mistakes-shared-no-secrets.htm",
+      "title": "Huang Tells House He Made 'Serious Mistakes,' Shared No Secrets",
+      "outlet": null,
+      "domain": "hngn.com",
+      "date": "2026-12-01T23:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wxyz.com/politics/immigration/8-year-old-venezuelan-girl-detained-by-ice-remains-in-government-custody-amid-texas-custody-battle",
+      "title": "8-year-old girl detained by ICE remains in custody amid Texas custody battle",
+      "outlet": null,
+      "domain": "wxyz.com",
+      "date": "2026-12-01T23:07:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/trump-should-center-huang-probe-house-dem-insists-party-prepares-strategy-majority",
+      "title": "Jensen Huang faces House committees over China national security concerns",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-01T22:34:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.sacurrent.com/news/san-antonio-news/for-her-birthday-childrens-media-personality-ms-rachel-calls-for-closure-of-dilley-detention-center/",
+      "title": "For her birthday, Ms. Rachel calls for closure of Dilley detention center",
+      "outlet": null,
+      "domain": "sacurrent.com",
+      "date": "2026-12-01T16:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.moneycontrol.com/world/what-did-jensen-huang-tell-a-woman-suspected-of-chinese-spy-links-tough-questions-awaiting-nvidia-ceo-in-us-congress-article-14092996.html",
+      "title": "What did Jensen Huang tell a woman suspected of Chinese spy links? Tough questions awaiting Nvidia CEO in US Congress",
+      "outlet": null,
+      "domain": "moneycontrol.com",
+      "date": "2026-12-01T12:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
+      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
+      "outlet": null,
+      "domain": "theverge.com",
+      "date": "2026-11-30T14:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.christianpost.com/voice/trump-says-deportations-are-too-tough-make-them-humane-again.html",
+      "title": "Trump says deportations are too tough. Make them humane again.",
+      "outlet": null,
+      "domain": "christianpost.com",
+      "date": "2026-11-29T05:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

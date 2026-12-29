@@ -1,26 +1,16 @@
 {
   "id": "D000399",
   "name": "Lloyd Doggett",
-  "generated": "2026-12-26T15:35:10Z",
+  "generated": "2026-12-29T01:11:15Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Lloyd Doggett",
-    "gdelt": "\"Lloyd Doggett\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Lloyd Doggett\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Lloyd Doggett\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:35:10Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:15Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Lloyd+Doggett%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Lloyd+Doggett%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Lloyd+Doggett%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Lloyd+Doggett%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,50 +23,61 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/D000399.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/D000399.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXdUcjIxcFlReFZSdjJkaVZvZExHZVJwMHBIVmJsSnBJSGJ6TndKeFRxRmxOTVg0ZENyVWNBRXhDcTZZYnhSNFBxRl9pSVdvNkxnRWlCWkNCZ3NrSDZIQklueVRqai1mRmlSSjZnU2l5VmtieXB2SHhiZnBWZ1RXdmdqTndSYlRkS28zM0RxeTlNbi1HQmhFdU9tUmVYTTZBSUN3aVk0SXBvNzQtUTRmcHU5OHrSAboBQVVfeXFMTWhMWXdIanpET05uSlBkNndhaFhoTGpHV2tHOE9TaHNMMWFhMHJOVnpyUDFvQ1JEeTNXMXA2TjBqNEtHYnpKQURZZXN5YXhDVDBRRWxfbUFKYVpOSWRNbnN0VDRzd3NER05zNVRMeDZWSG9lcXMxYjBPVTRhSTJQTlZ5ZVhROEpXTVFqNXJZS21NYlRtWl9QcEI3RG5MUGRzbEQtZFN0WUwyVlNSVG94Ym1mQ2lXdUxDYUhn?oc=5",
-      "title": "Lloyd Doggett reflects on 30+ years in Congress, looks ahead to what’s next",
-      "outlet": "KXAN Austin",
-      "domain": "kxan.com",
-      "date": "2026-12-24T21:13:02Z",
+      "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+      "title": "Jacky Liang subway beating hate crime question splits Democratic lawmakers",
+      "outlet": null,
+      "domain": "foxnews.com",
+      "date": "2026-12-24T14:36:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRGY2c182N1dBYm1vc3l1aWVIOEVUM1E0YmdNWWhVSjIzNjNLLXZnbDNCQVpha21XMFA0c1ZyUmlzaDBPaVVTaFp3bWlkU1kwUWxYOU1CRW1uOUZDQWp5bW1YUWZaUHlJZnV4bEVBcUhhYWduLTk1VmZjYWl2dDdUcGlmZXotUFpVazFuUEdMUkU3Q0RIMmdoVzJzOFR3RVVUemF6ZjJXZkFlV1h2WjFEMk5rTGwyY1Q0Wjl1d3NzdUxKNmp0UGtPbkg1ZWxoZ19XZHk5Wlp2MGZSeFg2RDhLdzNaUjBjdURveFdwaQ?oc=5",
-      "title": "The 40: So Long and Farewell, Texas’ Departing Congressional Members",
-      "outlet": "The Texan",
-      "domain": "thetexan.news",
-      "date": "2026-12-24T13:00:00Z",
+      "url": "https://www.theepochtimes.com/us/mullin-says-dhs-will-hunt-down-perpetrator-that-projected-a-hanging-ice-officer-onto-california-detention-center-6139026",
+      "title": "Mullin Says DHS Will 'Hunt Down' Perpetrator That Projected a Hanging ICE Officer Onto California Detention Center",
+      "outlet": null,
+      "domain": "theepochtimes.com",
+      "date": "2026-12-19T06:15:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkt0YzNoRGUzdEJrT2g2QXM0Q09ObDNaYnd2YUU4Q1hnRndYZ1Rzc1ZMaVhScHNVNWNaYk9CbGVmQ19BVE5oU1BrbHoxN05sdUFPbmthc1NWSERJeTlKVXExUFpPYlp2V3MxV2kwSUswc1M4R1I2S0U3OElSay1Dd3VfaEJtUFA2UlY0X2NxTjhIcHhrcmlXNkU4QQ?oc=5",
-      "title": "What the State of New York Can Learn from the Texas Legislature",
-      "outlet": "Reporting Texas",
-      "domain": "reportingtexas.com",
-      "date": "2026-12-16T21:23:14Z",
+      "url": "https://newsroomamerica.com/a/D5dnCx2naC1SMZgrR7qjrtI5JKr/homeland_security_secretary_markwayne_mullin_called_the_10_story_projection_at_the_metropolitan_detention_center_in_los_angeles_reprehensible_and_vowed_prosecution_of_those_responsible.html",
+      "title": "DHS Condemns Projection of Hanging ICE Officer onto Los Angeles Detention Center",
+      "outlet": null,
+      "domain": "newsroomamerica.com",
+      "date": "2026-12-18T16:46:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQU10U3E4YjNoem50TllaNDFxcVpKYkJKeVBvYnprdEVjLVdGUjRXVF83c2wzUHBJcnViUkktbGFZSDFOaTZuRW5iaTE0WnRRdjJkRWFoUURfcDVlLVZuMHZCZ012QlVOMXRzbjRpNUJvOVVKUmJQQ3ItVUZ4cVBOSHNxcUFVYUxIbjM1MmlPTjNUZmVqaXFKYkxxVFZ0djFMX3hERVFKWFZTX1R6NlljdlQ1bElHUXRudW5KaWlQeGl4R0JWZmNCbFhiUjFVc1U?oc=5",
-      "title": "US Rep. Doggett gives farewell address on House floor",
-      "outlet": "KVUE",
-      "domain": "kvue.com",
-      "date": "2026-12-11T22:11:12Z",
+      "url": "http://www.mexicoledger.com/premium/stacker/stories/despite-democratsrsquo-big-win-mid-decade-redistricting-still-benefited-republicans-in-the-2026,188702",
+      "title": "Despite Democrats' big win, mid-decade redistricting still benefited Republicans in the 2026 election",
+      "outlet": null,
+      "domain": "mexicoledger.com",
+      "date": "2026-12-10T16:10:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.azernews.az/analysis/268724.html",
+      "title": "ANCA undermines America's interests in South Caucasus",
+      "outlet": null,
+      "domain": "azernews.az",
+      "date": "2026-12-05T13:57:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]

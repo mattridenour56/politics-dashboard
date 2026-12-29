@@ -1,26 +1,16 @@
 {
   "id": "M001238",
   "name": "Sarah McBride",
-  "generated": "2026-12-26T15:30:22Z",
+  "generated": "2026-12-29T01:11:12Z",
   "windowDays": 30,
-  "searchDays": 7,
   "query": {
     "name": "Sarah McBride",
-    "gdelt": "\"Sarah McBride\" (Representative OR Congressman OR Congresswoman) sourcelang:english",
-    "google": "\"Sarah McBride\" (Rep. OR Representative OR Congressman OR Congresswoman)"
+    "words": "\"Sarah McBride\" (Representative OR Congressman OR Congresswoman)"
   },
-  "lastSearched": {
-    "google": "2026-12-26T15:30:22Z"
-  },
-  "lastStatus": {
-    "gdelt": "skipped: failing tonight",
-    "google": "ok"
-  },
-  "nextSearch": "every 3 nights",
+  "lastSearched": "2026-12-29T01:11:12Z",
   "sources": {
-    "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sarah+McBride%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=7d&maxrecords=75&sort=DateDesc",
-    "googleNews": "https://news.google.com/search?q=%22Sarah+McBride%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29&hl=en-US&gl=US&ceid=US%3Aen",
-    "googleRss": "https://news.google.com/rss/search?q=%22Sarah+McBride%22+%28Rep.+OR+Representative+OR+Congressman+OR+Congresswoman%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+    "gdelt": "https://www.gdeltproject.org/",
+    "gdeltSearch": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sarah+McBride%22+%28Representative+OR+Congressman+OR+Congresswoman%29+sourcelang%3Aenglish&mode=ArtList&format=html&timespan=30d&maxrecords=75&sort=DateDesc",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/pipeline.yaml"
   },
   "footage": {
@@ -33,204 +23,644 @@
     "floorDays": null,
     "note": "Days this person spoke on the floor are not published in a free machine-readable form yet, so floorVideo links to the chamber's video archive and C-SPAN search finds their clips."
   },
-  "synopsis": "ai/news/M001238.json (written by the Phase 7 Claude task; absent until then)",
+  "synopsis": "ai/news/M001238.json (written by the daily Claude task; absent until then)",
   "items": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSG1GTDExaHp2WVNmcTRORG9RbGQwVktzVktGX0xLTjFUcU51Q0pTaFlnVFlEd0JiRjEzWTl5ME1pc2dRd3V1a0xuUzdvUExuYVRRWXpaZ3owSERWVkdFU1B3bndHTnNpZWpVTFBrbzlibWZqUDFTekkwRDNPUlJqQkJ0VmVZdDY3NTVIaFNvUFJHR0FTRnQyak9zbE83VlZSa2RQdUx1QXVrcFpZNzZpYTZVRkd6Zk5FdTJpUUdOM3lNbzYtNlVmUg?oc=5",
-      "title": "McBride mocks Lauren Boebert's abrupt exit from Congress",
-      "outlet": "Wonderwall",
-      "domain": "wonderwall.com",
-      "date": "2026-12-24T16:29:02Z",
+      "url": "https://www.wdel.com/news/sen-coons-us-rep-mcbride-sen-blunt-rochester-critical-of-us-strikes-on-cuba/article_48469022-a504-46f2-8616-15b08e671c3f.html",
+      "title": "Sen. Coons, US Rep. McBride, Sen. Blunt Rochester critical of US strikes on Cuba",
+      "outlet": null,
+      "domain": "wdel.com",
+      "date": "2026-12-28T18:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGpOSTJKVEdkMUJBdE1sSVd6S1dDTS13ZUxQdkZ2RDd5ZDNwamg5YW05UzdkZ29xZlFRaks0R2JGSzV0NE1FazUtRGRnZGo1ek9XdUx3NlYxdW44ZkNBMmNScnBfczRNbTkzOTk4d053bTBNZlZkNFpOQlVkZ3hWMWpNSWR3ZkFlV0xpSHI3al9NZ01Zdkh6UERaalR6b3g1OHZmbUxMTXHSAa4BQVVfeXFMTVRDZnFYeDdaSEVBRTlFSVBUdURrUFRmWHJUcTBQaERDTktZZnA1clpOeUxsVndmcHNYa3RCQWNzMDF5WGRndlQ4TTVQSkxoTGpkbGdTdEZmaGNmU3dvRmVXQmRvSnBCUUplSkFUTWpZRmZpTDlPV004VVUtdDA4d2M5ZkwtaGU3TDhCWE84MG1McUhlaUdTcklmOHlOSm53UEtmeUxiWHZFcjBWR3hn?oc=5",
-      "title": "Congresswoman Lauren Boebert resigns early from House after losing reelection",
-      "outlet": "ABC7 Chicago",
-      "domain": "abc7chicago.com",
-      "date": "2026-12-22T19:21:41Z",
+      "url": "https://www.breitbart.com/politics/2026/12/28/democrats-brand-trumps-strikes-on-cuba-as-military-adventurism/",
+      "title": "Democrats Brand Trump's Strikes on Cuba as 'Military Adventurism'",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-28T17:53:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSFd1N0hjeVpySFo4YmxGNTBmU0Z0Z3JuNlh6alBVQWhVTXpsdVZrejlrZGlkck9tOXdydzRuaUdkWkFmMURISEk4QzZkTHBfQ1hZS0QtU1JMYWhXclJEMVRKNEZQeXBGVW5TMjJYOE4tc0ZFRUpTT01leTJzQ0VGS1RGMWhScFBIbFBpU0I2RThSUm1ld2JDd2EtdUpnLVBlRjdkZV81NHFBZTJlbG5jalNQX3lpRy0xZG1NS2hibF9lbklKcTloOWtDSDMxdkpoZ1RWVUxaMUJBOTN4RUJQdXNXdmNubU5LcFVMbFYtNFgyangzcDlrcGdkTW0?oc=5",
-      "title": "\"You can’t fire me, I quit!\": Sarah McBride takes a swipe after Lauren Boebert resigns from Congress two weeks before her term was set to end",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "domain": "primetimer.com",
-      "date": "2026-12-21T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXUGxpXzhmY19BX0d5eGJhM1hiUjlmS0R5dWI3NnkxeGU5bUJYb3NxeDc2eVhHRlBQTS1EYzJOUFlGcTRrdDV1eTJFOG9KUGdSeUxnNWxMUXBrQkZqcUREcy1LbVcxeHZFTEpFMEFrUVk2Zw?oc=5",
-      "title": "Nancy Mace Takes a Parting Shot at Sarah McBride",
-      "outlet": "Metro Weekly",
+      "url": "https://www.metroweekly.com/2026/12/new-issue-december-25-2026/",
+      "title": "New Issue: The Year in Quotes and New Year's Eve Nightlife",
+      "outlet": null,
       "domain": "metroweekly.com",
-      "date": "2026-12-21T06:14:02Z",
+      "date": "2026-12-26T22:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OYXZKNnFSSlZKRkloTGs4OHV4V25Od2RmLV95dGUycnJLTEI2SV9KZ2h0Tm1TbE90UVJZeEphdnZLM0gwNGwxb1BFZWM1c2g4V0VLZ3FTV1ZUMExMOUpWYU5wMkRDZw?oc=5",
-      "title": "Sarah McBride Claps Back After Nancy Mace Deadnames Her In Unhinged Farewell Speech",
-      "outlet": "Comic Sands",
-      "domain": "comicsands.com",
-      "date": "2026-12-19T04:49:18Z",
+      "url": "https://www.dailykos.com/stories/2026/12/25/800145467/congress/awful-lawmakers-give-even-worse-farewell-speeches-to-congress/",
+      "title": "Awful lawmakers give even worse farewell speeches to Congress",
+      "outlet": null,
+      "domain": "dailykos.com",
+      "date": "2026-12-26T00:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZG92bWI3ellpWDJ0RFZTUF9ycWE1blFnaFgxTHVITG96bDM2OERTMm9BWjZDSWppUTVVejVVZ0pnd1hURFpwcG5DZDdPWHkzQ2dZQjFtRWdBU1ZwTjVQanZ1aTBGYUlfelhKSk04UWYweHI4VERHQW1MTl9jbFppS1pyOTd6MTNoUUxmLVVzSXEzM1RKVnJ4cXdoUUV2UHJKRV9qR2NfTUFINFlTNmFKLVZvdHhpUklfMnA2blNyRld1Mk84NXBva3JTRGhEZw?oc=5",
-      "title": "‘F**k him!’ Nancy Mace rattles reporter who tries to shame her for criticism of trans Dem",
-      "outlet": "BizPac Review",
-      "domain": "bizpacreview.com",
-      "date": "2026-12-18T20:12:16Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTU1VMVIweTl6Zkd1eFRoOFk2czc5aTlhOWNXXzYzV2htVE4wTkZGcGxfS0pDT2lNS0ZidFdCVEtjWTU5b0s5OFZVLWdqZkthNFZoU05uU2FGQTNiZUoxTHBDeElneklYZDFISm9GdHBDQ3V2RERRbTFkaVFXT1QyODJ6akREUU9fY2c?oc=5",
-      "title": "Nancy Mace Says Sarah McBride Is Not a Trans Woman Unless She 'Chopped It Off'",
-      "outlet": "TMZ",
-      "domain": "tmz.com",
-      "date": "2026-12-17T14:12:46Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByVHJmWUwxYnFJMndBcUtHbTNtTXhHUEp6UVVUd2E1NmVHblZHbEE2dnpxZ0k0SmhsVnVQZkYxMGFWYklNeWpqYklwS2M2Q3RsSGYzUWYtVHY1UWJxSzU1Tl92LUVDRnJkcTdSdU9YejVLeVZHNUNoTXpsLTJ1UQ?oc=5",
-      "title": "Nancy Mace Uses Her Final Floor Speech To Attack Sarah McBride One Last Time",
-      "outlet": "Erin In The Morning | Substack",
-      "domain": "erininthemorning.com",
-      "date": "2026-12-17T08:00:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaVVtSXV6Yy1WcDZINGZwcHJnTDNCc2JKeGR5STZkSnhFZHhmYnNCVE02dGlGREdXQmZDcVdVMFVrUGRSNFNOdzBaWjJzOUJ2bDQ3UENGb092YUVDNk0td0Y4WmlhOHJ3X0dyMngwMlJ6M0o1cWozdm5lRDJwVmVhdVJVem0zVXItdjdsaktRWlVkT0x0MjJhUWRiRkdfR3VUa1ktZERBcWZlTXlLTjNjWHZFT2VHZk5aMGpZVzJDcm8?oc=5",
-      "title": "Congresswoman repeatedly deadnames Dem trans colleague in scathing farewell speech",
-      "outlet": "AL.com",
-      "domain": "al.com",
-      "date": "2026-12-16T22:17:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBFeE0zMTlWbGFaRlJKNDYtR0pVRmk0SjY0cHhBNVRGX2JFdFhVRC03T1Y3dEJzTkZGQmdSMGU0UklELXNCdkFvcnI1bXhCZlpJN3BZWEFwMlQ1V2lHQUhheXpKTDg3ZGF6VDNDQ2RwV2RfT1VuNFBQUExBbkk1U0dxdm9wT2owcHpfb1dQbmJLX2V3UFNld1BpaWt6djg?oc=5",
-      "title": "Nancy Mace uses last House speech to attack Sarah McBride",
-      "outlet": "Watermark Out News",
-      "domain": "watermarkoutnews.com",
-      "date": "2026-12-16T21:54:22Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDV6eERDYW91OXJ1WEhsclRRa2RILXBta3JMeHh1LXdHbTZ2RHRYMloxeGQ0SzJaQjJXTm5xbUpCMW43X2QwZlA0TWhIWUxXZnF3ejdTTUN0a2loc0R6YjdmRnNlVmpTWjJhSjZ5aHF5MDhXZ3Y1QUxlN0xGQlVGLWtuNkxKOFg3NHBscTRuWkFTdXBCcEZTU3Rhc3BNUjJ3dXltZHN4TnhzY0E?oc=5",
-      "title": "Nancy Mace Uses Her Farewell Speech to Mock Someone Who ~Actually~ Won Their Election",
-      "outlet": "Jezebel",
-      "domain": "jezebel.com",
-      "date": "2026-12-16T21:20:49Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeXpLdnJFWTZiY2l3bTZpd2FzbkZFMDdIZGxrNWRod0ZNMVJWc0MxNEt1NkttUXFZamZWN2p2cmxyNk5nbTJPSTNHMFhCVWM1RUMzN2F4VU42UlhFVElGS2laa1BzYjdWOWNmZTcwM3pXVzhMeFRsWkpsVWEtVUJFTkd1VEFsTHFFMEZDT3FweHMzZXBKcEtVRi1wS1lxc2VmVUN1ZGFyRTN0a3J1SUVEQ3c4bzhfTHdTemNmVUZGUkZqemhkZ1M5aF83TkItYnhtdnlzZFZwLTRyM1dRTW00QnhoY3YwY2VJbElr?oc=5",
-      "title": "South Carolina Rep. Nancy Mace Faces Backlash for Attacking Sarah McBride in Farewell Speech: ‘So Much Hate. So Little Accomplishment’",
-      "outlet": "The Nerd Stash",
-      "domain": "thenerdstash.com",
-      "date": "2026-12-16T20:30:00Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0xYMW0wenhRZW5kRkhFU2ktMks0OHktMkxtVHQ5VHhpYXNZM1BtOHhyUHdKNnctNDlLWjlRSWNrQmp6U2k3NUthTFhNd0x5eWVfbkNkZnFhcmRPM1ZjUFB3NjRsVThqX3NlZEc0bkdiWWM5ckpwUXpqSDU2UVpDbHRn?oc=5",
-      "title": "Sarah McBride is still living ‘rent free’ in Nancy Mace’s mind as Republican transphobe leaves Congress",
-      "outlet": "Advocate.com",
+      "url": "https://www.advocate.com/politics/national/nancy-mace-compliment-makeup-trans",
+      "title": "Mace compliments trans journo's makeup, also misgenders her",
+      "outlet": null,
       "domain": "advocate.com",
-      "date": "2026-12-16T20:01:35Z",
+      "date": "2026-12-24T20:45:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWEwMFUtMWdod01JS1ZKaGVMbVg0aHV4cVFCaVlvUVhLWHFJY1NfNWJtTWJRRmtxTHcyeEVHOHJIZTlCYy02YXlWR21OTG1rXy1yLUVXRzZweHQ1YVJkWWpvNnRCYW84YWc1UzJ5S0dBb3pmLXY2b1RzSGtvSWNhRzRLdDRQMnfSAYwBQVVfeXFMTjZfaWdtZHgyRFd4RnJrcWczRGFLS2FGWGRwclNNREVCelJvWE1wNUI1ZFoxTm91SE5yc0FFWnY2YXFPc1VqZmJxcjk1ZXFPc09fbWpIdkgwN1VrMzctZWdMQmdkclQxSmtoS29WczNHczIySmdaYklvN3FXVC1pTmRBY1RKWUdkdldjQzk?oc=5",
-      "title": "McBride says she’s ‘living rent free in’ Mace’s mind after last floor speech mention",
-      "outlet": "The Hill",
-      "domain": "thehill.com",
-      "date": "2026-12-16T18:21:00Z",
+      "url": "https://www.wmnf.org/celebrating-christmas-ann-kelly/",
+      "title": "Celebrating Christmas with award winning radio host Ann Kelly",
+      "outlet": null,
+      "domain": "wmnf.org",
+      "date": "2026-12-22T22:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jb1p4Z2M2aVhnblZRT3FXM25RYW5hbGNqUGg1cWFiR0JXMmN1aXN4YW1fT0pqRlJncDRF?oc=5",
-      "title": "WATCH: Congresswoman Uses Farewell Speech To Call ‘Trans’ Rep. By His Name",
-      "outlet": "Howl.Link",
-      "domain": "t.co",
-      "date": "2026-12-16T17:30:26Z",
-      "video": true,
+      "url": "https://wcbm.com/national-headline/don-lemon-makes-vile-comments-about-lauren-boeberts-body-after-she-announces-resignation/",
+      "title": "Don Lemon Makes Vile Comment's About Lauren Boebert's Body After She Announces Resignation",
+      "outlet": null,
+      "domain": "wcbm.com",
+      "date": "2026-12-22T15:45:00Z",
+      "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEFybExVRlJlSEV2Sm1tVzRJWmlRWjZVU2dnQjhPeTR3U0ZjWkpBMXJ3ZmY4dXc3bFV4QzhxRjd0d3VraWdhc2kwbm1UTDU3Rng1dFZ4SW1tSFY5QjZrc2poVTFtRWdJWTY5eVhWTVhMbHg2elNZWEZjdE1JNU1IN0F1T3lDbkJKTU95QjhsMHR1cGFSbnlYZ1drREJxQklLVzc2QUdIdHVCRktIZ2Jac9IBtgFBVV95cUxQRHNNSXlMSEVuRXRwTWJuNEhoQ01LemdRR19FeTRmaE1Xb3RvRktOLWZ3dHpKTFNqRjdJbjl6akxlRkVXY19Ld0NIeThmdlJHbDZxSFU5ZURURHlwQkhYaFoyTWF3QzBVWEc4ODltc3l6V1hsTWI1Ymx4cVphTHFtTUU3U1lZRnRIT0ZfWUVMOGR1VW1MczllOUhDY1ozOXY2bHg0UjZQVzJuaTdtUDN1QVFJZ1ljZw?oc=5",
-      "title": "Rep Nancy Mace takes aim at trans House Dem during farewell speech: ‘McBride is a man'",
-      "outlet": "Fox News",
+      "url": "https://www.zerohedge.com/political/boebert-abruptly-quits-congress-lands-cameo-minutes-later",
+      "title": "Boebert Abruptly Quits Congress, Lands On Cameo Minutes Later",
+      "outlet": null,
+      "domain": "zerohedge.com",
+      "date": "2026-12-22T15:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/lauren-boebert-resignation-congress-cameo-b3106921.html",
+      "title": "Trump-rebel Rep. Lauren Boebert quits Congress. There's just one problem",
+      "outlet": null,
+      "domain": "independent.co.uk",
+      "date": "2026-12-22T09:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.kcci.com/article/lauren-boebert-resigns-congress/74764414",
+      "title": "Lauren Boebert resigns early from House after losing reelection",
+      "outlet": null,
+      "domain": "kcci.com",
+      "date": "2026-12-21T23:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.advocate.com/politics/united-nations-extrajudicial-killings-us",
+      "title": "U.S. abstains from U.N. vote condemning anti-LGBTQ+ killings",
+      "outlet": null,
+      "domain": "advocate.com",
+      "date": "2026-12-21T21:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thepinknews.com/2026/12/21/un-killings-vote-2026/",
+      "title": "US abstains on UN resolution condemning extrajudicial killings of LGBTQ+ people",
+      "outlet": null,
+      "domain": "thepinknews.com",
+      "date": "2026-12-21T20:31:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/business/boeing-ridley-park-fighter-jets-congress-democrats-helicopters-20261221.html",
+      "title": "Democrats in Congress back UAW call for Boeing to work on fighter jets in Ridley Park",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-21T16:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.metroweekly.com/2026/12/nancy-mace-mcbride-farewell/",
+      "title": "Nancy Mace Uses Farewell Speech to Deadname Sarah McBride",
+      "outlet": null,
+      "domain": "metroweekly.com",
+      "date": "2026-12-20T21:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.metroweekly.com/2026/12/us-un-lgbtq-resolution/",
+      "title": "U.S. Sides With Russia, Iran Against LGBTQ Language at UN",
+      "outlet": null,
+      "domain": "metroweekly.com",
+      "date": "2026-12-20T17:10:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jezebel.com/comment-of-the-week-so-long-congress-hello-onlyfans",
+      "title": "Comment of the Week: '...Hello OnlyFans'",
+      "outlet": null,
+      "domain": "jezebel.com",
+      "date": "2026-12-20T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/18/congress-overrides-trumps-veto-of-epstein-transparency-law/",
+      "title": "Congress overrides Trump's veto of Epstein transparency law",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-18T20:36:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.queerty.com/sarah-mcbride-just-triumphed-over-a-spiteful-nancy-mace-again-20261218/",
+      "title": "Sarah McBride just triumphed over a spiteful Nancy Mace... again",
+      "outlet": null,
+      "domain": "queerty.com",
+      "date": "2026-12-18T19:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/17/nancy-mace-on-transgender-lawmaker-sarah-mcbride-man-in-a-skirt-not-going-to-say-i-belong-in-dustbin-of-history-fck-him/",
+      "title": "Nancy Mace: 'Man in a Skirt' Can't Say I Belong in Dustbin of History",
+      "outlet": null,
+      "domain": "breitbart.com",
+      "date": "2026-12-17T18:23:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/17/un-general-assembly-adopts-lgbtq-inclusive-extrajudicial-killings-resolution/",
+      "title": "UN General Assembly adopts LGBTQ-inclusive extrajudicial killings resolution",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-17T11:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thepinknews.com/2026/12/17/nancy-mace-mcbride-deadname/",
+      "title": "Sarah McBride fires back at at Nancy Mace after being deadnamed in House speech",
+      "outlet": null,
+      "domain": "thepinknews.com",
+      "date": "2026-12-17T10:26:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.rawstory.com/nancy-mace-2678758444/",
+      "title": "Nancy Mace finally 'crashed out' with farewell rant to empty seats: ex-GOP operative",
+      "outlet": null,
+      "domain": "rawstory.com",
+      "date": "2026-12-17T06:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-16375165/Nancy-Mace-Sarah-McBride-trans-deadname.html",
+      "title": "Departing Republican lawmaker uses farewell speech to call trans House member a man and enter deadname into Congressional record",
+      "outlet": null,
+      "domain": "dailymail.com",
+      "date": "2026-12-17T03:41:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://dallasvoice.com/un-general-assembly-adopts-respect-the-right-to-life-resolution-without-u-s-s-vote/",
+      "title": "UN General Assembly adopts 'respect the right to life resolution' — without U.S.'s vote",
+      "outlet": null,
+      "domain": "dallasvoice.com",
+      "date": "2026-12-17T00:08:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.alternet.org/nancy-mace-and-sarah-mcbride/",
+      "title": "McBride delivers parting jab at Nancy Mace before exit",
+      "outlet": null,
+      "domain": "alternet.org",
+      "date": "2026-12-17T00:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/16/mace-uses-last-house-speech-to-attack-mcbride/",
+      "title": "Mace uses last House speech to attack McBride",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-16T21:49:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnd.com/2026/12/man-watch-nancy-mace-publicly-undress-trans-member/",
+      "title": "'A man': Watch Nancy Mace publicly undress trans member of Congress Tim 'Sarah' McBride on House floor * WorldNetDaily * by Joe Kovacs",
+      "outlet": null,
+      "domain": "wnd.com",
+      "date": "2026-12-16T21:38:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.jezebel.com/nancy-mace-uses-her-farewell-speech-to-mock-someone-who-actually-won-their-election",
+      "title": "Nancy Mace Uses Her Farewell Speech to Mock Someone Who ~Actually~ Won Their Election",
+      "outlet": null,
+      "domain": "jezebel.com",
+      "date": "2026-12-16T21:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.el-balad.com/17076446",
+      "title": "Nancy Mace says Tim McBride is a man in farewell speech",
+      "outlet": null,
+      "domain": "el-balad.com",
+      "date": "2026-12-16T19:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://2paragraphs.com/2026/12/nancy-mace-targets-sarah-mcbride-in-farewell-speech-mcbride-living-rent-free-in-her-mind/",
+      "title": "Nancy Mace Targets Sarah McBride in Farewell Speech — McBride: \"Living Rent Free in Her Mind\"",
+      "outlet": null,
+      "domain": "2paragraphs.com",
+      "date": "2026-12-16T18:06:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.queerty.com/sarah-mcbride-has-the-perfect-response-to-nancy-maces-pathetic-parting-shot-20261216/",
+      "title": "Sarah McBride has the perfect response to Nancy Mace's pathetic parting shot",
+      "outlet": null,
+      "domain": "queerty.com",
+      "date": "2026-12-16T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/tim-mcbride-is-a-man-belongs-in-the-dustbin-of-history-what-nancy-mace-said-in-house-farewell-speech/articleshow/136797939.cms",
+      "title": "'Tim McBride is a man, belongs in the dustbin of history': What Nancy Mace said in House farewell speech",
+      "outlet": null,
+      "domain": "economictimes.indiatimes.com",
+      "date": "2026-12-16T18:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.postandcourier.com/politics/nancy-mace-farewell-speech-sled-keel-wilson/article_95d4deb8-2817-4512-9f75-60ba4a0e26f1.html",
+      "title": "Mace criticizes SLED Chief Keel, Scarlett Wilson in farewell",
+      "outlet": null,
+      "domain": "postandcourier.com",
+      "date": "2026-12-16T16:05:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man",
+      "title": "Mace takes parting jabs at Rep. Sarah McBride during farewell speech",
+      "outlet": null,
       "domain": "foxnews.com",
-      "date": "2026-12-16T13:23:51Z",
+      "date": "2026-12-16T13:23:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
       ]
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSFJ5Zl9xUHQtc212cHcyOUhoS2ZvaGpJclozMHJ1NGRsRkpSRjdVR1pwT0NidmFIVVpmaVo3YVNEN01tUklDWjZCc05KVGVYcmVXUFVFNlRoamowNlFJcjhlRWNpa1Vmd1U1T1F5UGw2aE1QMktyb0J2c2JiSUJBWEZrNlYxOHdtLTI2MWphUGxyVUlIaC1vc1FTdldwMlJqT2hoaFJxUy1vbzlvcV9SQzRzbTFWdC1UdV9mVF9qS3JrblhUSlUtRkgyc282ZXRrX1NUZHRwSWFOR1dleUFWQmlJVQ?oc=5",
-      "title": "Rep. Nancy Mace (R-SC) used her farewell speech on the House floor Tuesday to call Rep. Sarah McBride (D-DE) a biological man who \"will never know the struggle of real women.\"\n\nFull details in the comments.",
-      "outlet": "Facebook",
-      "domain": "facebook.com",
-      "date": "2026-12-15T22:01:58Z",
-      "video": false,
-      "found": [
-        "google"
-      ]
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vb0ZVNl8ydGU1U0hCY1JaMGMtMzdwQ0tKOFpVTUhCaVdpXzlOWTlIWl9mZmdQYlZEZUV3cGRMdkhGa3pZVXpCejhWZEFua2JQSFNCcURoQmpJSXphdnkxUVV3WFBoeVZXRXNybWpwYkFFcms5SlRlMTRLcDdXdw?oc=5",
-      "title": "Delaware U.S. Rep. McBride wins top leadership post, lays out Dems’ priorities",
-      "outlet": "WHYY",
+      "url": "https://whyy.org/articles/sarah-mcbride-delaware-congress-representative/",
+      "title": "DE U.S. Rep. McBride details Dems' congressional priorities",
+      "outlet": null,
       "domain": "whyy.org",
-      "date": "2026-12-15T14:36:45Z",
+      "date": "2026-12-15T10:00:00Z",
       "video": false,
       "found": [
-        "google"
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdel.com/news/delaware-democrats-happy-about-national-conventions-return-to-philadelphia/article_c6d0e5f6-ffa8-4ab5-8e34-6a759100f8e8.html",
+      "title": "Delaware Democrats happy about National Convention's return to Philadelphia",
+      "outlet": null,
+      "domain": "wdel.com",
+      "date": "2026-12-14T22:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.phillyvoice.com/democratic-national-convention-2028-philly-party-platform/",
+      "title": "Democratic National Convention is returning to Philly in 2028. Here's how the party has changed since its last visit",
+      "outlet": null,
+      "domain": "phillyvoice.com",
+      "date": "2026-12-14T19:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://freethoughtblogs.com/singham/2026/12/13/mid-term-elections-saw-major-gains-by-transgender-candidates/",
+      "title": "Mid-term elections saw major gains by transgender candidates",
+      "outlet": null,
+      "domain": "freethoughtblogs.com",
+      "date": "2026-12-13T09:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office",
+      "title": "'A referendum on the cruelty of our politics': victorious trans state lawmakers take office",
+      "outlet": null,
+      "domain": "theguardian.com",
+      "date": "2026-12-12T16:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wgmd.com/delaware-takes-first-step-toward-state-run-health-insurance-marketplace/",
+      "title": "Delaware Takes First Step Toward State-Run Health Insurance Marketplace",
+      "outlet": null,
+      "domain": "wgmd.com",
+      "date": "2026-12-10T15:54:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://news.delaware.gov/2026/12/10/delaware-submits-letter-of-intent-to-establish-a-state-based-health-insurance-exchange/",
+      "title": "Delaware Submits Letter of Intent to Establish a State-Based Health Insurance Exchange",
+      "outlet": null,
+      "domain": "news.delaware.gov",
+      "date": "2026-12-10T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://whyy.org/articles/trump-scholarship-program-delaware-public-schools/",
+      "title": "DE Gov. Meyer weighs opting in to Trump's tax credit program",
+      "outlet": null,
+      "domain": "whyy.org",
+      "date": "2026-12-09T10:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/list-democrats-endorse-aoc-senate-alexandria-ocasio-cortez-12806987",
+      "title": "List of Democrats Flocking To Endorse AOC for Senate in First 24 Hours",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-09T09:11:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://washingtonjewishweek.com/alexandria-ocasio-cortez-a-sharp-critic-of-israel-announces-2028-senate-run/",
+      "title": "Alexandria Ocasio-Cortez, a Sharp Critic of Israel, Announces 2028 Senate Run",
+      "outlet": null,
+      "domain": "washingtonjewishweek.com",
+      "date": "2026-12-08T20:56:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/erica-deuso-us-senate-john-fetterman-downingtown-mayor-20261208.html",
+      "title": "Erica Deuso, the first transgender mayor in Pennsylvania, is exploring a run for U.S. Senate",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-08T20:30:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.inquirer.com/politics/pennsylvania/biden-library-delaware-wilmington-president-20261207.html",
+      "title": "President Joe Biden will develop his presidential library in Wilmington",
+      "outlet": null,
+      "domain": "inquirer.com",
+      "date": "2026-12-08T01:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdel.com/news/downtown-wilmington-chosen-as-home-for-biden-presidential-center/article_f1a18a1f-f0b8-49d5-ab01-794ce0f25ba2.html",
+      "title": "Downtown Wilmington chosen as home for Biden Presidential Center",
+      "outlet": null,
+      "domain": "wdel.com",
+      "date": "2026-12-07T13:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/07/evan-low-allegations-overshadow-victory-institute-d-c-conference/",
+      "title": "Evan Low allegations overshadow Victory Institute D.C. conference",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-07T12:02:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/12/03/victory-institute-honors-nancy-pelosi-at-d-c-conference/",
+      "title": "Victory Institute honors Nancy Pelosi at D.C. conference",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-12-03T22:19:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wdel.com/news/130-million-in-emergency-funding-requested-for-delaware-beaches-following-noreasters/article_8272d7ab-c521-5111-bff7-8a8c87446a5d.html",
+      "title": "$130 million in emergency funding requested for Delaware beaches following nor'easters",
+      "outlet": null,
+      "domain": "wdel.com",
+      "date": "2026-12-03T20:46:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wgmd.com/congressional-delegation-seeks-130-million-in-emergency-funding-for-delawares-beaches-following-noreasters/",
+      "title": "Congressional Delegation Seeks $130 Million in Emergency Funding for Delaware's Beaches Following Nor'easters",
+      "outlet": null,
+      "domain": "wgmd.com",
+      "date": "2026-12-03T19:13:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.advocate.com/politics/national/ritchie-torres-equality-caucus-chair",
+      "title": "Ritchie Torres to chair Congressional Equality Caucus",
+      "outlet": null,
+      "domain": "advocate.com",
+      "date": "2026-12-03T18:45:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.thepinknews.com/2026/12/03/sarah-mcbride-trump-monuments/",
+      "title": "Sarah McBride calls out Trump 'monuments' in viral Capitol exchange: 'Tacky as s**t'",
+      "outlet": null,
+      "domain": "thepinknews.com",
+      "date": "2026-12-03T12:33:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.advocate.com/politics/national/sarah-mcbride-trump-construction-tacky",
+      "title": "Sarah McBride weighs in on demolishing Trump's monuments",
+      "outlet": null,
+      "domain": "advocate.com",
+      "date": "2026-12-03T00:15:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.newsweek.com/trump-reveals-new-addition-to-his-controversial-white-house-ballroom-12787365",
+      "title": "Trump Reveals New Addition to His Controversial White House Ballroom",
+      "outlet": null,
+      "domain": "newsweek.com",
+      "date": "2026-12-02T17:59:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/enstructure-positions-port-wilmington-for-automotive-growth-with-6-7-million-federal-grant-302955567.html",
+      "title": "Enstructure Positions Port Wilmington for Automotive Growth with $6.7 Million Federal Grant",
+      "outlet": null,
+      "domain": "prnewswire.com",
+      "date": "2026-12-02T15:00:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.wnd.com/2026/12/ugly-as-bleep-transgender-congress-looks-demolish-monuments/",
+      "title": "'Ugly as [bleep]': Transgender in Congress looks to demolish monuments built by Trump * WorldNetDaily * by Joe Kovacs",
+      "outlet": null,
+      "domain": "wnd.com",
+      "date": "2026-12-01T22:43:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
+      ]
+    },
+    {
+      "url": "https://www.washingtonblade.com/2026/11/30/tenn-democrat-makes-history-as-first-pansexual-house-member/",
+      "title": "Tenn. Democrat makes history as first pansexual House member",
+      "outlet": null,
+      "domain": "washingtonblade.com",
+      "date": "2026-11-30T21:55:00Z",
+      "video": false,
+      "found": [
+        "gdelt"
       ]
     }
   ]
