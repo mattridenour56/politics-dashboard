@@ -62,7 +62,8 @@ python pipeline/tools/ai_plan.py promises
 
 It prints today's people (`people`), each with `firstTime` (true = no file yet),
 `lastReview`, `chamber`, `state`, `district` and the `file` to write; and `rules`
-(`maxQuoteWords`, `maxPromises`). Process every person in `people`, in order.
+(`maxQuoteWords`; `maxPerCampaign`, the most promises to take from one campaign; `maxPromises`,
+the most active promises in one person's file, all campaigns together). Process every person in `people`, in order.
 `deferred` people wait for a later day: do not process them. If `unassigned` is not
 empty, add one `--problem` to the run log: "promise_rotation.yaml needs remaking: N new
 members" (a human reruns `pipeline/tools/make_promise_rotation.py`).
@@ -133,7 +134,7 @@ status `no_snapshots` with a note saying what you tried.
 `https://web.archive.org/cdx/search/cdx?url=DOMAIN/*&output=json&from=...&to=...&collapse=urlkey&filter=statuscode:200`.)
 
 **d. Read the archived pages** (open each `https://web.archive.org/web/<timestamp>/<url>`)
-and pick **3 to `maxPromises`** promises that are *specific and checkable*: a named bill,
+and pick **3 to `maxPerCampaign`** promises that are *specific and checkable*: a named bill,
 a vote, a dollar figure, a program to create, cut, protect or repeal, a project to fund.
 Good: "Cosponsor legislation to cap insulin at $35 a month for everyone."
 Skip slogans and values: "fight for working families", "secure the border", "protect
@@ -185,7 +186,26 @@ duplicate or not checkable, add `"retired": { "date": "<today>", "reason": "<why
 and stop adding entries to it. The validator enforces this against the last commit.
 
 On a later review you may add promises you missed (new ids, continuing the numbering),
-up to `maxPromises` live ones, each with its own baseline entry.
+up to `maxPerCampaign` live ones from that campaign and `maxPromises` in the whole file,
+each with its own baseline entry.
+
+**Returning members (they won a new term).** If `campaign.election` in their file is
+earlier than the election that won their current term (work it out from `term.start`, as
+in 3a), do the monthly update above for their earlier promises, then also add promises
+from the newer campaign:
+- Find the campaign site, its archived pages from before that election, and the promises
+  as in 3b-3d: at most `maxPerCampaign` from the newer campaign, and at most `maxPromises`
+  live promises in the whole file. Continue the numbering. Each new promise gets a baseline entry that starts at the new `term.start` (3e).
+- Keep every earlier promise as history. Never edit, delete or retire one because it is
+  from an older campaign or to make room. If the new campaign repeats an earlier promise,
+  keep updating the earlier one and do not add it twice.
+- When you have added promises from the newer campaign, set `campaign.election`, `office`,
+  `site`, `siteSource` and `cdxQuery` to that campaign, add its pages to
+  `campaign.snapshots` after the earlier ones, and say in `note` which promise ids come
+  from which election.
+- If you could not add any (no site, no archived pages, nothing new and checkable, or no
+  room), leave `campaign` and the file's `status` as they are, say why in `note`, and add
+  one `--problem` line. The next review tries again.
 
 ## 5. Writing a progress entry
 

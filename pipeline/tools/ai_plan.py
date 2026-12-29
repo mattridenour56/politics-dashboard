@@ -141,7 +141,8 @@ def promise_plan(day: date) -> dict:
         "count": min(len(picks), cap), "deferred": [p["id"] for p in picks[cap:]],
         "unassigned": unassigned,
         "people": picks[:cap],
-        "rules": {"maxQuoteWords": cfg.get("max_quote_words", 60), "maxPromises": cfg.get("max_promises_per_person", 10)},
+        "rules": {"maxQuoteWords": cfg.get("max_quote_words", 60), "maxPromises": cfg["max_promises_per_person"],
+                  "maxPerCampaign": cfg["max_promises_per_campaign"]},
     }
 
 

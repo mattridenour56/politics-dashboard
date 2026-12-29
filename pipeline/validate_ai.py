@@ -15,8 +15,9 @@ Checks:
      roll-call ids in bills/*.json and votes/*.json; caucus ids in config/caucuses.yaml.
   3. Sense: no date in the future; no API key in any text; a promise's status equals its
      latest progress entry; progress entries in date order; quotes no longer than
-     ai.promises.max_quote_words (config/pipeline.yaml); promise status values exist in
-     config/scoring.yaml.
+     ai.promises.max_quote_words (config/pipeline.yaml); no more active promises than
+     ai.promises.max_promises_per_person (and a WARNING above max_promises_per_campaign from
+     one campaign); promise status values exist in config/scoring.yaml.
   4. History (append-only): compared with the same file at --base (default HEAD), no promise
      disappears, a promise's text/quote/source never changes, and earlier progress entries
      are kept exactly as they were.
@@ -100,7 +101,8 @@ class Refs:
         self.statuses = set(sc.get("status_points") or {})
         pc = (load_pipeline_config().get("ai") or {}).get("promises") or {}
         self.max_quote = int(pc.get("max_quote_words", 60))
-        self.max_promises = int(pc.get("max_promises_per_person", 10))
+        self.max_promises = int(pc["max_promises_per_person"])
+        self.max_per_campaign = int(pc["max_promises_per_campaign"])
         ng = load_config("guards.yaml").get("news") or {}
         self.min_articles = int(ng.get("min_articles_read", 2))
         self.not_articles = tuple(ng.get("not_articles") or [])
@@ -191,7 +193,18 @@ def check_promises(rel: str, d: dict, refs: Refs, rep: Report) -> None:
     if d.get("status") != "ok" and live:
         rep.err(rel, f"status is {d.get('status')} but promises are listed")
     if len(live) > refs.max_promises:
-        rep.err(rel, f"{len(live)} promises; the limit is {refs.max_promises}")
+        rep.err(rel, f"{len(live)} active promises; the limit is {refs.max_promises}")
+    # Which campaign a promise is from is judged by its archived page's date (two-year election
+    # cycles). A special election can put two campaigns in one cycle, so this is only a warning.
+    cycles: dict[int, int] = {}
+    for x in live:
+        year = str(x.get("snapshotDate", ""))[:4]
+        if year.isdigit():
+            cycle = int(year) + int(year) % 2
+            cycles[cycle] = cycles.get(cycle, 0) + 1
+    for cycle, n in sorted(cycles.items()):
+        if n > refs.max_per_campaign:
+            rep.warn(rel, f"{n} active promises from the {cycle} campaign; take at most {refs.max_per_campaign} from one campaign")
     seen = set()
     for i, pr in enumerate(promises):
         w = f"promises[{i}] ({pr.get('id')})"

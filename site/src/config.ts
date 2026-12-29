@@ -10,7 +10,7 @@ declare const __SCORING__: {
     search_typo_min_length: number;
     group_average_min_members: number;
   };
-  promises: { labels: Record<string, string>; definitions: Record<string, string> };
+  promises: { labels: Record<string, string>; definitions: Record<string, string>; maxPerPerson: number; maxPerCampaign: number };
   rules: {
     attendance: { window_days: number; min_votes_held: number };
     party_line: { window_days: number };

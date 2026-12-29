@@ -784,6 +784,8 @@ made from it are (`meters`, `allies`).
 Who is reviewed on which day: `config/promise_rotation.yaml` (+ overdue watchlist people), listed by
 `python pipeline/tools/ai_plan.py promises`. History is append-only: the validator rejects any edit
 or deletion of an earlier promise or progress entry (compared with the last commit).
+Limits (`ai.promises` in `config/pipeline.yaml`): at most `max_promises_per_person` active promises per
+member (20) and `max_promises_per_campaign` from any one campaign (10). Retired promises stay and do not count.
 
 ```json
 {
@@ -791,7 +793,7 @@ or deletion of an earlier promise or progress entry (compared with the last comm
   "generated": "2026-12-18T16:00:00Z", "lastReview": "2026-12-18",
   "status": "ok",                       // ok | no_campaign_site | no_snapshots | no_specific_promises
   "note": null,                         // why there are no promises, or a caveat
-  "campaign": {
+  "campaign": {                         // latest campaign that promises were taken from; snapshots also keep earlier campaigns' pages
     "election": "2024-11-05", "office": "U.S. House, Illinois 14th district",
     "site": "https://...",              // campaign site (null if none found)
     "siteSource": "https://ballotpedia.org/...",          // where the address was found

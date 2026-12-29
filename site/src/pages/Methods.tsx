@@ -91,7 +91,7 @@ export function Methods() {
       </p>
       <ol>
         <li>finds the campaign site for their latest election, as saved by the Wayback Machine before voting day;</li>
-        <li>picks up to 10 promises specific enough to check, and copies the exact words;</li>
+        <li>picks up to {SCORING.promises.maxPerCampaign} promises specific enough to check, and copies the exact words (promises from earlier campaigns stay, up to {SCORING.promises.maxPerPerson} in all);</li>
         <li>looks for matching bills, votes, press releases and hearings since the term began;</li>
         <li>gives each promise a status, with links to the evidence.</li>
       </ol>
