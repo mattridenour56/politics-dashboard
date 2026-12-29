@@ -84,17 +84,16 @@ For each person in `people`:
    only mention the person in passing (a list of names, an ad).
 2. Open and read the most informative remaining stories. Aim for 3 or more articles from different
    outlets; 2 is the minimum. Official `.gov` press releases count.
-   - The links in `stories` are Google News links (`news.google.com/rss/articles/...`), which do not
-     lead automated tools to the article. Search the web for the headline plus the outlet, open the
-     outlet's own page, and check that it is the same story (headline, date, person).
-   - If a story will not open, skip it and try another. Do not use its headline.
+   - The links in `stories` go straight to the outlets' own pages. Open them directly; do not search the
+     web for the headline. Check that the page is the same story (headline, date, person).
+   - If a page will not open, skip it and try another story. Do not use its headline.
 3. Write the `synopsis`: **2–4 sentences, 40–900 characters**, past tense, neutral. What
    they did or said, and what happened to them, in the window. Lead with the most
    significant item. Attribute claims ("Critics said …", "Sanders said …"). No opinions,
    no adjectives like "controversial" or "bold", no predictions. If the stories are
    thin, say so plainly ("Coverage this week was limited to …").
 4. `sources`: only the pages you opened and read, each `{ "title", "url", "outlet", "date" }` with the
-   article's **direct URL**, never a Google News link. Every fact in the synopsis must come from
+   **URL of the page you read**, never a search or news-feed link. Every fact in the synopsis must come from
    one of these. The validator may warn that a source "is not one of the stories"; that is fine when
    you really opened the page.
 5. `footage`: up to 6 video links: stories with `video: true` first (same shape plus
