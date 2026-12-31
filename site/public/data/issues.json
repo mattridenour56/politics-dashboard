@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T16:08:59Z",
+  "generated": "2026-12-31T16:16:20Z",
   "congress": 119,
   "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/issues.yaml",
   "about": "Bills whose title matches an issue's keywords (and policy area), from Congress.gov via bills/119.json; floor votes from the House Clerk and senate.gov. Opinion side: ai/polls.json.",
@@ -1091,12 +1091,12 @@
         "Social Welfare"
       ],
       "counts": {
-        "bills": 235,
+        "bills": 234,
         "major": 13,
         "withFloorVote": 4,
         "floorVotes": 5,
         "byStage": {
-          "introduced": 224,
+          "introduced": 223,
           "committee_action": 3,
           "reported": 7,
           "passed_one_chamber": 1,
@@ -2297,20 +2297,45 @@
         "Emergency Management"
       ],
       "counts": {
-        "bills": 345,
-        "major": 20,
+        "bills": 343,
+        "major": 21,
         "withFloorVote": 9,
         "floorVotes": 11,
         "byStage": {
-          "introduced": 322,
+          "introduced": 320,
           "committee_action": 0,
           "reported": 12,
           "passed_one_chamber": 10,
-          "passed_both": 1,
-          "became_law": 0
+          "passed_both": 0,
+          "became_law": 1
         }
       },
       "bills": [
+        {
+          "id": "hr5517-119",
+          "label": "H.R. 5517",
+          "title": "Northern Border Security Enhancement and Review Act",
+          "popularTitle": "Northern Border Security Enhancement and Review Act",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517",
+          "stage": "became_law",
+          "policyArea": "Immigration",
+          "introduced": "2025-09-19",
+          "latestAction": {
+            "date": "2026-12-30",
+            "text": "Signed by President."
+          },
+          "sponsor": "L000600",
+          "sponsorParty": "R",
+          "cosponsorCount": 27,
+          "cosponsorParties": {
+            "R": 26,
+            "D": 1
+          },
+          "major": true,
+          "newsMentions": null,
+          "votes": [],
+          "voteCount": 0
+        },
         {
           "id": "hr30-119",
           "label": "H.R. 30",
@@ -3165,31 +3190,6 @@
             "D": 44
           },
           "major": true,
-          "newsMentions": null,
-          "votes": [],
-          "voteCount": 0
-        },
-        {
-          "id": "hr5517-119",
-          "label": "H.R. 5517",
-          "title": "Northern Border Security Enhancement and Review Act",
-          "popularTitle": "Northern Border Security Enhancement and Review Act",
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517",
-          "stage": "passed_both",
-          "policyArea": "Immigration",
-          "introduced": "2025-09-19",
-          "latestAction": {
-            "date": "2026-12-18",
-            "text": "Presented to President."
-          },
-          "sponsor": "L000600",
-          "sponsorParty": "R",
-          "cosponsorCount": 27,
-          "cosponsorParties": {
-            "R": 26,
-            "D": 1
-          },
-          "major": false,
           "newsMentions": null,
           "votes": [],
           "voteCount": 0
@@ -4098,7 +4098,7 @@
             "D": 98
           },
           "major": true,
-          "newsMentions": null,
+          "newsMentions": 1,
           "votes": [],
           "voteCount": 0
         },
@@ -5578,12 +5578,12 @@
         "Public Lands and Natural Resources"
       ],
       "counts": {
-        "bills": 160,
+        "bills": 159,
         "major": 14,
         "withFloorVote": 10,
         "floorVotes": 17,
         "byStage": {
-          "introduced": 142,
+          "introduced": 141,
           "committee_action": 1,
           "reported": 6,
           "passed_one_chamber": 6,
@@ -7567,7 +7567,7 @@
             "R": 63
           },
           "major": true,
-          "newsMentions": 1,
+          "newsMentions": 0,
           "votes": [],
           "voteCount": 0
         },
@@ -7593,7 +7593,7 @@
             "I": 1
           },
           "major": true,
-          "newsMentions": 1,
+          "newsMentions": 0,
           "votes": [],
           "voteCount": 0
         },
@@ -8524,12 +8524,12 @@
         "International Affairs"
       ],
       "counts": {
-        "bills": 68,
+        "bills": 67,
         "major": 6,
         "withFloorVote": 5,
         "floorVotes": 6,
         "byStage": {
-          "introduced": 63,
+          "introduced": 62,
           "committee_action": 0,
           "reported": 0,
           "passed_one_chamber": 5,
@@ -8750,8 +8750,8 @@
           "sponsorParty": "D",
           "cosponsorCount": 6,
           "cosponsorParties": {
-            "D": 5,
-            "R": 1
+            "R": 1,
+            "D": 5
           },
           "major": true,
           "newsMentions": null,
@@ -9785,12 +9785,12 @@
         "Labor and Employment"
       ],
       "counts": {
-        "bills": 210,
+        "bills": 205,
         "major": 1,
         "withFloorVote": 1,
         "floorVotes": 1,
         "byStage": {
-          "introduced": 186,
+          "introduced": 181,
           "committee_action": 3,
           "reported": 12,
           "passed_one_chamber": 9,
@@ -9921,8 +9921,8 @@
           "sponsorParty": "D",
           "cosponsorCount": 6,
           "cosponsorParties": {
-            "D": 4,
-            "R": 2
+            "R": 2,
+            "D": 4
           },
           "major": false,
           "newsMentions": null,

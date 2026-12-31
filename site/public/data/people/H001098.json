@@ -1,6 +1,6 @@
 {
   "id": "H001098",
-  "generated": "2026-12-30T15:17:04Z",
+  "generated": "2026-12-31T15:24:39Z",
   "name": "Abraham J. Hamadeh",
   "first": "Abraham",
   "last": "Hamadeh",
@@ -939,15 +939,15 @@
         "title": "To designate the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
         "introduced": "2025-05-14",
         "policyArea": "Government Operations and Politics",
-        "stage": "passed_both",
+        "stage": "became_law",
         "cosponsors": 7,
         "cosponsorParties": {
           "R": 5,
           "D": 2
         },
         "latestAction": {
-          "date": "2026-12-18",
-          "text": "Presented to President."
+          "date": "2026-12-30",
+          "text": "Signed by President."
         },
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/3393"
       },
@@ -1627,7 +1627,7 @@
         "introduced": "2025-11-21",
         "sponsor": "C001133",
         "sponsorParty": "R",
-        "stage": "passed_both",
+        "stage": "became_law",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/6247"
       },
       {
@@ -3827,22 +3827,21 @@
       "enoughData": true
     },
     "effectiveness": {
-      "score": 30.7,
+      "score": 31.6,
       "band": "poor",
-      "explanation": "4 of 30 sponsored bills got out of committee; average 0.61 progress points per bill (2 = full score).",
+      "explanation": "4 of 30 sponsored bills got out of committee; average 0.63 progress points per bill (2 = full score).",
       "inputs": {
         "billsIntroduced": 30,
         "advancedPastCommittee": 4,
         "byStage": {
           "introduced": 24,
           "committee_action": 2,
-          "passed_both": 1,
+          "became_law": 2,
           "passed_one_chamber": 1,
-          "reported": 1,
-          "became_law": 1
+          "reported": 1
         },
         "commemorative": 2,
-        "weightedPoints": 17.5,
+        "weightedPoints": 18.0,
         "fullScorePointsPerBill": 2.0,
         "billTypes": [
           "HJRES",
@@ -3910,13 +3909,34 @@
       "enoughData": true
     },
     "promiseAdherence": {
-      "score": null,
-      "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
-      "enoughData": false
+      "score": 64.5,
+      "band": "fair",
+      "explanation": "10 promises tracked: 9 making progress, 1 no visible action. Average 65 of 100 points (1 long-silent promise count for less).",
+      "inputs": {
+        "promises": 10,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 9,
+          "no_visible_action": 1,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 1,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-30",
+        "source": "data/ai/promises/H001098.json"
+      },
+      "enoughData": true
     },
-    "computed": "2026-12-30T16:08:52Z",
+    "computed": "2026-12-31T16:16:14Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 2
   },

@@ -1,6 +1,6 @@
 {
   "id": "M001219",
-  "generated": "2026-12-30T15:17:04Z",
+  "generated": "2026-12-31T15:24:39Z",
   "name": "James C. Moylan",
   "first": "James (Jim)",
   "last": "Moylan",
@@ -1250,7 +1250,7 @@
         "introduced": "2026-06-25",
         "sponsor": "T000460",
         "sponsorParty": "D",
-        "stage": "passed_both",
+        "stage": "became_law",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/9489"
       },
       {
@@ -3400,7 +3400,7 @@
         "introduced": "2025-03-10",
         "sponsor": "G000599",
         "sponsorParty": "D",
-        "stage": "passed_both",
+        "stage": "became_law",
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1993"
       },
       {
@@ -4182,11 +4182,33 @@
     "promiseAdherence": {
       "score": null,
       "band": null,
-      "explanation": "Campaign promises have not been reviewed for this member yet (a few members are reviewed each day).",
-      "inputs": {},
+      "explanation": "No campaign promises reviewed yet.",
+      "inputs": {
+        "promises": 0,
+        "byStatus": {
+          "kept": 0,
+          "making_progress": 0,
+          "no_visible_action": 0,
+          "moved_against": 0,
+          "broken": 0
+        },
+        "stale": 0,
+        "statusPoints": {
+          "kept": 1.0,
+          "making_progress": 0.7,
+          "no_visible_action": 0.3,
+          "moved_against": 0.0,
+          "broken": 0.0
+        },
+        "staleAfterMonths": 24,
+        "stalePoints": 0.15,
+        "lastReview": "2026-12-30",
+        "source": "data/ai/promises/M001219.json",
+        "note": "The site listed for Moylan’s 2024 race was still the one from an earlier job as a senator in the Guam Legislature. The archived pages read cover that territorial work and make no promises about Congress, and by September 2024 the address led to the official House site. No other campaign website was found."
+      },
       "enoughData": false
     },
-    "computed": "2026-12-30T16:08:53Z",
+    "computed": "2026-12-31T16:16:15Z",
     "config": "https://github.com/mattridenour56/politics-dashboard/blob/main/config/scoring.yaml",
     "configVersion": 2
   },
