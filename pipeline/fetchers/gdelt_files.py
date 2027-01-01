@@ -19,6 +19,7 @@ import html
 import io
 import json
 import re
+import shutil
 import time
 import unicodedata
 import zipfile
@@ -34,7 +35,7 @@ from fetchers.newsutil import domain_of, title_words
 # GDELT's own storage bucket. The same files as data.gdeltproject.org, whose certificate Python refuses.
 BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"
 HOME = "https://www.gdeltproject.org/"
-VERSION = "v1"                      # change when the rules below change, so every file is read again
+VERSION = "v2"                      # change when the rules below change, so every file is read again
 STEP = timedelta(minutes=15)
 SETTLED = timedelta(hours=6)        # a file still missing after this long is not coming
 
@@ -55,10 +56,11 @@ _PREFIX = {
 
 # Everyday short forms: the roster says "Christopher Murphy", the news says "Chris Murphy".
 _SHORT = {
-    "andrew": ["andy", "drew"], "anthony": ["tony"], "benjamin": ["ben"], "charles": ["chuck", "charlie"],
+    "abraham": ["abe"], "andrew": ["andy", "drew"], "anthony": ["tony"], "benjamin": ["ben"], "charles": ["chuck", "charlie"],
     "christopher": ["chris"], "daniel": ["dan", "danny"], "david": ["dave"], "deborah": ["debbie", "deb"],
-    "donald": ["don"], "douglas": ["doug"], "edward": ["ed"], "gregory": ["greg"], "james": ["jim", "jimmy"],
-    "jeffrey": ["jeff"], "jonathan": ["jon"], "joseph": ["joe"], "joshua": ["josh"], "katherine": ["kathy", "katie"],
+    "donald": ["don"], "douglas": ["doug"], "edward": ["ed"], "gilbert": ["gil"], "gregory": ["greg"], "herbert": ["herb"],
+    "james": ["jim", "jimmy"], "jefferson": ["jeff"], "jeffrey": ["jeff"], "jennifer": ["jen"], "jerrold": ["jerry"],
+    "jonathan": ["jon"], "joseph": ["joe"], "joshua": ["josh"], "katherine": ["kathy", "katie"],
     "kenneth": ["ken"], "lawrence": ["larry"], "matthew": ["matt"], "michael": ["mike"], "nicholas": ["nick"],
     "patrick": ["pat"], "peter": ["pete"], "philip": ["phil"], "randall": ["randy"], "raymond": ["ray"],
     "richard": ["rick", "rich", "dick"], "robert": ["rob", "bob", "bobby"], "ronald": ["ron"], "samuel": ["sam"],
@@ -85,6 +87,20 @@ def norm(name: str) -> str:
     while len(words) > 2 and words[-1] in ("jr", "sr", "ii", "iii", "iv"):
         words.pop()
     return " ".join(words)
+
+
+def first_names(person: dict) -> list[str]:
+    """The roster's first name; "Zachary (Zach)" gives both."""
+    return [f.strip() for f in re.split(r"[()]", person.get("first") or "") if f.strip()]
+
+
+def cut_names(name: str) -> set[str]:
+    """How GDELT records a name when it stops at an accented letter: "Nanette Barrag\u00e1n" -> "Nanette Barrag"
+    (or "Nanette Barraga"). Nothing when too little is left to tell people apart ("Linda S")."""
+    at = next((i for i, c in enumerate(name) if ord(c) > 127), None)
+    if at is None or len(name[:at].split()) < 2 or len(name[:at].split()[-1]) < 3 or name[at - 1] == " ":
+        return set()
+    return {name[:at], name[:at] + plain(name[at])}
 
 
 def role_pattern(person: dict) -> str:
@@ -115,8 +131,10 @@ def name_table(people: Iterable[dict], overrides: dict, strict: Iterable[str] = 
         full = re.sub(r",.*$", "", p.get("name") or "")
         names = {full, " ".join(w for w in full.split() if not re.fullmatch(r"[A-Z]\.", w)), overrides.get(p["id"]) or ""}
         if p.get("last"):
-            names |= {f"{f} {p['last']}" for f in (p.get("first"), p.get("nickname")) if f}
-            names |= {f"{f} {p['last']}" for f in _SHORT.get(plain(p.get("first") or ""), [])}
+            firsts = first_names(p)
+            firsts += [s for f in firsts for s in _SHORT.get(plain(f), [])] + [p.get("nickname")]
+            names |= {f"{f} {p['last']}" for f in firsts if f}
+        names |= {c for n in names for c in cut_names(n)}
         rule = {"id": p["id"], "roles": role_pattern(p), "chamber": p.get("chamber"),
                 "state": p.get("state") if p["id"] in strict else None}
         for n in {norm(x) for x in names}:
@@ -186,7 +204,8 @@ def people_in(row: list[str], table: dict, title: str) -> list[str]:
             tags = " ".join(t for t in _entries(row[_THEMES]) if t.startswith("TAX_FNCACT_"))
         if pid not in titled and not re.search(rf"TAX_FNCACT_(?:{rule['roles']})", tags):
             continue
-        if rule["state"] and f"#US{rule['state']}#" not in row[_PLACES]:
+        # GDELT files Puerto Rico as a country of its own, RQ.
+        if rule["state"] and ("#RQ#" if rule["state"] == "PR" else f"#US{rule['state']}#") not in row[_PLACES]:
             continue
         ids.add(pid)
     return sorted(ids)
@@ -323,6 +342,9 @@ def load(people: list[dict], cfg: dict, days: int, now: datetime | None = None) 
         for f in _path(wanted[0]).parent.glob("*.json.gz"):
             if f.name[:14] < wanted[-1]:
                 f.unlink()
+        for d in (CACHE_DIR / "gdelt").iterdir():          # copies made with older matching rules
+            if d.is_dir() and d.name != VERSION:
+                shutil.rmtree(d, ignore_errors=True)
     print(f"    GDELT files: {read} of {len(wanted)} ({sum(v == 'ok' for v in results.values())} downloaded now), "
           f"{len(stories)} stories", flush=True)
     return {"stories": stories, "files": read, "expected": len(wanted), "warnings": warnings}
