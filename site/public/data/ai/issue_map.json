@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-18T15:00:00Z",
-  "month": "2026-11",
+  "generated": "2027-01-01T12:20:00Z",
+  "month": "2026-12",
   "about": "Seed map written by hand in the Phase 7 build session (2026-12-18) from bill titles and official roll calls; the monthly Claude task (docs/tasks/monthly-issues.md) extends it on the 1st of each month. 'pro' = the issue's pro_means in config/issues.yaml.",
   "issues": {
     "immigration": {
-      "note": null,
+      "note": " Dec 2026: H.R. 5517 (northern border threat analysis) left out as a reporting/study bill.",
       "bills": [
         {
           "id": "hr30-119",
@@ -33,6 +33,13 @@
           "why": "Requires D.C. to cooperate with federal immigration enforcement: stricter enforcement.",
           "source": "https://www.congress.gov/bill/119th-congress/house-bill/2056",
           "added": "2026-12-18"
+        },
+        {
+          "id": "sjres213-119",
+          "stance": "con",
+          "why": "S.J.Res. 213 would overturn an ICE rule setting a fixed time period of admission for student and exchange visitors; overturning a restriction is toward looser enforcement.",
+          "source": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+          "added": "2027-01-01"
         }
       ],
       "votes": [
@@ -63,6 +70,13 @@
           "why": "Passage of H.R. 2056 (D.C. Federal Immigration Compliance Act); Yea = requires cooperation with ICE.",
           "source": "https://clerk.house.gov/evs/2025/roll171.xml",
           "added": "2026-12-18"
+        },
+        {
+          "id": "s119-2-285",
+          "proPosition": "N",
+          "why": "Motion to proceed to S.J.Res. 213, a disapproval resolution against an ICE rule; Yea = overturning the rule (looser), so Nay is the stricter-enforcement side.",
+          "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.xml",
+          "added": "2027-01-01"
         }
       ],
       "caucuses": []
@@ -154,7 +168,7 @@
       "caucuses": []
     },
     "ukraine-aid": {
-      "note": "The Senate cloture vote on H.R. 2913 (s119-2-300, Dec 9 2026) is left out until its text is checked: its party split does not match the House bill's.",
+      "note": "Dec 2026: Senate vote s119-2-300 (cloture on motion to proceed, H.R. 2913) left out: Democrats voted Nay and Republicans mostly Yea, so the direction could not be confirmed from the record. H.R. 11500 left out (no summary available).",
       "bills": [
         {
           "id": "hr2913-119",
@@ -237,6 +251,30 @@
           "added": "2026-12-18"
         }
       ],
+      "caucuses": []
+    },
+    "gun-policy": {
+      "note": null,
+      "bills": [],
+      "votes": [],
+      "caucuses": []
+    },
+    "health-coverage": {
+      "note": "Dec 2026: H.R. 11194 (KEEP Medicaid Coverage Act) not mapped yet; no official summary was available to confirm what it does.",
+      "bills": [],
+      "votes": [],
+      "caucuses": []
+    },
+    "minimum-wage": {
+      "note": "Dec 2026: H.R. 11298 (Working Families Living Wage Act) not mapped yet; no official summary was available to confirm what it does.",
+      "bills": [],
+      "votes": [],
+      "caucuses": []
+    },
+    "ai-regulation": {
+      "note": "Dec 2026: December AI bills (H.R. 2385, H.R. 5584, H.R. 8747, S. 5171, S. 4407, S. 4199) left out; no summaries were available and several are research or education bills, not regulation.",
+      "bills": [],
+      "votes": [],
       "caucuses": []
     }
   }
